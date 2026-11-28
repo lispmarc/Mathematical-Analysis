@@ -7303,63 +7303,6 @@
     f> is a compact set.
   </definition>
 
-  <\theorem>
-    <label|manifold support of a family>Let <math|n\<in\>\<bbb-N\>>,
-    <math|<around*|\<langle\>|X,\<cal-T\>|\<rangle\>>> a topological space
-    and <math|<around*|{|f<rsub|i>|}><rsub|i\<in\><around*|{|1,\<ldots\>,n|}>>\<subseteq\>\<bbb-R\><rsup|X>>a
-    family of real valued functions then\ 
-
-    <\equation*>
-      supp <around*|(|<big|sum><rsub|i=1><rsup|n>f<rsub|i>|)>\<subseteq\><big|cup><rsub|i\<in\><around*|{|1,\<ldots\>,n|}>>supp
-      f<rsub|i>
-    </equation*>
-  </theorem>
-
-  <\proof>
-    Let <math|x\<in\><around*|{|y\<in\>X\|<around*|(|<big|sum><rsub|i=1><rsup|n>f<rsub|i>|)><around*|(|y|)>\<neq\>0|}>>.
-    Assume that <math|\<forall\>i\<in\><around*|{|1,\<ldots\>,n|}>>
-    <math|f<rsub|i><around*|(|x|)>=0> then we have
-    <math|<rigid|<around*|(|<big|sum><rsub|i=1><rsup|n>f<rsub|i>|)><around*|(|x|)>=<big|sum><rsub|i=1><rsup|n>f<rsub|i><around*|(|x|)>=0>>
-    contradicting <math|x\<in\><around*|{|y\<in\>X\|<around*|(|<big|sum><rsub|i=1><rsup|n>f<rsub|i>|)><around*|(|y|)>\<neq\>0|}>>.
-    Hence there exist a <math|i\<in\><around*|{|1,\<ldots\>,n|}>> such that
-    <math|f<rsub|i><around*|(|x|)>\<neq\>0> so that
-    <math|x\<in\><around*|{|y\<in\>X\|f<rsub|i><around*|(|y|)>\<neq\>0|}>\<in\><wide|<around*|{|y\<in\>X\|f<rsub|i><around*|(|y|)>\<neq\>0|}>|\<wide-bar\>>=supp
-    f<rsub|i>> which proves that\ 
-
-    <\equation>
-      <label|eq 23.119.27><around*|{|y\<in\>X\|<around*|(|<big|sum><rsub|i=1><rsup|n>f<rsub|i>|)><around*|(|y|)>\<neq\>0|}>\<subseteq\><big|cup><rsub|i\<in\><around*|{|1,\<ldots\>,n|}>>supp
-      f<rsub|i>
-    </equation>
-
-    As \ <math|\<forall\>i\<in\><around*|{|1,\<ldots\>,n|}>> <math|supp
-    f<rsub|i>> is a closed set it follows from [theorem: <reference|closed
-    set properties>] that\ 
-
-    <\equation>
-      <label|eq 23.150.27><big|cup><rsub|i\<in\><around*|{|1,\<ldots\>,n|}>>supp
-      f<rsub|i><text| is closed>
-    </equation>
-
-    Hence we have\ 
-
-    <\eqnarray*>
-      <tformat|<table|<row|<cell|supp <big|sum><rsub|i=1><rsup|n>f<rsub|i>>|<cell|=>|<cell|<wide|<around*|{|y\<in\>X\|<around*|(|<big|sum><rsub|i=1><rsup|n>f<rsub|i>|)><around*|(|y|)>\<neq\>0|}>|\<wide-bar\>>>>|<row|<cell|>|<cell|<below|<below|\<subseteq\>|<text|[theorem:
-      <reference|topology closure inclusion>]>\<wedge\><text|[eq:
-      <reference|eq 23.149.18>]>>|>>|<cell|<wide||\<wide-bar\>><wide|<big|cup><rsub|i\<in\><around*|{|1,\<ldots\>,n|}>>supp
-      f<rsub|i>|\<wide-bar\>>>>|<row|<cell|>|<cell|<below|=|<text|[theorem:
-      <reference|topology closed set and closure>]>\<wedge\><text|[eq:
-      <reference|eq 23.150.27>]>>>|<cell|<big|cup><rsub|i\<in\><around*|{|1,\<ldots\>,n|}>>supp
-      f<rsub|i>>>>>
-    </eqnarray*>
-
-    which proves that\ 
-
-    <\equation*>
-      supp <around*|(|<big|sum><rsub|i=1><rsup|n>f<rsub|i>|)>\<subseteq\><big|cup><rsub|i\<in\><around*|{|1,\<ldots\>,n|}>>supp
-      f<rsub|i>
-    </equation*>
-  </proof>
-
   <\definition>
     <label|manifold bump function on manifold>Let <math|m\<in\>\<bbb-N\>>,
     <math|q\<in\>\<bbb-N\><rsub|0><big|cup><around*|{|\<infty\>|}>>,
@@ -9217,12 +9160,195 @@
     </equation*>
   </proof>
 
-  We define now the concept of partitions of unity\ 
+  We define now the concept of partitions of unity, first we need some
+  lemma's to ensure that the definition is well defined.
+
+  <\lemma>
+    <label|lemma 23.122.25>Let <math|<around*|\<langle\>|X,\<cal-T\>|\<rangle\>>>
+    and <math|<around*|{|A<rsub|i>\|i\<in\>I|}>> a collection of subsets of
+    <math|X> such that\ 
+
+    <\equation*>
+      \<forall\>x\<in\>X<text| >\<exists\>V\<in\>\<cal-T\><text| with
+      <math|x\<in\>V> such that ><around*|{|i\<in\>I\|A<rsub|i><big|cap>V\<neq\>\<varnothing\>|}><text|
+      is finite>
+    </equation*>
+
+    then we have:\ 
+
+    <\enumerate>
+      <item><math|\<forall\>x\<in\>X<text| >\<exists\>V\<in\>\<cal-T\><text|
+      with >x\<in\>V<text| such that ><around*|{|i\<in\>I\|<wide|A<rsub|i>|\<wide-bar\>><big|cap>V\<neq\>\<varnothing\>|}>>
+      is finite.
+
+      <item><math|<wide|<big|cup><rsub|i\<in\>I>A<rsub|i>|\<wide-bar\>>=<big|cup><rsub|i\<in\>I><wide|A<rsub|i><rsub|>|\<wide-bar\>>>
+    </enumerate>
+
+    Using the definition of locally finite families of sets [see definition:
+    <reference|compact locally finite>] the lemma can be reformulate as
+    follows:\ 
+
+    \;
+
+    If <math|<around*|{|A<rsub|i>\|i\<in\>I|}>> is locally finite then
+    <math|<around*|{|<wide|A<rsub|i>|\<wide-bar\>>\|i\<in\>I|}>> is locally
+    finite and <math|<wide|<big|cup><rsub|i\<in\>I>A<rsub|i>|\<wide-bar\>>=<big|cup><rsub|i\<in\>I><wide|A<rsub|i>|\<wide-bar\>>>
+  </lemma>
+
+  <\proof>
+    TODO\ 
+
+    <\enumerate>
+      <item>Let <math|x\<in\>X> then by the hypothesis there exist a
+      <math|V\<in\>\<cal-T\>> with <math|x\<in\>V> such that
+      <math|<around*|{|i\<in\>I\|A<rsub|i><big|cap>V\<neq\>\<varnothing\>|}>>
+      is finite. Hence if we define <math|J=<around*|{|i\<in\>I\|A<rsub|i><big|cap>V\<neq\>\<varnothing\>|}>>
+      then we have that
+
+      <\equation*>
+        J<text| is finite and >\<forall\>i\<in\>I\\J<text|
+        \ >A<rsub|i><big|cap>V=\<varnothing\>
+      </equation*>
+
+      Assume now that <math|\<exists\>i\<in\>I\\J> such that
+      <math|<wide|A<rsub|i>|\<wide-bar\>><big|cap>V\<neq\>\<varnothing\>>
+      then there exist a <math|y\<in\><wide|A<rsub|i>|\<wide-bar\>><big|cap>V>,
+      as <math|y\<in\><wide|A<rsub|i>|\<wide-bar\>>> we have by [corollary:
+      <reference|topology closure alterantive definition>] that
+      <math|y\<in\><around*|{|x\<in\>X\|\<forall\>U\<in\>T<text| with
+      >x\<in\>U<text| we have >A<rsub|i><big|cap>U\<neq\>\<varnothing\>|}>>,
+      given that <math|V> is open and <math|y\<in\>V>, it follows that
+      <math|A<rsub|i><big|cap>V\<neq\>\<varnothing\>> contradicting
+      <math|A<rsub|i><big|cap>V=\<varnothing\>>. Hence the assumption is
+      wrong and we must have that
+
+      <\equation*>
+        \<forall\>i\<in\>I\\J<text|<space|1em>><wide|A<rsub|i>|\<wide-bar\>><big|cap>V=\<varnothing\>
+      </equation*>
+
+      Hence if <math|i\<in\><around*|{|i\<in\>I\|<wide|A<rsub|i>|\<wide-bar\>><big|cap>V\<neq\>\<varnothing\>|}>>
+      then we must have by the above that <math|i\<in\>J> which proves that
+      <math|<around*|{|i\<in\>I\|<wide|A<rsub|i>|\<wide-bar\>><big|cap>V\<neq\>\<varnothing\>|}>\<subseteq\>J>.
+      As <math|J> is finite it follows from [theorem: <reference|subset of
+      finite sets>] that\ 
+
+      <\equation*>
+        <around*|{|i\<in\>I\|<wide|A<rsub|i>|\<wide-bar\>><big|cap>V\<neq\>\<varnothing\>|}><text|
+        is finite>
+      </equation*>
+
+      As this is true for all <math|x\<in\>X> it follows that
+
+      <\equation*>
+        \<forall\>x\<in\>X<text| >\<exists\>V\<in\>\<cal-T\><text| with
+        >x\<in\>V<text| such that ><around*|{|i\<in\>I\|<wide|A<rsub|i>|\<wide-bar\>><big|cap>V\<neq\>\<varnothing\>|}><text|
+        is finite>
+      </equation*>
+
+      <item>Let <math|i\<in\>I> then, as <math|A<rsub|i>\<subseteq\><big|cup><rsub|i\<in\>I>A<rsub|i>>,
+      it follows from [theorem: <reference|topology closure inclusion>] that
+      <math|<wide|A<rsub|i>|\<wide-bar\>>\<subseteq\><wide|<big|cup><rsub|i\<in\>I>A<rsub|i>|\<wide-bar\>>>
+      so that\ 
+
+      <\equation>
+        <label|eq 23.195.30><big|cup><rsub|i\<in\>I><wide|A<rsub|i>|\<wide-bar\>>\<subseteq\><wide|<big|cup><rsub|i\<in\>I>A<rsub|i>|\<wide-bar\>>
+      </equation>
+
+      For the oppsite inclusion we proceed by contradiction. Let
+      <math|x\<in\><wide|<big|cup><rsub|i\<in\>I>A<rsub|i>|\<wide-bar\>>>.
+      Assume that <math|<rigid|x\<nin\><big|cup><rsub|i\<in\>I><wide|A<rsub|i>|\<wide-bar\>>>>
+      then <math|\<forall\>i\<in\>I> we have
+      <math|x\<in\>\<nin\><wide|A<rsub|i>|\<wide-bar\>>>. As
+
+      <\equation*>
+        <wide|A|\<wide-bar\>><rsub|i><below|=|<text|[corollary:<reference|topology
+        closure alterantive definition>]>><around*|{|x\<in\>X\|\<forall\>U\<in\>\<cal-T\><text|
+        with >x\<in\>U<text| we have >A<rsub|i><big|cap>U\<neq\>\<varnothing\>|}>
+      </equation*>
+
+      there exist a <math|V<rsub|i>\<in\>\<cal-T\>> with
+      <math|x\<in\>V<rsub|i>> such that <math|A<rsub|i><big|cap>V<rsub|i>=\<varnothing\>>.
+      Summarized
+
+      <\equation>
+        <label|eq 23.196.30>\<forall\>i\<in\>I<text|
+        >\<exists\>V<rsub|i>\<in\>\<cal-T\><text| with
+        >x\<in\>V<rsub|i><text| such that
+        >A<rsub|i><big|cap>V<rsub|i>=\<varnothing\>
+      </equation>
+
+      By the hypothesis there exist a <math|U\<in\>T> with <math|x\<in\>U>
+      such that\ 
+
+      <\equation*>
+        <around*|{|i\<in\>I\|A<rsub|i><big|cap>U\<neq\>\<varnothing\>|}><text|
+        is finite>
+      </equation*>
+
+      Let <math|J=<around*|{|i\<in\>I\|A<rsub|i><big|cap>U\<neq\>\<varnothing\>|}>>
+      then we have\ 
+
+      <\equation>
+        <label|eq 23.197.30>J<text| is finite and
+        >\<forall\>i\<in\>I\\J<text| we have
+        >A<rsub|i><big|cap>U=\<varnothing\>
+      </equation>
+
+      Let <math|W=U<big|cap><around*|(|<big|cap><rsub|j\<in\>J>V<rsub|j>|)>>
+      then, as <with|font-series|bold|<math|J> is finite>, <math|W> is open,
+      further, as <math|x\<in\>U> and <math|\<forall\>i\<in\>I>
+      <math|x\<in\>V<rsub|i>>, it follows that <math|x\<in\>W>. Summarized\ 
+
+      <\equation>
+        <label|eq 23.198.30>W=U<big|cap><around*|(|<big|cap><rsub|j\<in\>J>V<rsub|j>|)>\<in\>\<cal-T\><text|
+        and >x\<in\>W
+      </equation>
+
+      Let <math|i\<in\>I> then we have either:\ 
+
+      <\description>
+        <item*|<math|i\<in\>J>>Then <math|W=><math|U<big|cap><around*|(|<big|cap><rsub|j\<in\>J>V<rsub|j>|)>\<subseteq\>V<rsub|i>>,
+        as by [eq: <reference|eq 23.196.30>]
+        <math|A<rsub|i><big|cap>V<rsub|i>=\<varnothing\>> so that
+        <math|W<big|cap>A<rsub|i>=\<varnothing\>>.
+
+        <item*|<math|i\<in\>I\\J>>Then by [eq: <reference|eq 23.197.30>]
+        <math|A<rsub|i><big|cap>U=\<varnothing\>>, as
+        <math|W=><math|U<big|cap><around*|(|<big|cap><rsub|j\<in\>J>V<rsub|j>|)>\<subseteq\>U>,
+        it follows that <math|W<big|cap>A<rsub|i>=\<varnothing\>>.
+      </description>
+
+      Hence we have \ <math|\<forall\>i\<in\>I<text| that
+      >W<big|cap>A<rsub|i>=\<varnothing\>> so that\ 
+
+      <\equation>
+        <label|eq 23.199.30>W<big|cap><around*|(|<big|cup><rsub|i\<in\>I>A<rsub|i>|)>=\<varnothing\>
+      </equation>
+
+      As <math|x\<in\><wide|<big|cup><rsub|i\<in\>I>A<rsub|i>|\<wide-bar\>><below|=|<text|[proposition:
+      <reference|topology closure alterantive
+      definition>]>><around*|{|x\<in\>X\|\<forall\>U\<in\>\<cal-T\><text|
+      with <math|x\<in\>U<text| we have ><around*|(|<big|cup><rsub|i\<in\>I>A<rsub|i>|)><big|cap>U\<neq\>\<varnothing\>>>|}>>
+      and <math|x\<in\>W\<in\>\<cal-T\>> [see eq: <reference|eq 23.198.30>]
+      it follows that <math|W<big|cap><around*|(|<big|cup><rsub|i\<ni\>I>A<rsub|i>|)>\<neq\>\<varnothing\>>
+      contradicting [eq: <reference|eq 23.199.30>]. Hence the assumption that
+      <math|x\<nin\><big|cup><rsub|i\<in\>I>A<rsub|i>> is false and we must
+      have that <math|x\<in\><big|cup><rsub|i\<in\>I><wide|A<rsub|i>|\<wide-bar\>>>.
+      As <math|x\<in\><wide|<big|cup><rsub|i\<in\>I>A<rsub|i>|\<wide-bar\>> >
+      has been chosen arbitrary it follows that
+      <math|<wide|<big|cup><rsub|i\<in\>I>A<rsub|i>|\<wide-bar\>>\<subseteq\><big|cup><rsub|i\<in\>I><wide|A<rsub|i>|\<wide-bar\>>>
+      which combined with [eq: <reference|eq 23.195.30>] proves that\ 
+
+      <\equation*>
+        <wide|<big|cup><rsub|i\<in\>I>A<rsub|i>|\<wide-bar\>>\<subseteq\><big|cup><rsub|i\<in\>I><wide|A<rsub|i>|\<wide-bar\>>
+      </equation*>
+    </enumerate>
+  </proof>
 
   <\lemma>
     <label|lemma 23.123.23>Let <math|m\<in\>\<bbb-N\>>,
     <math|k\<in\>\<bbb-N\><rsub|0><big|cup><around*|{|\<infty\>|}>> and
-    <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
+    <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,0\<cal-A\>|\<rangle\>>>
     a <math|m>-dimensional <math|C<rsup|k>> differentiable manifold and
     <math|<around*|{|f<rsub|i>|}><rsub|i\<in\>I>\<subseteq\>\<bbb-R\><rsup|M>>
     such that\ 
@@ -9241,7 +9367,11 @@
     </equation*>
 
     is a <with|font-series|bold|well defined><with|font-series|bold| function
-    of class <math|C<rsup|k>>>
+    of class <math|C<rsup|k>>>. Further we have that\ 
+
+    <\equation*>
+      supp f\<subseteq\><big|cup><rsub|i\<in\>I>supp f<rsub|i>
+    </equation*>
   </lemma>
 
   <\proof>
@@ -9349,6 +9479,52 @@
 
     <\equation*>
       f:M\<rightarrow\>\<bbb-R\><text| is of class >C<rsup|q>
+    </equation*>
+
+    \;
+
+    For the last part of the lemma.\ 
+
+    \;
+
+    Let <math|p\<in\><around*|{|p\<in\>M\|f<around*|(|p|)>\<neq\>0|}>> then
+    <math|<big|sum><rsub|j\<in\><around*|{|i\<in\>I\|f<rsub|j><around*|(|p|)>\<neq\>0|}>>f<rsub|j><around*|(|p|)>\<neq\>0>
+    so that <math|<around*|{|i\<in\>I\|f<rsub|j><around*|(|p|)>\<neq\>0|}>\<neq\>\<varnothing\>>
+    from which it follows that <math|\<exists\>i\<in\>I> with
+    <math|f<rsub|i><around*|(|p|)>\<neq\>0> implying that
+    <math|p\<in\><around*|{|p\<in\>M\|f<rsub|i><around*|(|p|)>\<neq\>0|}>>.
+    As this is true for every <math|p\<in\><around*|{|p\<in\>M\|f<around*|(|p|)>\<neq\>0|}>>
+    it follows that\ 
+
+    <\equation*>
+      <around*|{|p\<in\>M\|f<around*|(|p|)>\<neq\>0|}>\<subseteq\><big|cup><rsub|i\<in\>I><around*|{|p\<in\>M\|f<rsub|i><around*|(|p|)>\<neq\>0|}>
+    </equation*>
+
+    Using [theorem: <reference|topology closure inclusion>]
+
+    <\equation*>
+      supp f=<wide|<around*|{|p\<in\>M\|f<around*|(|p|)>\<neq\>0|}>|\<wide-bar\>>\<subseteq\><wide|<big|cup><rsub|i\<in\>I><around*|{|p\<in\>M\|f<rsub|i><around*|(|p|)>\<neq\>0|}>|\<wide-bar\>>=<wide|<big|cup><rsub|i\<in\>I>supp
+      f<rsub|i>|\<wide-bar\>>
+    </equation*>
+
+    By the hypothesis we have for <math|<around*|{|supp
+    f<rsub|i>\|i\<in\>I|}>> that
+
+    <\equation*>
+      \<forall\>p\<in\>M<text| >\<exists\>V\<in\>\<cal-T\><text| with
+      >p\<in\>V<text| such that ><around*|{|i\<in\>I\|supp
+      f<rsub|i><big|cap>V\<neq\>\<varnothing\>|}>
+    </equation*>
+
+    so that by [lemma: <reference|lemma 23.122.25>]
+    <math|<wide|<big|cup><rsub|i\<in\>I>supp
+    f<rsub|i>|\<wide-bar\>>=<big|cup><rsub|i\<in\>I><wide|supp
+    f<rsub|i>|\<wide-bar\>><below|=|<text|[theorem: <reference|topology
+    closed set and closure>]>><big|cup><rsub|i\<in\>I>supp f<rsub|i>>. Hence
+    we have\ 
+
+    <\equation*>
+      supp f\<subseteq\><big|cup><rsub|i\<in\>I>supp f<rsub|i>
     </equation*>
   </proof>
 
@@ -9622,9 +9798,9 @@
       that
 
       <\equation*>
-        \<forall\>i\<in\>I<text| >supp \<varphi\><rsub|i><text| is compact
-        and >\<exists\>\<alpha\>\<in\>I<text| such that >supp
-        \<varphi\><rsub|\<alpha\>>\<subseteq\>U<rsub|\<alpha\>>
+        \<forall\>i\<in\>\<bbb-N\><text| >supp \<varphi\><rsub|i><text| is
+        compact and >\<exists\>\<alpha\>\<in\>I<text| such that >supp
+        \<varphi\><rsub|i>\<subseteq\>U<rsub|\<alpha\>>
       </equation*>
 
       <item>There exist a <math|C<rsup|q>> partition of unity
@@ -9958,17 +10134,162 @@
 
       we have that\ 
 
+      <\equation>
+        <label|eq 23.222.25>\<forall\>i\<in\>\<bbb-N\><text|
+        >\<varphi\><rsub|i>:M\<rightarrow\>\<bbb-R\><text| is of class
+        >C<rsup|q>
+      </equation>
+
+      and by [eq: <reference|eq 23.221.24>] that\ 
+
+      <\equation>
+        <label|eq 23.223.25>\<forall\>i\<in\>N<text|
+        >\<varphi\><rsub|i><around*|(|M|)>\<subseteq\><around*|[|0,\<infty\>|]>
+      </equation>
+
+      Let <math|i\<in\>\<bbb-N\>> then we have\ 
+
+      <\eqnarray*>
+        <tformat|<table|<row|<cell|p\<in\><around*|{|p\<in\>M\|\<varphi\><rsub|i><around*|(|p|)>\<neq\>0|}>>|<cell|\<Leftrightarrow\>>|<cell|\<varphi\><rsub|i><around*|(|p|)>\<neq\>0>>|<row|<cell|>|<cell|\<Leftrightarrow\>>|<cell|<frac|\<psi\><rsub|i><around*|(|p|)>|\<psi\><around*|(|p|)>>\<neq\>0>>|<row|<cell|>|<cell|<below|\<Leftrightarrow\>|<frac|1|\<psi\><around*|(|p|)>>\<neq\>0>>|<cell|\<psi\><rsub|i><around*|(|p|)>\<neq\>0>>|<row|<cell|>|<cell|\<Leftrightarrow\>>|<cell|p\<in\><around*|{|p\<in\>M\|\<psi\><rsub|i><around*|(|p|)>|}>>>>>
+      </eqnarray*>
+
+      from which it follows that <math|supp
+      \<varphi\><rsub|i>=<wide|<around*|{|p\<in\>M\|\<varphi\><rsub|i><around*|(|p|)>\<neq\>0|}>|\<wide-bar\>>=<wide|<around*|{|p\<in\>M\|\<psi\><rsub|i><around*|(|p|)>\<neq\>0|}>|\<wide-bar\>>=supp
+      \<psi\><rsub|i>>. So that\ 
+
+      <\equation>
+        <label|eq 23.222.24>\<forall\>i\<in\>\<bbb-N\><text| we have
+        ><around*|{|p\<in\>M\|\<varphi\><rsub|i><around*|(|p|)>\<neq\>0|}>=<around*|{|p\<in\>M\|\<psi\><rsub|i><around*|(|p|)>\<neq\>0|}><text|
+        and >supp \<varphi\><rsub|i>=supp \<psi\><rsub|i>
+      </equation>
+
+      Substituting this result in [eq: <reference|eq 23.218.24>] proves that
+
+      <\equation>
+        <label|eq 23.223.24>\<forall\>p\<in\>M<text|
+        >\<exists\>V\<in\>\<cal-T\><text| with >p\<in\>V<text| such that
+        ><around*|{|i\<in\>\<bbb-N\>\|supp
+        \<varphi\><rsub|i><big|cap>V\<neq\>\<varnothing\>|}><text| is finite>
+      </equation>
+
+      Hence we have using \ [lemma: <reference|lemma 23.123.23>] that\ 
+
+      <\equation>
+        <label|eq 23.224.24>\<varphi\>:M\<rightarrow\>\<bbb-R\><text| where
+        <math|\<varphi\><around*|(|p|)>\<assign\><big|sum><rsub|i\<in\><around*|{|k\<in\>\<bbb-N\>\|\<varphi\><rsub|k><around*|(|p|)>\<neq\>0|}>>\<varphi\><rsub|i><around*|(|p|)><text|
+        is well and of class >C<rsup|q>>>
+      </equation>
+
+      Further we have <math|\<forall\>p\<in\>M> that\ 
+
+      <\eqnarray*>
+        <tformat|<table|<row|<cell|<big|sum><rsub|i\<in\><around*|{|k\<in\>\<bbb-N\>\|\<varphi\><rsub|k><around*|(|p|)>\<neq\>0|}>>\<varphi\><rsub|i><around*|(|p|)>>|<cell|=>|<cell|<big|sum><rsub|i\<in\><around*|{|k\<in\>\<bbb-N\>\|\<varphi\><rsub|k><around*|(|p|)>\<neq\>0|}>><frac|\<psi\><rsub|i><around*|(|p|)>|\<psi\><around*|(|p|)>>>>|<row|<cell|>|<cell|=>|<cell|<frac|1|\<psi\><around*|(|p|)>>\<cdot\><big|sum><rsub|i\<in\><around*|{|k\<in\>\<bbb-N\>\|\<varphi\><rsub|k><around*|(|p|)>\<neq\>0|}>>\<psi\><rsub|i><around*|(|p|)>>>|<row|<cell|>|<cell|<below|=|<text|[eq:
+        <reference|eq 23.222.24>>>>|<cell|<frac|1|\<psi\><around*|(|p|)>>\<cdot\><big|sum><rsub|i\<in\><around*|{|k\<in\>\<bbb-N\>\|\<psi\><rsub|k><around*|(|p|)>\<neq\>0|}>>\<psi\><rsub|i><around*|(|p|)>>>|<row|<cell|>|<cell|=>|<cell|<frac|1|\<psi\><around*|(|p|)>>\<cdot\>\<psi\><around*|(|p|)>>>|<row|<cell|>|<cell|=>|<cell|1>>>>
+      </eqnarray*>
+
+      Hence we have that\ 
+
+      <\equation>
+        <label|eq 23.225.24>\<forall\>p\<in\>M<text| we have that
+        ><big|sum><rsub|i\<in\><around*|{|k\<in\>\<bbb-N\>\|\<varphi\><rsub|k><around*|(|p|)>\<neq\>0|}>>\<varphi\><rsub|i><around*|(|p|)>=1
+      </equation>
+
+      The conditions for the definition of a partition of unity [see
+      definition: <reference|manifold partition of unity>] are satisfied by
+      [eqs: <reference|eq 23.222.25>, <reference|eq 23.223.25>, <reference|eq
+      23.223.24> and <reference|eq 23.225.24>] meaning that we have proved
+      that\ 
+
       <\equation*>
-        \<forall\>i\<in\>\<bbb-N\><text| >\<varphi\><rsub|i>:M\<rightarrow\>\<bbb-R\><text|
-        is of class >C<rsup|q>
+        <around*|{|\<varphi\><rsub|i>|}><rsub|i\<in\>\<bbb-N\>><text| is a
+        >C<rsup|q><text| partition of unity>
       </equation*>
 
-      TODO proof locally finite od <math|\<varphi\><rsub|i>> and
-      <math|<big|sum>\<varphi\><rsub|i>=1>
+      As by [eq: <reference|eq 23.222.24>] <math|supp \<varphi\><rsub|i>=supp
+      \<psi\><rsub|i>=\<psi\><rsup|\<beta\><around*|(|i|)><rsub|1>><rsub|p<rsub|\<beta\><around*|(|i|)>>>>
+      for all <math|i\<in\>\<bbb-N\>> it follows from [eq: <reference|eq
+      23.215.23>] and [eq: <reference|eq 23.214.23>] that\ 
 
-      \;
+      <\equation*>
+        \<forall\>i\<in\>\<bbb-N\><text| >supp \<varphi\><rsub|i><text| is
+        compact and >\<exists\>\<alpha\><rsub|i>\<in\>I<text| such that >supp
+        \<varphi\><rsub|i>\<subseteq\>U<rsub|\<alpha\><rsub|i>>
+      </equation*>
 
-      <item>
+      This completes the proof of (1).
+
+      <item>Use <math|<around*|(|1|)>> to find a <math|C<rsup|q>> partition
+      of unity <math|<around*|{|\<varphi\><rsub|i>|}><rsub|i\<in\>\<bbb-N\>>>
+      such that\ 
+
+      <\equation*>
+        \<forall\>i\<in\>\<bbb-N\><text| >\<exists\>\<alpha\><rsub|i>\<in\>I<text|
+        such that >supp \<varphi\><rsub|i>\<subseteq\>U<rsub|\<alpha\><rsub|i>>
+      </equation*>
+
+      Let <math|i\<in\>\<bbb-N\>> then by the above
+      <math|<around*|{|\<alpha\>\<in\>I\|supp
+      \<varphi\><rsub|i>\<subseteq\>U<rsub|\<alpha\>>|}>\<neq\>\<varnothing\>>
+      do that by the axiom of choice [see theorem: <reference|choice Axiom of
+      choice consequences>] there exist a function
+      <math|\<tau\>:\<bbb-N\>\<rightarrow\>I> such that
+      <math|\<forall\>i\<in\>\<bbb-N\>> <math|\<tau\><around*|(|i|)>\<in\><around*|{|\<alpha\>\<in\>I\|supp
+      \<varphi\><rsub|i>\<subseteq\>U<rsub|\<alpha\>>|}>> or <math|supp
+      \<varphi\><rsub|i>\<in\>U<rsub|\<tau\><around*|(|i|)>>>. Summarized we
+      found a function\ 
+
+      <\equation*>
+        \<tau\>:\<bbb-N\>\<rightarrow\>I<text| satsifies that
+        >\<forall\>i\<in\>\<bbb-N\><text| we have <math|supp
+        \<varphi\><rsub|i>\<subseteq\>U<rsub|\<tau\><around*|(|i|)>>> >
+      </equation*>
+
+      Define\ 
+
+      <\equation*>
+        <around*|{|I<rsub|\<alpha\>>|}><rsub|\<alpha\>\<in\>I><text| by
+        >I<rsub|\<alpha\>>=\<tau\><rsup|-1><around*|(|<around*|{|\<alpha\>|}>|)>=<around*|{|i\<in\>\<bbb-N\>\|\<tau\><around*|(|i|)>=\<alpha\>|}>\<subseteq\>\<bbb-N\>
+      </equation*>
+
+      Given <math|\<alpha\>\<in\>I> and consider
+      <math|<around*|{|\<varphi\><rsub|i>|}><rsub|i\<in\>I<rsub|\<alpha\>>>>.
+      Let <math|p\<in\>M> then as <math|<around*|{|\<varphi\><rsub|i>|}><rsub|i\<in\>\<bbb-N\>>>
+      is a partition of unity <math|\<exists\>V\<in\>\<cal-T\>> with
+      <math|p\<in\>V> such that <math|<rigid|<around*|{|i\<in\>\<bbb-N\>\|supp
+      \<varphi\><rsub|i><big|cap>V\<neq\>\<varnothing\>|}>>> is finite. As
+      <math|I<rsub|\<alpha\>>\<subseteq\>\<bbb-N\>> we have that
+
+      <\equation*>
+        <around*|{|i\<in\>I<rsub|\<alpha\>>\|supp
+        \<varphi\><rsub|i><big|cap>V\<neq\>\<varnothing\>|}>\<subseteq\><around*|{|i\<in\>\<bbb-N\>\|supp
+        \<varphi\><rsub|i><big|cap>V\<neq\>\<varnothing\>|}><text| a finite
+        set>
+      </equation*>
+
+      so that by [theorem: <reference|subset of finite sets>]
+      <math|<around*|{|i\<in\>I<rsub|\<alpha\>>\|supp
+      \<varphi\><rsub|i><big|cap>V\<neq\>\<varnothing\>|}>> is finite. Hence
+      we have that
+
+      <\equation*>
+        \<forall\>p\<in\>M<text| >\<exists\>V\<in\>\<cal-T\><text| with
+        >p\<in\>V<text| such that ><around*|{|i\<in\>I<rsub|\<alpha\>>\|supp
+        \<varphi\><rsub|i><big|cap>V\<neq\>\<varnothing\>|}><text| is finite>
+      </equation*>
+
+      Using then [lemma: <reference|lemma 23.123.23>] it follows that
+
+      <\equation*>
+        \<rho\><rsub|\<alpha\>>:M\<rightarrow\>\<bbb-R\><text| defined by
+        >\<rho\><rsub|\<alpha\>><around*|(|p|)>=<big|sum><rsub|i\<in\><around*|{|k\<in\>\<bbb-N\>\|\<varphi\><rsub|k><around*|(|p|)>\<neq\>0|}>>\<varphi\><rsub|i><around*|(|p|)><text|
+        is well defined and of class >C<rsup|q>
+      </equation*>
+
+      Let <math|>
+
+      <\equation*>
+        \;
+      </equation*>
     </enumerate>
 
     \;
@@ -10761,7 +11082,7 @@
     <associate|compact paracompactness|<tuple|23.29|?>>
     <associate|compact refinement|<tuple|23.27|?>>
     <associate|continuity homeomorphism and restriction (1)|<tuple|23.32|?>>
-    <associate|eq 21.156.1|<tuple|23.158|?>>
+    <associate|eq 21.156.1|<tuple|23.156|?>>
     <associate|eq 23.1.1|<tuple|23.5|?>>
     <associate|eq 23.1.3|<tuple|23.2|?>>
     <associate|eq 23.1.4|<tuple|23.1|?>>
@@ -10776,7 +11097,6 @@
     <associate|eq 23.117.14|<tuple|23.133|?>>
     <associate|eq 23.118.14|<tuple|23.134|?>>
     <associate|eq 23.119.14|<tuple|23.135|?>>
-    <associate|eq 23.119.27|<tuple|23.156|?>>
     <associate|eq 23.120.14|<tuple|23.136|?>>
     <associate|eq 23.121.16|<tuple|23.137|?>>
     <associate|eq 23.122.16|<tuple|23.138|?>>
@@ -10799,77 +11119,87 @@
     <associate|eq 23.138.16|<tuple|23.154|?>>
     <associate|eq 23.139.16|<tuple|23.155|?>>
     <associate|eq 23.14.3|<tuple|23.18|?>>
-    <associate|eq 23.147.17|<tuple|23.222|?>>
+    <associate|eq 23.147.17|<tuple|23.231|?>>
     <associate|eq 23.15.2|<tuple|23.19|?>>
-    <associate|eq 23.150.27|<tuple|23.157|?>>
-    <associate|eq 23.157.20|<tuple|23.159|?>>
-    <associate|eq 23.158.20|<tuple|23.160|?>>
-    <associate|eq 23.159.20|<tuple|23.161|?>>
-    <associate|eq 23.159.21|<tuple|23.166|?>>
+    <associate|eq 23.157.20|<tuple|23.157|?>>
+    <associate|eq 23.158.20|<tuple|23.158|?>>
+    <associate|eq 23.159.20|<tuple|23.159|?>>
+    <associate|eq 23.159.21|<tuple|23.164|?>>
     <associate|eq 23.16.2|<tuple|23.20|?>>
-    <associate|eq 23.160.20|<tuple|23.162|?>>
-    <associate|eq 23.160.21|<tuple|23.167|?>>
-    <associate|eq 23.160.22|<tuple|23.170|?>>
-    <associate|eq 23.161.20|<tuple|23.163|?>>
-    <associate|eq 23.161.21|<tuple|23.168|?>>
-    <associate|eq 23.161.22|<tuple|23.171|?>>
-    <associate|eq 23.162.20|<tuple|23.164|?>>
-    <associate|eq 23.162.21|<tuple|23.169|?>>
-    <associate|eq 23.162.22|<tuple|23.172|?>>
-    <associate|eq 23.163.20|<tuple|23.165|?>>
-    <associate|eq 23.163.22|<tuple|23.173|?>>
-    <associate|eq 23.164.22|<tuple|23.174|?>>
-    <associate|eq 23.165.22|<tuple|23.175|?>>
-    <associate|eq 23.166.22|<tuple|23.176|?>>
-    <associate|eq 23.169.24|<tuple|23.178|?>>
-    <associate|eq 23.169.25|<tuple|23.177|?>>
+    <associate|eq 23.160.20|<tuple|23.160|?>>
+    <associate|eq 23.160.21|<tuple|23.165|?>>
+    <associate|eq 23.160.22|<tuple|23.168|?>>
+    <associate|eq 23.161.20|<tuple|23.161|?>>
+    <associate|eq 23.161.21|<tuple|23.166|?>>
+    <associate|eq 23.161.22|<tuple|23.169|?>>
+    <associate|eq 23.162.20|<tuple|23.162|?>>
+    <associate|eq 23.162.21|<tuple|23.167|?>>
+    <associate|eq 23.162.22|<tuple|23.170|?>>
+    <associate|eq 23.163.20|<tuple|23.163|?>>
+    <associate|eq 23.163.22|<tuple|23.171|?>>
+    <associate|eq 23.164.22|<tuple|23.172|?>>
+    <associate|eq 23.165.22|<tuple|23.173|?>>
+    <associate|eq 23.166.22|<tuple|23.174|?>>
+    <associate|eq 23.169.24|<tuple|23.176|?>>
+    <associate|eq 23.169.25|<tuple|23.175|?>>
     <associate|eq 23.17.2|<tuple|23.22|?>>
-    <associate|eq 23.170.24|<tuple|23.179|?>>
-    <associate|eq 23.171.24|<tuple|23.180|?>>
-    <associate|eq 23.172.24|<tuple|23.181|?>>
-    <associate|eq 23.173.24|<tuple|23.182|?>>
-    <associate|eq 23.174.24|<tuple|23.184|?>>
-    <associate|eq 23.175.24|<tuple|23.185|?>>
-    <associate|eq 23.175.25|<tuple|23.183|?>>
-    <associate|eq 23.176.24|<tuple|23.186|?>>
-    <associate|eq 23.177.24|<tuple|23.187|?>>
-    <associate|eq 23.180.26|<tuple|23.189|?>>
-    <associate|eq 23.181.26|<tuple|23.190|?>>
-    <associate|eq 23.182.26|<tuple|23.191|?>>
-    <associate|eq 23.183.25|<tuple|23.194|?>>
-    <associate|eq 23.183.26|<tuple|23.192|?>>
-    <associate|eq 23.184.26|<tuple|23.193|?>>
-    <associate|eq 23.188.22|<tuple|23.188|?>>
-    <associate|eq 23.188.28|<tuple|23.196|?>>
-    <associate|eq 23.189.27|<tuple|23.198|?>>
-    <associate|eq 23.190.27|<tuple|23.199|?>>
-    <associate|eq 23.191.27|<tuple|23.200|?>>
-    <associate|eq 23.193.28|<tuple|23.201|?>>
-    <associate|eq 23.195.29|<tuple|23.195|?>>
+    <associate|eq 23.170.24|<tuple|23.177|?>>
+    <associate|eq 23.171.24|<tuple|23.178|?>>
+    <associate|eq 23.172.24|<tuple|23.179|?>>
+    <associate|eq 23.173.24|<tuple|23.180|?>>
+    <associate|eq 23.174.24|<tuple|23.182|?>>
+    <associate|eq 23.175.24|<tuple|23.183|?>>
+    <associate|eq 23.175.25|<tuple|23.181|?>>
+    <associate|eq 23.176.24|<tuple|23.184|?>>
+    <associate|eq 23.177.24|<tuple|23.185|?>>
+    <associate|eq 23.180.26|<tuple|23.187|?>>
+    <associate|eq 23.181.26|<tuple|23.188|?>>
+    <associate|eq 23.182.26|<tuple|23.189|?>>
+    <associate|eq 23.183.25|<tuple|23.192|?>>
+    <associate|eq 23.183.26|<tuple|23.190|?>>
+    <associate|eq 23.184.26|<tuple|23.191|?>>
+    <associate|eq 23.188.22|<tuple|23.186|?>>
+    <associate|eq 23.188.28|<tuple|23.199|?>>
+    <associate|eq 23.189.27|<tuple|23.201|?>>
+    <associate|eq 23.190.27|<tuple|23.202|?>>
+    <associate|eq 23.191.27|<tuple|23.203|?>>
+    <associate|eq 23.193.28|<tuple|23.204|?>>
+    <associate|eq 23.195.29|<tuple|23.198|?>>
+    <associate|eq 23.195.30|<tuple|23.193|?>>
+    <associate|eq 23.196.30|<tuple|23.194|?>>
+    <associate|eq 23.197.30|<tuple|23.195|?>>
+    <associate|eq 23.198.30|<tuple|23.196|?>>
+    <associate|eq 23.199.30|<tuple|23.197|?>>
     <associate|eq 23.2.1|<tuple|23.6|?>>
     <associate|eq 23.2.3|<tuple|23.3|?>>
-    <associate|eq 23.202.23|<tuple|23.203|?>>
-    <associate|eq 23.202.24|<tuple|23.202|?>>
-    <associate|eq 23.203.23|<tuple|23.204|?>>
-    <associate|eq 23.204.23|<tuple|23.205|?>>
-    <associate|eq 23.205.23|<tuple|23.206|?>>
-    <associate|eq 23.206.23|<tuple|23.207|?>>
-    <associate|eq 23.207.23|<tuple|23.208|?>>
-    <associate|eq 23.208.23|<tuple|23.209|?>>
-    <associate|eq 23.209.23|<tuple|23.210|?>>
+    <associate|eq 23.202.23|<tuple|23.206|?>>
+    <associate|eq 23.202.24|<tuple|23.205|?>>
+    <associate|eq 23.203.23|<tuple|23.207|?>>
+    <associate|eq 23.204.23|<tuple|23.208|?>>
+    <associate|eq 23.205.23|<tuple|23.209|?>>
+    <associate|eq 23.206.23|<tuple|23.210|?>>
+    <associate|eq 23.207.23|<tuple|23.211|?>>
+    <associate|eq 23.208.23|<tuple|23.212|?>>
+    <associate|eq 23.209.23|<tuple|23.213|?>>
     <associate|eq 23.21.6|<tuple|23.21|?>>
-    <associate|eq 23.210.23|<tuple|23.211|?>>
-    <associate|eq 23.211.23|<tuple|23.212|?>>
-    <associate|eq 23.212.23|<tuple|23.213|?>>
-    <associate|eq 23.213.23|<tuple|23.214|?>>
-    <associate|eq 23.214.23|<tuple|23.215|?>>
-    <associate|eq 23.215.23|<tuple|23.216|?>>
-    <associate|eq 23.217.24|<tuple|23.217|?>>
-    <associate|eq 23.218.24|<tuple|23.218|?>>
-    <associate|eq 23.219.24|<tuple|23.219|?>>
+    <associate|eq 23.210.23|<tuple|23.214|?>>
+    <associate|eq 23.211.23|<tuple|23.215|?>>
+    <associate|eq 23.212.23|<tuple|23.216|?>>
+    <associate|eq 23.213.23|<tuple|23.217|?>>
+    <associate|eq 23.214.23|<tuple|23.218|?>>
+    <associate|eq 23.215.23|<tuple|23.219|?>>
+    <associate|eq 23.217.24|<tuple|23.220|?>>
+    <associate|eq 23.218.24|<tuple|23.221|?>>
+    <associate|eq 23.219.24|<tuple|23.222|?>>
     <associate|eq 23.22.3|<tuple|23.23|?>>
-    <associate|eq 23.220.24|<tuple|23.220|?>>
-    <associate|eq 23.221.24|<tuple|23.221|?>>
+    <associate|eq 23.220.24|<tuple|23.223|?>>
+    <associate|eq 23.221.24|<tuple|23.224|?>>
+    <associate|eq 23.222.24|<tuple|23.227|?>>
+    <associate|eq 23.222.25|<tuple|23.225|?>>
+    <associate|eq 23.223.24|<tuple|23.228|?>>
+    <associate|eq 23.223.25|<tuple|23.226|?>>
+    <associate|eq 23.224.24|<tuple|23.229|?>>
+    <associate|eq 23.225.24|<tuple|23.230|?>>
     <associate|eq 23.23.4|<tuple|23.24|?>>
     <associate|eq 23.23.402|<tuple|23.25|?>>
     <associate|eq 23.24.402|<tuple|23.26|?>>
@@ -10881,7 +11211,7 @@
     <associate|eq 23.28.5|<tuple|23.29|?>>
     <associate|eq 23.3.1|<tuple|23.7|?>>
     <associate|eq 23.3.3|<tuple|23.4|?>>
-    <associate|eq 23.302.23|<tuple|23.204|?>>
+    <associate|eq 23.302.23|<tuple|23.207|?>>
     <associate|eq 23.31.4|<tuple|23.33|?>>
     <associate|eq 23.33.5|<tuple|23.34|?>>
     <associate|eq 23.35.10|<tuple|23.35|?>>
@@ -10984,18 +11314,19 @@
     <associate|eq 23.98.12|<tuple|23.123|?>>
     <associate|eq 23.99.12|<tuple|23.124|?>>
     <associate|lemma 23.10.2|<tuple|23.19|?>>
-    <associate|lemma 23.101.2|<tuple|23.114|?>>
-    <associate|lemma 23.102.20|<tuple|23.106|?>>
-    <associate|lemma 23.103.20|<tuple|23.108|?>>
-    <associate|lemma 23.104.20|<tuple|23.109|?>>
-    <associate|lemma 23.104.22|<tuple|23.117|?>>
-    <associate|lemma 23.105.20|<tuple|23.110|?>>
-    <associate|lemma 23.106.20|<tuple|23.112|?>>
-    <associate|lemma 23.107.21|<tuple|23.113|?>>
-    <associate|lemma 23.108.22|<tuple|23.107|?>>
+    <associate|lemma 23.101.2|<tuple|23.113|?>>
+    <associate|lemma 23.102.20|<tuple|23.105|?>>
+    <associate|lemma 23.103.20|<tuple|23.107|?>>
+    <associate|lemma 23.104.20|<tuple|23.108|?>>
+    <associate|lemma 23.104.22|<tuple|23.116|?>>
+    <associate|lemma 23.105.20|<tuple|23.109|?>>
+    <associate|lemma 23.106.20|<tuple|23.111|?>>
+    <associate|lemma 23.107.21|<tuple|23.112|?>>
+    <associate|lemma 23.108.22|<tuple|23.106|?>>
     <associate|lemma 23.11.2|<tuple|23.20|?>>
-    <associate|lemma 23.110.20|<tuple|23.111|?>>
+    <associate|lemma 23.110.20|<tuple|23.110|?>>
     <associate|lemma 23.120.28|<tuple|23.126|?>>
+    <associate|lemma 23.122.25|<tuple|23.122|?>>
     <associate|lemma 23.123.23|<tuple|23.123|?>>
     <associate|lemma 23.13.2|<tuple|23.21|?>>
     <associate|lemma 23.13.8|<tuple|23.17|?>>
@@ -11028,9 +11359,9 @@
     <associate|manifold a topological manifold is locally
     compact|<tuple|23.26|?>>
     <associate|manifold atlas|<tuple|23.11|?>>
-    <associate|manifold bump function (1)|<tuple|23.118|?>>
-    <associate|manifold bump function existence|<tuple|23.120|?>>
-    <associate|manifold bump function on manifold|<tuple|23.104|?>>
+    <associate|manifold bump function (1)|<tuple|23.117|?>>
+    <associate|manifold bump function existence|<tuple|23.119|?>>
+    <associate|manifold bump function on manifold|<tuple|23.103|?>>
     <associate|manifold canonical example|<tuple|23.15|?>>
     <associate|manifold chain rule|<tuple|23.89|?>>
     <associate|manifold chart centered at a point|<tuple|23.52|?>>
@@ -11054,8 +11385,8 @@
     <associate|manifold cooridinate chart|<tuple|23.3|?>>
     <associate|manifold cooridinate chart existence|<tuple|23.10|?>>
     <associate|manifold countable basis of precompact sets|<tuple|23.23|?>>
-    <associate|manifold cutoff function|<tuple|23.105|?>>
-    <associate|manifold cutoff function existence|<tuple|23.115|?>>
+    <associate|manifold cutoff function|<tuple|23.104|?>>
+    <associate|manifold cutoff function existence|<tuple|23.114|?>>
     <associate|manifold diffentiable atlas|<tuple|23.41|?>>
     <associate|manifold diffeomorphic manifolds|<tuple|23.92|?>>
     <associate|manifold diffeomorphic manifolds have the same
@@ -11077,7 +11408,7 @@
     <associate|manifold differential properties|<tuple|23.139|?>>
     <associate|manifold existence of a maximal atlas|<tuple|23.59|?>>
     <associate|manifold existence of partition of unity|<tuple|23.127|?>>
-    <associate|manifold extension of local functions|<tuple|23.122|?>>
+    <associate|manifold extension of local functions|<tuple|23.121|?>>
     <associate|manifold identity is a C^q mapping|<tuple|23.78|?>>
     <associate|manifold maximal atlas|<tuple|23.50|?>>
     <associate|manifold maximal atlas composition with a
@@ -11098,7 +11429,6 @@
     <associate|manifold sphere is a differentiable manifold|<tuple|23.69|?>>
     <associate|manifold sphere is a topological manifold|<tuple|23.18|?>>
     <associate|manifold support|<tuple|23.100|?>>
-    <associate|manifold support of a family|<tuple|23.103|?>>
     <associate|manifold supported in a set|<tuple|23.101|?>>
     <associate|manifold tangent vector|<tuple|23.132|?>>
     <associate|manifold topological|<tuple|23.2|?>>
