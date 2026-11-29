@@ -9196,7 +9196,7 @@
   </lemma>
 
   <\proof>
-    TODO\ 
+    \;
 
     <\enumerate>
       <item>Let <math|x\<in\>X> then by the hypothesis there exist a
@@ -9781,7 +9781,7 @@
     </equation*>
   </proof>
 
-  TODO
+  TODO check this
 
   <\theorem>
     <label|manifold existence of partition of unity>Let
@@ -10222,10 +10222,10 @@
       of unity <math|<around*|{|\<varphi\><rsub|i>|}><rsub|i\<in\>\<bbb-N\>>>
       such that\ 
 
-      <\equation*>
+      <\equation>
         \<forall\>i\<in\>\<bbb-N\><text| >\<exists\>\<alpha\><rsub|i>\<in\>I<text|
         such that >supp \<varphi\><rsub|i>\<subseteq\>U<rsub|\<alpha\><rsub|i>>
-      </equation*>
+      </equation>
 
       Let <math|i\<in\>\<bbb-N\>> then by the above
       <math|<around*|{|\<alpha\>\<in\>I\|supp
@@ -10238,18 +10238,18 @@
       \<varphi\><rsub|i>\<in\>U<rsub|\<tau\><around*|(|i|)>>>. Summarized we
       found a function\ 
 
-      <\equation*>
-        \<tau\>:\<bbb-N\>\<rightarrow\>I<text| satsifies that
-        >\<forall\>i\<in\>\<bbb-N\><text| we have <math|supp
+      <\equation>
+        <label|eq 23.232.30>\<tau\>:\<bbb-N\>\<rightarrow\>I<text| satsifies
+        that >\<forall\>i\<in\>\<bbb-N\><text| we have <math|supp
         \<varphi\><rsub|i>\<subseteq\>U<rsub|\<tau\><around*|(|i|)>>> >
-      </equation*>
+      </equation>
 
       Define\ 
 
-      <\equation*>
+      <\equation>
         <around*|{|I<rsub|\<alpha\>>|}><rsub|\<alpha\>\<in\>I><text| by
         >I<rsub|\<alpha\>>=\<tau\><rsup|-1><around*|(|<around*|{|\<alpha\>|}>|)>=<around*|{|i\<in\>\<bbb-N\>\|\<tau\><around*|(|i|)>=\<alpha\>|}>\<subseteq\>\<bbb-N\>
-      </equation*>
+      </equation>
 
       Given <math|\<alpha\>\<in\>I> and consider
       <math|<around*|{|\<varphi\><rsub|i>|}><rsub|i\<in\>I<rsub|\<alpha\>>>>.
@@ -10259,40 +10259,209 @@
       \<varphi\><rsub|i><big|cap>V\<neq\>\<varnothing\>|}>>> is finite. As
       <math|I<rsub|\<alpha\>>\<subseteq\>\<bbb-N\>> we have that
 
-      <\equation*>
+      <\equation>
         <around*|{|i\<in\>I<rsub|\<alpha\>>\|supp
         \<varphi\><rsub|i><big|cap>V\<neq\>\<varnothing\>|}>\<subseteq\><around*|{|i\<in\>\<bbb-N\>\|supp
         \<varphi\><rsub|i><big|cap>V\<neq\>\<varnothing\>|}><text| a finite
         set>
-      </equation*>
+      </equation>
 
       so that by [theorem: <reference|subset of finite sets>]
       <math|<around*|{|i\<in\>I<rsub|\<alpha\>>\|supp
       \<varphi\><rsub|i><big|cap>V\<neq\>\<varnothing\>|}>> is finite. Hence
       we have that
 
-      <\equation*>
+      <\equation>
         \<forall\>p\<in\>M<text| >\<exists\>V\<in\>\<cal-T\><text| with
         >p\<in\>V<text| such that ><around*|{|i\<in\>I<rsub|\<alpha\>>\|supp
         \<varphi\><rsub|i><big|cap>V\<neq\>\<varnothing\>|}><text| is finite>
-      </equation*>
+      </equation>
 
       Using then [lemma: <reference|lemma 23.123.23>] it follows that
 
-      <\equation*>
-        \<rho\><rsub|\<alpha\>>:M\<rightarrow\>\<bbb-R\><text| defined by
-        >\<rho\><rsub|\<alpha\>><around*|(|p|)>=<big|sum><rsub|i\<in\><around*|{|k\<in\>\<bbb-N\>\|\<varphi\><rsub|k><around*|(|p|)>\<neq\>0|}>>\<varphi\><rsub|i><around*|(|p|)><text|
+      <\equation>
+        <label|eq 23.236.30>\<rho\><rsub|\<alpha\>>:M\<rightarrow\>\<bbb-R\><text|
+        defined by >\<rho\><rsub|\<alpha\>><around*|(|p|)>=<big|sum><rsub|i\<in\><around*|{|k\<in\>I<rsub|\<alpha\>>\|\<varphi\><rsub|k><around*|(|p|)>\<neq\>0|}>>\<varphi\><rsub|i><around*|(|p|)><text|
         is well defined and of class >C<rsup|q>
+      </equation>
+
+      and\ 
+
+      <\equation>
+        <label|eq 23.237.30>\<forall\>\<alpha\>\<in\>I<text| that >supp
+        \<rho\><rsub|\<alpha\>>\<subseteq\><big|cup><rsub|i\<in\>I<rsub|\<alpha\>>>supp
+        \<varphi\><rsub|i>
+      </equation>
+
+      \;
+
+      We prove now that <math|<around*|{|\<rho\><rsub|\<alpha\>>|}><rsub|\<alpha\>\<in\>I>>
+      is a <math|C<rsup|q>> partition of unity. First using [eq:
+      <reference|eq 23.236.30>] we have that\ 
+
+      <\equation>
+        <label|eq 23.238.30>\<forall\>\<alpha\>\<in\>I<text| that
+        >\<rho\><rsub|\<alpha\>>:M\<rightarrow\>\<bbb-R\><text| is of class
+        >C<rsup|q>
+      </equation>
+
+      Further as <math|<around*|{|\<varphi\><rsub|i>|}><rsub|i\<in\>\<bbb-N\>>>
+      is a partition of unitity we have <math|\<forall\>i\<in\>\<bbb-N\>>
+      that <math|\<forall\>p\<in\>M> <math|0\<leqslant\>\<varphi\><rsub|i><around*|(|p|)>>
+      it follows that <math|\<forall\>\<alpha\>\<in\>I> and
+      <math|\<forall\>p\<in\>M> that <math|\<rho\><rsub|\<alpha\>><around*|(|p|)>=<big|sum><rsub|j\<in\><around*|{|i\<in\>I<rsub|\<alpha\>>\|\<varphi\><rsub|i><around*|(|p|)>\<neq\>\<varnothing\>|}>>\<varphi\><rsub|i><around*|(|p|)>\<geqslant\>0>.
+      Hence we have\ 
+
+      <\equation>
+        <label|eq 23.239.30>\<forall\>\<alpha\>\<in\>I<text| we have
+        >\<rho\><rsub|\<alpha\>><around*|(|M|)>\<subseteq\><around*|[|0,\<infty\>|[>
+      </equation>
+
+      Let <math|p\<in\>M> then as <math|<around*|{|\<varphi\><rsub|i>|}><rsub|i\<in\>\<bbb-N\>>>
+      is a partition of unitity there exist a <math|V\<in\>\<cal-T\>> with
+      <math|p\<in\>V> such that\ 
+
+      <\equation>
+        <label|eq 23.240.30><around*|{|i\<in\>\<bbb-N\>\|supp
+        \<varphi\><rsub|i><big|cap>V|}><text| is finite>
+      </equation>
+
+      Let \ <math|i\<in\><around*|{|\<alpha\>\<in\>I\|supp
+      \<rho\><rsub|\<alpha\>><big|cap>V\<neq\>\<varnothing\>|}>> then there
+      exist a <math|y\<in\>supp \<rho\><rsub|n><big|cap>V>. As
+      <math|y\<in\>supp \<rho\><rsub|\<alpha\>>\<subseteq\><big|cup><rsub|i\<in\>I<rsub|\<alpha\>>>supp
+      \<varphi\><rsub|i>> there exist a <math|i\<in\>I<rsub|\<alpha\>>> such
+      that <math|y\<in\>supp \<varphi\><rsub|i>> so that <math|y\<in\>supp
+      \<varphi\><rsub|i><big|cap>V> proving that <math|supp
+      \<varphi\><rsub|i><big|cap>V\<neq\>\<varnothing\>> from which it
+      follows that <math|i\<in\><around*|{|i\<in\>\<bbb-N\>\|supp
+      \<varphi\><rsub|i><big|cap>V|}>>. Hence we have that
+
+      <\equation*>
+        <around*|{|\<alpha\>\<in\>I\|supp
+        \<rho\><rsub|\<alpha\>><big|cap>V\<neq\>\<varnothing\>|}>\<subseteq\><around*|{|i\<in\>\<bbb-N\>\|supp
+        \<varphi\><rsub|i><big|cap>V\<neq\>\<varnothing\>|}>
       </equation*>
 
-      Let <math|>
+      As by [eq: <reference|eq 23.240.30>]
+      <math|<around*|{|i\<in\>\<bbb-N\>\|supp
+      \<varphi\><rsub|i><big|cap>V\<neq\>\<varnothing\>|}>> is finite it
+      follows from the above and [theorem: <reference|subset of finite sets>]
+      that <math|<around*|{|\<alpha\>\<in\>I\|supp
+      \<rho\><rsub|\<alpha\>><big|cap>V\<neq\>\<varnothing\>|}>> is finite.
+      Summarized
+
+      <\equation>
+        <label|eq 23.241.30>\<forall\>p\<in\>M<text|
+        >\<exists\>V\<in\>\<cal-T\><text| with >p\<in\>V<text| we have
+        ><around*|{|\<alpha\>\<in\>I\|supp
+        \<rho\><rsub|\<alpha\>><big|cap>V\<neq\>\<varnothing\>|}>
+      </equation>
+
+      Using \ [lemma: <reference|lemma 23.123.23>] it follows that\ 
+
+      <\equation>
+        \<rho\>:M\<rightarrow\>\<bbb-R\><text| where
+        >\<rho\><around*|(|p|)>=<big|sum><rsub|\<alpha\>\<in\><around*|{|\<beta\>\<in\>I\|\<rho\><rsub|\<beta\>><around*|(|p|)>\<neq\>\<circ\>|}>>\<rho\><rsub|\<alpha\>><around*|(|p|)><text|
+        is well defined and of class >C<rsup|>
+      </equation>
+
+      Let <math|p\<in\>M>. If <math|i\<in\><around*|{|i\<in\>\<bbb-N\>\|\<varphi\><rsub|i><around*|(|p|)>\<neq\>0|}>>
+      then <math|\<varphi\><rsub|i><around*|(|p|)>\<neq\>0>. Let
+      <math|\<alpha\>=\<tau\><around*|(|i|)>> then
+      <math|i\<in\>\<tau\><rsup|-1><around*|(|<around*|{|\<alpha\>|}>|)>=I<rsub|\<alpha\>>>
+      so that <math|i\<in\><around*|{|i\<in\>I<rsub|\<alpha\>>\|\<varphi\><rsub|i><around*|(|p|)>\<neq\>0|}>>.
+      Further as <math|\<forall\>j\<in\>\<bbb-N\>>
+      <math|0\<leqslant\>\<varphi\><rsub|j><around*|(|p|)>> it follows that
+      <math|<rigid|0\<less\><big|sum><rsub|j\<in\><around*|{|i\<in\>I<rsub|\<alpha\>>\|\<varphi\>|}>>\<varphi\><rsub|j><around*|(|p|)>=\<rho\><rsub|\<alpha\>><around*|(|p|)>>>
+      so that <math|\<alpha\>\<in\><around*|{|\<alpha\>\<in\>I\|\<rho\><rsub|\<alpha\>><around*|(|p|)>\<neq\>0|}>>.
+      Hence we have\ 
 
       <\equation*>
-        \;
+        <around*|{|i\<in\>\<bbb-N\>\|\<varphi\><rsub|i><around*|(|p|)>\<neq\>0|}>\<subseteq\><big|cup><rsub|\<alpha\>\<in\><around*|{|\<alpha\>\<in\>I\|\<rho\><rsub|\<alpha\>><around*|(|p|)>\<neq\>o|}>><around*|{|i\<in\>I<rsub|\<alpha\>>\|\<varphi\><rsub|i><around*|(|p|)>\<neq\>0|}>
+      </equation*>
+
+      Further as <math|\<forall\>\<alpha\>\<in\>I>
+      <math|<around*|{|i\<in\>I<rsub|\<alpha\>>\|\<varphi\><rsub|i><around*|(|p|)>\<neq\>0|}><below|\<subseteq\>|I<rsub|\<alpha\>>\<subseteq\>\<bbb-N\>><around*|{|i\<in\>\<bbb-N\>\|\<varphi\><rsub|i><around*|(|p|)>\<neq\>0|}>>
+      it follows from the above that
+
+      <\equation>
+        <label|eq 23.243.30><around*|{|i\<in\>\<bbb-N\>\|\<varphi\><rsub|i><around*|(|p|)>\<neq\>0|}>=<big|cup><rsub|\<alpha\>\<in\><around*|{|\<alpha\>\<in\>I\|\<rho\><rsub|\<alpha\>><around*|(|p|)>\<neq\>o|}>><around*|{|i\<in\>I<rsub|\<alpha\>>\|\<varphi\><rsub|i><around*|(|p|)>\<neq\>0|}>
+      </equation>
+
+      Let <math|\<alpha\>,\<beta\>\<in\><around*|{|\<alpha\>\<in\>I\|\<rho\><rsub|\<alpha\>><around*|(|p|)>\<neq\>0|}>>
+      with <math|\<alpha\>\<neq\>\<beta\>>. Assume that
+      <math|i\<in\>I<rsub|\<alpha\>><big|cap>I<rsub|\<beta\>>> then
+      <math|\<alpha\>=\<tau\><around*|(|i|)>=\<beta\>> contradiction
+      <math|\<alpha\>=\<beta\>>, hence we have that
+      <math|I<rsub|\<alpha\>><big|cap>I<rsub|\<beta\>>=\<varnothing\>>.
+      So<space|1em>Hence it follows that\ 
+
+      <\equation*>
+        <around*|{|i\<in\>I<rsub|\<alpha\>>\|\<varphi\><rsub|i><around*|(|p|)>\<neq\>0|}><big|cap><around*|{|i\<in\>I<rsub|\<beta\>>\|\<varphi\><rsub|i><around*|(|p|)>\<neq\>0|}>\<subseteq\>I<rsub|\<alpha\>><big|cap>I<rsub|\<beta\>>=\<varnothing\><text|>
+      </equation*>
+
+      Combining this with [eq: <reference|eq 23.243.30>] we have that\ 
+
+      <\equation>
+        <label|eq 23.244.30><around*|{|i\<in\>\<bbb-N\>\|\<varphi\><rsub|i><around*|(|p|)>\<neq\>0|}>=<big|sqcup><rsub|\<alpha\>\<in\><around*|{|\<alpha\>\<in\>I\|\<rho\><rsub|\<alpha\>><around*|(|p|)>\<neq\>o|}>><around*|{|i\<in\>I<rsub|\<alpha\>>\|\<varphi\><rsub|i><around*|(|p|)>\<neq\>0|}><text|
+        [pairwise disjoint union>
+      </equation>
+
+      Now\ 
+
+      <\eqnarray*>
+        <tformat|<table|<row|<cell|<big|sum><rsub|\<alpha\>\<in\><around*|{|\<alpha\>\<in\>I\|\<rho\><rsub|\<alpha\>><around*|(|p|)>|}>>\<rho\><rsub|\<alpha\>><around*|(|p|)>>|<cell|<below|=|<text|[eq:
+        <reference|eq 23.236.30>]>>>|<cell|<big|sum><rsub|\<alpha\>\<in\><around*|{|\<alpha\>\<in\>I\|\<rho\><rsub|\<alpha\>><around*|(|p|)>|}>><around*|(|<big|sum><rsub|j\<in\><around*|{|i\<in\>I<rsub|\<alpha\>>\|\<psi\><rsub|i><around*|(|p|)>\<neq\>|}>>\<varphi\><rsub|i><around*|(|p|)>|)>>>|<row|<cell|>|<cell|<below|=|<text|[corollary:
+        <reference|sum over disjoint subsets (1)>]>\<wedge\><text|[eq:
+        <reference|eq 23.244.30>]>>>|<cell|<big|sum><rsub|j\<in\><around*|{|i\<in\>\<bbb-N\>\|\<varphi\><rsub|i><around*|(|p|)>\<neq\>0|}>>\<varphi\><rsub|i><around*|(|p|)>>>|<row|<cell|>|<cell|<below|=|<around*|{|\<varphi\><rsub|i>|}><rsub|i\<in\>\<bbb-N\><text|
+        is a partition of unity>>>>|<cell|1>>>>
+      </eqnarray*>
+
+      Hence we have that\ 
+
+      <\equation>
+        <label|eq 23.245.30>\<forall\>p\<in\>M<text| we have that
+        ><big|sum><rsub|\<alpha\>\<in\><around*|{|\<alpha\>\<in\>I\|\<rho\><rsub|\<alpha\>><around*|(|p|)>\<neq\>0|}>>\<rho\><rsub|\<alpha\>><around*|(|p|)>=1
+      </equation>
+
+      Using [eqs: <reference|eq 23.238.30>, <reference|eq 23.239.30>,
+      <reference|eq 23.241.30>, <reference|eq 23.245.30>] together with the
+      definition of a partition of unity [see definition: <reference|manifold
+      partition of unity>] it is proved that\ 
+
+      <\equation*>
+        <around*|{|\<rho\><rsub|\<alpha\>>|}><rsub|\<alpha\>\<in\>I><text| is
+        a partition of unitity>
+      </equation*>
+
+      The only thing left to prove is that
+      <math|<around*|{|\<rho\><rsub|\<alpha\>>|}><rsub|\<alpha\>\<in\>I><text|>>
+      is subordinate to <math|<around*|{|U<rsub|i>|}><rsub|i\<in\>I>>.
+
+      \;
+
+      Let <math|\<alpha\>\<in\>I> then <math|\<forall\>i\<in\>I<rsub|\<alpha\>>>
+      we have that <math|\<alpha\>=\<tau\><around*|(|i|)>> so that by [eq:
+      <reference|eq 23.232.30>] <math|supp
+      \<varphi\><rsub|i>\<subseteq\>U<rsub|\<tau\><around*|(|i|)>>=U<rsub|\<alpha\>>>.
+      As by [eq: <reference|eq 23.237.30>]
+      <math|\<forall\>\<alpha\>\<in\>I<text| that >supp
+      \<rho\><rsub|\<alpha\>>\<subseteq\><big|cup><rsub|i\<in\>I<rsub|\<alpha\>>>supp
+      \<varphi\><rsub|i>> \ it follows that\ 
+
+      <\equation*>
+        \<forall\>\<alpha\>\<in\>I<text| we have >supp
+        \<rho\><rsub|\<alpha\>>\<subseteq\>U<rsub|\<alpha\>>
+      </equation*>
+
+      which proves that\ 
+
+      <\equation*>
+        <around*|{|\<rho\><rsub|\<alpha\>>|}><rsub|\<alpha\>\<in\>I><text| is
+        subordinate to ><around*|{|U<rsub|i>|}><rsub|i\<in\>I>
       </equation*>
     </enumerate>
-
-    \;
   </proof>
 
   <section|Tangent vectors and <math|T<rsub|p>M>>
@@ -11119,7 +11288,7 @@
     <associate|eq 23.138.16|<tuple|23.154|?>>
     <associate|eq 23.139.16|<tuple|23.155|?>>
     <associate|eq 23.14.3|<tuple|23.18|?>>
-    <associate|eq 23.147.17|<tuple|23.231|?>>
+    <associate|eq 23.147.17|<tuple|23.246|?>>
     <associate|eq 23.15.2|<tuple|23.19|?>>
     <associate|eq 23.157.20|<tuple|23.157|?>>
     <associate|eq 23.158.20|<tuple|23.158|?>>
@@ -11202,7 +11371,17 @@
     <associate|eq 23.225.24|<tuple|23.230|?>>
     <associate|eq 23.23.4|<tuple|23.24|?>>
     <associate|eq 23.23.402|<tuple|23.25|?>>
+    <associate|eq 23.232.30|<tuple|23.232|?>>
+    <associate|eq 23.236.30|<tuple|23.236|?>>
+    <associate|eq 23.237.30|<tuple|23.237|?>>
+    <associate|eq 23.238.30|<tuple|23.238|?>>
+    <associate|eq 23.239.30|<tuple|23.239|?>>
     <associate|eq 23.24.402|<tuple|23.26|?>>
+    <associate|eq 23.240.30|<tuple|23.240|?>>
+    <associate|eq 23.241.30|<tuple|23.241|?>>
+    <associate|eq 23.243.30|<tuple|23.243|?>>
+    <associate|eq 23.244.30|<tuple|23.244|?>>
+    <associate|eq 23.245.30|<tuple|23.245|?>>
     <associate|eq 23.25.3|<tuple|23.27|?>>
     <associate|eq 23.26.3|<tuple|23.30|?>>
     <associate|eq 23.27.3|<tuple|23.31|?>>
