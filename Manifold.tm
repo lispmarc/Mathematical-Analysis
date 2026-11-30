@@ -7276,6 +7276,27 @@
 
   <section|Bump functions and Partitions of unity>
 
+  This section will essential prove the existance of bump functions and
+  partitions of unity. A bump function on a differentiable <math|C<rsup|q>>
+  manifold is essential a non negative real function of class
+  <math|C<rsup|q>> that has a value of <math|1> on a open neighborhood of a
+  point of the manifold and is zero outside this neighborhood. Bump functions
+  can be used to 'extend' functions of class <math|C<rsup|q>> defined on a
+  open set of a manifold to a function of class <math|C<rsup|q>> on the
+  manifold. A partition of unity is a familly
+  <math|<around*|{|\<varphi\><rsub|i>|}><rsub|i\<in\>I>> of functions of
+  class <math|C<rsup|q>> such that the 'sum'
+  <math|<big|sum><rsub|i\<in\>I>\<varphi\><rsub|i>> is defined and of class
+  <math|C<rsup|q>>, even if <math|I> is not finite. Partitions of unity can
+  be use to decompose a function on a manifold in a sum of local functions or
+  given local functions create a global function as a sum if the local
+  functions. In essence partitions of unity allows us to bridge local
+  behavior on a manifold (which is homeomorphic with
+  <math|\<bbb-R\><rsup|n>>) amd global behavior. Proving the existence of
+  bump functions and partitions turns out to be quite complicated, so it is
+  split over many lemma's. First we construct bump functions and use this to
+  proof the existence of partitions of unity.
+
   <\definition>
     <label|manifold support><index|support of a function><index|<math|sup
     f>>Let <math|<around*|\<langle\>|X,\<cal-T\>|\<rangle\>>> be a
@@ -9568,6 +9589,17 @@
       \<forall\>i\<in\>I<text| we have >supp
       \<varphi\><rsub|i>\<subseteq\>U<rsub|i>
     </equation*>
+
+    <\note>
+      Let <math|p\<in\>M> then, as <math|\<forall\>i\<in\>I>
+      <math|\<varphi\><rsub|i><around*|(|M|)>\<subseteq\><around*|[|0,\<infty\>|[>>
+      <math|0\<leqslant\>\<varphi\><rsub|i><around*|(|p|)>\<leqslant\><big|sum><rsub|j\<in\><around*|{|i\<in\>I\|\<varphi\><rsub|i><around*|(|p|)>\<neq\>0|}>>\<varphi\><rsub|i><around*|(|p|)><frac|=|<around*|(|4|)>>1>
+      it follows that\ 
+
+      <\equation*>
+        \<forall\>i\<in\>I<text| we have >\<varphi\><rsub|i><around*|(|M|)>\<subseteq\><around*|[|0,1|]>
+      </equation*>
+    </note>
   </definition>
 
   We prove now the existence of partitions of unity.
@@ -9781,16 +9813,14 @@
     </equation*>
   </proof>
 
-  TODO check this
-
   <\theorem>
     <label|manifold existence of partition of unity>Let
-    <math|m\<in\>\<bbb-N\>>, <math|q\<in\>\<bbb-N\><rsub|0><big|cup><around*|{|\<infty\>|}>>
-    and <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
-    a <math|m>-dimensional <math|C<rsup|q>> differentiable manifold and let
-    <math|<around*|{|U<rsub|i>|}><rsub|i\<in\>I>> be a arbitrary family of
-    open sets in <math|M> such that <math|M=<big|cup><rsub|i\<in\>I>U<rsub|i>
-    >then\ 
+    <math|m\<in\>\<bbb-N\>>, <math|q\<in\>\<bbb-N\><rsub|0><big|cup><around*|{|\<infty\>|}>>,
+    <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
+    a <math|m>-dimensional <math|C<rsup|q>> differentiable manifold and
+    <math|<around*|{|U<rsub|i>|}><rsub|i\<in\>I>> a family of open sets in
+    <math|M> such that <math|M=<big|cup><rsub|\<alpha\>\<in\>I>U<rsub|\<alpha\>>
+    > then\ 
 
     <\enumerate>
       <item>There exist a <math|C<rsup|q>> partition of unity
@@ -9804,12 +9834,15 @@
       </equation*>
 
       <item>There exist a <math|C<rsup|q>> partition of unity
-      <math|<around*|{|\<rho\><rsub|i>|}><rsub|i\<in\>I>> subordinate to
-      <math|<around*|{|U<rsub|i>|}><rsub|i\<in\>I>>
+      <math|<around*|{|\<rho\><rsub|\<alpha\>>|}><rsub|\<alpha\>\<in\>I>>
+      subordinate to <math|<around*|{|U<rsub|\<alpha\>>|}><rsub|\<alpha\>\<in\>I>>\ 
+
+      <\note>
+        In this case there could be a <math|\<alpha\>\<in\>I> such that
+        <math|supp \<rho\><rsub|\<alpha\>>> is not compact.
+      </note>
     </enumerate>
   </theorem>
-
-  TODO
 
   <\proof>
     \ 
@@ -9871,8 +9904,8 @@
       By [theorem: <reference|complex every set of natural numbers has a
       minimum>] <math|m=min*<around*|(|<around*|{|i\<in\>\<bbb-N\><rsub|0>\|p\<in\>V<rsub|i+1>|}>|)>>
       exist so that <math|p\<in\>V<rsub|m+1>\<subseteq\><wide|V<rsub|m+1>|\<wide-bar\>>>
-      and <math|p\<nin\>V<rsub|<around*|(|m+1|)>-1>> or
-      <math|p\<in\><wide|V<rsub|m+1>|\<wide-bar\>>\\V<rsub|m>\<in\><big|cup><rsub|i\<in\>\<bbb-N\><rsub|0>><around*|(|<wide|V<rsub|i+1>|\<wide-bar\>>\\V<rsub|i>|)>>.
+      and <math|<rigid|p\<nin\>V<rsub|<around*|(|m+1|)>-1>=V<rsub|m>>> from
+      which it follows that <math|p\<in\><wide|V<rsub|m+1>|\<wide-bar\>>\\V<rsub|m>\<in\><big|cup><rsub|i\<in\>\<bbb-N\><rsub|0>><around*|(|<wide|V<rsub|i+1>|\<wide-bar\>>\\V<rsub|i>|)>>.
       Hence we have that\ 
 
       <\equation*>
@@ -9881,7 +9914,7 @@
 
       Fix <math|i\<in\>\<bbb-N\>>. Let <math|p\<in\><wide|V<rsub|i+1>|\<wide-bar\>>\\V<rsub|i>\<subseteq\>M<below|=|hypothesis><big|cup><rsub|j\<in\>I>U<rsub|j>>
       then there exist a <math|\<alpha\><rsub|i>\<in\>I> such that
-      <math|p\<in\>U<rsub|\<alpha\><rsub|i>>> so that
+      <math|p\<in\>U<rsub|\<alpha\><rsub|i>>>. Hence we have
       <math|p\<in\>U<rsub|\<alpha\><rsub|i>><big|cap><around*|(|<wide|V<rsub|i+1>|\<wide-bar\>>\\V<rsub|i>|)><below|\<subseteq\>|<text|[eq:
       <reference|eq 23.203.23>]>>U<rsub|\<alpha\><rsub|i>><big|cap><around*|(|V<rsub|i+2>\\<wide|V<rsub|i-1>|\<wide-bar\>>|)>>
       so that\ 
@@ -9906,7 +9939,7 @@
 
       <\equation>
         <label|eq 23.206.23>p\<in\>W<rsup|i><rsub|p>\<subseteq\>U<rsub|\<alpha\><rsub|i>><big|cap><around*|(|V<rsub|i+2>\\<wide|V<rsub|i-1>|\<wide-bar\>>|)><text|
-        and >\<forall\>r\<in\>W<rsup|i><rsub|p><around*|(|r|)><text| we have
+        and >\<forall\>r\<in\>W<rsup|i><rsub|p><text| we have
         >\<psi\><rsup|i><rsub|p><around*|(|r|)>=1\<gtr\>0
       </equation>
 
@@ -9941,18 +9974,18 @@
       23.208.23> and <reference|eq 23.209.23>]. We have if we define\ 
 
       <\equation*>
-        I=<big|cup><rsub|i\<in\>\<bbb-N\>><around*|(|<around*|{|i|}>\<times\><around*|{|1,\<ldots\>,m<rsub|i>|}>|)>
+        J=<big|cup><rsub|i\<in\>\<bbb-N\>><around*|(|<around*|{|i|}>\<times\><around*|{|1,\<ldots\>,m<rsub|i>|}>|)>
       </equation*>
 
-      found two families \ <math|<around|{|W<rsup|i><rsub|p<rsub|<around*|(|i,j|)>>>|}><rsub|<around*|(|i,j|)>\<in\>I>>
-      and <math|<around*|{|\<psi\><rsup|i><rsub|p<rsub|<around*|(|i,j|)>>>|}><rsub|<around*|(|i,j|)>\<in\>I>>
+      found two families \ <math|<around|{|W<rsup|i><rsub|p<rsub|<around*|(|i,j|)>>>|}><rsub|<around*|(|i,j|)>\<in\>J>>
+      and <math|<around*|{|\<psi\><rsup|i><rsub|p<rsub|<around*|(|i,j|)>>>|}><rsub|<around*|(|i,j|)>\<in\>J>>
       such that <math|\<forall\>i\<in\>\<bbb-N\>>
 
       <\equation>
         <label|eq 23.210.23><wide|V<rsub|i+1>|\<wide-bar\>>\\V<rsub|i>\<subseteq\><big|cup><rsub|j\<in\><around*|{|1,\<ldots\>,m<rsub|i>|}>>W<rsup|i><rsub|p<rsub|<around*|(|i,j|)>>>
       </equation>
 
-      and <math|<rigid|\<forall\><around*|(|i,j|)>\<in\>I>>
+      and <math|<rigid|\<forall\><around*|(|i,j|)>\<in\>J>>
 
       <\equation>
         <label|eq 23.211.23>\<psi\><rsup|i><rsub|p<rsub|<around*|(|i,j|)>>>:M\<rightarrow\>\<bbb-R\><text|
@@ -9965,7 +9998,7 @@
 
       <\equation>
         <label|eq 23.213.23>p<rsub|<around*|(|i,j|)>>\<in\>W<rsup|i><rsub|p<rsub|<around*|(|i,j|)>>>\<subseteq\>U<rsub|\<alpha\><rsub|i>><big|cap><around*|(|V<rsub|i+2>\\<wide|V<rsub|i-1>|\<wide-bar\>>|)><text|
-        and >\<forall\>r\<in\>W<rsup|i><rsub|p<rsub|<around*|(|i,j|)>>><around*|(|r|)><text|
+        and >\<forall\>r\<in\>W<rsup|i><rsub|p<rsub|<around*|(|i,j|)>>><text|
         >\<psi\><rsup|i><rsub|p<rsub|<around*|(|i,j|)>>><around*|(|r|)>=1\<gtr\>0
       </equation>
 
@@ -9979,19 +10012,24 @@
       </equation>
 
       Let <math|i\<in\>\<bbb-N\>> and assume that
-      <math|<around*|{|<around*|(|k,l|)>\<in\>I\|supp
-      \<psi\><rsup|k><rsub|p<rsub|<around*|(|k,l|)>>><big|cap>V<rsub|i>\<neq\>\<varnothing\>|}>\<nsubseteq\><big|cup><rsub|k\<in\><around*|{|i,\<ldots\>,\<infty\>|}>><around*|(|<around*|{|k|}>\<times\><around*|{|1,\<ldots\>,m<rsub|k>|}>|)>>
-      then there exist a <math|<around*|(|k,l|)>\<in\>I\\<big|cup><rsub|k\<in\><around*|{|i,\<ldots\>,\<infty\>|}>><around*|(|<around*|{|k|}>\<times\><around*|{|1,\<ldots\>,m<rsub|k>|}>|)>>
+      <math|<around*|{|<around*|(|k,l|)>\<in\>J\|supp
+      \<psi\><rsup|k><rsub|p<rsub|<around*|(|k,l|)>>><big|cap>V<rsub|i>\<neq\>\<varnothing\>|}>\<nsubseteq\><big|cup><rsub|k\<in\><around*|{|1,\<ldots\>,i|}>><around*|{|k|}>\<times\><around*|{|1,\<ldots\>,m<rsub|k>|}>>
+      then there exists a\ 
+
+      <\equation*>
+        <around*|(|k,l|)>\<in\><around*|{|<around*|(|k,l|)>\<in\>J\|supp
+        \<psi\><rsup|k><rsub|p<rsub|<around*|(|k,l|)>>><big|cap>V<rsub|i>\<neq\>0|}>
+      </equation*>
+
       such that\ 
 
       <\equation*>
-        <around*|(|k,j|)>\<in\><around*|{|<around*|(|k,l|)>\<in\>I\|supp
-        \<psi\><rsup|k><rsub|p<rsub|k,l>><big|cap>V<rsub|i>\<neq\>\<varnothing\>|}>
+        <around*|(|k,l|)>\<in\>J\\<big|cup><rsub|k\<in\><around*|{|1,\<ldots\>,i|}>><around*|{|k|}>\<times\><around*|{|1,\<ldots\>,m<rsub|k>|}>
       </equation*>
 
-      As <math|<around*|(|k,l|)>\<in\>I\\<big|cup><rsub|k\<in\><around*|{|i,\<ldots\>,\<infty\>|}>><around*|(|<around*|{|k|}>\<times\><around*|{|1,\<ldots\>,m<rsub|k>|}>|)>>
-      we have that <math|k\<gtr\>i> so that <math|k-1\<geqslant\>i>. Hence we
-      have <math|V<rsub|i>\<subseteq\>V<rsub|k-1>\<subseteq\><wide|V<rsub|k-1>|\<wide-bar\>>>
+      From the above it follows that <math|k\<gtr\>i> so that
+      <math|k-1\<geqslant\>i>. Hence we have
+      <math|V<rsub|i>\<subseteq\>V<rsub|k-1>\<subseteq\><wide|V<rsub|k-1>|\<wide-bar\>>>
       so that <math|V<rsub|k+2>\\<wide|V<rsub|k-1>|\<wide-bar\>>\<subseteq\>V<rsub|k+2>\\V<rsub|i>>.
       As by [eq: <reference|eq 23.214.23>] <math|supp
       \<psi\><rsup|k><rsub|p<rsub|<around*|(|k,l|)>>>\<subseteq\>V<rsub|k+2>\\<wide|V<rsub|k-1>|\<wide-bar\>>>
@@ -10002,32 +10040,32 @@
         supp \<psi\><rsup|k><rsub|p<rsub|<around*|(|k,l|)>><rsub|>><big|cap>V<rsub|i>=\<varnothing\>
       </equation*>
 
-      contradicting <math|<around*|(|k,l|)>\<in\><around*|{|<around*|(|k,l|)>\<in\>I\|supp
+      contradicting <math|<around*|(|k,l|)>\<in\><around*|{|<around*|(|k,l|)>\<in\>J\|supp
       \<psi\><rsup|k><rsub|p<rsub|<around*|(|k,l|)>>><big|cap>V<rsub|i>\<neq\>\<varnothing\>|}>>.
       Hence the assumption is wrong and we nust have that\ 
 
       <\equation*>
-        <around*|{|<around*|(|k,l|)>\<in\>I\|supp
-        \<psi\><rsup|k><rsub|p<rsub|<around*|(|k,l|)>>><big|cap>V<rsub|i>\<neq\>\<varnothing\>|}>\<subseteq\><big|cup><rsub|k\<in\><around*|{|i,\<ldots\>,\<infty\>|}>><around*|(|<around*|{|k|}>\<times\><around*|{|1,\<ldots\>,m<rsub|k>|}>|)>
+        <around*|{|<around*|(|k,l|)>\<in\>J\|supp
+        \<psi\><rsup|k><rsub|p<rsub|<around*|(|k,l|)>>><big|cap>V<rsub|i>\<neq\>\<varnothing\>|}>\<subseteq\><big|cup><rsub|k\<in\><around*|{|1,\<ldots\>,i|}>><around*|(|<around*|{|k|}>\<times\><around*|{|1,\<ldots\>,m<rsub|k>|}>|)>
       </equation*>
 
       Using [theorems: <reference|product of finite sets>, <reference|finite
       union of finite sets is finite> and <reference|subset of finite sets>]
-      it follows that <math|><math|<around*|{|<around*|(|k,l|)>\<in\>I\|supp
+      it follows then that <math|><math|<around*|{|<around*|(|k,l|)>\<in\>J\|supp
       \<psi\><rsup|k><rsub|p<rsub|<around*|(|k,l|)>>><big|cap>V<rsub|i>\<neq\>\<varnothing\>|}>>
       is finite. To summarize we hsve that\ 
 
       <\equation>
         <label|eq 23.217.24>\<forall\>i\<in\>\<bbb-N\><text|
-        ><around*|{|<around*|(|k,l|)>\<in\>I\|supp
+        ><around*|{|<around*|(|k,l|)>\<in\>J\|supp
         \<psi\><rsup|k><rsub|p<rsub|<around*|(|k,l|)>>><big|cap>V<rsub|i>\<neq\>\<varnothing\>|}><text|
         is finite>
       </equation>
 
       By [theorem: <reference|union of {i}x{1,..,ni}>]
-      <math|I=<big|cup><rsub|i\<in\>\<bbb-N\>><around*|(|<around*|{|i|}>\<times\><around*|{|1,\<ldots\>,m<rsub|i>|}>|)>>
+      <math|J=<big|cup><rsub|i\<in\>\<bbb-N\>><around*|(|<around*|{|i|}>\<times\><around*|{|1,\<ldots\>,m<rsub|i>|}>|)>>
       is denumerable hence there exist a bijection such that
-      <math|\<beta\>:\<bbb-N\>\<rightarrow\>I>. Define now\ 
+      <math|\<beta\>:\<bbb-N\>\<rightarrow\>J>. Define now\ 
 
       <\equation*>
         <around*|{|\<psi\><rsub|k>|}><rsub|k\<in\>\<bbb-N\>><text| by
@@ -10041,14 +10079,14 @@
       <math|supp \<psi\><rsub|k><big|cap>V<rsub|i>\<neq\>\<varnothing\>>, as
       <math|\<psi\><rsub|k>=\<psi\><rsup|\<beta\><around*|(|k|)><rsub|1>><rsub|p<rsub|\<beta\><around*|(|k|)><rsub|2>>>>,
       it follows that \ <math|supp \<psi\><rsup|\<beta\><around*|(|k|)><rsub|1>><rsub|p<rsub|\<beta\><around*|(|k|)><rsub|2>>><big|cap>V<rsub|i>\<neq\>\<varnothing\>>
-      so that <math|\<beta\><around*|(|k|)>\<in\><around*|{|<around*|(|k,l|)>\<in\>I\|supp
-      \<psi\><rsup|k><rsub|p<rsub|l>><big|cap>V<rsub|i>\<neq\>\<varnothing\>|}>>
+      so that <math|\<beta\><around*|(|k|)>\<in\><around*|{|<around*|(|k,l|)>\<in\>J\|supp
+      \<psi\><rsup|k><rsub|p<rsub|\<beta\><around*|(|k,l|)>>><big|cap>V<rsub|i>\<neq\>\<varnothing\>|}>>
       which proves that\ 
 
       <\equation*>
         \<beta\><around*|(|<around*|{|k\<in\>\<bbb-N\>\|supp
         \<psi\><rsub|k><big|cap>V<rsub|i>\<neq\>\<varnothing\>|}>|)>\<subseteq\><around*|{|<around*|(|k,l|)>\<in\>I\|supp
-        \<psi\><rsup|k><rsub|p<rsub|l>><big|cap>V<rsub|i>\<neq\>\<varnothing\>|}><text|
+        \<psi\><rsup|k><rsub|p<rsub|\<beta\><around*|(|k,l|)>>><big|cap>V<rsub|i>\<neq\>\<varnothing\>|}><text|
         a finite set>
       </equation*>
 
@@ -10103,8 +10141,8 @@
         >\<psi\><rsub|i><around*|(|M|)>\<subseteq\><around*|[|0,1|]>
       </equation>
 
-      Further <math|<around*|(|1,1|)>\<in\><big|cup><rsub|i\<in\>\<bbb-N\>><around*|(|<around*|{|1|}>\<times\><around*|{|1,\<ldots\>,m<rsub|1>|}>|)>>
-      then by [eq: <reference|eq 23.213.23>]
+      Further, as <math|<around*|(|1,1|)>\<in\><big|cup><rsub|i\<in\>\<bbb-N\>><around*|(|<around*|{|1|}>\<times\><around*|{|1,\<ldots\>,m<rsub|1>|}>|)>>,
+      we have by [eq: <reference|eq 23.213.23>]
       <math|p<rsub|<around*|(|1,1|)>>\<in\>W<rsup|1><rsub|p<rsub|<around*|(|1,1|)>>>>
       and <math|<rigid|\<psi\><rsup|1><rsub|p<rsub|<around*|(|1,1|)>>><around*|(|p<rsub|<around*|(|1,1|)>>|)>=1\<gtr\>0>>
       so that for <math|k=\<beta\><rsup|-1><around*|(|<around*|(|1,1|)>|)>>
@@ -10132,7 +10170,7 @@
         by >\<varphi\><rsub|i>=<frac|\<psi\><rsub|i>|\<psi\>>
       </equation*>
 
-      we have that\ 
+      we have
 
       <\equation>
         <label|eq 23.222.25>\<forall\>i\<in\>\<bbb-N\><text|
@@ -10177,7 +10215,7 @@
       <\equation>
         <label|eq 23.224.24>\<varphi\>:M\<rightarrow\>\<bbb-R\><text| where
         <math|\<varphi\><around*|(|p|)>\<assign\><big|sum><rsub|i\<in\><around*|{|k\<in\>\<bbb-N\>\|\<varphi\><rsub|k><around*|(|p|)>\<neq\>0|}>>\<varphi\><rsub|i><around*|(|p|)><text|
-        is well and of class >C<rsup|q>>>
+        is well defined and of class >C<rsup|q>>>
       </equation>
 
       Further we have <math|\<forall\>p\<in\>M> that\ 
@@ -10239,8 +10277,8 @@
       found a function\ 
 
       <\equation>
-        <label|eq 23.232.30>\<tau\>:\<bbb-N\>\<rightarrow\>I<text| satsifies
-        that >\<forall\>i\<in\>\<bbb-N\><text| we have <math|supp
+        <label|eq 23.232.30>\<tau\>:\<bbb-N\>\<rightarrow\>I<text| such that
+        >\<forall\>i\<in\>\<bbb-N\><text| we have <math|supp
         \<varphi\><rsub|i>\<subseteq\>U<rsub|\<tau\><around*|(|i|)>>> >
       </equation>
 
@@ -10251,7 +10289,7 @@
         >I<rsub|\<alpha\>>=\<tau\><rsup|-1><around*|(|<around*|{|\<alpha\>|}>|)>=<around*|{|i\<in\>\<bbb-N\>\|\<tau\><around*|(|i|)>=\<alpha\>|}>\<subseteq\>\<bbb-N\>
       </equation>
 
-      Given <math|\<alpha\>\<in\>I> and consider
+      Take <math|\<alpha\>\<in\>I> and consider
       <math|<around*|{|\<varphi\><rsub|i>|}><rsub|i\<in\>I<rsub|\<alpha\>>>>.
       Let <math|p\<in\>M> then as <math|<around*|{|\<varphi\><rsub|i>|}><rsub|i\<in\>\<bbb-N\>>>
       is a partition of unity <math|\<exists\>V\<in\>\<cal-T\>> with
@@ -10259,12 +10297,12 @@
       \<varphi\><rsub|i><big|cap>V\<neq\>\<varnothing\>|}>>> is finite. As
       <math|I<rsub|\<alpha\>>\<subseteq\>\<bbb-N\>> we have that
 
-      <\equation>
+      <\equation*>
         <around*|{|i\<in\>I<rsub|\<alpha\>>\|supp
         \<varphi\><rsub|i><big|cap>V\<neq\>\<varnothing\>|}>\<subseteq\><around*|{|i\<in\>\<bbb-N\>\|supp
         \<varphi\><rsub|i><big|cap>V\<neq\>\<varnothing\>|}><text| a finite
         set>
-      </equation>
+      </equation*>
 
       so that by [theorem: <reference|subset of finite sets>]
       <math|<around*|{|i\<in\>I<rsub|\<alpha\>>\|supp
@@ -10297,7 +10335,7 @@
 
       We prove now that <math|<around*|{|\<rho\><rsub|\<alpha\>>|}><rsub|\<alpha\>\<in\>I>>
       is a <math|C<rsup|q>> partition of unity. First using [eq:
-      <reference|eq 23.236.30>] we have that\ 
+      <reference|eq 23.236.30>] we have\ 
 
       <\equation>
         <label|eq 23.238.30>\<forall\>\<alpha\>\<in\>I<text| that
@@ -10305,20 +10343,20 @@
         >C<rsup|q>
       </equation>
 
-      Further as <math|<around*|{|\<varphi\><rsub|i>|}><rsub|i\<in\>\<bbb-N\>>>
-      is a partition of unitity we have <math|\<forall\>i\<in\>\<bbb-N\>>
-      that <math|\<forall\>p\<in\>M> <math|0\<leqslant\>\<varphi\><rsub|i><around*|(|p|)>>
-      it follows that <math|\<forall\>\<alpha\>\<in\>I> and
+      Further, as <math|<around*|{|\<varphi\><rsub|i>|}><rsub|i\<in\>\<bbb-N\>>>
+      is a partition of unity, we have <math|\<forall\>i\<in\>\<bbb-N\>> that
+      <math|\<forall\>p\<in\>M> <math|0\<leqslant\>\<varphi\><rsub|i><around*|(|p|)>>.
+      It follows then that <math|\<forall\>\<alpha\>\<in\>I> and
       <math|\<forall\>p\<in\>M> that <math|\<rho\><rsub|\<alpha\>><around*|(|p|)>=<big|sum><rsub|j\<in\><around*|{|i\<in\>I<rsub|\<alpha\>>\|\<varphi\><rsub|i><around*|(|p|)>\<neq\>\<varnothing\>|}>>\<varphi\><rsub|i><around*|(|p|)>\<geqslant\>0>.
       Hence we have\ 
 
       <\equation>
-        <label|eq 23.239.30>\<forall\>\<alpha\>\<in\>I<text| we have
+        <label|eq 23.239.30>\<forall\>\<alpha\>\<in\>I<text|
         >\<rho\><rsub|\<alpha\>><around*|(|M|)>\<subseteq\><around*|[|0,\<infty\>|[>
       </equation>
 
       Let <math|p\<in\>M> then as <math|<around*|{|\<varphi\><rsub|i>|}><rsub|i\<in\>\<bbb-N\>>>
-      is a partition of unitity there exist a <math|V\<in\>\<cal-T\>> with
+      is a partition of unity there exist a <math|V\<in\>\<cal-T\>> with
       <math|p\<in\>V> such that\ 
 
       <\equation>
@@ -10326,7 +10364,7 @@
         \<varphi\><rsub|i><big|cap>V|}><text| is finite>
       </equation>
 
-      Let \ <math|i\<in\><around*|{|\<alpha\>\<in\>I\|supp
+      Let <math|i\<in\><around*|{|\<alpha\>\<in\>I\|supp
       \<rho\><rsub|\<alpha\>><big|cap>V\<neq\>\<varnothing\>|}>> then there
       exist a <math|y\<in\>supp \<rho\><rsub|n><big|cap>V>. As
       <math|y\<in\>supp \<rho\><rsub|\<alpha\>>\<subseteq\><big|cup><rsub|i\<in\>I<rsub|\<alpha\>>>supp
@@ -10353,17 +10391,18 @@
 
       <\equation>
         <label|eq 23.241.30>\<forall\>p\<in\>M<text|
-        >\<exists\>V\<in\>\<cal-T\><text| with >p\<in\>V<text| we have
+        >\<exists\>V\<in\>\<cal-T\><text| with >p\<in\>V<text| such that
         ><around*|{|\<alpha\>\<in\>I\|supp
-        \<rho\><rsub|\<alpha\>><big|cap>V\<neq\>\<varnothing\>|}>
+        \<rho\><rsub|\<alpha\>><big|cap>V\<neq\>\<varnothing\>|}><text| is
+        finite>
       </equation>
 
       Using \ [lemma: <reference|lemma 23.123.23>] it follows that\ 
 
       <\equation>
         \<rho\>:M\<rightarrow\>\<bbb-R\><text| where
-        >\<rho\><around*|(|p|)>=<big|sum><rsub|\<alpha\>\<in\><around*|{|\<beta\>\<in\>I\|\<rho\><rsub|\<beta\>><around*|(|p|)>\<neq\>\<circ\>|}>>\<rho\><rsub|\<alpha\>><around*|(|p|)><text|
-        is well defined and of class >C<rsup|>
+        >\<rho\><around*|(|p|)>=<big|sum><rsub|\<alpha\>\<in\><around*|{|\<beta\>\<in\>I\|\<rho\><rsub|\<beta\>><around*|(|p|)>\<neq\>0|}>>\<rho\><rsub|\<alpha\>><around*|(|p|)><text|
+        is well defined and of class >C<rsup|q><rsup|>
       </equation>
 
       Let <math|p\<in\>M>. If <math|i\<in\><around*|{|i\<in\>\<bbb-N\>\|\<varphi\><rsub|i><around*|(|p|)>\<neq\>0|}>>
@@ -10394,8 +10433,8 @@
       <math|i\<in\>I<rsub|\<alpha\>><big|cap>I<rsub|\<beta\>>> then
       <math|\<alpha\>=\<tau\><around*|(|i|)>=\<beta\>> contradiction
       <math|\<alpha\>=\<beta\>>, hence we have that
-      <math|I<rsub|\<alpha\>><big|cap>I<rsub|\<beta\>>=\<varnothing\>>.
-      So<space|1em>Hence it follows that\ 
+      <math|I<rsub|\<alpha\>><big|cap>I<rsub|\<beta\>>=\<varnothing\>>. So it
+      follows that\ 
 
       <\equation*>
         <around*|{|i\<in\>I<rsub|\<alpha\>>\|\<varphi\><rsub|i><around*|(|p|)>\<neq\>0|}><big|cap><around*|{|i\<in\>I<rsub|\<beta\>>\|\<varphi\><rsub|i><around*|(|p|)>\<neq\>0|}>\<subseteq\>I<rsub|\<alpha\>><big|cap>I<rsub|\<beta\>>=\<varnothing\><text|>
@@ -10405,24 +10444,24 @@
 
       <\equation>
         <label|eq 23.244.30><around*|{|i\<in\>\<bbb-N\>\|\<varphi\><rsub|i><around*|(|p|)>\<neq\>0|}>=<big|sqcup><rsub|\<alpha\>\<in\><around*|{|\<alpha\>\<in\>I\|\<rho\><rsub|\<alpha\>><around*|(|p|)>\<neq\>o|}>><around*|{|i\<in\>I<rsub|\<alpha\>>\|\<varphi\><rsub|i><around*|(|p|)>\<neq\>0|}><text|
-        [pairwise disjoint union>
+        [pairwise disjoint union]>
       </equation>
 
       Now\ 
 
       <\eqnarray*>
-        <tformat|<table|<row|<cell|<big|sum><rsub|\<alpha\>\<in\><around*|{|\<alpha\>\<in\>I\|\<rho\><rsub|\<alpha\>><around*|(|p|)>|}>>\<rho\><rsub|\<alpha\>><around*|(|p|)>>|<cell|<below|=|<text|[eq:
-        <reference|eq 23.236.30>]>>>|<cell|<big|sum><rsub|\<alpha\>\<in\><around*|{|\<alpha\>\<in\>I\|\<rho\><rsub|\<alpha\>><around*|(|p|)>|}>><around*|(|<big|sum><rsub|j\<in\><around*|{|i\<in\>I<rsub|\<alpha\>>\|\<psi\><rsub|i><around*|(|p|)>\<neq\>|}>>\<varphi\><rsub|i><around*|(|p|)>|)>>>|<row|<cell|>|<cell|<below|=|<text|[corollary:
+        <tformat|<table|<row|<cell|<big|sum><rsub|\<alpha\>\<in\><around*|{|\<alpha\>\<in\>I\|\<rho\><rsub|\<alpha\>><around*|(|p|)>\<neq\>|}>>\<rho\><rsub|\<alpha\>><around*|(|p|)>>|<cell|<below|=|<text|[eq:
+        <reference|eq 23.236.30>]>>>|<cell|<big|sum><rsub|\<alpha\>\<in\><around*|{|\<alpha\>\<in\>I\|\<rho\><rsub|\<alpha\>><around*|(|p|)>|}>><around*|(|<big|sum><rsub|j\<in\><around*|{|i\<in\>I<rsub|\<alpha\>>\|\<psi\><rsub|i><around*|(|p|)>\<neq\>|}>>\<varphi\><rsub|j><around*|(|p|)>|)>>>|<row|<cell|>|<cell|<below|=|<text|[corollary:
         <reference|sum over disjoint subsets (1)>]>\<wedge\><text|[eq:
         <reference|eq 23.244.30>]>>>|<cell|<big|sum><rsub|j\<in\><around*|{|i\<in\>\<bbb-N\>\|\<varphi\><rsub|i><around*|(|p|)>\<neq\>0|}>>\<varphi\><rsub|i><around*|(|p|)>>>|<row|<cell|>|<cell|<below|=|<around*|{|\<varphi\><rsub|i>|}><rsub|i\<in\>\<bbb-N\><text|
         is a partition of unity>>>>|<cell|1>>>>
       </eqnarray*>
 
-      Hence we have that\ 
+      Hence we have\ 
 
       <\equation>
-        <label|eq 23.245.30>\<forall\>p\<in\>M<text| we have that
-        ><big|sum><rsub|\<alpha\>\<in\><around*|{|\<alpha\>\<in\>I\|\<rho\><rsub|\<alpha\>><around*|(|p|)>\<neq\>0|}>>\<rho\><rsub|\<alpha\>><around*|(|p|)>=1
+        <label|eq 23.245.30>\<forall\>p\<in\>M<text|
+        \ ><big|sum><rsub|\<alpha\>\<in\><around*|{|\<alpha\>\<in\>I\|\<rho\><rsub|\<alpha\>><around*|(|p|)>\<neq\>0|}>>\<rho\><rsub|\<alpha\>><around*|(|p|)>=1
       </equation>
 
       Using [eqs: <reference|eq 23.238.30>, <reference|eq 23.239.30>,
@@ -10432,7 +10471,7 @@
 
       <\equation*>
         <around*|{|\<rho\><rsub|\<alpha\>>|}><rsub|\<alpha\>\<in\>I><text| is
-        a partition of unitity>
+        a partition of unity>
       </equation*>
 
       The only thing left to prove is that
@@ -10467,7 +10506,7 @@
   <section|Tangent vectors and <math|T<rsub|p>M>>
 
   A differentiable manifold <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
-  is just a set <math|M> that is locally homeomorphic with
+  is just a set of points <math|M> that is locally homeomorphic with
   <math|\<bbb-R\><rsup|n>> allowing to define the concept of
   differentiability of class <math|C<rsup|m>> for functions defined on
   <math|M>. However <math|M> itself does not have the structure of a vector
@@ -10483,7 +10522,7 @@
     define <math|C<rsup|q><around*|(|M|)>> as follows\ 
 
     <\equation*>
-      C<rsup|q><around*|(|M|)>=<around*|{|f\<in\>\<bbb-R\><rsup|M>:f:M\<rightarrow\>\<bbb-R\><text|
+      C<rsup|q><around*|(|M|)>=<around*|{|f\<in\>\<bbb-R\><rsup|M>\|f:M\<rightarrow\>\<bbb-R\><text|
       is of class >C<rsup|q>|}><text| [see definition: <reference|manifold
       differentiability real function>]>
     </equation*>
@@ -10606,8 +10645,8 @@
 
   The previous theorem shows that <math|C<rsub|0>> is the neutral element of
   <math|C<rsup|q><around*|(|M|)>> from which it follows that
-  <math|C<rsub|0>\<in\>C<rsup|q><around*|(|M|)>>, actually every constant
-  function is a element of <math|C<rsup|q><around*|(|M|)>>.
+  <math|C<rsub|0>\<in\>C<rsup|q><around*|(|M|)>>, actually we can say more,
+  every constant function is a element of <math|C<rsup|q><around*|(|M|)>>.
 
   <\proposition>
     <label|manifold constant functions>Let <math|m\<in\>\<bbb-N\>>,
@@ -11288,7 +11327,7 @@
     <associate|eq 23.138.16|<tuple|23.154|?>>
     <associate|eq 23.139.16|<tuple|23.155|?>>
     <associate|eq 23.14.3|<tuple|23.18|?>>
-    <associate|eq 23.147.17|<tuple|23.246|?>>
+    <associate|eq 23.147.17|<tuple|23.245|?>>
     <associate|eq 23.15.2|<tuple|23.19|?>>
     <associate|eq 23.157.20|<tuple|23.157|?>>
     <associate|eq 23.158.20|<tuple|23.158|?>>
@@ -11372,16 +11411,16 @@
     <associate|eq 23.23.4|<tuple|23.24|?>>
     <associate|eq 23.23.402|<tuple|23.25|?>>
     <associate|eq 23.232.30|<tuple|23.232|?>>
-    <associate|eq 23.236.30|<tuple|23.236|?>>
-    <associate|eq 23.237.30|<tuple|23.237|?>>
-    <associate|eq 23.238.30|<tuple|23.238|?>>
-    <associate|eq 23.239.30|<tuple|23.239|?>>
+    <associate|eq 23.236.30|<tuple|23.235|?>>
+    <associate|eq 23.237.30|<tuple|23.236|?>>
+    <associate|eq 23.238.30|<tuple|23.237|?>>
+    <associate|eq 23.239.30|<tuple|23.238|?>>
     <associate|eq 23.24.402|<tuple|23.26|?>>
-    <associate|eq 23.240.30|<tuple|23.240|?>>
-    <associate|eq 23.241.30|<tuple|23.241|?>>
-    <associate|eq 23.243.30|<tuple|23.243|?>>
-    <associate|eq 23.244.30|<tuple|23.244|?>>
-    <associate|eq 23.245.30|<tuple|23.245|?>>
+    <associate|eq 23.240.30|<tuple|23.239|?>>
+    <associate|eq 23.241.30|<tuple|23.240|?>>
+    <associate|eq 23.243.30|<tuple|23.242|?>>
+    <associate|eq 23.244.30|<tuple|23.243|?>>
+    <associate|eq 23.245.30|<tuple|23.244|?>>
     <associate|eq 23.25.3|<tuple|23.27|?>>
     <associate|eq 23.26.3|<tuple|23.30|?>>
     <associate|eq 23.27.3|<tuple|23.31|?>>
@@ -11504,7 +11543,7 @@
     <associate|lemma 23.108.22|<tuple|23.106|?>>
     <associate|lemma 23.11.2|<tuple|23.20|?>>
     <associate|lemma 23.110.20|<tuple|23.110|?>>
-    <associate|lemma 23.120.28|<tuple|23.126|?>>
+    <associate|lemma 23.120.28|<tuple|23.127|?>>
     <associate|lemma 23.122.25|<tuple|23.122|?>>
     <associate|lemma 23.123.23|<tuple|23.123|?>>
     <associate|lemma 23.13.2|<tuple|23.21|?>>
@@ -11525,14 +11564,14 @@
     <associate|manifold C^m mappings are continuous|<tuple|23.79|?>>
     <associate|manifold C^m mappings equivalences|<tuple|23.82|?>>
     <associate|manifold C^m mappings equivalences (1)|<tuple|23.80|?>>
-    <associate|manifold C^m(M)|<tuple|23.128|?>>
-    <associate|manifold C^q(M) is a vector space|<tuple|23.129|?>>
+    <associate|manifold C^m(M)|<tuple|23.130|?>>
+    <associate|manifold C^q(M) is a vector space|<tuple|23.131|?>>
     <associate|manifold C^r functions are C^r mappings|<tuple|23.84|?>>
     <associate|manifold C^r mspping id local (2)|<tuple|23.86|?>>
     <associate|manifold C^r mspping id locsl|<tuple|23.85|?>>
     <associate|manifold R^n is a differentiable manifold|<tuple|23.67|?>>
-    <associate|manifold TpM is a vector space|<tuple|23.135|?>>
-    <associate|manifold TpM properties|<tuple|23.136|?>>
+    <associate|manifold TpM is a vector space|<tuple|23.137|?>>
+    <associate|manifold TpM properties|<tuple|23.138|?>>
     <associate|manifold a finite dimensional vector space is a differentiable
     manifold|<tuple|23.70|?>>
     <associate|manifold a topological manifold is locally
@@ -11554,9 +11593,9 @@
     <associate|manifold compatible atlas|<tuple|23.55|?>>
     <associate|manifold compatible atlas (1)|<tuple|23.56|?>>
     <associate|manifold composition of a C^r mapping and a mapping of class
-    C^r|<tuple|23.137|?>>
+    C^r|<tuple|23.139|?>>
     <associate|manifold connectivity properties|<tuple|23.25|?>>
-    <associate|manifold constant functions|<tuple|23.130|?>>
+    <associate|manifold constant functions|<tuple|23.132|?>>
     <associate|manifold coordinate ball and cube|<tuple|23.9|?>>
     <associate|manifold coordinate domain|<tuple|23.8|?>>
     <associate|manifold coordinate transforms are a
@@ -11583,10 +11622,10 @@
     <associate|manifold differentiable manifold|<tuple|23.61|?>>
     <associate|manifold differentiable mappings|<tuple|23.75|?>>
     <associate|manifold differentiable structure|<tuple|23.58|?>>
-    <associate|manifold differential|<tuple|23.138|?>>
-    <associate|manifold differential properties|<tuple|23.139|?>>
+    <associate|manifold differential|<tuple|23.140|?>>
+    <associate|manifold differential properties|<tuple|23.141|?>>
     <associate|manifold existence of a maximal atlas|<tuple|23.59|?>>
-    <associate|manifold existence of partition of unity|<tuple|23.127|?>>
+    <associate|manifold existence of partition of unity|<tuple|23.128|?>>
     <associate|manifold extension of local functions|<tuple|23.121|?>>
     <associate|manifold identity is a C^q mapping|<tuple|23.78|?>>
     <associate|manifold maximal atlas|<tuple|23.50|?>>
@@ -11598,7 +11637,7 @@
     manifold|<tuple|23.68|?>>
     <associate|manifold partition of unity|<tuple|23.124|?>>
     <associate|manifold product of functions that are of class
-    C^q|<tuple|23.131|?>>
+    C^q|<tuple|23.133|?>>
     <associate|manifold real numbers are a differentiable
     manifold|<tuple|23.66|?>>
     <associate|manifold real numbers form a topological
@@ -11609,7 +11648,7 @@
     <associate|manifold sphere is a topological manifold|<tuple|23.18|?>>
     <associate|manifold support|<tuple|23.100|?>>
     <associate|manifold supported in a set|<tuple|23.101|?>>
-    <associate|manifold tangent vector|<tuple|23.132|?>>
+    <associate|manifold tangent vector|<tuple|23.134|?>>
     <associate|manifold topological|<tuple|23.2|?>>
     <associate|manifold topological (1)|<tuple|23.12|?>>
     <associate|manifold topological manifold is paracompact|<tuple|23.30|?>>
