@@ -1105,6 +1105,84 @@
     </equation*>
   </proof>
 
+  Another example of topological manifolds are finite dimensional vector
+  spaces.
+
+  <\example>
+    <label|manifold normed space>Let <math|n\<in\>\<bbb-N\>>,
+    <math|<around*|\<langle\>|X,<around*|\<\|\|\>||\<\|\|\>>|\<rangle\>>> be
+    a <math|n>-dimensional vector space then
+    <math|<around*|\<langle\>|X,\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>>>|\<rangle\>>>
+    is a topological manifold. Further if
+    <math|E=<around*|{|e<rsub|1>,\<ldots\>,e<rsub|n>|}>> is a basis of
+    <math|X> then <math|\<varphi\>:\<bbb-R\><rsup|n>\<rightarrow\>X> defined
+    by
+
+    <\equation*>
+      \<varphi\><around*|(|x|)>=<big|sum><rsub|i\<in\><around*|{|1,\<ldots\>,n|}>>x<rsub|i>\<cdot\>e<rsub|i>
+    </equation*>
+
+    is a linear homeomorphism. Hence <math|<around*|{|<around*|(|V<rsub|i>,\<psi\><rsub|i>|)>|}><rsub|i\<in\><around*|{|1|}>>>
+    where <math|\<psi\><rsub|1>=\<varphi\><rsup|-1>> and <math|V<rsub|i>=X>
+    is a atlas on <math|<around*|\<langle\>|X,\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|X>>|\<rangle\>>>.
+  </example>
+
+  <\proof>
+    Using [theorem: <reference|continuity homeomorphism between K^n and
+    finite dimensional space>] we have that\ 
+
+    <\equation*>
+      <around*|\<\|\|\>||\<\|\|\>><rsub|<around*|(|E|)>>:\<bbb-R\><rsup|n>\<rightarrow\>\<bbb-R\><text|
+      defined by ><around*|\<\|\|\>|<around*|(|x<rsub|1>,\<ldots\>,x<rsub|n>|)>|\<\|\|\>><rsub|<around*|(|E|)>>=<around*|\<\|\|\>|<big|sum><rsub|i\<in\><around*|{|1,\<ldots\>,n|}>>x<rsub|i>\<cdot\>e<rsub|i>|\<\|\|\>><text|
+      is a norm>
+    </equation*>
+
+    and\ 
+
+    <\equation*>
+      \<varphi\>:\<bbb-R\><rsup|n>\<rightarrow\>X<text| is a homeomorphism
+      using the topologies ><around*|\<langle\>|\<bbb-R\><rsup|n>,\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|<around*|(|E|)>>>|\<rangle\>><text|,
+      ><around*|\<langle\>|X,\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>>>|\<rangle\>><text|>
+    </equation*>
+
+    As all norms on <math|\<bbb-R\><rsup|n>> are equivalent [see theorem:
+    <reference|normed equivalent norms in R^n>]
+    <math|\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|<around*|(|R|)>>>=\<cal-T\><rsub|\<bbb-R\><rsup|n>>>,
+    it follows that
+
+    <\equation*>
+      \<varphi\>:\<bbb-R\><rsup|n>\<rightarrow\>X<text| is a homeomorphism
+      using >\<cal-T\><rsub|\<bbb-R\><rsup|n><text|>><text|,
+      >\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>>>
+    </equation*>
+
+    so that by [theorem: <reference|continuity inverse of a homeomorphism>]\ 
+
+    <\equation*>
+      \<varphi\><rsup|-1>:X\<rightarrow\>\<bbb-R\><rsup|n><text| is a
+      homeomorphism using >\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>>><text|,
+      >\<cal-T\><rsub|\<bbb-R\><rsup|n>>
+    </equation*>
+
+    so that\ 
+
+    <\equation*>
+      <around*|\<langle\>|X,\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>>>|\<rangle\>><text|
+      is homeomorphic with ><around*|\<langle\>|\<bbb-R\><rsup|n>,\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>>>|\<rangle\>>
+    </equation*>
+
+    As by [theorems: <reference|separation metric spaces are Hausdorff>,
+    <reference|separation R^n is second countable>]
+    <math|\<cal-T\><rsub|\<bbb-R\><rsup|n>>> is Hausdorff and second
+    countable, it follows from [theorem: <reference|continuity homeomorphisms
+    preserves topological properties>] and the above that
+
+    <\equation*>
+      <around*|\<langle\>|X,\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>>>|\<rangle\>><text|
+      is Hausdorff and second countable>
+    </equation*>
+  </proof>
+
   <subsection|Topological properties of a Topological Manifold>
 
   As a topological manifold is locally like
@@ -4040,9 +4118,9 @@
       homeomorphism <math|\<varphi\>:M\<rightarrow\>U> where
       <math|U\<in\>\<cal-T\><rsub|\<bbb-R\><rsup|n>>> then by [example:
       <reference|manifold trivial example>]
-      <math|<around*|{|<around*|(|M,\<varphi\>|)>|}>> is a atlas on
-      <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> so that
-      <math|\<cal-M\><rsup|n><around*|\<langle\>|M,\<cal-T\>,<around*|{|<around*|(|U,\<varphi\>|)>|}><rsup|<around*|{|\<infty\>|}>>|\<rangle\>>>
+      <math|<around*|{|<around*|(|M,\<varphi\>|)>|}>> is a
+      <math|C<rsup|\<infty\>>> atlas on <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>
+      so that <math|\<cal-M\><rsup|n><around*|\<langle\>|M,\<cal-T\>,<around*|{|<around*|(|U,\<varphi\>|)>|}><rsup|<around*|{|\<infty\>|}>>|\<rangle\>>>
       is a <math|n>-dimensional topological manifold.\ 
     </note>
   </example>
@@ -4070,6 +4148,40 @@
       \<cal-M\><rsup|n><around*|\<langle\>|M,\<cal-T\>,<around*|{|<around*|(|U,\<varphi\>|)>|}><rsup|<around*|{|\<infty\>|}>>|\<rangle\>><text|
       is a \ n-dimensional >C<rsup|m><text| differentiable manifold>
     </equation*>
+  </proof>
+
+  <\example>
+    <label|manifold normed space differentiable>Let <math|n\<in\>\<bbb-N\>>,
+    <math|<around*|\<langle\>|X,<around*|\<\|\|\>||\<\|\|\>>|\<rangle\>>> be
+    a <math|n>-dimensional vector space, <math|E=<around*|{|e<rsub|1>,\<ldots\>,e<rsub|n>|}>>
+    a basis on <math|X> then
+
+    <\enumerate>
+      <item><math|<around*|\<langle\>|X,\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>>>|\<rangle\>>>
+      is a topological manifold with a singleton atlas
+      <math|\<cal-A\>=<around*|{|*<around*|(|X,\<psi\>|)>|}>> where
+      <math|\<psi\>:X\<rightarrow\>\<bbb-R\><rsup|n>> is defined by
+      <math|\<varphi\><around*|(|x|)>=<big|sum><rsub|i\<in\><around*|{|1,\<ldots\>,n|}>>x<rsub|i>\<cdot\>e<rsub|i>>.
+
+      <item><math|<around*|{|<around*|(|X,\<psi\>|)>|}>> is a
+      <math|C<rsup|\<infty\>>> atlas on <math|<around*|\<langle\>|X,\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>>>|\<rangle\>>>
+      making\ 
+
+      <\equation*>
+        \<cal-M\><rsup|n><around*|\<langle\>|X,\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>>>,<around*|{|<around*|(|Z,\<psi\>|)>|}><rsup|<around*|{|\<infty\>|}>>|\<rangle\>><text|
+        a <math|n>-dimensional >C<rsup|\<infty\>><text| manifold>
+      </equation*>
+    </enumerate>
+  </example>
+
+  <\proof>
+    \ 
+
+    <\enumerate>
+      <item>This follows of [example: <reference|manifold normed space>]
+
+      <item>This follows of [example: <reference|manifold singleton chart>]
+    </enumerate>
   </proof>
 
   <\example>
@@ -4116,8 +4228,8 @@
     is a <math|C<rsup|m>> atlas making <math|\<cal-M\><rsup|n><around*|\<langle\>|U,\<cal-T\><rsub|\|U>,<around*|(|\<cal-A\><rsub|\|U>|)><rsup|<around*|{|m|}>>|\<rangle\>>>
     a <math|n>-dimensional <math|C<rsup|m>> differentiable manifold. Further
     we have that <math|\<cal-A\><rsub|\|U><below|\<subseteq\>|<text|[theorem:
-    <reference|manifold existence of a bump
-    function>]>><around*|(|\<cal-A\><rsub|\|U>|)><rsup|<around*|{|m|}>>\<subseteq\>\<cal-A\>>.
+    <reference|manifold existence of a maximal
+    atlas>]>><around*|(|\<cal-A\><rsub|\|U>|)><rsup|<around*|{|m|}>>\<subseteq\>\<cal-A\>>.
   </example>
 
   <\proof>
@@ -9028,8 +9140,8 @@
   </theorem>
 
   <\proof>
-    Using the previous theorem [theorem: <reference|manifold existence of a
-    bump function>] there exist a <math|V\<in\>\<cal-T\>> with
+    Using the previous theorem [theorem: <reference|manifold bump function
+    existence>] there exist a <math|V\<in\>\<cal-T\>> with
 
     <\equation>
       <label|eq 23.183.26>p\<in\>V\<subseteq\>U
@@ -10532,6 +10644,33 @@
     <math|C<rsup|q>>.
   </definition>
 
+  <\example>
+    <label|manifold constant functions>Let <math|m\<in\>\<bbb-N\>>,
+    <math|q\<in\>\<bbb-N\><rsub|0><big|cup><around*|{|\<infty\>|}>> and
+    <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
+    a <math|m>-dimensional <math|C<rsup|q>> differentiable manifold then
+    <math|\<forall\>y\<in\>\<bbb-R\>> <math|C<rsub|y>\<in\>C<rsup|q><around*|(|M|)>>
+    where <math|C<rsub|y>:M\<rightarrow\>\<bbb-R\>> is defined by
+    <math|C<rsub|y><around*|(|p|)>=y>
+  </example>
+
+  <\proof>
+    Let <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>> then we have that\ 
+
+    <\equation*>
+      C<rsub|y>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
+      is defined by ><around*|(|C<rsub|y>\<circ\>\<varphi\><rsup|-1>|)><around*|(|p|)>=C<rsub|y><around*|(|\<varphi\><rsup|-1><around*|(|p|)>|)>=y
+    </equation*>
+
+    proving that <math|C\<circ\>\<varphi\><rsup|-1>> is a constant function.
+    Hence by [theorem: <reference|diff constant function is infinitely times
+    differentiable>] <math|C<rsub|y>\<circ\>\<varphi\><rsup|-1>> is of class
+    <math|C<rsup|q>> which, as this is true for every
+    <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>>, proves that
+    <math|C<rsub|y>> is of class <math|C<rsup|q>> so that
+    <math|C<rsub|y>\<in\>C<rsup|q><around*|(|M|)>>.
+  </proof>
+
   <\theorem>
     <label|manifold C^q(M) is a vector space>Let <math|m\<in\>\<bbb-N\>>,
     <math|q\<in\>\<bbb-N\><rsub|0><big|cup><around*|{|\<infty\>|}>> and
@@ -10567,71 +10706,24 @@
       vector space over >\<bbb-R\><text| with neutral element >C<rsub|0>
     </equation*>
 
+    By [example: <reference|manifold constant functions>]
+    <math|C<rsub|0>\<in\>C<rsup|q><around*|(|M|)>> so that
+
+    <\equation*>
+      C<rsup|q><around*|(|M|)>\<neq\>\<varnothing\>
+    </equation*>
+
     Let <math|f,g\<in\>C<rsup|q><around*|(|M|)>>,
     <math|\<alpha\>\<in\>\<bbb-R\>> then <math|f:M\<rightarrow\>\<bbb-R\>>
-    and <math|g:M\<rightarrow\>\<bbb-R\>> are of class <math|C<rsup|q>>. Let
-    <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>> then by [theorem:
-    <reference|manifold differentiability real function (1)>]\ 
+    and <math|g:M\<rightarrow\>\<bbb-R\>> are of class <math|C<rsup|q>> so
+    that by [theorem: <reference|manfold real valued functions properties>]
+    \ <math|f+\<alpha\>\<cdot\>g> are of class <math|C<rsup|q>>. Hence\ 
 
     <\equation*>
-      f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
-      and >g\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
-      are of class >C<rsup|q>
+      f+\<alpha\>\<cdot\>g\<in\>C<rsup|q><around*|(|M|)>
     </equation*>
 
-    Using then [theorem: <reference|diff higher order differential is
-    linear>] it follows that\ 
-
-    <\equation*>
-      \<alpha\>\<cdot\><around*|(|f\<circ\>\<varphi\><rsup|-1>|)>+<around*|(|g\<circ\>\<varphi\><rsup|-1>|)>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
-      is of class >C<rsup|q>
-    </equation*>
-
-    Let <math|x\<in\>\<varphi\><around*|(|U|)>> then\ 
-
-    <\eqnarray*>
-      <tformat|<table|<row|<cell|<around*|(|\<alpha\>\<cdot\><around*|(|f\<circ\>\<varphi\><rsup|-1>|)>+<around*|(|g\<circ\>\<varphi\><rsup|-1>|)>|)><around*|(|x|)>>|<cell|=>|<cell|\<alpha\>\<cdot\><around*|(|f\<circ\>\<varphi\><rsup|-1>|)><around*|(|x|)>+<around*|(|g\<circ\>\<varphi\><rsup|-1>|)><around*|(|x|)>>>|<row|<cell|>|<cell|=>|<cell|\<alpha\>\<cdot\>f<around*|(|\<varphi\><rsup|-1><around*|(|x|)>|)>+g<around*|(|\<varphi\><rsup|-1><around*|(|x|)>|)>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|\<alpha\>\<cdot\>f+g|)><around*|(|\<varphi\><rsup|-1><around*|(|x|)>|)>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|<around*|(|\<alpha\>\<cdot\>f+g|)>\<circ\>\<varphi\><rsup|-1>|)><around*|(|x|)>>>>>
-    </eqnarray*>
-
-    which proves that <math|><math|\<alpha\>\<cdot\><around*|(|f\<circ\>\<varphi\><rsup|-1>|)>+<around*|(|g\<circ\>\<varphi\><rsup|-1>|)>=<around*|(|\<alpha\>\<cdot\>f+g|)>\<circ\>\<varphi\><rsup|-1>>
-    so that\ 
-
-    <\equation*>
-      <around*|(|\<alpha\>\<cdot\>f+g|)>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
-      is of class >C<rsup|q>
-    </equation*>
-
-    Hence as this is true for every <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>>
-    it follows from [theorem: <reference|vector space function space>] that
-    <math|\<alpha\>\<cdot\>f+g:M\<rightarrow\>\<bbb-R\>> is of class
-    <math|C<rsup|q>>. Summarized we have that\ 
-
-    <\equation*>
-      \<forall\>f,g\<in\>C<rsup|q><around*|(|M|)><text|,
-      >\<alpha\>\<in\>\<bbb-R\><text| >\<alpha\>\<cdot\>f+g\<in\>C<rsup|q><around*|(|M|)>
-    </equation*>
-
-    Further we have for <math|C<rsub|0>:M\<rightarrow\>\<bbb-R\>> defined by
-    <math|C<rsub|0><around*|(|p|)>=0> that
-    <math|\<forall\><around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>> we have that\ 
-
-    <\equation*>
-      C<rsub|0>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
-      <math|<around*|(|C<rsub|0>\<circ\>\<varphi\><rsup|-1>|)><around*|(|x|)>=C<rsub|0><around*|(|\<varphi\><rsup|-1><around*|(|x|)>|)>=0>>
-    </equation*>
-
-    so that by [theorem: <reference|diff constant function is infinitely
-    times differentiable>] <math|C<rsub|0>\<circ\>\<varphi\><rsup|-1>> is of
-    class <math|C<rsup|q>> which proves by [theorem: <reference|manifold
-    differentiability real function (1)>] that
-    <math|C<rsub|0>:M\<rightarrow\>\<bbb-R\>> is of class <math|C<rsup|q>>.
-    Hence we have that\ 
-
-    <\equation*>
-      C<rsub|0>\<in\>C<rsup|q><around*|(|M|)>\<Rightarrow\>C<rsup|q><around*|(|M|)>\<neq\>\<varnothing\>
-    </equation*>
-
-    Using then [definition:: <reference|vector space subspace>] it follows
+    Using then [definition: <reference|vector space subspace>] it follows
     that <math|<around*|\<langle\>|C<rsup|q><around*|(|M|)>,+,\<cdot\>|\<rangle\>>>
     is a sub-space of <math|<around*|\<langle\>|\<bbb-R\><rsup|M>,+,\<cdot\>|\<rangle\>>>
     so that by [theorem: <reference|vector space sub-space is a vector
@@ -10641,38 +10733,6 @@
       <around*|\<langle\>|C<rsup|q><around*|(|M|)>,+,\<cdot\>|\<rangle\>><text|
       is a real vector space with neutral element >C<rsub|0>
     </equation*>
-  </proof>
-
-  The previous theorem shows that <math|C<rsub|0>> is the neutral element of
-  <math|C<rsup|q><around*|(|M|)>> from which it follows that
-  <math|C<rsub|0>\<in\>C<rsup|q><around*|(|M|)>>, actually we can say more,
-  every constant function is a element of <math|C<rsup|q><around*|(|M|)>>.
-
-  <\proposition>
-    <label|manifold constant functions>Let <math|m\<in\>\<bbb-N\>>,
-    <math|q\<in\>\<bbb-N\><rsub|0><big|cup><around*|{|\<infty\>|}>> and
-    <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
-    a <math|m>-dimensional <math|C<rsup|q>> differentiable manifold then
-    <math|\<forall\>y\<in\>\<bbb-R\>> <math|C<rsub|y>\<in\>C<rsup|q><around*|(|M|)>>
-    where <math|C<rsub|y>:M\<rightarrow\>\<bbb-R\>> is defined by
-    <math|C<rsub|y><around*|(|p|)>=y>
-  </proposition>
-
-  <\proof>
-    Let <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>> then we have that\ 
-
-    <\equation*>
-      C<rsub|y>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
-      is defined by ><around*|(|C<rsub|y>\<circ\>\<varphi\><rsup|-1>|)><around*|(|p|)>=C<rsub|y><around*|(|\<varphi\><rsup|-1><around*|(|p|)>|)>=y
-    </equation*>
-
-    proving that <math|C\<circ\>\<varphi\><rsup|-1>> is a constant function.
-    Hence by [theorem: <reference|diff constant function is infinitely times
-    differentiable>] <math|C<rsub|y>\<circ\>\<varphi\><rsup|-1>> is of class
-    <math|C<rsup|q>> which, as this is true for every
-    <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>>, proves that
-    <math|C<rsub|y>> is of class <math|C<rsup|q>> so that
-    <math|C<rsub|y>\<in\>C<rsup|q><around*|(|M|)>>.
   </proof>
 
   <\theorem>
@@ -10685,45 +10745,8 @@
   </theorem>
 
   <\proof>
-    Let <math|f,g\<in\>C<rsup|q><around*|(|M|)>> then by [theorem:
-    <reference|manifold differentiability real function (1)>] we have
-    <math|\<forall\><around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>> that\ 
-
-    <\equation*>
-      f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
-      and >g\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
-      is of class >C<rsup|q>
-    </equation*>
-
-    so that by [theorem: <reference|diff higher order differential of a
-    product>] \ 
-
-    <\equation*>
-      <around*|(|f\<circ\>\<varphi\><rsup|-1>|)>\<cdot\><around*|(|g\<circ\>\<varphi\><rsup|-1>|)>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
-      is of class >C<rsup|q>
-    </equation*>
-
-    As <math|\<forall\>x\<in\>U> we have
-
-    <\eqnarray*>
-      <tformat|<table|<row|<cell|<around*|(|<around*|(|f\<circ\>\<varphi\><rsup|-1>|)>\<cdot\><around*|(|g\<circ\>\<varphi\><rsup|-1>|)>|)><around*|(|x|)>>|<cell|=>|<cell|<around*|(|f\<circ\>\<varphi\><rsup|-1>|)><around*|(|x|)>\<cdot\><around*|(|g\<circ\>\<varphi\><rsup|-1>|)><around*|(|x|)>>>|<row|<cell|>|<cell|=>|<cell|f<around*|(|\<varphi\><rsup|-1><around*|(|x|)>|)>\<cdot\>g<around*|(|\<varphi\><rsup|-1><around*|(|x|)>|)>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|f\<cdot\>g|)><around*|(|\<varphi\><rsup|-1><around*|(|x|)>|)>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|<around*|(|f\<cdot\>g|)>\<circ\>\<varphi\><rsup|-1>|)><around*|(|x|)>>>>>
-    </eqnarray*>
-
-    which proves that <math|<around*|(|f\<circ\>\<varphi\><rsup|-1>|)>\<cdot\><around*|(|g\<circ\>\<varphi\><rsup|-1>|)>=<around*|(|f\<cdot\>g|)>\<circ\>\<varphi\><rsup|-1>>
-    so that\ 
-
-    <\equation*>
-      <around*|(|f\<cdot\>g|)>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
-      is of class >C<rsup|q>
-    </equation*>
-
-    Hence using [theorem: <reference|manifold differentiability real function
-    (1)>] <math|f\<cdot\>g:M\<rightarrow\>\<bbb-R\>> is of class
-    <math|C<rsup|q>> proving that\ 
-
-    <\equation*>
-      f\<cdot\>g\<in\>C<rsup|q><around*|(|M|)>
-    </equation*>
+    This follows directly from [theorem: <reference|manfold real valued
+    functions properties>].
   </proof>
 
   We are now ready to define tangent vectors.
@@ -10757,10 +10780,12 @@
 
     <\note>
       By [theorem: <reference|manifold C^q(M) is a vector space>]
-      <math|C<rsup|q><around*|(|M|)>> is a real vector space and by [theorem:
-      <reference|manifold product of functions that are of class C^q>]
-      <math|<rigid|f\<cdot\>g\<in\>C<rsup|q><around*|(|M|)>>> so that this
-      definition makes sense.
+      <math|C<rsup|q><around*|(|M|)>> is a real vector space ensuring that we
+      can talk about the set <math|Hom<around*|(|C<rsup|q><around*|(|M|)>,\<bbb-R\>|)>>
+      of linear mappings between <math|C<rsup|q><infix-and>\<bbb-R\>>.
+      Further by [theorem: <reference|manifold product of functions that are
+      of class C^q>] <math|<rigid|f\<cdot\>g\<in\>C<rsup|q><around*|(|M|)>>>.
+      Hence this is definition makes sense.
     </note>
 
     <\note>
@@ -10829,12 +10854,12 @@
 
     <\enumerate>
       <item>If <math|C<rsub|y>:M\<rightarrow\>\<bbb-R\>> is a constant
-      function [so that by [theorem: <reference|manifold constant functions>]
+      function [so that by [example: <reference|manifold constant functions>]
       <math|C<rsub|y>\<in\>C<rsup|q><around*|(|M|)>>] then
-      <math|v<around*|(|C<rsub|y>|)>=0>.
+      <math|<rigid|v<around*|(|C<rsub|y>|)>=0>>.
 
       <item><math|\<forall\>f,g\<in\>C<rsup|q><around*|(|M|)>> with
-      <math|f<around*|(|p|)>=0=g<around*|(|p|)>> then
+      <math|f<around*|(|p|)>=0=g<around*|(|p|)>> we have
       <math|v<around*|(|f\<cdot\>g|)>=0>
     </enumerate>
   </theorem>
@@ -10887,12 +10912,229 @@
     </enumerate>
   </proof>
 
+  Although elements of <math|C<rsup|q>> are global functions defined on the
+  manifold itself, the differentiabily of these functions is defined locally
+  by using coordinate charts. We prove now that tangent vectors act locally
+  on these funtions. In essence if <math|f,g\<in\>C<rsup|q><around*|(|M|)>>
+  agree on a neighborhood of a point <math|p\<in\>M> then for a tangent
+  vector <math|v> in <math|T<rsub|p>M> we have that
+  <math|v<around*|(|f|)>=v<around*|(|g|)>>. To prove this we will use a
+  special bump function whose existence is proved using a partition of unity.
+
+  \;
+
+  TODO check this
+
+  <\lemma>
+    <label|lemma 23.141.30>Let <math|m\<in\>\<bbb-N\>>,
+    <math|q\<in\>\<bbb-N\><rsub|0><big|cup><around*|{|\<infty\>|}>>,
+    <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
+    a <math|m>-dimensional <math|C<rsup|q>> differentiable manifold<math|,>
+    <math|A> a closed set in <math|M> and <math|U\<in\>\<cal-T\>> such that
+    <math|A\<subseteq\>U> then there exist a
+    <math|f:M\<rightarrow\>\<bbb-R\>> such that\ 
+
+    <\enumerate>
+      <item><math|f:M\<rightarrow\>\<bbb-R\>> is of class <math|C<rsup|q>>
+
+      <item><math|f<around*|(|M|)>\<subseteq\><around*|[|0,1|]>>
+
+      <item><math|f<around*|(|A|)>=<around*|{|1|}>>
+
+      <item><math|supp f\<subseteq\>U>
+    </enumerate>
+  </lemma>
+
+  <\proof>
+    Define
+
+    <\equation*>
+      <around*|{|U<rsub|i>|}><rsub|i\<in\><around*|{|1,2|}>>\<subseteq\>\<cal-T\><text|
+      where >U<rsub|0>=U\<in\>\<cal-T\><text| and
+      >U<rsub|1>\<subseteq\>M\\A\<in\>\<cal-T\>
+    </equation*>
+
+    then we have that \ <math|M\<subseteq\>U<big|cap><around*|(|M\\U|)><below|\<subseteq\>|A\<subseteq\>U>U<big|cap><around*|(|M\\A|)>=U<rsub|0><big|cup>U<rsub|1>\<subseteq\>M>
+    so that\ 
+
+    <\equation*>
+      M=<big|cup><rsub|i\<in\><around*|{|0,1|}>>U<rsub|i>
+    </equation*>
+
+    Using [theorem: <reference|manifold existence of partition of unity>]
+    there exist a partition of unity subordingate to
+    <math|<around*|{|U<rsub|i>|}><rsub|i\<in\><around*|{|0,1|}>>>. Hence
+    using [definition: <reference|manifold partition of unity>] there exist a
+    <math|<around*|{|\<psi\><rsub|i>|}><rsub|i\<in\><around*|{|0,1|}>>> such
+    that\ 
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|>|<cell|\<psi\><rsub|0>:M\<rightarrow\>\<bbb-R\><text|
+      and >\<psi\><rsub|1>:M\<rightarrow\>\<bbb-R\><text| are of class
+      >C<rsup|q>>|<cell|>>|<row|<cell|>|<cell|\<psi\><rsub|0><around*|(|M|)>\<subseteq\><around*|[|0,1|]><text|
+      and >\<psi\><rsub|1><around*|(|M|)>\<subseteq\><around*|[|0,1|]>>|<cell|>>|<row|<cell|>|<cell|\<forall\>p\<in\>M<text|
+      >\<exists\>V\<in\>\<cal-T\><text| with >p\<in\>V<text| such that
+      ><around*|{|i\<in\><around*|{|0,1|}>\|supp
+      \<psi\><rsub|i><big|cap>V\<neq\>\<varnothing\>|}><text| is
+      finite>>|<cell|>>|<row|<cell|>|<cell|\<forall\>p\<in\>M<text| we have
+      that ><big|sum><rsub|j\<in\><around*|{|i\<in\><around*|{|0,1|}>\|\<psi\><rsub|i><around*|(|p|)>\<neq\>0|}>>\<psi\><rsub|i><around*|(|p|)>=1>|<cell|>>|<row|<cell|>|<cell|aupp
+      \<psi\><rsub|0>\<subseteq\>U<rsub|0><text| and >supp
+      \<psi\><rsub|1>\<subseteq\>U<rsub|1>>|<cell|>>>>
+    </eqnarray*>
+
+    As <math|supp \<psi\><rsub|1>\<subseteq\>U<rsub|1>=M\\A>. Assume that
+    there exist a <math|p\<in\>A> such that
+    <math|\<psi\><rsub|1><around*|(|p|)>\<neq\>0> then
+
+    <\equation*>
+      p\<in\><around*|{|p\<in\>M\|\<psi\><rsub|1><around*|(|p|)>\<neq\>0|}>\<subseteq\><wide|<around*|{|p\<in\>M\|\<psi\><rsub|1><around*|(|p|)>\<neq\>0|}>|\<wide-bar\>>=supp
+      \<psi\><rsub|1>\<subseteq\>M\\A
+    </equation*>
+
+    resulting in <math|p\<nin\>A> contradicting <math|p\<in\>A>. Hence the
+    assumption is in error and we must have instead that\ 
+
+    <\equation*>
+      \<forall\>p\<in\>A<text| >\<psi\><rsub|1><around*|(|p|)>=0
+    </equation*>
+
+    Let <math|p\<in\>A>. Assume that <math|\<psi\><rsub|0><around*|(|p|)>=0>
+    then <math|<around*|{|i\<in\><around*|{|0,1|}>\|\<psi\><rsub|i><around*|(|p|)>|}>=\<varnothing\>>
+    giving \ <math|<rigid|0=<big|sum><rsub|j\<in\><around*|{|i\<in\><around*|{|0,1|}>\|\<psi\><rsub|i><around*|(|p|)>\<neq\>0|}>>\<psi\><rsub|i><around*|(|p|)>=1>>
+    a contradiction. Hence we must have that
+    <math|\<psi\><rsub|1><around*|(|p|)>\<neq\>0> so that
+    <math|<around*|{|i\<in\><around*|{|0,1|}>\|\<psi\><rsub|i><around*|(|p|)>\<neq\>0|}>=<around*|{|0|}>>.
+    From this it follows that <math|\<psi\><rsub|0><around*|(|p|)>=<big|sum><rsub|j\<in\><around*|{|0|}>>\<psi\><rsub|j><around*|(|p|)>=<big|sum><rsub|j\<in\><around*|{|i\<in\><around*|{|0,1|}>\|\<psi\><rsub|i><around*|(|p|)>\<neq\>0|}>>\<psi\><rsub|j><around*|(|p|)>=1>
+    which proves, as this is true for every <math|p\<in\>A> that
+
+    <\equation*>
+      \<psi\><rsub|0><around*|(|A|)>=<around*|{|1|}>
+    </equation*>
+
+    Take <math|f=\<b-psi\><rsub|0>> then we have\ 
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|>|<cell|f:M\<rightarrow\>\<bbb-R\><text| is
+      of class >C<rsup|q>>|<cell|>>|<row|<cell|>|<cell|f<around*|(|M|)>\<subseteq\><around*|[|0,1|]>>|<cell|>>|<row|<cell|>|<cell|f<around*|(|A|)>=<around*|{|1|}>>|<cell|>>|<row|<cell|>|<cell|supp
+      f\<subseteq\>U>|<cell|>>>>
+    </eqnarray*>
+  </proof>
+
+  TODO
+
+  <\theorem>
+    <label|manifold tangent vector act locally>Let <math|m\<in\>\<bbb-N\>>,
+    <math|q\<in\>\<bbb-N\><rsub|0><big|cup><around*|{|\<infty\>|}>>,
+    <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
+    a <math|m>-dimensional <math|C<rsup|q>> differentiable manifold,
+    <math|p\<in\>M> and <math|v\<in\>T<rsub|p>M>. Then if
+    <math|f,g\<in\>C<rsup|q><around*|(|M|)>> is such that
+    <math|\<exists\>V\<in\>\<cal-T\>> with <math|p\<in\>V> such that
+    <math|\<forall\>r\<in\>V> <math|f<around*|(|r|)>=g<around*|(|r|)>> then
+    <math|v<around*|(|f|)>=v<around*|(|g|)>>
+  </theorem>
+
+  <\proof>
+    Define <math|h:M\<rightarrow\>\<bbb-R\>> by
+    <math|h<around*|(|r|)>=f<around*|(|r|)>-g<around*|(|r|)>> then we have
+
+    <\equation>
+      <label|eq 23.245.31>\<forall\>r\<in\>V<text| we have
+      >h<around*|(|r|)>=0<text| in particular as <math|>>p\<in\>V<text|
+      >h<around*|(|p|)>=0
+    </equation>
+
+    Assume that <math|p\<in\>supp h>. Then we have that
+    <math|p\<in\><wide|<around*|{|r\<in\>M\|h<around*|(|r|)>\<neq\>0|}>|\<wide-bar\>>>
+    which, as <math|p\<in\>V>, proves by [theorem: <reference|topology
+    closure alterantive definition>] that
+    <math|<around*|{|r\<in\>M\|h<around*|(|r|)>\<neq\>|}><big|cap>V\<neq\>\<varnothing\>>
+    contradicting the fact that <math|\<forall\>r\<in\>V<text|
+    >h<around*|(|r|)>=0>. Hence the assumption is wrong and we must have that
+    <math|p\<nin\>supp h>, which proves that\ 
+
+    <\equation*>
+      supp h\<subseteq\>M\\<around*|{|p|}><text| where
+      >M\\<around*|{|p|}><text| is open [see theorem: <reference|separation
+      Hausdorff every finite set is closed>]>
+    </equation*>
+
+    Further we have that\ 
+
+    <\equation*>
+      supp h<text| is a closed set>
+    </equation*>
+
+    Using now the previous lemma [see lemma: <reference|lemma 23.141.30>]
+    there exist a\ 
+
+    <\equation*>
+      \<psi\>:M\<rightarrow\>\<bbb-R\><text| of class >C<rsup|q>
+    </equation*>
+
+    such that\ 
+
+    <\equation*>
+      \<psi\><around*|(|M|)>\<subseteq\><around*|[|0,1|]>
+    </equation*>
+
+    <\equation>
+      <label|eq 23.246.31>\<psi\><around*|(|supp h|)>=1
+    </equation>
+
+    <\equation*>
+      supp \<psi\>\<subseteq\>M\\<around*|{|p|}>
+    </equation*>
+
+    By the above we have that <math|p\<in\>supp
+    \<psi\>\<supseteq\><around*|{|r\<in\>M\|\<psi\><around*|(|r|)>\<neq\>0|}>>
+    so that\ 
+
+    <\equation>
+      <label|eq 23.247.31>\<psi\><around*|(|p|)>=0
+    </equation>
+
+    Let <math|r\<in\>M> then we have either:\ 
+
+    <\description>
+      <item*|<math|r\<in\>supp h>>Then <math|<around*|(|\<psi\>\<cdot\>h|)><around*|(|r|)>=\<psi\><around*|(|r|)>\<cdot\>h<around*|(|r|)><below|=|<text|[eq:
+      <reference|eq 23.246.31>]>>1\<cdot\>h<around*|(|r|)>=h<around*|(|r|)>>
+
+      <item*|<math|r\<in\>M\\supp h>>Then <math|r\<nin\>supp
+      h\<supseteq\><around*|{|r\<in\>M\|h<around*|(|r/0|\<nobracket\>>|}>>
+      from which it follows that <math|h<around*|(|r|)>=0>. Hence we have
+      that <math|<around*|(|\<psi\>\<cdot\>h|)><around*|(|r|)>=\<psi\><around*|(|r|)>\<cdot\>h<around*|(|r|)>=\<psi\><around*|(|r|)>\<cdot\>0=0=h<around*|(|r|)>>
+    </description>
+
+    So we have proved that\ 
+
+    <\equation*>
+      \<psi\>\<cdot\>h=h
+    </equation*>
+
+    Using the above we have that\ 
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|v<around*|(|f|)>-v<around*|(|g|)>>|<cell|<below|=|v<text|
+      is linear>>>|<cell|v<around*|(|f-g|)>>>|<row|<cell|>|<cell|=>|<cell|v<around*|(|h|)>>>|<row|<cell|>|<cell|=>|<cell|v<around*|(|\<psi\>\<cdot\>h|)>>>|<row|<cell|>|<cell|<below|=|<text|[definition:
+      <reference|manifold tangent vector>]>>>|<cell|\<psi\><around*|(|p|)>\<cdot\>v<around*|(|h|)>+h<around*|(|p|)>\<cdot\>\<psi\><around*|(|p|)>>>|<row|<cell|>|<cell|<below|=|<text|[eq:
+      <reference|eq 23.245.31>]>>>|<cell|\<psi\><around*|(|p|)>\<cdot\>v<around*|(|h|)>+0\<cdot\>\<psi\><around*|(|p|)>>>|<row|<cell|>|<cell|<below|=|<text|[eq:
+      <reference|eq 23.247.31>]>>>|<cell|0\<cdot\>v<around*|(|h|)>+0\<cdot\>\<psi\><around*|(|p|)>>>|<row|<cell|>|<cell|=>|<cell|0>>>>
+    </eqnarray*>
+
+    From which it follows that\ 
+
+    <\equation*>
+      v<around*|(|f|)>=v<around*|(|g|)>
+    </equation*>
+  </proof>
+
   For functions between normed spaces the differential of a function
   represents a approximation of this function by a linear mapping between the
   normed spaces. So if a function is differentiable then we can approximate
   the function by a linear mapping. Extending this to <math|C<rsup|r>>
   mappings between manifolds we want to define also a linear mapping mapping
-  between the tangent spaces of these manifolds [not the manifolds because
+  between the tangent spaces of those manifolds [not the manifolds because
   they have no vector space structure so linearity of mappings makes no
   sense].\ 
 
@@ -10912,23 +11154,24 @@
     As <math|f\<in\>C<rsup|q><around*|(|N|)>>
 
     <\equation*>
-      f:N\<rightarrow\>\<bbb-R\><text| is of class >C<rsup|q><text| [see
+      f:N\<rightarrow\>\<bbb-R\><text| is of class >C<rsup|q><text| [using
       definition: <reference|manifold differentiability real function>]>
     </equation*>
 
-    is of class <math|C<rsup|q>> it follows from [theorem:
-    <reference|manifold C^r functions are C^r mappings>] that\ 
+    Using now [theorem: <reference|manifold C^r functions are C^r mappings>]
+    it follows that\ 
 
     <\equation*>
       f:N\<rightarrow\>\<bbb-R\><text| is a >C<rsup|q><text| mapping
-      [see><text| definition: <reference|manifold differentiable mappings>]>
+      [using><text| definition: <reference|manifold differentiable
+      mappings>]>
     </equation*>
 
     As\ 
 
     <\equation*>
-      F:M\<rightarrow\>N<text| is a >C<rsup|q><text| mapping [see definition:
-      <reference|manifold differentiable mappings>]>
+      F:M\<rightarrow\>N<text| is a >C<rsup|q><text| mapping [using
+      definition: <reference|manifold differentiable mappings>]>
     </equation*>
 
     it follows from the chain rule [theorem: <reference|manifold chain rule>]
@@ -10936,7 +11179,7 @@
 
     <\equation*>
       f\<circ\>F:M\<rightarrow\>\<bbb-R\><text| is a >C<rsup|q><text| mapping
-      [see definition: <reference|manifold differentiable mappings>]>
+      [using definition: <reference|manifold differentiable mappings>]>
     </equation*>
 
     Finally applying [theorem: <reference|manifold C^r functions are C^r
@@ -10969,23 +11212,25 @@
     <\equation*>
       d F<rsub|p>:T<rsub|p>M\<rightarrow\>T<rsub|F<around*|(|p|)>>N<text|
       where >d F<rsub|p><around*|(|v|)>:C<rsup|q><around*|(|N|)>\<rightarrow\>\<bbb-R\><text|
-      is defined by >d F<around*|(|v|)><around*|(|f|)>=v<around*|(|f\<circ\>F|)>
+      is defined by >d F<rsub|p><around*|(|v|)><around*|(|f|)>=v<around*|(|f\<circ\>F|)>
     </equation*>
   </definition>
 
   <\proof>
-    Let <math|v\<in\>T<rsub|p>M>. Using [proposition: <reference|manifold
+    Of course we must ensure that this definition is well defined. Let
+    <math|v\<in\>T<rsub|p>M>. Using [proposition: <reference|manifold
     composition of a C^r mapping and a mapping of class C^r>] we have
     <math|\<forall\>f\<in\>C<rsup|q><around*|(|N|)>> that
     <math|f\<circ\>F\<in\>C<rsup|q><around*|(|M|)>> so that
     <math|v<around*|(|f\<circ\>F|)>> is well defined. Hence\ 
 
     <\equation*>
-      d F<around*|(|v|)>:C<rsup|q><around*|(|N|)>\<rightarrow\>\<bbb-R\><text|
+      d F<rsub|p><around*|(|v|)>:C<rsup|q><around*|(|N|)>\<rightarrow\>\<bbb-R\><text|
       where >d F<rsub|p><around*|(|v|)><around*|(|f|)>=v<around*|(|f\<circ\>F|)><text|
       is a well defined function>
     </equation*>
 
+    Next we prove that <math|d F<around*|(|v|)>\<in\>T<rsub|F<around*|(|p|)>>N>.
     Let <math|f,g\<in\>C<rsup|q><around*|(|N|)>> and
     <math|\<alpha\>\<in\>\<bbb-R\>> then we have <math|\<forall\>x\<in\>M>
     that
@@ -11064,7 +11309,7 @@
     <math|\<cal-M\><rsup|o><around*|\<langle\>|O,\<cal-T\><rsub|O>,\<cal-A\><rsub|O>|\<rangle\>>>
     a <math|o>-dimensional <math|C<rsup|q>> differentiable manifold,
     <math|p\<in\>M>, <math|F:M\<rightarrow\>N> a <math|C<rsup|q>> mapping and
-    <math|G:N\<rightarrow\>O> then we have:\ 
+    <math|G:N\<rightarrow\>O> a <math|C<rsup|q> >mapping then we have:\ 
 
     <\enumerate>
       <item><math|d F<rsub|p>:T<rsub|p>M\<rightarrow\>T<rsub|F<around*|(|p|)>>N>
@@ -11080,9 +11325,9 @@
 
       <item>If <math|F:M\<rightarrow\>N> is a diffeomorphism [so that by
       [theorem: <reference|manifold diffeomorphism and inverse>]
-      <math|F<rsup|-1>:N\<rightarrow\>M>] then <rigid|<math|d
-      F<rsub|p>:T<rsub|p>M\<rightarrow\>T<rsub|F<around*|(|p|)>>N>> is a
-      isomorphism and <math|d <around*|(|F<rsup|-1>|)><rsub|F<around*|(|p|)>>:T<rsub|F<around*|(|p|)>>N\<rightarrow\>T<rsub|p>M>
+      <math|F<rsup|-1>:N\<rightarrow\>M> is a diffeomorphism] then
+      <rigid|<math|d F<rsub|p>:T<rsub|p>M\<rightarrow\>T<rsub|F<around*|(|p|)>>N>>
+      is a isomorphism and <math|d <around*|(|F<rsup|-1>|)><rsub|F<around*|(|p|)>>:T<rsub|F<around*|(|p|)>>N\<rightarrow\>T<rsub|p>M>
       is defined by <math|d <around*|(|F<rsup|-1>|)><rsub|F<around*|(|p|)>>=<around*|(|d
       F<rsub|p>|)><rsup|-1>>.
     </enumerate>
@@ -11229,6 +11474,33 @@
     </enumerate>
   </proof>
 
+  We use now differentials to show that tangent spaces on a open submanifold
+  can be identified by a isomorphism with the tangent spaces at the same
+  point.
+
+  <\theorem>
+    Let <math|m\<in\>\<bbb-N\>>, <math|q\<in\>\<bbb-N\><rsub|0><big|cup><around*|{|\<infty\>|}>>,
+    <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
+    a <math|m>-dimensional <math|C<rsup|q>> differentiable manifold,
+    <math|p\<in\>M>, <math|U\<in\>\<cal-T\>> and
+    <math|\<cal-M\><rsup|m><around*|\<langle\>|U,T<rsub|\|U>,<around*|(|\<cal-A\><rsub|\|U>|)><rsup|<around*|{|q|}>>|\<rangle\>>>
+    the open submanifold defined on <math|U> [see example:
+    <reference|manifold open subset of a differentiable manifold>]. Let
+    \ <math|\<cal-I\>\<of\>U\<rightarrow\>>M be the inclusion map defined by
+    <math|\<cal-I\><around*|(|r|)>=r> then we have\ 
+
+    <\equation*>
+      \<forall\>p\<in\>U<text| that <math|d
+      \<cal-I\><rsub|p>:T<rsub|p>U\<rightarrow\>T<rsub|p>M>>
+    </equation*>
+
+    is a linear isomorphism.\ 
+  </theorem>
+
+  <\proof>
+    \;
+  </proof>
+
   \;
 
   \;
@@ -11243,7 +11515,7 @@
 <\initial>
   <\collection>
     <associate|chapter-nr|22>
-    <associate|page-first|1923>
+    <associate|page-first|1927>
     <associate|par-first|0>
     <associate|section-nr|2>
     <associate|subsection-nr|0>
@@ -11286,10 +11558,10 @@
     <associate|auto-7|<tuple|coordinate cube|?>>
     <associate|auto-8|<tuple|atlas|?>>
     <associate|auto-9|<tuple|23.1.2|?>>
-    <associate|compact locally finite|<tuple|23.28|?>>
-    <associate|compact paracompactness|<tuple|23.29|?>>
-    <associate|compact refinement|<tuple|23.27|?>>
-    <associate|continuity homeomorphism and restriction (1)|<tuple|23.32|?>>
+    <associate|compact locally finite|<tuple|23.29|?>>
+    <associate|compact paracompactness|<tuple|23.30|?>>
+    <associate|compact refinement|<tuple|23.28|?>>
+    <associate|continuity homeomorphism and restriction (1)|<tuple|23.33|?>>
     <associate|eq 21.156.1|<tuple|23.156|?>>
     <associate|eq 23.1.1|<tuple|23.5|?>>
     <associate|eq 23.1.3|<tuple|23.2|?>>
@@ -11327,7 +11599,7 @@
     <associate|eq 23.138.16|<tuple|23.154|?>>
     <associate|eq 23.139.16|<tuple|23.155|?>>
     <associate|eq 23.14.3|<tuple|23.18|?>>
-    <associate|eq 23.147.17|<tuple|23.245|?>>
+    <associate|eq 23.147.17|<tuple|23.248|?>>
     <associate|eq 23.15.2|<tuple|23.19|?>>
     <associate|eq 23.157.20|<tuple|23.157|?>>
     <associate|eq 23.158.20|<tuple|23.158|?>>
@@ -11421,6 +11693,9 @@
     <associate|eq 23.243.30|<tuple|23.242|?>>
     <associate|eq 23.244.30|<tuple|23.243|?>>
     <associate|eq 23.245.30|<tuple|23.244|?>>
+    <associate|eq 23.245.31|<tuple|23.245|?>>
+    <associate|eq 23.246.31|<tuple|23.246|?>>
+    <associate|eq 23.247.31|<tuple|23.247|?>>
     <associate|eq 23.25.3|<tuple|23.27|?>>
     <associate|eq 23.26.3|<tuple|23.30|?>>
     <associate|eq 23.27.3|<tuple|23.31|?>>
@@ -11531,130 +11806,134 @@
     <associate|eq 23.97.12|<tuple|23.122|?>>
     <associate|eq 23.98.12|<tuple|23.123|?>>
     <associate|eq 23.99.12|<tuple|23.124|?>>
-    <associate|lemma 23.10.2|<tuple|23.19|?>>
-    <associate|lemma 23.101.2|<tuple|23.113|?>>
-    <associate|lemma 23.102.20|<tuple|23.105|?>>
-    <associate|lemma 23.103.20|<tuple|23.107|?>>
-    <associate|lemma 23.104.20|<tuple|23.108|?>>
-    <associate|lemma 23.104.22|<tuple|23.116|?>>
-    <associate|lemma 23.105.20|<tuple|23.109|?>>
-    <associate|lemma 23.106.20|<tuple|23.111|?>>
-    <associate|lemma 23.107.21|<tuple|23.112|?>>
-    <associate|lemma 23.108.22|<tuple|23.106|?>>
-    <associate|lemma 23.11.2|<tuple|23.20|?>>
-    <associate|lemma 23.110.20|<tuple|23.110|?>>
-    <associate|lemma 23.120.28|<tuple|23.127|?>>
-    <associate|lemma 23.122.25|<tuple|23.122|?>>
-    <associate|lemma 23.123.23|<tuple|23.123|?>>
-    <associate|lemma 23.13.2|<tuple|23.21|?>>
+    <associate|lemma 23.10.2|<tuple|23.20|?>>
+    <associate|lemma 23.101.2|<tuple|23.115|?>>
+    <associate|lemma 23.102.20|<tuple|23.107|?>>
+    <associate|lemma 23.103.20|<tuple|23.109|?>>
+    <associate|lemma 23.104.20|<tuple|23.110|?>>
+    <associate|lemma 23.104.22|<tuple|23.118|?>>
+    <associate|lemma 23.105.20|<tuple|23.111|?>>
+    <associate|lemma 23.106.20|<tuple|23.113|?>>
+    <associate|lemma 23.107.21|<tuple|23.114|?>>
+    <associate|lemma 23.108.22|<tuple|23.108|?>>
+    <associate|lemma 23.11.2|<tuple|23.21|?>>
+    <associate|lemma 23.110.20|<tuple|23.112|?>>
+    <associate|lemma 23.120.28|<tuple|23.129|?>>
+    <associate|lemma 23.122.25|<tuple|23.124|?>>
+    <associate|lemma 23.123.23|<tuple|23.125|?>>
+    <associate|lemma 23.13.2|<tuple|23.22|?>>
     <associate|lemma 23.13.8|<tuple|23.17|?>>
-    <associate|lemma 23.37.6|<tuple|23.57|?>>
-    <associate|lemma 23.37.9|<tuple|23.47|?>>
-    <associate|lemma 23.39.6|<tuple|23.45|?>>
-    <associate|lemma 23.40.9|<tuple|23.49|?>>
+    <associate|lemma 23.141.30|<tuple|23.141|?>>
+    <associate|lemma 23.37.6|<tuple|23.58|?>>
+    <associate|lemma 23.37.9|<tuple|23.48|?>>
+    <associate|lemma 23.39.6|<tuple|23.46|?>>
+    <associate|lemma 23.40.9|<tuple|23.50|?>>
     <associate|lemma 23.5.10|<tuple|23.5|?>>
-    <associate|lemma 23.81.14|<tuple|23.94|?>>
-    <associate|manfold real valued functions properties|<tuple|23.74|?>>
-    <associate|manifold C^m C^n atlas|<tuple|23.43|?>>
-    <associate|manifold C^m C^n compatible|<tuple|23.39|?>>
-    <associate|manifold C^m C^n manifold|<tuple|23.63|?>>
-    <associate|manifold C^m C^n mapping|<tuple|23.87|?>>
-    <associate|manifold C^m chart|<tuple|23.37|?>>
-    <associate|manifold C^m compatibility and restriction|<tuple|23.40|?>>
-    <associate|manifold C^m mappings are continuous|<tuple|23.79|?>>
-    <associate|manifold C^m mappings equivalences|<tuple|23.82|?>>
-    <associate|manifold C^m mappings equivalences (1)|<tuple|23.80|?>>
-    <associate|manifold C^m(M)|<tuple|23.130|?>>
-    <associate|manifold C^q(M) is a vector space|<tuple|23.131|?>>
-    <associate|manifold C^r functions are C^r mappings|<tuple|23.84|?>>
-    <associate|manifold C^r mspping id local (2)|<tuple|23.86|?>>
-    <associate|manifold C^r mspping id locsl|<tuple|23.85|?>>
-    <associate|manifold R^n is a differentiable manifold|<tuple|23.67|?>>
-    <associate|manifold TpM is a vector space|<tuple|23.137|?>>
-    <associate|manifold TpM properties|<tuple|23.138|?>>
+    <associate|lemma 23.81.14|<tuple|23.96|?>>
+    <associate|manfold real valued functions properties|<tuple|23.76|?>>
+    <associate|manifold C^m C^n atlas|<tuple|23.44|?>>
+    <associate|manifold C^m C^n compatible|<tuple|23.40|?>>
+    <associate|manifold C^m C^n manifold|<tuple|23.64|?>>
+    <associate|manifold C^m C^n mapping|<tuple|23.89|?>>
+    <associate|manifold C^m chart|<tuple|23.38|?>>
+    <associate|manifold C^m compatibility and restriction|<tuple|23.41|?>>
+    <associate|manifold C^m mappings are continuous|<tuple|23.81|?>>
+    <associate|manifold C^m mappings equivalences|<tuple|23.84|?>>
+    <associate|manifold C^m mappings equivalences (1)|<tuple|23.82|?>>
+    <associate|manifold C^m(M)|<tuple|23.132|?>>
+    <associate|manifold C^q(M) is a vector space|<tuple|23.134|?>>
+    <associate|manifold C^r functions are C^r mappings|<tuple|23.86|?>>
+    <associate|manifold C^r mspping id local (2)|<tuple|23.88|?>>
+    <associate|manifold C^r mspping id locsl|<tuple|23.87|?>>
+    <associate|manifold R^n is a differentiable manifold|<tuple|23.69|?>>
+    <associate|manifold TpM is a vector space|<tuple|23.139|?>>
+    <associate|manifold TpM properties|<tuple|23.140|?>>
     <associate|manifold a finite dimensional vector space is a differentiable
-    manifold|<tuple|23.70|?>>
+    manifold|<tuple|23.72|?>>
     <associate|manifold a topological manifold is locally
-    compact|<tuple|23.26|?>>
+    compact|<tuple|23.27|?>>
     <associate|manifold atlas|<tuple|23.11|?>>
-    <associate|manifold bump function (1)|<tuple|23.117|?>>
-    <associate|manifold bump function existence|<tuple|23.119|?>>
-    <associate|manifold bump function on manifold|<tuple|23.103|?>>
+    <associate|manifold bump function (1)|<tuple|23.119|?>>
+    <associate|manifold bump function existence|<tuple|23.121|?>>
+    <associate|manifold bump function on manifold|<tuple|23.105|?>>
     <associate|manifold canonical example|<tuple|23.15|?>>
-    <associate|manifold chain rule|<tuple|23.89|?>>
-    <associate|manifold chart centered at a point|<tuple|23.52|?>>
+    <associate|manifold chain rule|<tuple|23.91|?>>
+    <associate|manifold chart centered at a point|<tuple|23.53|?>>
     <associate|manifold chart that is compatible with a
-    atlas|<tuple|23.44|?>>
+    atlas|<tuple|23.45|?>>
     <associate|manifold class C^q differentiability is local
-    (1)|<tuple|23.72|?>>
+    (1)|<tuple|23.74|?>>
     <associate|manifold class C^q differentiability is local
-    (2)|<tuple|23.73|?>>
-    <associate|manifold compact support|<tuple|23.102|?>>
-    <associate|manifold compatible atlas|<tuple|23.55|?>>
-    <associate|manifold compatible atlas (1)|<tuple|23.56|?>>
+    (2)|<tuple|23.75|?>>
+    <associate|manifold compact support|<tuple|23.104|?>>
+    <associate|manifold compatible atlas|<tuple|23.56|?>>
+    <associate|manifold compatible atlas (1)|<tuple|23.57|?>>
     <associate|manifold composition of a C^r mapping and a mapping of class
-    C^r|<tuple|23.139|?>>
-    <associate|manifold connectivity properties|<tuple|23.25|?>>
-    <associate|manifold constant functions|<tuple|23.132|?>>
+    C^r|<tuple|23.143|?>>
+    <associate|manifold connectivity properties|<tuple|23.26|?>>
+    <associate|manifold constant functions|<tuple|23.133|?>>
     <associate|manifold coordinate ball and cube|<tuple|23.9|?>>
     <associate|manifold coordinate domain|<tuple|23.8|?>>
     <associate|manifold coordinate transforms are a
-    homeomorphism|<tuple|23.36|?>>
+    homeomorphism|<tuple|23.37|?>>
     <associate|manifold cooridinate chart|<tuple|23.3|?>>
     <associate|manifold cooridinate chart existence|<tuple|23.10|?>>
-    <associate|manifold countable basis of precompact sets|<tuple|23.23|?>>
-    <associate|manifold cutoff function|<tuple|23.104|?>>
-    <associate|manifold cutoff function existence|<tuple|23.114|?>>
-    <associate|manifold diffentiable atlas|<tuple|23.41|?>>
-    <associate|manifold diffeomorphic manifolds|<tuple|23.92|?>>
+    <associate|manifold countable basis of precompact sets|<tuple|23.24|?>>
+    <associate|manifold cutoff function|<tuple|23.106|?>>
+    <associate|manifold cutoff function existence|<tuple|23.116|?>>
+    <associate|manifold diffentiable atlas|<tuple|23.42|?>>
+    <associate|manifold diffeomorphic manifolds|<tuple|23.94|?>>
     <associate|manifold diffeomorphic manifolds have the same
-    dimension|<tuple|23.97|?>>
-    <associate|manifold diffeomorphism|<tuple|23.90|?>>
-    <associate|manifold diffeomorphism and inverse|<tuple|23.91|?>>
-    <associate|manifold diffeomorphism composition|<tuple|23.98|?>>
-    <associate|manifold diffeomorphism equivalence|<tuple|23.95|?>>
-    <associate|manifold diffeomorphism equivalence (1)|<tuple|23.96|?>>
-    <associate|manifold diffeomorphism is a homeomorphism|<tuple|23.93|?>>
-    <associate|manifold differentiability real function|<tuple|23.46|?>>
-    <associate|manifold differentiability real function (1)|<tuple|23.48|?>>
-    <associate|manifold differentiability real function (2)|<tuple|23.60|?>>
-    <associate|manifold differentiable atlas (1)|<tuple|23.42|?>>
-    <associate|manifold differentiable manifold|<tuple|23.61|?>>
-    <associate|manifold differentiable mappings|<tuple|23.75|?>>
-    <associate|manifold differentiable structure|<tuple|23.58|?>>
-    <associate|manifold differential|<tuple|23.140|?>>
-    <associate|manifold differential properties|<tuple|23.141|?>>
-    <associate|manifold existence of a maximal atlas|<tuple|23.59|?>>
-    <associate|manifold existence of partition of unity|<tuple|23.128|?>>
-    <associate|manifold extension of local functions|<tuple|23.121|?>>
-    <associate|manifold identity is a C^q mapping|<tuple|23.78|?>>
-    <associate|manifold maximal atlas|<tuple|23.50|?>>
+    dimension|<tuple|23.99|?>>
+    <associate|manifold diffeomorphism|<tuple|23.92|?>>
+    <associate|manifold diffeomorphism and inverse|<tuple|23.93|?>>
+    <associate|manifold diffeomorphism composition|<tuple|23.100|?>>
+    <associate|manifold diffeomorphism equivalence|<tuple|23.97|?>>
+    <associate|manifold diffeomorphism equivalence (1)|<tuple|23.98|?>>
+    <associate|manifold diffeomorphism is a homeomorphism|<tuple|23.95|?>>
+    <associate|manifold differentiability real function|<tuple|23.47|?>>
+    <associate|manifold differentiability real function (1)|<tuple|23.49|?>>
+    <associate|manifold differentiability real function (2)|<tuple|23.61|?>>
+    <associate|manifold differentiable atlas (1)|<tuple|23.43|?>>
+    <associate|manifold differentiable manifold|<tuple|23.62|?>>
+    <associate|manifold differentiable mappings|<tuple|23.77|?>>
+    <associate|manifold differentiable structure|<tuple|23.59|?>>
+    <associate|manifold differential|<tuple|23.144|?>>
+    <associate|manifold differential properties|<tuple|23.145|?>>
+    <associate|manifold existence of a maximal atlas|<tuple|23.60|?>>
+    <associate|manifold existence of partition of unity|<tuple|23.130|?>>
+    <associate|manifold extension of local functions|<tuple|23.123|?>>
+    <associate|manifold identity is a C^q mapping|<tuple|23.80|?>>
+    <associate|manifold maximal atlas|<tuple|23.51|?>>
     <associate|manifold maximal atlas composition with a
-    diffeomorphism|<tuple|23.51|?>>
-    <associate|manifold maximum atlas and sub charts|<tuple|23.53|?>>
+    diffeomorphism|<tuple|23.52|?>>
+    <associate|manifold maximum atlas and sub charts|<tuple|23.54|?>>
+    <associate|manifold normed space|<tuple|23.19|?>>
+    <associate|manifold normed space differentiable|<tuple|23.67|?>>
     <associate|manifold open set is a sub manifold|<tuple|23.16|?>>
     <associate|manifold open subset of a differentiable
-    manifold|<tuple|23.68|?>>
-    <associate|manifold partition of unity|<tuple|23.124|?>>
+    manifold|<tuple|23.70|?>>
+    <associate|manifold partition of unity|<tuple|23.126|?>>
     <associate|manifold product of functions that are of class
-    C^q|<tuple|23.133|?>>
+    C^q|<tuple|23.135|?>>
     <associate|manifold real numbers are a differentiable
-    manifold|<tuple|23.66|?>>
+    manifold|<tuple|23.68|?>>
     <associate|manifold real numbers form a topological
     manifold|<tuple|23.14|?>>
     <associate|manifold restriction of a chart is a chart|<tuple|23.7|?>>
-    <associate|manifold singleton chart|<tuple|23.64|?>>
-    <associate|manifold sphere is a differentiable manifold|<tuple|23.69|?>>
+    <associate|manifold singleton chart|<tuple|23.65|?>>
+    <associate|manifold sphere is a differentiable manifold|<tuple|23.71|?>>
     <associate|manifold sphere is a topological manifold|<tuple|23.18|?>>
-    <associate|manifold support|<tuple|23.100|?>>
-    <associate|manifold supported in a set|<tuple|23.101|?>>
-    <associate|manifold tangent vector|<tuple|23.134|?>>
+    <associate|manifold support|<tuple|23.102|?>>
+    <associate|manifold supported in a set|<tuple|23.103|?>>
+    <associate|manifold tangent vector|<tuple|23.136|?>>
+    <associate|manifold tangent vector act locally|<tuple|23.142|?>>
     <associate|manifold topological|<tuple|23.2|?>>
     <associate|manifold topological (1)|<tuple|23.12|?>>
-    <associate|manifold topological manifold is paracompact|<tuple|23.30|?>>
-    <associate|manifold transition map|<tuple|23.34|?>>
+    <associate|manifold topological manifold is paracompact|<tuple|23.31|?>>
+    <associate|manifold transition map|<tuple|23.35|?>>
     <associate|manifold trivial example|<tuple|23.13|?>>
-    <associate|note 23.31.6|<tuple|23.38|?>>
+    <associate|note 23.31.6|<tuple|23.39|?>>
   </collection>
 </references>
 
