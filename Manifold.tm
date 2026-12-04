@@ -9116,27 +9116,14 @@
     <math|k\<in\>\<bbb-N\><rsub|0><big|cup><around*|{|\<infty\>|}>>,
     <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
     a <math|m>-dimensional <math|C<rsup|k>> differentiable manifold,
-    <math|p\<in\>M>, <math|U\<in\>\<cal-T\>> with <math|p\<in\>U> and
-
-    <\equation*>
-      f:U\<rightarrow\>\<bbb-R\><text| a function of class >C<rsup|k>
-    </equation*>
-
-    [using the manifold <math|\<cal-M\><rsup|k><around*|\<langle\>|U,\<cal-T\><rsub|\|U>,<around*|(|\<cal-A\><rsub|\|U>|)><rsup|<around*|{|m|}>>|\<rangle\>>>
+    <math|p\<in\>M>, <math|U\<in\>\<cal-T\>> with <math|p\<in\>U> then there
+    exist a <math|V\<in\>\<cal-T\>> with <math|p\<in\>V\<subseteq\>U> such
+    that for every function <math|f:U\<rightarrow\>\<bbb-R\>> of class
+    <math|C<rsup|k>> [using the manifold <math|\<cal-M\><rsup|k><around*|\<langle\>|U,\<cal-T\><rsub|\|U>,<around*|(|\<cal-A\><rsub|\|U>|)><rsup|<around*|{|m|}>>|\<rangle\>>>
     [see example: <reference|manifold open subset of a differentiable
-    manifold>]] then there exist a <math|V\<in\>\<cal-T\>> with
-    <math|p\<in\>V\<subseteq\>U> and a function
-
-    <\equation*>
-      <wide|f|\<wide-bar\>>:M\<rightarrow\>\<bbb-R\><text| a function of
-      class >C<rsup|k>
-    </equation*>
-
-    such that\ 
-
-    <\equation*>
-      \<forall\>q\<in\>V<text| >f<around*|(|x|)>=<wide|f|\<wide-bar\>><around*|(|x|)>
-    </equation*>
+    manifold>]] there exist a <math|<wide|f|\<wide-bar\>>:M\<rightarrow\>\<bbb-R\>>
+    of class <math|C<rsup|k>> such that <math|\<forall\>q\<in\>V>
+    <math|f<around*|(|q|)>=<wide|f|\<wide-bar\>><around*|(|q|)>>.
   </theorem>
 
   <\proof>
@@ -11478,6 +11465,85 @@
   can be identified by a isomorphism with the tangent spaces at the same
   point.
 
+  <\lemma>
+    <label|lemma 23.146.31>Let <math|m\<in\>\<bbb-N\>>,
+    <math|q\<in\>\<bbb-N\><rsub|0><big|cup><around*|{|\<infty\>|}>>,
+    <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
+    a <math|m>-dimensional <math|C<rsup|q>> differentiable manifold
+    \ <math|U\<in\>\<cal-T\>> and <math|\<cal-M\><rsup|m><around*|\<langle\>|U,T<rsub|\|U>,<around*|(|\<cal-A\><rsub|\|U>|)><rsup|<around*|{|q|}>>|\<rangle\>>>
+    the open submanifold defined on <math|U> [see example:
+    <reference|manifold open subset of a differentiable manifold>]. Then\ 
+
+    <\equation*>
+      Id<rsub|U>:U\<rightarrow\>M<text| defined by
+      >Id<rsub|U><around*|(|x|)>=x
+    </equation*>
+
+    is a <math|C<rsup|\<infty\>>> mapping [using
+    <math|<around*|(|\<cal-A\><rsub|\|U>|)><rsup|\<infty\>>>,
+    <math|\<cal-A\>>].
+  </lemma>
+
+  <\proof>
+    Let <math|p\<in\>U> then as <math|\<cal-A\><rsub|\|U>> is a
+    <math|C<rsup|q>> atlas on <math|U> there exist a
+    <math|<around*|(|W,\<varphi\>|)>\<in\>\<cal-A\>> such that
+    <math|<rigid|p\<in\>W>>. As <math|<rigid|\<cal-A\><rsub|\|U>=<around*|{|<around*|(|V<big|cap>U,\<psi\><rsub|\|U<big|cap>V>|)>\|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\>|}>>>
+    there exist a <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\>> such that
+    <math|W=V<big|cap>U> and <math|<rigid|\<varphi\>=\<psi\><rsub|\|V<big|cap>U>=\<psi\><rsub|W>>>.
+    As <math|p\<in\>W=V<big|cap>U> we have that
+    <math|p\<in\>V\<wedge\>p\<in\>U> so that
+    <math|\<cal-I\><around*|(|p|)>=p\<in\>V>, further we have
+    <math|\<cal-I\><around*|(|W|)>=\<cal-I\><around*|(|V<big|cap>U|)>=V<big|cap>U\<subseteq\>V>.
+    To summarize we have\ 
+
+    <\equation*>
+      <around*|(|W,\<varphi\>|)>\<in\>\<cal-A\><rsub|\|U><below|\<subseteq\>|<text|[example:
+      <reference|manifold open subset of a differentiable
+      manifold>]>><around*|(|\<cal-A\><rsub|\|U>|)><rsup|<around*|{|q|}>><text|,
+      >p\<in\>W<text|, ><around*|(|\<psi\>,V|)>\<in\>\<cal-A\><text|,
+      >\<cal-I\><around*|(|p|)>\<in\>V<text| and
+      >\<cal-I\><around*|(|W|)>\<subseteq\>V
+    </equation*>
+
+    \ Consider now\ 
+
+    <\equation*>
+      \<psi\>\<circ\>Id<rsub|U>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|W|)>\<rightarrow\>\<bbb-R\><rsup|m>
+    </equation*>
+
+    Let <math|x\<in\>\<varphi\><around*|(|W|)>> then
+    <math|\<varphi\><rsup|-1><around*|(|x|)>\<in\>W> we have\ 
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|<around*|(|\<psi\>\<circ\>Id<rsub|U>\<circ\>\<varphi\><rsup|-1>|)><around*|(|x|)>>|<cell|=>|<cell|\<psi\><around*|(|Id<rsub|U><around*|(|\<varphi\><rsup|-1><around*|(|x|)>|)>|)>>>|<row|<cell|>|<cell|=>|<cell|\<psi\><around*|(|\<varphi\><rsup|-1><around*|(|x|)>|)>>>|<row|<cell|>|<cell|<below|=|\<varphi\><rsup|-1><around*|(|x|)>\<in\>W>>|<cell|\<psi\><rsub|\|W><around*|(|\<varphi\><rsup|-1><around*|(|x|)>|)>>>|<row|<cell|>|<cell|=>|<cell|\<varphi\><around*|(|\<varphi\><rsup|-1><around*|(|x|)>|)>>>|<row|<cell|>|<cell|=>|<cell|x>>|<row|<cell|>|<cell|<below|=|x\<in\>\<varphi\><around*|(|W|)>>>|<cell|Id<rsub|\<varphi\><around*|(|W|)>>>>>>
+    </eqnarray*>
+
+    proving that\ 
+
+    <\equation*>
+      \<psi\>\<circ\>Id<rsub|U>\<circ\>\<varphi\><rsup|-1>=Id<rsub|\<varphi\><around*|(|W|)>>
+    </equation*>
+
+    As <math|\<varphi\>*<around*|(|W|)>> is open it follows from [theorem:
+    <reference|diff identity function is infinite times differentiable>] that
+    <math|Id<rsub|\<varphi\><around*|(|W|)>>> is of class
+    <math|C<rsup|\<infty\>>> so that by the aboce we have that\ 
+
+    <\equation*>
+      \<psi\>\<circ\>Id<rsub|U>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|W|)>\<rightarrow\>\<bbb-R\><rsup|m><text|
+      is of class >C<rsup|\<infty\>>
+    </equation*>
+
+    Hence using [definition: <reference|manifold differentiable mappings>] we
+    have to conclude that\ 
+
+    <\equation*>
+      Id<rsub|U>:U\<rightarrow\>M<text| is a
+      >C<rsup|\<infty\>><text|-mapping>
+    </equation*>
+  </proof>
+
   <\theorem>
     Let <math|m\<in\>\<bbb-N\>>, <math|q\<in\>\<bbb-N\><rsub|0><big|cup><around*|{|\<infty\>|}>>,
     <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
@@ -11485,19 +11551,120 @@
     <math|p\<in\>M>, <math|U\<in\>\<cal-T\>> and
     <math|\<cal-M\><rsup|m><around*|\<langle\>|U,T<rsub|\|U>,<around*|(|\<cal-A\><rsub|\|U>|)><rsup|<around*|{|q|}>>|\<rangle\>>>
     the open submanifold defined on <math|U> [see example:
-    <reference|manifold open subset of a differentiable manifold>]. Let
-    \ <math|\<cal-I\>\<of\>U\<rightarrow\>>M be the inclusion map defined by
-    <math|\<cal-I\><around*|(|r|)>=r> then we have\ 
+    <reference|manifold open subset of a differentiable manifold>]. Then we
+    have that
 
     <\equation*>
-      \<forall\>p\<in\>U<text| that <math|d
-      \<cal-I\><rsub|p>:T<rsub|p>U\<rightarrow\>T<rsub|p>M>>
+      \<forall\>p\<in\>U<text| that <math|d<around*|(|Id<rsub|U>|)><rsub|p>:T<rsub|p>U\<rightarrow\>T<rsub|p>M>>
     </equation*>
 
     is a linear isomorphism.\ 
+
+    <\note>
+      Using [lemma: <reference|lemma 23.146.31>]
+      <math|Id<rsub|U>:U\<rightarrow\>M<text| is a >C<rsup|\<infty\>>>
+      mapping which ensures that <math|\<forall\>p\<in\>U> <math|d
+      <around*|(|Id<rsub|U>|)><rsub|p>:T<rsub|p>U\<rightarrow\>T<rsub|p><around*|(|M|)>>
+      is well defined.
+    </note>
   </theorem>
 
   <\proof>
+    Let <math|p\<in\>M>. by [theorem: <reference|manifold differential
+    properties>] it follows that\ 
+
+    <\equation*>
+      d <around*|(|Id<rsub|U>|)><rsub|p>:T<rsub|p>U\<rightarrow\>T<rsub|p>M<text|
+      is linear>
+    </equation*>
+
+    so the only thing left to prove is the bijectivity of
+    <math|d<around*|(|Id<rsub|U>|)><rsub|p>>. Using [theorem:
+    \ <reference|manifold extension of local functions>] there exis a\ 
+
+    <\equation*>
+      W\<in\>\<cal-T\><text| with >p\<in\>W\<subseteq\>V<text| [so that
+      >W\<in\>\<cal-T\><rsub|\|U>
+    </equation*>
+
+    such that\ 
+
+    <\equation>
+      <label|eq 23.251.31>\<forall\>f\<in\>C<rsup|q><around*|(|U|)><text|
+      >\<exists\><wide|f|\<wide-bar\>>\<in\>C<rsup|q><around*|(|M|)><text|
+      such that >\<forall\>r\<in\>W<text| we have
+      >f<around*|(|r|)>=<wide|f|\<wide-bar\>><around*|(|r|)>
+    </equation>
+
+    We prove now bijectivity:\ 
+
+    <\description>
+      <item*|injectivity>Let <math|v\<in\>ker<around*|(|d<around*|(|Id<rsub|U>|)><rsub|p>|)>>
+      then\ 
+
+      <\equation>
+        <label|eq 23.252.31>d<around*|(|Id<rsub|U>|)><rsub|p><around*|(|v|)>=0<rsub|T<rsub|p><around*|(|M|)>><text|
+        where >0<rsub|T<rsub|p>M>:C<rsup|q><around*|(|M|)>\<rightarrow\>\<bbb-R\><text|
+        is defined by >0<rsub|T<rsub|p>M><around*|(|r|)>=0
+      </equation>
+
+      Fix <math|f\<in\>C<rsup|q><around*|(|U|)>>. Then by [eq: <reference|eq
+      23.251.31>] there exist a <math|<wide|f|\<wide-bar\>>\<in\>C<rsup|q><around*|(|M|)>>
+      such that <math|\<forall\>r\<in\>W<text| >f<around*|(|r|)>=
+      <wide|f|\<wide-bar\>><around*|(|r|)>>. Using [theorem:
+      <reference|manifold class C^q differentiability is local (1)>] it
+      follows that\ 
+
+      <\equation>
+        <label|eq 23.253\<point\>31><around*|(|<wide|f|\<wide-bar\>>|)><rsub|\|U>\<in\>C<rsup|q><around*|(|U|)>
+      </equation>
+
+      Also we have\ 
+
+      <\equation>
+        <label|eq 23.254.31>\<forall\>r\<in\>W<text| that
+        ><around*|(|<wide|f|\<wide-bar\>>|)><rsub|\|U><around*|(|r|)><below|=|r\<in\>W\<subseteq\>U><wide|f|\<wide-bar\>><around*|(|r|)>=f<around*|(|r|)>
+      </equation>
+
+      <math|>Further <math|\<forall\>r\<in\>U> we have
+      <math|<around*|(|<wide|f|\<wide-bar\>>\<circ\>Id<rsub|U>|)><around*|(|r|)>=<wide|f|\<wide-bar\>><around*|(|Id<rsub|U><around*|(|r|)>|)><below|=|r\<in\>U><wide|f|\<wide-bar\>><around*|(|r|)><below|=|r\<in\>U><around*|(|<wide|f|\<wide-bar\>>|)><rsub|\|U><around*|(|r|)>>
+      so that\ 
+
+      <\equation>
+        <label|eq 23.255.31><wide|f|\<wide-bar\>>\<circ\>Id<rsub|U>=<around*|(|<wide|f|\<wide-bar\>>|)><rsub|\|U>
+      </equation>
+
+      Now
+
+      <\eqnarray*>
+        <tformat|<table|<row|<cell|v<around*|(|f|)>>|<cell|<below|=|<text|[eqs:
+        <reference|eq 23.253\<point\>31>, <reference|eq
+        23.254.31>]>\<wedge\><text|[theorem: <reference|manifold tangent
+        vector act locally>]>>>|<cell|v<around*|(|<around*|(|<wide|f|\<wide-bar\>>|)><rsub|\|U>|)>>>|<row|<cell|>|<cell|<below|=|<text|[eq:
+        <reference|eq 23.255.31>]>>>|<cell|v<around*|(|<wide|f|\<wide-bar\>>\<circ\>Id<rsub|U>|)>>>|<row|<cell|>|<cell|<below|=|<text|[definition:
+        <reference|manifold differential>]>>>|<cell|d<around*|(|Id<rsub|U>|)><rsub|p><around*|(|v|)><around*|(|<wide|f|\<wide-bar\>>|)>>>|<row|<cell|>|<cell|<below|=|<text|[eq:
+        <reference|eq 23.252.31>]>>>|<cell|0<rsub|T<rsub|p>M><around*|(|<wide|f|\<wide-bar\>>|)>>>|<row|<cell|>|<cell|=>|<cell|0>>|<row|<cell|>|<cell|=>|<cell|0<rsub|T<rsub|p>U><around*|(|f|)>>>>>
+      </eqnarray*>
+
+      As <math|f\<in\>C<rsup|q><around*|(|U|)>> was chosen arbitrary it
+      follows that <math|v=0<rsub|T<rsub|p>U>> the neutral element of
+      <math|T<rsub|p>U>. Hence it follows that
+      <math|ker<around*|(|d<around*|(|Id<rsub|U>|)><rsub|p>|)>\<subseteq\><around*|{|0<rsub|T<rsub|p>U>|}>>,
+      as further by the lineariy of <math|d<around*|(|Id<rsub|U>|)><rsub|p>>
+      and [theorem: <reference|linear mapping of neutral element>]
+      <math|0\<in\>ker<around*|(|d<around*|(|Id<rsub|U>|)><rsub|p>|)>\<subseteq\><around*|{|0|}>>
+      it follows that\ 
+
+      <\equation*>
+        ker<around*|(|d<around*|(|Id<rsub|U>|)><rsub|p>|)>=<around*|{|0|}>
+      </equation*>
+
+      Using [theorem: <reference|linear mapping injectivity and kernel>]
+      injectivity follows.
+
+      <item*|surjectivity>
+    </description>
+
     \;
   </proof>
 
@@ -11697,6 +11864,11 @@
     <associate|eq 23.246.31|<tuple|23.246|?>>
     <associate|eq 23.247.31|<tuple|23.247|?>>
     <associate|eq 23.25.3|<tuple|23.27|?>>
+    <associate|eq 23.251.31|<tuple|23.249|?>>
+    <associate|eq 23.252.31|<tuple|23.250|?>>
+    <associate|eq 23.253\<point\>31|<tuple|23.251|?>>
+    <associate|eq 23.254.31|<tuple|23.252|?>>
+    <associate|eq 23.255.31|<tuple|23.253|?>>
     <associate|eq 23.26.3|<tuple|23.30|?>>
     <associate|eq 23.27.3|<tuple|23.31|?>>
     <associate|eq 23.27.4|<tuple|23.28|?>>
@@ -11824,6 +11996,7 @@
     <associate|lemma 23.13.2|<tuple|23.22|?>>
     <associate|lemma 23.13.8|<tuple|23.17|?>>
     <associate|lemma 23.141.30|<tuple|23.141|?>>
+    <associate|lemma 23.146.31|<tuple|23.146|?>>
     <associate|lemma 23.37.6|<tuple|23.58|?>>
     <associate|lemma 23.37.9|<tuple|23.48|?>>
     <associate|lemma 23.39.6|<tuple|23.46|?>>
