@@ -11622,7 +11622,7 @@
       Also we have\ 
 
       <\equation>
-        <label|eq 23.254.31>\<forall\>r\<in\>W<text| that
+        <label|eq 23.254.31.1>\<forall\>r\<in\>W<text| that
         ><around*|(|<wide|f|\<wide-bar\>>|)><rsub|\|U><around*|(|r|)><below|=|r\<in\>W\<subseteq\>U><wide|f|\<wide-bar\>><around*|(|r|)>=f<around*|(|r|)>
       </equation>
 
@@ -11639,7 +11639,7 @@
       <\eqnarray*>
         <tformat|<table|<row|<cell|v<around*|(|f|)>>|<cell|<below|=|<text|[eqs:
         <reference|eq 23.253\<point\>31>, <reference|eq
-        23.254.31>]>\<wedge\><text|[theorem: <reference|manifold tangent
+        23.254.31.1>]>\<wedge\><text|[theorem: <reference|manifold tangent
         vector act locally>]>>>|<cell|v<around*|(|<around*|(|<wide|f|\<wide-bar\>>|)><rsub|\|U>|)>>>|<row|<cell|>|<cell|<below|=|<text|[eq:
         <reference|eq 23.255.31>]>>>|<cell|v<around*|(|<wide|f|\<wide-bar\>>\<circ\>Id<rsub|U>|)>>>|<row|<cell|>|<cell|<below|=|<text|[definition:
         <reference|manifold differential>]>>>|<cell|d<around*|(|Id<rsub|U>|)><rsub|p><around*|(|v|)><around*|(|<wide|f|\<wide-bar\>>|)>>>|<row|<cell|>|<cell|<below|=|<text|[eq:
@@ -11662,11 +11662,107 @@
       Using [theorem: <reference|linear mapping injectivity and kernel>]
       injectivity follows.
 
-      <item*|surjectivity>
-    </description>
+      <item*|surjectivity>Let <math|w\<in\>T<rsub|p>M>. Given
+      <math|f\<in\>C<rsup|q><around*|(|U|)>> then by [eq: <reference|eq
+      23.251.31>] there exist a <math|<wide|f|\<wide-bar\>>\<in\>C<rsup|q><around*|(|M|)>>
+      such that <math|\<forall\>r\<in\>W> we have
+      <math|f<around*|(|r|)>=<wide|f|\<wide-bar\>><around*|(|r|)>> which
+      proves that
 
-    \;
+      <\equation>
+        <label|eq 23.254.31>w<around*|(|<wide|f|\<wide-bar\>>|)>\<in\><around*|{|w<around*|(|g|)>\|g\<in\>C<rsup|q><around*|(|M|)><text|
+        such that >\<forall\>f<around*|(|r|)>=g<around*|(|r|)>|}>
+      </equation>
+
+      Let <math|x\<in\><around*|{|w<around*|(|g|)>\|g\<in\>C<rsup|q><around*|(|M|)><text|
+      such that >\<forall\>f<around*|(|r|)>=g<around*|(|r|)>|}>> then there
+      exist a <math|g\<in\>C<rsup|q><around*|(|M|)>> with
+      <math|\<forall\>r\<in\>W> <math|f<around*|(|r|)>=g<around*|(|r|)>> such
+      that <math|x=w<around*|(|g|)>>. As <math|\<forall\>r\<in\>W> we have
+      <math|g<around*|(|r|)>=f<around*|(|r|)>=<wide|f|\<wide-bar\>><around*|(|r|)>>
+      it follows from [theorem: <reference|manifold tangent vector act
+      locally>] that x=<math|w<around*|(|g|)>=w<around*|(|<wide|f|\<wide-bar\>>|)>>
+      which together with [eq: <reference|eq 23.254.31>] proves that\ 
+
+      <\equation*>
+        <around*|{|w<around*|(|g|)>\|g\<in\>C<rsup|q><around*|(|M|)><text|
+        such that >\<forall\>f<around*|(|r|)>=g<around*|(|r|)>|}>=<around*|{|w<around*|(|<wide|f|\<wide-bar\>>|)>|}>
+      </equation*>
+
+      <math|\<forall\>f\<in\>C<rsup|q><around*|(|U|)>> we find a
+      <with|font-series|bold|single> <math|w<around*|(|g|)>> where <math|g>
+      is any <math|g\<in\>C<rsup|q><around*|(|M|)>> such that
+      <math|\<forall\>r\<in\>W> <math|f<around*|(|r|)>=g<around*|(|r|)>>
+      allowing us to define\ 
+
+      <\equation*>
+        v:C<rsup|q><around*|(|U|)>\<rightarrow\>\<bbb-R\><text| where
+        >v<around*|(|f|)>=w<around*|(|g|)><text| where
+        >g\<in\>C<rsup|q><around*|(|M|)><text| satisfies
+        >\<forall\>r\<in\>W<text| >f<around*|(|r|)>=g<around*|(|r|)>
+      </equation*>
+
+      We prove now that <math|v> is a tangent vector. Let
+      <math|f,g\<in\>C<rsup|q><around*|(|U|)>> then we have by [eq:
+      <reference|eq 23.251.31>] that there exist
+      <math|<wide|f|\<wide-bar\>>,<wide|g|\<wide-bar\>>\<in\>C<rsup|q><around*|(|M|)>>
+      such that <math|\<forall\>r\<in\>W>
+      <math|f<around*|(|r|)>=<wide|f|\<wide-bar\>><around*|(|r|)>> and
+      <math|g<around*|(|r|)>=<wide|g|\<wide-bar\>><around*|(|r|)>>. Then we
+      have\ 
+
+      <\eqnarray*>
+        <tformat|<table|<row|<cell|v<around*|(|f\<cdot\>g|)>>|<cell|<below|=|def
+        v>>|<cell|w<around*|(|<wide|f|\<wide-bar\>>\<cdot\><wide|g|\<wide-bar\>>|)>>>|<row|<cell|>|<cell|=>|<cell|<wide|f|\<wide-bar\>><around*|(|p|)>\<cdot\>w<around*|(|<wide|g|\<wide-bar\>>|)>+<wide|g|\<wide-bar\>><around*|(|p|)>\<cdot\>w<around*|(|<wide|f|\<wide-bar\>>|)>>>|<row|<cell|>|<cell|<below|=|p\<in\>W>>|<cell|f<around*|(|p|)>\<cdot\>w<around*|(|<wide|g|\<wide-bar\>>|)>+g<around*|(|p|)>\<cdot\>w<around*|(|<wide|f|\<wide-bar\>>|)>>>|<row|<cell|>|<cell|<below|=|def
+        v>>|<cell|f<around*|(|p|)>\<cdot\>v<around*|(|g|)>+g<around*|(|p|)>\<cdot\>v<around*|(|f|)>>>>>
+      </eqnarray*>
+
+      which proves that\ 
+
+      <\equation*>
+        v\<in\>T<rsub|p><around*|(|U|)>
+      </equation*>
+
+      Let <math|h\<in\>C<rsup|q><around*|(|M|)>> then by [theorem:
+      <reference|manifold composition of a C^r mapping and a mapping of class
+      C^r>] <math|h\<circ\>Id<rsub|U>\<in\>T<rsub|p>U> then by [eq:
+      <reference|eq 23.246.31>] there exist a
+
+      <\equation>
+        <label|eq 23.255.32><wide|h\<circ\>Id<rsub|U>|\<wide-bar\>>\<in\>C<rsup|q><around*|(|M|)><text|
+        with >\<forall\>r\<in\>W<text| ><around*|(|h\<circ\>Id<rsub|U>|)><around*|(|r|)>=<wide|h\<circ\>Id|\<wide-bar\>><around*|(|r|)>
+      </equation>
+
+      Further we have\ 
+
+      <\equation>
+        <label|eq 23.256.32>\<forall\>r\<in\>W<text| we have
+        >h<around*|(|r|)><below|=|r\<in\>W\<subseteq\>U>h<around*|(|Id<rsub|U><around*|(|r|)>|)>=<around*|(|h\<circ\>Id<rsub|U>|)><around*|(|r|)>=<wide|h\<circ\>Id|\<wide-bar\>><around*|(|r|)>
+      </equation>
+
+      Now\ 
+
+      <\eqnarray*>
+        <tformat|<table|<row|<cell|d<around*|(|Id<rsub|U>|)><rsub|p><around*|(|v|)><around*|(|h|)>>|<cell|=>|<cell|v<around*|(|h\<circ\>Id<rsub|U>|)>>>|<row|<cell|>|<cell|<below|=|def
+        v\<wedge\><text|[eq: <reference|eq
+        23.255.32>]>>>|<cell|w<around*|(|<wide|h\<circ\>Id|\<wide-bar\>>|)>>>|<row|<cell|>|<cell|<below|=|<text|[eq:
+        <reference|eq 23.256.32>]>\<wedge\><text|[theorem:
+        <reference|manifold tangent vector act
+        locally>]>>>|<cell|w<around*|(|h|)>>>>>
+      </eqnarray*>
+
+      As the above is true for every <math|h\<in\>C<rsup|q><around*|(|M|)>>
+      it follows that\ 
+
+      <\equation*>
+        d<around*|(|Id<rsub|U>|)><rsub|p><around*|(|v|)>=w
+      </equation*>
+
+      which proves surjectivity.
+    </description>
   </proof>
+
+  \;
 
   \;
 
@@ -11867,8 +11963,11 @@
     <associate|eq 23.251.31|<tuple|23.249|?>>
     <associate|eq 23.252.31|<tuple|23.250|?>>
     <associate|eq 23.253\<point\>31|<tuple|23.251|?>>
-    <associate|eq 23.254.31|<tuple|23.252|?>>
+    <associate|eq 23.254.31|<tuple|23.254|?>>
+    <associate|eq 23.254.31.1|<tuple|23.252|?>>
     <associate|eq 23.255.31|<tuple|23.253|?>>
+    <associate|eq 23.255.32|<tuple|23.255|?>>
+    <associate|eq 23.256.32|<tuple|23.256|?>>
     <associate|eq 23.26.3|<tuple|23.30|?>>
     <associate|eq 23.27.3|<tuple|23.31|?>>
     <associate|eq 23.27.4|<tuple|23.28|?>>
