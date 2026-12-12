@@ -8946,41 +8946,96 @@
     </description>
   </proof>
 
-  We define now the concept of a function of class <math|C<rsup|n>> on a open
-  set that combines differentiability with continuity.
+  We introduce now <math|C<rsup|n>> functions that combines differentiability
+  and continuity. First we use the following convection.
+
+  <\convention>
+    <label|convention 16.161>Let <math|<around*|\<langle\>|X,\<cal-T\><rsub|X>|\<rangle\>>>
+    and <math|<around*|\<langle\>|Y,\<cal-T\><rsub|Y>|\<rangle\>>> are
+    topological spaces, <math|A\<subseteq\>X> and <math|x\<in\>A> then if we
+    say that\ 
+
+    <\equation*>
+      f:A\<rightarrow\>Y<text| is continuous at >x
+    </equation*>
+
+    we actually mean that\ 
+
+    <\equation*>
+      f:A\<rightarrow\>Y<text| is continuous at >x<text| using the topologies
+      ><around*|(|\<cal-T\><rsub|X>|)><rsub|\|dom<around*|(|f|)>>=<around*|(|\<cal-T\><rsub|X>|)><rsub|\|A><text|
+      and >\<cal-T\><rsub|Y>
+    </equation*>
+
+    Likewise if we say that\ 
+
+    <\equation*>
+      f:A\<rightarrow\>Y<text| is continuous >
+    </equation*>
+
+    we actually mean that\ 
+
+    <\equation*>
+      f:A\<rightarrow\>Y<text| is continuous using the topologies
+      ><around*|(|\<cal-T\><rsub|X>|)><rsub|\|dom<around*|(|f|)>>=<around*|(|\<cal-T\><rsub|X>|)><rsub|\|A><text|
+      and >\<cal-T\><rsub|Y>
+    </equation*>
+  </convention>
+
+  Using the above convention we can define <math|C<rsup|n>> functions.
 
   <\definition>
-    <label|diff class C^n><index|<math|C<rsup|n>>><index|<math|C<rsup|0>>>Let
-    <math|n\<in\>\<bbb-N\><rsub|0>>, <math|<around*|\<langle\>|X,<around*|\<\|\|\>||\<\|\|\>><rsub|X>|\<rangle\>>>,
-    <math|<around*|\<langle\>|Y,<around*|\<\|\|\>||\<\|\|\>><rsub|Y>|\<rangle\>>>
-    normed spaces, <math|A\<subseteq\>X>.
-    <math|U\<in\>\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|X>>> a open
-    set in <math|X> with <math|U\<subseteq\>X> and <math|f:A\<rightarrow\>Y>
-    a function then we say that <math|f> is of class \ <math|C<rsup|n>> on
-    <math|U> iff for the following cases of <math|n> we have:
-
-    <\description>
-      <item*|<math|n=0>>Then <math|f<rsub|\|U>> is continuous
-
-      <item*|<math|n\<in\>\<bbb-N\>>><math|>Then <math|f> is <math|n>-times
-      differentiable on <math|U> and <math|<around*|(|D<rsup|<around*|[|n|]>>f|)><rsub|\|U>>
-      is continuous\ 
-    </description>
-  </definition>
-
-  We can extend the above definition to functions of class
-  <math|C<rsup|\<infty\>>> on a open set.
-
-  <\definition>
-    <label|diff class C^@@><index|<math|C<rsup|\<infty\>>>>Let
+    <label|diff class C^n at a point><index|<math|C<rsup|n>>><index|<math|C<rsup|0>>>Let
     <math|<around*|\<langle\>|X,<around*|\<\|\|\>||\<\|\|\>><rsub|X>|\<rangle\>>>,
     <math|<around*|\<langle\>|Y,<around*|\<\|\|\>||\<\|\|\>><rsub|Y>|\<rangle\>>>
-    normed spaces, <math|A\<subseteq\>X>,
-    <math|U\<in\>\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|X>>> a open
-    set in <math|X> and <math|f:A\<rightarrow\>Y> a function then <math|f> is
-    of class \ <math|C<rsup|\<infty\>>> on <math|U> iff
-    <math|\<forall\>n\<in\>\<bbb-N\><rsub|0>> <math|f> is of class
-    <math|C<rsup|n>>
+    normed spaces, <math|A\<subseteq\>X>, <math|x\<in\>A> and
+    <math|f:A\<rightarrow\>Y> a function then we say that\ 
+
+    <\enumerate>
+      <item><math|f> is <math|C<rsup|0>> at <math|x> iff <math|f> is
+      continuous at <math|x>
+
+      <item><math|f> is <math|C<rsup|n>> at <math|x> where
+      <math|n\<in\>\<bbb-N\>> iff <math|f> is <math|n>-times differentiable
+      at <math|x> and <math|D<rsup|<around*|[|n|]>>f<text|>> is continuous at
+      <math|x>
+    </enumerate>
+  </definition>
+
+  We can extend the above definition to <math|C<rsup|\<infty\>>>
+
+  <\definition>
+    <label|diff class C^@@ at a point>Let
+    <math|<around*|\<langle\>|X,<around*|\<\|\|\>||\<\|\|\>><rsub|X>|\<rangle\>>>,
+    <math|<around*|\<langle\>|Y,<around*|\<\|\|\>||\<\|\|\>><rsub|Y>|\<rangle\>>>
+    normed spaces, <math|A\<subseteq\>X>, <math|x\<in\>A> and
+    <math|f:A\<rightarrow\>Y> a function then
+
+    <\equation*>
+      f<text| is >C<rsup|\<infty\>><text| at >x
+    </equation*>
+
+    iff
+
+    <\equation*>
+      \<forall\>n\<in\>\<bbb-N\><rsub|0><text| >f<text| is >C<rsup|n><text|
+      at >x
+    </equation*>
+  </definition>
+
+  <\definition>
+    <label|diff class C^n on a open set>Let
+    <math|n\<in\>\<bbb-N\><rsub|0><big|cup><around*|{|\<infty\>|}>>,
+    <math|<around*|\<langle\>|X,<around*|\<\|\|\>||\<\|\|\>><rsub|X>|\<rangle\>>>,
+    <math|<around*|\<langle\>|Y,<around*|\<\|\|\>||\<\|\|\>><rsub|Y>|\<rangle\>>>
+    be normed spaces, <math|A\<subseteq\>X>, <math|f:A\<rightarrow\>Y> a
+    function and <math|U\<in\>\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|X>>>
+    with <math|U\<subseteq\>A> then <math|f> is <math|C<rsup|n>> on <math|U>
+    iff\ 
+
+    <\equation*>
+      \<forall\>x\<in\>U<text| we have >f<text| is >C<rsup|n><text| at >x
+    </equation*>
   </definition>
 
   In the special case where the open set is the domain of the function we say
@@ -9026,25 +9081,35 @@
       <item*|<math|\<Rightarrow\>>>For <math|n> we have either\ 
 
       <\description>
-        <item*|<math|n=0>>Then, as <math|f> is of class <math|C<rsup|0>> on
-        <math|U>, <math|f<rsub|\|U>> is continuous. As
-        <math|U=dom<around*|(|f|)>> we have that <math|f=f<rsub|\|U>> so that
-        <math|f> is continuous.
+        <item*|<math|n=0>>Then, as <math|f> is of class <math|C<rsup|0>>, it
+        follows by [definitions: <reference|diff class C^n at a point>,
+        <reference|diff class C^n on a open set>,<reference|diff class C^n
+        (domain)>] that <math|\<forall\>x\<in\>U> <math|f> is continuous at
+        <math|x>. Hence <math|f> is continuous by definition.
 
         <item*|<math|n\<in\>\<bbb-N\>>>Then, as <math|f> is of class
-        <math|C<rsup|n>> on <math|U>, <math|f> is <math|n>-times
-        differentiable on <math|U> and <math|<around*|(|D<rsup|<around*|[|n|]>>f|)><rsub|\|U>>
-        is continuous. Hence we have that
-        <math|U\<subseteq\>\<frak-D\><rsup|<around*|[|n|]>><rsub|f><below|\<subseteq\>|<text|[theorem:
-        <reference|diff higher order differential
-        domains>]>>U<rsup|0>\<subseteq\>U> which proves that\ 
+        <math|C<rsup|n>>, it follows by [definitions: <reference|diff class
+        C^n at a point>, <reference|diff class C^n on a open set>] that
+        <math|\<forall\>x\<in\>U> <math|f> is <math|n>-times differentiable
+        at <math|x>, or using [definition: <reference|diff higher order
+        differentiation>] that <math|x\<in\>\<frak-D\><rsup|n><rsub|f>>.
+        Hence we have\ 
+
+        <\equation*>
+          U\<subseteq\>\<frak-D\><rsup|n><rsub|f><below|\<subseteq\>|<text|[theorem:
+          <reference|diff higher order differential
+          domains>]>>U<rsup|0>\<subseteq\>U
+        </equation*>
+
+        which proves that\ 
 
         <\equation*>
           U=\<frak-D\><rsup|n><rsub|f>=dom<around*|(|D<rsup|<around*|[|n|]>>f|)>
         </equation*>
 
-        Hence <math|<around*|(|D<rsup|<around*|[|n|]>>f|)><rsub|\|U>=D<rsup|<around*|[|n|]>>f>
-        which proves that\ 
+        As further <math|\<forall\>x\<in\>U>
+        <math|D<rsup|<around*|[|n|]>><rsub|f>> is continuous at <math|x> it
+        follows from the above that\ 
 
         <\equation*>
           D<rsup|<around*|[|n|]>>f<text| is continuous>
@@ -9052,6 +9117,20 @@
       </description>
 
       <item*|<math|\<Leftarrow\>>>For <math|n> we have either\ 
+
+      <\description>
+        <item*|<math|n=0>>As <math|U=dom<around*|(|f|)>> and <math|f> is
+        continuous we have <math|\<forall\>x\<in\>U> that <math|f> is
+        continuous at <math|x>, \ hence [by definition: <reference|diff class
+        C^n at a point>] <math|f> is <math|C<rsup|0>> at <math|x>. So using
+        [definition: <reference|diff class C^n on a open set>] we have that\ 
+
+        <\equation*>
+          f<text| is of class >C<rsup|n>
+        </equation*>
+      </description>
+
+      \;
 
       <\description>
         <item*|<math|n=0>>Then, as <math|U=dom<around*|(|f|)>> we have that
@@ -9063,26 +9142,28 @@
         </equation*>
 
         <item*|<math|n\<in\>\<bbb-N\>>>As <math|U=\<frak-D\><rsup|n><rsub|f>>
-        it follows that\ 
+        it follows from [definition: <reference|diff higher order
+        differentiation>] that
 
         <\equation*>
-          f<text| is >n<text|-times differentiable on >U
+          \<forall\>x\<in\>U<text| that >f<text| is >n<text|-times
+          differentiable at >x
         </equation*>
 
-        and
+        Further as <math|D<rsup|<around*|[|n|]>>f> is continuous we have\ 
 
         <\equation*>
-          <around*|(|D<rsup|<around*|[|n|]>>f|)><rsub|\|U>=D<rsup|<around*|[|n|]>>f
+          \<forall\>x\<in\>U<text| >D<rsup|n>f<text| is continuous at >x
         </equation*>
 
-        which, as <math|D<rsup|<around*|[|n|]>>f> is continuous proves that\ 
+        Hence using [definitions: <reference|diff class C^n at a point>,
+        <reference|diff class C^n on a open set>] we have that
 
         <\equation*>
-          <around*|(|D<rsup|<around*|[|n|]>>f|)><rsub|\|U><text| is
-          continuous>
+          f<text| is >C<rsup|n><text| on >U
         </equation*>
 
-        Hence\ 
+        so that by [definition: <reference|diff class C^n (domain)>]\ 
 
         <\equation*>
           f<text| is of class >C<rsup|n>
@@ -9105,10 +9186,20 @@
     <\eqnarray*>
       <tformat|<table|<row|<cell|>|<cell|f<text| is of class >C<rsup|1><text|
       on >U>|<cell|>>|<row|<cell|>|<cell|\<Updownarrow\>>|<cell|>>|<row|<cell|>|<cell|<text|f
-      is Fréchet differentiable on >U<text| and ><around*|(|D
-      f|)><rsub|\|U>:U\<rightarrow\>L<around*|(|X,Y|)><text| is
-      continuous>>|<cell|>>>>
+      is Fréchet differentiable on >U<text| and >D f<text| is continuous on
+      >U>|<cell|>>>>
     </eqnarray*>
+
+    <\note>
+      If <math|dom<around*|(|f|)>=U> then the above becomes\ 
+
+      <\eqnarray*>
+        <tformat|<table|<row|<cell|>|<cell|f<text| is of class
+        >C<rsup|1>>|<cell|>>|<row|<cell|>|<cell|\<Updownarrow\>>|<cell|>>|<row|<cell|>|<cell|<text|f
+        is Fréchet differentiable on >U<text| and >D f<text| is
+        continuous>>|<cell|>>>>
+      </eqnarray*>
+    </note>
   </theorem>
 
   <\proof>
@@ -9117,64 +9208,6 @@
     <\description>
       <item*|<math|\<Rightarrow\>>>As <math|f> is of class <math|C<rsup|1>>
       on <math|U> then we have by definition that <math|f> is <math|1>-times
-      differentiable on <math|U> and <math|<around*|(|D<rsup|<around*|[|1|]>>f|)><rsub|\|U>>
-      is continuous. Hence we have by [definition: <reference|diff higher
-      order differentiation on a open set>] that <math|\<forall\>x\<in\>U>
-      <math|f> is <math|1>-times differentiable at <math|x> so that by
-      [theorem: <reference|diff higher order differentiation (1)>] <math|f>
-      is Fréchet differentiable at <math|x>. Hence\ 
-
-      <\equation*>
-        f<text| is Fréchet differentiable on >U
-      </equation*>
-
-      Further as <math|<around*|(|D<rsup|<around*|[|1|]>>f|)><rsub|\|U>> is
-      continuous it follows from [definition: <reference|diff higher order
-      differential>] that\ 
-
-      <\equation*>
-        <around*|(|D f|)><rsub|\|U><text| is continuous>
-      </equation*>
-
-      <item*|<math|\<Leftarrow\>>>As <math|f> is Fréchet differentiable on
-      <math|U> we have by definition that <math|\<forall\>x\<in\>U> <math|f>
-      is Fréchet differentiable at <math|x> so that by [theorem:
-      <reference|diff higher order differentiation (1)>] <math|f> is
-      <math|1>-times differentiable at <math|x>. Hence we have that\ 
-
-      <\equation*>
-        f<text| is >1<text|-times differentiable on >U
-      </equation*>
-
-      Further as <math|<around*|(|D f|)><rsub|\|U>> is continuous it follows
-      from [definition: <reference|diff higher order differential>] that\ 
-
-      <\equation*>
-        <around*|(|D<rsup|<around*|[|1|]>>f|)><rsub|\|U><text| is continuous>
-      </equation*>
-    </description>
-  </proof>
-
-  <\theorem>
-    <label|diff C^1 equivalence (2)>Let <math|<around*|\<langle\>|X,<around*|\<\|\|\>||\<\|\|\>><rsub|X>|\<rangle\>>>,
-    <math|<around*|\<langle\>|Y,<around*|\<\|\|\>||\<\|\|\>><rsub|Y>|\<rangle\>>>
-    normed spaces, <math|U\<in\>\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|X>>>
-    a open set in <math|X> and <math|f:U\<rightarrow\>Y> a function then
-
-    <\eqnarray*>
-      <tformat|<table|<row|<cell|>|<cell|f<text| is of class
-      >C<rsup|1>>|<cell|>>|<row|<cell|>|<cell|\<Updownarrow\>>|<cell|>>|<row|<cell|>|<cell|<text|f
-      is Fréchet differentiable on >U<text| and >D
-      f:U\<rightarrow\>L<around*|(|X,Y|)><text| is continuous>>|<cell|>>>>
-    </eqnarray*>
-  </theorem>
-
-  <\proof>
-    \ 
-
-    <\description>
-      <item*|<math|\<Rightarrow\>>>As <math|f> is of class <math|C<rsup|1>>
-      then we have by definition that <math|f> is <math|1>-times
       differentiable on <math|U> and <math|D<rsup|<around*|[|1|]>>f> is
       continuous. Hence we have by [definition: <reference|diff higher order
       differentiation on a open set>] that <math|\<forall\>x\<in\>U> <math|f>
@@ -9186,31 +9219,33 @@
         f<text| is Fréchet differentiable on >U
       </equation*>
 
-      Further as <math|D<rsup|<around*|[|1|]>>f> is continuous it follows
-      from [definition: <reference|diff higher order differential>] that\ 
+      Further as <math|D<rsup|<around*|[|1|]>>f> is continuous on <math|U> it
+      follows from [definition: <reference|diff higher order differential>]
+      that\ 
 
       <\equation*>
-        D f<text| is continuous>
+        D f<text| is continuous> on U
       </equation*>
 
-      <item*|<math|\<Leftarrow\>>>As <math|f> is Fréchet differentiable on
+      <item*|<math|\<Leftarrow\>>>As \ <math|f> is Fréchet differentiable on
       <math|U> we have by definition that <math|\<forall\>x\<in\>U> <math|f>
       is Fréchet differentiable at <math|x> so that by [theorem:
       <reference|diff higher order differentiation (1)>] <math|f> is
-      <math|1>-times differentiable at <math|x>. Hence we have that\ 
+      <math|1>-times differentiable at <math|x>. Further as <math|D f > is
+      continuous on <math|U> it follows from [definition: <reference|diff
+      higher order differential>] that <math|D<rsup|<around*|[|1|]>>f> is
+      continuous on <math|U>, hence <math|\<forall\>x\<in\>U> we have that
+      <math|D f> is continuous at <math|x>. Hence using [definitions:
+      <reference|diff class C^n at a point>, <reference|diff class C^n on a
+      open set>] it follows that
 
       <\equation*>
-        f<text| is >1<text|-times differentiable on >U
-      </equation*>
-
-      Further as <math|D f> is continuous it follows from [definition:
-      <reference|diff higher order differential>] that\ 
-
-      <\equation*>
-        D<rsup|<around*|[|1|]>>f<text| is continuous>
+        f<text| is of class >C<rsup|1><text| on >U
       </equation*>
     </description>
   </proof>
+
+  TODO
 
   <\theorem>
     <label|diff higher order differentiation is local (2)>Let
@@ -9316,6 +9351,8 @@
       </equation*>
     </description>
   </proof>
+
+  TODO
 
   <\corollary>
     <label|diff class C^n sub-sets>Let <math|n\<in\>\<bbb-N\><rsub|0>>,
@@ -27314,7 +27351,7 @@
 
       and using [theorem: <reference|diff C^n and C^m>] it follows that
       <math|T> is of class <math|C<rsup|1>> so that by [theorem:
-      <reference|diff C^1 equivalence (2)>] <math|T> is Fréchet
+      <reference|diff C^1 equivalence (1)>] <math|T> is Fréchet
       differentiable on <math|U> and
 
       <\equation>
@@ -33086,48 +33123,47 @@
 
 <\references>
   <\collection>
-    <associate|Taylor's theorem (II.3)|<tuple|16.405|?>>
+    <associate|Taylor's theorem (II.3)|<tuple|16.407|?>>
     <associate|auto-1|<tuple|16|?>>
     <associate|auto-10|<tuple|<with|mode|<quote|math>|\<cal-D\><rsub|f>>|?>>
-    <associate|auto-100|<tuple|<with|mode|<quote|math>|\<frak-D\><rsub|<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>,f>>|?>>
-    <associate|auto-101|<tuple|<with|mode|<quote|math>|D<rsub|<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>>f>|?>>
-    <associate|auto-102|<tuple|higher order partial differential at a
+    <associate|auto-100|<tuple|<with|mode|<quote|math>|D<rsub|<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>>f>|?>>
+    <associate|auto-101|<tuple|higher order partial differential at a
     point|?>>
-    <associate|auto-103|<tuple|<with|mode|<quote|math>|D<rsub|x,<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>>f>|?>>
-    <associate|auto-104|<tuple|16.5.3|?>>
-    <associate|auto-105|<tuple|higher order partial derivative|?>>
-    <associate|auto-106|<tuple|<with|mode|<quote|math>|\<cal-D\><rsub|<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>,f>>|?>>
-    <associate|auto-107|<tuple|<with|mode|<quote|math>|\<partial\><rsub|<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>>f>|?>>
-    <associate|auto-108|<tuple|higher partial derivative at a point|?>>
-    <associate|auto-109|<tuple|<with|mode|<quote|math>|\<partial\><rsub|x,<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>>f>|?>>
+    <associate|auto-102|<tuple|<with|mode|<quote|math>|D<rsub|x,<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>>f>|?>>
+    <associate|auto-103|<tuple|16.5.3|?>>
+    <associate|auto-104|<tuple|higher order partial derivative|?>>
+    <associate|auto-105|<tuple|<with|mode|<quote|math>|\<cal-D\><rsub|<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>,f>>|?>>
+    <associate|auto-106|<tuple|<with|mode|<quote|math>|\<partial\><rsub|<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>>f>|?>>
+    <associate|auto-107|<tuple|higher partial derivative at a point|?>>
+    <associate|auto-108|<tuple|<with|mode|<quote|math>|\<partial\><rsub|x,<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>>f>|?>>
+    <associate|auto-109|<tuple|16.6|?>>
     <associate|auto-11|<tuple|derivative|?>>
-    <associate|auto-110|<tuple|16.6|?>>
-    <associate|auto-111|<tuple|16.6.1|?>>
-    <associate|auto-112|<tuple|topological vector space|?>>
-    <associate|auto-113|<tuple|toplinear isomorphism|?>>
-    <associate|auto-114|<tuple|<with|mode|<quote|math>|\<cal-G\>L<around*|(|X|)>>|?>>
-    <associate|auto-115|<tuple|<with|mode|<quote|math>|H<rsup|n>>|?>>
-    <associate|auto-116|<tuple|diff diffeomorphism|?>>
-    <associate|auto-117|<tuple|local diffeomorphism|?>>
-    <associate|auto-118|<tuple|inverse function theorem|?>>
-    <associate|auto-119|<tuple|16.6.2|?>>
+    <associate|auto-110|<tuple|16.6.1|?>>
+    <associate|auto-111|<tuple|topological vector space|?>>
+    <associate|auto-112|<tuple|toplinear isomorphism|?>>
+    <associate|auto-113|<tuple|<with|mode|<quote|math>|\<cal-G\>L<around*|(|X|)>>|?>>
+    <associate|auto-114|<tuple|<with|mode|<quote|math>|H<rsup|n>>|?>>
+    <associate|auto-115|<tuple|diff diffeomorphism|?>>
+    <associate|auto-116|<tuple|local diffeomorphism|?>>
+    <associate|auto-117|<tuple|inverse function theorem|?>>
+    <associate|auto-118|<tuple|16.6.2|?>>
+    <associate|auto-119|<tuple|16.4|?>>
     <associate|auto-12|<tuple|<with|mode|<quote|math>|f<rprime|'>>|?>>
-    <associate|auto-120|<tuple|16.4|?>>
-    <associate|auto-121|<tuple|16.5|?>>
-    <associate|auto-122|<tuple|implicit function theorem (1)|?>>
-    <associate|auto-123|<tuple|implict function theorem (2)|?>>
-    <associate|auto-124|<tuple|16.7|?>>
-    <associate|auto-125|<tuple|Taylor's theorem (I)|?>>
-    <associate|auto-126|<tuple|Taylor's theorem (I.1)|?>>
-    <associate|auto-127|<tuple|<with|mode|<quote|math>|<below|ord|x<below|\<rightarrow\>|A>x<rsub|0>>g<around*|(|x|)>>|?>>
-    <associate|auto-128|<tuple|Taylor's theorem (I.2)|?>>
-    <associate|auto-129|<tuple|Taylor's theorem (I.3)|?>>
+    <associate|auto-120|<tuple|16.5|?>>
+    <associate|auto-121|<tuple|implicit function theorem (1)|?>>
+    <associate|auto-122|<tuple|implict function theorem (2)|?>>
+    <associate|auto-123|<tuple|16.7|?>>
+    <associate|auto-124|<tuple|Taylor's theorem (I)|?>>
+    <associate|auto-125|<tuple|Taylor's theorem (I.1)|?>>
+    <associate|auto-126|<tuple|<with|mode|<quote|math>|<below|ord|x<below|\<rightarrow\>|A>x<rsub|0>>g<around*|(|x|)>>|?>>
+    <associate|auto-127|<tuple|Taylor's theorem (I.2)|?>>
+    <associate|auto-128|<tuple|Taylor's theorem (I.3)|?>>
+    <associate|auto-129|<tuple|Taylor's theorem (I.4)|?>>
     <associate|auto-13|<tuple|16.1.2|?>>
-    <associate|auto-130|<tuple|Taylor's theorem (I.4)|?>>
-    <associate|auto-131|<tuple|Taylor's theorem (II.1)|?>>
-    <associate|auto-132|<tuple|Taylor's theorem (II.2)|?>>
-    <associate|auto-133|<tuple|Taylor's theorem (III)|?>>
-    <associate|auto-134|<tuple|Taylor's theorem (IV)|?>>
+    <associate|auto-130|<tuple|Taylor's theorem (II.1)|?>>
+    <associate|auto-131|<tuple|Taylor's theorem (II.2)|?>>
+    <associate|auto-132|<tuple|Taylor's theorem (III)|?>>
+    <associate|auto-133|<tuple|Taylor's theorem (IV)|?>>
     <associate|auto-14|<tuple|16.1.3|?>>
     <associate|auto-15|<tuple|16.1.4|?>>
     <associate|auto-16|<tuple|differentiability|?>>
@@ -33175,138 +33211,139 @@
     differentibility|?>>
     <associate|auto-54|<tuple|<with|mode|<quote|math>|C<rsup|n>>|?>>
     <associate|auto-55|<tuple|<with|mode|<quote|math>|C<rsup|0>>|?>>
-    <associate|auto-56|<tuple|<with|mode|<quote|math>|C<rsup|\<infty\>>>|?>>
-    <associate|auto-57|<tuple|16.2.3|?>>
-    <associate|auto-58|<tuple|higher order derivative|?>>
-    <associate|auto-59|<tuple|<with|mode|<quote|math>|\<cal-D\><rsup|n><rsub|f>>|?>>
+    <associate|auto-56|<tuple|16.2.3|?>>
+    <associate|auto-57|<tuple|higher order derivative|?>>
+    <associate|auto-58|<tuple|<with|mode|<quote|math>|\<cal-D\><rsup|n><rsub|f>>|?>>
+    <associate|auto-59|<tuple|<with|mode|<quote|math>|f<rsup|<around*|(|n|)>>>|?>>
     <associate|auto-6|<tuple|<with|mode|<quote|math>|f<rprime|'><rsub|x>>|?>>
-    <associate|auto-60|<tuple|<with|mode|<quote|math>|f<rsup|<around*|(|n|)>>>|?>>
-    <associate|auto-61|<tuple|higher order derivative at a point|?>>
-    <associate|auto-62|<tuple|<with|mode|<quote|math>|f<rsup|<around*|(|n|)>><rsub|x>>|?>>
-    <associate|auto-63|<tuple|16.2.4|?>>
-    <associate|auto-64|<tuple|16.2.5|?>>
-    <associate|auto-65|<tuple|16.2.6|?>>
-    <associate|auto-66|<tuple|chain rule higher order differentiation|?>>
-    <associate|auto-67|<tuple|higher order differentiation chain rule|?>>
-    <associate|auto-68|<tuple|16.3|?>>
-    <associate|auto-69|<tuple|16.3.1|?>>
+    <associate|auto-60|<tuple|higher order derivative at a point|?>>
+    <associate|auto-61|<tuple|<with|mode|<quote|math>|f<rsup|<around*|(|n|)>><rsub|x>>|?>>
+    <associate|auto-62|<tuple|16.2.4|?>>
+    <associate|auto-63|<tuple|16.2.5|?>>
+    <associate|auto-64|<tuple|16.2.6|?>>
+    <associate|auto-65|<tuple|chain rule higher order differentiation|?>>
+    <associate|auto-66|<tuple|higher order differentiation chain rule|?>>
+    <associate|auto-67|<tuple|16.3|?>>
+    <associate|auto-68|<tuple|16.3.1|?>>
+    <associate|auto-69|<tuple|local weak minimum|?>>
     <associate|auto-7|<tuple||?>>
-    <associate|auto-70|<tuple|local weak minimum|?>>
-    <associate|auto-71|<tuple|local weak maximum|?>>
-    <associate|auto-72|<tuple|local extremum|?>>
-    <associate|auto-73|<tuple|16.1|?>>
-    <associate|auto-74|<tuple|16.2|?>>
-    <associate|auto-75|<tuple|concave function|?>>
-    <associate|auto-76|<tuple|convex function|?>>
-    <associate|auto-77|<tuple|16.3|?>>
-    <associate|auto-78|<tuple|16.3.2|?>>
-    <associate|auto-79|<tuple|fundamental theorem of calculus (I)|?>>
+    <associate|auto-70|<tuple|local weak maximum|?>>
+    <associate|auto-71|<tuple|local extremum|?>>
+    <associate|auto-72|<tuple|16.1|?>>
+    <associate|auto-73|<tuple|16.2|?>>
+    <associate|auto-74|<tuple|concave function|?>>
+    <associate|auto-75|<tuple|convex function|?>>
+    <associate|auto-76|<tuple|16.3|?>>
+    <associate|auto-77|<tuple|16.3.2|?>>
+    <associate|auto-78|<tuple|fundamental theorem of calculus (I)|?>>
+    <associate|auto-79|<tuple|fundamental theorem of calculus (II)|?>>
     <associate|auto-8|<tuple|derivative at a point|?>>
-    <associate|auto-80|<tuple|fundamental theorem of calculus (II)|?>>
-    <associate|auto-81|<tuple|integration by parts|?>>
-    <associate|auto-82|<tuple|16.3.3|?>>
-    <associate|auto-83|<tuple|mean value theorem (I)|?>>
-    <associate|auto-84|<tuple|convex set|?>>
-    <associate|auto-85|<tuple|mean value theorem|?>>
-    <associate|auto-86|<tuple|mean value theorem (III)|?>>
-    <associate|auto-87|<tuple|mean value theorem (IV)|?>>
-    <associate|auto-88|<tuple|mean value theorem (V)|?>>
-    <associate|auto-89|<tuple|mean value theorem (VI)|?>>
+    <associate|auto-80|<tuple|integration by parts|?>>
+    <associate|auto-81|<tuple|16.3.3|?>>
+    <associate|auto-82|<tuple|mean value theorem (I)|?>>
+    <associate|auto-83|<tuple|convex set|?>>
+    <associate|auto-84|<tuple|mean value theorem|?>>
+    <associate|auto-85|<tuple|mean value theorem (III)|?>>
+    <associate|auto-86|<tuple|mean value theorem (IV)|?>>
+    <associate|auto-87|<tuple|mean value theorem (V)|?>>
+    <associate|auto-88|<tuple|mean value theorem (VI)|?>>
+    <associate|auto-89|<tuple|mean value theorem (VII)|?>>
     <associate|auto-9|<tuple|<with|mode|<quote|math>|f<rprime|'><around*|(|x|)>>|?>>
-    <associate|auto-90|<tuple|mean value theorem (VII)|?>>
-    <associate|auto-91|<tuple|16.4|?>>
-    <associate|auto-92|<tuple|<with|mode|<quote|math>|ev<rsub|v<rsub|1>,\<ldots\>,v<rsub|n>>>|?>>
-    <associate|auto-93|<tuple|evaluation operator|?>>
-    <associate|auto-94|<tuple|16.5|?>>
-    <associate|auto-95|<tuple|16.5.1|?>>
-    <associate|auto-96|<tuple|<with|mode|<quote|math>|L<rsub|n><around*|(|X<rsub|1>,\<ldots\>,X<rsub|n>;Y|)>>|?>>
-    <associate|auto-97|<tuple|<with|mode|<quote|math>|L<around*|(|x<rsub|1>:\<ldots\>:x<rsub|n>|)>>|?>>
-    <associate|auto-98|<tuple|16.5.2|?>>
-    <associate|auto-99|<tuple|higher order partial differential|?>>
-    <associate|conjecture 16.245.136|<tuple|16.366|?>>
-    <associate|conjecture 16.246.136|<tuple|16.367|?>>
-    <associate|conjecture 16.247.136|<tuple|16.368|?>>
-    <associate|conjecture 16.248.136|<tuple|16.369|?>>
-    <associate|conjecture 16.252|<tuple|16.371|?>>
+    <associate|auto-90|<tuple|16.4|?>>
+    <associate|auto-91|<tuple|<with|mode|<quote|math>|ev<rsub|v<rsub|1>,\<ldots\>,v<rsub|n>>>|?>>
+    <associate|auto-92|<tuple|evaluation operator|?>>
+    <associate|auto-93|<tuple|16.5|?>>
+    <associate|auto-94|<tuple|16.5.1|?>>
+    <associate|auto-95|<tuple|<with|mode|<quote|math>|L<rsub|n><around*|(|X<rsub|1>,\<ldots\>,X<rsub|n>;Y|)>>|?>>
+    <associate|auto-96|<tuple|<with|mode|<quote|math>|L<around*|(|x<rsub|1>:\<ldots\>:x<rsub|n>|)>>|?>>
+    <associate|auto-97|<tuple|16.5.2|?>>
+    <associate|auto-98|<tuple|higher order partial differential|?>>
+    <associate|auto-99|<tuple|<with|mode|<quote|math>|\<frak-D\><rsub|<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>,f>>|?>>
+    <associate|conjecture 16.245.136|<tuple|16.368|?>>
+    <associate|conjecture 16.246.136|<tuple|16.369|?>>
+    <associate|conjecture 16.247.136|<tuple|16.370|?>>
+    <associate|conjecture 16.248.136|<tuple|16.371|?>>
+    <associate|conjecture 16.252|<tuple|16.373|?>>
     <associate|continuity limit of composition of linear
-    maps|<tuple|16.338|?>>
+    maps|<tuple|16.340|?>>
+    <associate|convention 16.161|<tuple|16.161|?>>
     <associate|convergence of a function to a point|<tuple|16.3|?>>
     <associate|corollary 16.50.192|<tuple|16.125|?>>
     <associate|diff (f+g)'=f'+g'|<tuple|16.44|?>>
-    <associate|diff 1/t is infinite times differentiable|<tuple|16.199|?>>
+    <associate|diff 1/t is infinite times differentiable|<tuple|16.201|?>>
     <associate|diff Bx(x,d)|<tuple|16.19|?>>
-    <associate|diff C-infinity condition|<tuple|16.169|?>>
-    <associate|diff C^(n+m)|<tuple|16.188|?>>
-    <associate|diff C^1 and derivatives|<tuple|16.173|?>>
-    <associate|diff C^1 equivalence (1)|<tuple|16.165|?>>
-    <associate|diff C^1 equivalence (2)|<tuple|16.166|?>>
-    <associate|diff C^n and C^m|<tuple|16.170|?>>
+    <associate|diff C-infinity condition|<tuple|16.171|?>>
+    <associate|diff C^(n+m)|<tuple|16.190|?>>
+    <associate|diff C^1 and derivatives|<tuple|16.175|?>>
+    <associate|diff C^1 equivalence (1)|<tuple|16.167|?>>
+    <associate|diff C^n and C^m|<tuple|16.172|?>>
     <associate|diff Frechet approximation|<tuple|16.55|?>>
     <associate|diff Frechet differentation implies partial differentiability
     |<tuple|16.95|?>>
-    <associate|diff GL(X) is a group|<tuple|16.337|?>>
-    <associate|diff H^n properties|<tuple|16.341|?>>
+    <associate|diff GL(X) is a group|<tuple|16.339|?>>
+    <associate|diff H^n properties|<tuple|16.343|?>>
     <associate|diff I+H has inverse if norm of H is less then
-    1|<tuple|16.345|?>>
+    1|<tuple|16.347|?>>
     <associate|diff Jacobian matrix|<tuple|16.115|?>>
-    <associate|diff L(x1:..:xn) (1)|<tuple|16.270|?>>
+    <associate|diff L(x1:..:xn) (1)|<tuple|16.272|?>>
     <associate|diff L(x1:..xn)|<tuple|16.126|?>>
     <associate|diff L(x1:..xn)=L(1:..:1). product|<tuple|16.130|?>>
     <associate|diff L_n(X;Y)|<tuple|16.122|?>>
-    <associate|diff L_n(x1,..,xn;Y)|<tuple|16.265|?>>
-    <associate|diff Lagrange theorem|<tuple|16.223|?>>
-    <associate|diff Lagrange theorem (1)|<tuple|16.225|?>>
-    <associate|diff Rolle's theorem|<tuple|16.221|?>>
-    <associate|diff Taylor I|<tuple|16.377|?>>
-    <associate|diff Taylor I.1|<tuple|16.379|?>>
-    <associate|diff Taylor I.2|<tuple|16.382|?>>
-    <associate|diff Taylor I.3|<tuple|16.386|?>>
-    <associate|diff Taylor I.4|<tuple|16.393|?>>
-    <associate|diff Taylor II|<tuple|16.396|?>>
-    <associate|diff Taylor II.1|<tuple|16.404|?>>
-    <associate|diff Taylor II.2|<tuple|16.405|?>>
-    <associate|diff Taylor III|<tuple|16.408|?>>
-    <associate|diff Taylor series (1))|<tuple|16.411|?>>
-    <associate|diff Taylor series (IV)|<tuple|16.413|?>>
+    <associate|diff L_n(x1,..,xn;Y)|<tuple|16.267|?>>
+    <associate|diff Lagrange theorem|<tuple|16.225|?>>
+    <associate|diff Lagrange theorem (1)|<tuple|16.227|?>>
+    <associate|diff Rolle's theorem|<tuple|16.223|?>>
+    <associate|diff Taylor I|<tuple|16.379|?>>
+    <associate|diff Taylor I.1|<tuple|16.381|?>>
+    <associate|diff Taylor I.2|<tuple|16.384|?>>
+    <associate|diff Taylor I.3|<tuple|16.388|?>>
+    <associate|diff Taylor I.4|<tuple|16.395|?>>
+    <associate|diff Taylor II|<tuple|16.398|?>>
+    <associate|diff Taylor II.1|<tuple|16.406|?>>
+    <associate|diff Taylor II.2|<tuple|16.407|?>>
+    <associate|diff Taylor III|<tuple|16.410|?>>
+    <associate|diff Taylor series (1))|<tuple|16.413|?>>
+    <associate|diff Taylor series (IV)|<tuple|16.415|?>>
     <associate|diff Ux|<tuple|16.14|?>>
     <associate|diff Ux is open if U is open|<tuple|16.18|?>>
     <associate|diff Ux=-x+U=U-x|<tuple|16.17|?>>
-    <associate|diff balls are convex|<tuple|16.237|?>>
+    <associate|diff balls are convex|<tuple|16.239|?>>
     <associate|diff bilinear functions|<tuple|16.116|?>>
     <associate|diff bilinear mappings are infinite times
-    differentiable|<tuple|16.200|?>>
+    differentiable|<tuple|16.202|?>>
     <associate|diff calculus derivate|<tuple|16.24|?>>
     <associate|diff calculus derivate (1)|<tuple|16.22|?>>
     <associate|diff calculus derivate (2)|<tuple|16.26|?>>
     <associate|diff chain rule|<tuple|16.79|?>>
     <associate|diff chain rule and partial differential|<tuple|16.99|?>>
     <associate|diff chain rule calculus|<tuple|16.80|?>>
-    <associate|diff chain rule higher order|<tuple|16.210|?>>
-    <associate|diff chain rule higher order class|<tuple|16.211|?>>
-    <associate|diff class C^@@|<tuple|16.162|?>>
+    <associate|diff chain rule higher order|<tuple|16.212|?>>
+    <associate|diff chain rule higher order class|<tuple|16.213|?>>
+    <associate|diff class C^@@ at a point|<tuple|16.163|?>>
     <associate|diff class C^m is equivalent with continuous partial
-    differentials|<tuple|16.311|?>>
-    <associate|diff class C^n|<tuple|16.161|?>>
-    <associate|diff class C^n (2)|<tuple|16.164|?>>
-    <associate|diff class C^n (domain)|<tuple|16.163|?>>
+    differentials|<tuple|16.313|?>>
+    <associate|diff class C^n (2)|<tuple|16.166|?>>
+    <associate|diff class C^n (domain)|<tuple|16.165|?>>
+    <associate|diff class C^n at a point|<tuple|16.162|?>>
     <associate|diff class C^n is equivalent with continuous
-    derivatives|<tuple|16.325|?>>
-    <associate|diff class C^n sub-sets|<tuple|16.168|?>>
+    derivatives|<tuple|16.327|?>>
+    <associate|diff class C^n on a open set|<tuple|16.164|?>>
+    <associate|diff class C^n sub-sets|<tuple|16.170|?>>
     <associate|diff composition with a linear mapping|<tuple|16.81|?>>
     <associate|diff constant function and partial
     differentiation|<tuple|16.96|?>>
     <associate|diff constant function is differentiable|<tuple|16.66|?>>
     <associate|diff constant function is infinitely times
-    differentiable|<tuple|16.192|?>>
+    differentiable|<tuple|16.194|?>>
     <associate|diff continuous partial differentials implies
-    differentiability|<tuple|16.302|?>>
+    differentiability|<tuple|16.304|?>>
     <associate|diff continuous partial differentials implies
-    differentiability (1)|<tuple|16.310|?>>
-    <associate|diff convex concave|<tuple|16.228|?>>
-    <associate|diff convex set|<tuple|16.236|?>>
-    <associate|diff convex/concave alternative|<tuple|16.229|?>>
+    differentiability (1)|<tuple|16.312|?>>
+    <associate|diff convex concave|<tuple|16.230|?>>
+    <associate|diff convex set|<tuple|16.238|?>>
+    <associate|diff convex/concave alternative|<tuple|16.231|?>>
     <associate|diff derivate and frechet differential|<tuple|16.76|?>>
-    <associate|diff derivate and local extremum|<tuple|16.220|?>>
+    <associate|diff derivate and local extremum|<tuple|16.222|?>>
     <associate|diff derivate of inverse function|<tuple|16.119|?>>
     <associate|diff derivate operator is linear|<tuple|16.78|?>>
     <associate|diff derivative and restriction|<tuple|16.37|?>>
@@ -33322,18 +33359,18 @@
     <associate|diff derivative on a open set|<tuple|16.31|?>>
     <associate|diff derivative on a open set (2)|<tuple|16.43|?>>
     <associate|diff derivatives and continuity|<tuple|16.36|?>>
-    <associate|diff diffeomorphism|<tuple|16.347|?>>
-    <associate|diff diffeomorphism C^n C^m|<tuple|16.349|?>>
-    <associate|diff diffeomorphism D(f@f^-1)|<tuple|16.359|?>>
-    <associate|diff diffeomorphism and dimension|<tuple|16.360|?>>
-    <associate|diff diffeomorphism between R and R^1|<tuple|16.355|?>>
-    <associate|diff diffeomorphism composition|<tuple|16.361|?>>
-    <associate|diff diffeomorphism identity|<tuple|16.356|?>>
-    <associate|diff diffeomorphism inverse|<tuple|16.348|?>>
-    <associate|diff diffeomorphism is a homeomorphism|<tuple|16.350|?>>
-    <associate|diff diffeomorphism local condition|<tuple|16.358|?>>
+    <associate|diff diffeomorphism|<tuple|16.349|?>>
+    <associate|diff diffeomorphism C^n C^m|<tuple|16.351|?>>
+    <associate|diff diffeomorphism D(f@f^-1)|<tuple|16.361|?>>
+    <associate|diff diffeomorphism and dimension|<tuple|16.362|?>>
+    <associate|diff diffeomorphism between R and R^1|<tuple|16.357|?>>
+    <associate|diff diffeomorphism composition|<tuple|16.363|?>>
+    <associate|diff diffeomorphism identity|<tuple|16.358|?>>
+    <associate|diff diffeomorphism inverse|<tuple|16.350|?>>
+    <associate|diff diffeomorphism is a homeomorphism|<tuple|16.352|?>>
+    <associate|diff diffeomorphism local condition|<tuple|16.360|?>>
     <associate|diff diffeomorphism of class C^q 1\<less\>=q is a
-    diffeomorphism|<tuple|16.351|?>>
+    diffeomorphism|<tuple|16.353|?>>
     <associate|diff differentiability|<tuple|16.58|?>>
     <associate|diff differentiability alternative
     definitions|<tuple|16.73|?>>
@@ -33350,136 +33387,136 @@
     <associate|diff differential of product of functions|<tuple|16.117|?>>
     <associate|diff e-mapping|<tuple|16.72|?>>
     <associate|diff equivalent norms|<tuple|16.68|?>>
-    <associate|diff evaluation operator|<tuple|16.255|?>>
+    <associate|diff evaluation operator|<tuple|16.257|?>>
     <associate|diff existence of left and right derivative implies existance
     of the derivative|<tuple|16.54|?>>
-    <associate|diff f(t)=a.x+y is infinite differentiable|<tuple|16.195|?>>
-    <associate|diff f(x)=x-a is a diffeomorphism|<tuple|16.352|?>>
-    <associate|diff fundamental theorem of calculus (1)|<tuple|16.231|?>>
-    <associate|diff fundamental theorem of calculus (2)|<tuple|16.232|?>>
-    <associate|diff higher order class condition|<tuple|16.171|?>>
+    <associate|diff f(t)=a.x+y is infinite differentiable|<tuple|16.197|?>>
+    <associate|diff f(x)=x-a is a diffeomorphism|<tuple|16.354|?>>
+    <associate|diff fundamental theorem of calculus (1)|<tuple|16.233|?>>
+    <associate|diff fundamental theorem of calculus (2)|<tuple|16.234|?>>
+    <associate|diff higher order class condition|<tuple|16.173|?>>
     <associate|diff higher order continuous differential and higher order
-    continuous derivate|<tuple|16.324|?>>
-    <associate|diff higher order derivate and differential|<tuple|16.184|?>>
+    continuous derivate|<tuple|16.326|?>>
+    <associate|diff higher order derivate and differential|<tuple|16.186|?>>
     <associate|diff higher order derivate implies the higher order
-    differential|<tuple|16.185|?>>
-    <associate|diff higher order derivates|<tuple|16.312|?>>
-    <associate|diff higher order derivative and restriction|<tuple|16.181|?>>
-    <associate|diff higher order derivative at a point|<tuple|16.177|?>>
-    <associate|diff higher order derivative at a point (1)|<tuple|16.180|?>>
-    <associate|diff higher order derivative function|<tuple|16.174|?>>
-    <associate|diff higher order derivative function domain|<tuple|16.176|?>>
+    differential|<tuple|16.187|?>>
+    <associate|diff higher order derivates|<tuple|16.314|?>>
+    <associate|diff higher order derivative and restriction|<tuple|16.183|?>>
+    <associate|diff higher order derivative at a point|<tuple|16.179|?>>
+    <associate|diff higher order derivative at a point (1)|<tuple|16.182|?>>
+    <associate|diff higher order derivative function|<tuple|16.176|?>>
+    <associate|diff higher order derivative function domain|<tuple|16.178|?>>
     <associate|diff higher order derivative of product and
-    power|<tuple|16.217|?>>
-    <associate|diff higher order derivative on a set|<tuple|16.179|?>>
+    power|<tuple|16.219|?>>
+    <associate|diff higher order derivative on a set|<tuple|16.181|?>>
     <associate|diff higher order differation implies higher order partial
-    differation|<tuple|16.292|?>>
+    differation|<tuple|16.294|?>>
     <associate|diff higher order differential|<tuple|16.141|?>>
     <associate|diff higher order differential domains|<tuple|16.147|?>>
-    <associate|diff higher order differential is linear|<tuple|16.191|?>>
-    <associate|diff higher order differential of a product|<tuple|16.213|?>>
+    <associate|diff higher order differential is linear|<tuple|16.193|?>>
+    <associate|diff higher order differential of a product|<tuple|16.215|?>>
     <associate|diff higher order differential of a product
-    (1)|<tuple|16.214|?>>
-    <associate|diff higher order differential of quotient|<tuple|16.216|?>>
+    (1)|<tuple|16.216|?>>
+    <associate|diff higher order differential of quotient|<tuple|16.218|?>>
     <associate|diff higher order differentials are symmetric in there
-    arguments|<tuple|16.263|?>>
+    arguments|<tuple|16.265|?>>
     <associate|diff higher order differentiation|<tuple|16.148|?>>
     <associate|diff higher order differentiation (1)|<tuple|16.152|?>>
     <associate|diff higher order differentiation (2)|<tuple|16.145|?>>
     <associate|diff higher order differentiation (4)|<tuple|16.156|?>>
     <associate|diff higher order differentiation and vector
-    functions|<tuple|16.206|?>>
-    <associate|diff higher order differentiation classes|<tuple|16.207|?>>
+    functions|<tuple|16.208|?>>
+    <associate|diff higher order differentiation classes|<tuple|16.209|?>>
     <associate|diff higher order differentiation implies higher order
-    derivates|<tuple|16.328|?>>
+    derivates|<tuple|16.330|?>>
     <associate|diff higher order differentiation implies higher order partial
-    differation (1)|<tuple|16.293|?>>
+    differation (1)|<tuple|16.295|?>>
     <associate|diff higher order differentiation is local|<tuple|16.157|?>>
     <associate|diff higher order differentiation is local
     (1)|<tuple|16.159|?>>
     <associate|diff higher order differentiation is local
-    (2)|<tuple|16.167|?>>
+    (2)|<tuple|16.169|?>>
     <associate|diff higher order differentiation on a open
     set|<tuple|16.153|?>>
     <associate|diff higher order differentiation on a open set
     condition|<tuple|16.160|?>>
-    <associate|diff higher order partial derivative (1)|<tuple|16.315|?>>
-    <associate|diff higher order partial derivative (3)|<tuple|16.316|?>>
-    <associate|diff higher order partial derivative (4)|<tuple|16.317|?>>
+    <associate|diff higher order partial derivative (1)|<tuple|16.317|?>>
+    <associate|diff higher order partial derivative (3)|<tuple|16.318|?>>
+    <associate|diff higher order partial derivative (4)|<tuple|16.319|?>>
     <associate|diff higher order partial derivative
-    (domains)|<tuple|16.314|?>>
-    <associate|diff higher order partial differentiation|<tuple|16.280|?>>
+    (domains)|<tuple|16.316|?>>
+    <associate|diff higher order partial differentiation|<tuple|16.282|?>>
     <associate|diff higher order partial differentiation
-    (1)|<tuple|16.283|?>>
+    (1)|<tuple|16.285|?>>
     <associate|diff higher order partial differentiation
-    (2)|<tuple|16.289|?>>
+    (2)|<tuple|16.291|?>>
     <associate|diff higher order partial differentiation
-    (domain)|<tuple|16.282|?>>
+    (domain)|<tuple|16.284|?>>
     <associate|diff higher order partial differentiation is
-    symmetric|<tuple|16.294|?>>
+    symmetric|<tuple|16.296|?>>
     <associate|diff higher order partial differentiation
-    n,m|<tuple|16.288|?>>
+    n,m|<tuple|16.290|?>>
     <associate|diff higher order partial differentiation on open
-    domain|<tuple|16.286|?>>
+    domain|<tuple|16.288|?>>
     <associate|diff higher order partial differentiation on open
-    set|<tuple|16.285|?>>
-    <associate|diff higher order power function|<tuple|16.215|?>>
+    set|<tuple|16.287|?>>
+    <associate|diff higher order power function|<tuple|16.217|?>>
     <associate|diff homeomorphism is a diffeomorphism of class
-    C^0|<tuple|16.353|?>>
+    C^0|<tuple|16.355|?>>
     <associate|diff identity function is differentiable|<tuple|16.65|?>>
     <associate|diff identity function is infinite times
-    differentiable|<tuple|16.194|?>>
-    <associate|diff implicit function theorem|<tuple|16.375|?>>
-    <associate|diff implicit function theorem (1)|<tuple|16.376|?>>
-    <associate|diff increasing decreasing function|<tuple|16.227|?>>
+    differentiable|<tuple|16.196|?>>
+    <associate|diff implicit function theorem|<tuple|16.377|?>>
+    <associate|diff implicit function theorem (1)|<tuple|16.378|?>>
+    <associate|diff increasing decreasing function|<tuple|16.229|?>>
     <associate|diff inifint=ite differentiable|<tuple|16.151|?>>
-    <associate|diff integration by part|<tuple|16.233|?>>
-    <associate|diff inverse function theorem|<tuple|16.363|?>>
-    <associate|diff inverse function theorem and Jacobian|<tuple|16.372|?>>
-    <associate|diff inverse mapping on GL(X)|<tuple|16.346|?>>
+    <associate|diff integration by part|<tuple|16.235|?>>
+    <associate|diff inverse function theorem|<tuple|16.365|?>>
+    <associate|diff inverse function theorem and Jacobian|<tuple|16.374|?>>
+    <associate|diff inverse mapping on GL(X)|<tuple|16.348|?>>
     <associate|diff left and right derivative|<tuple|16.47|?>>
     <associate|diff left and right derivative (1)|<tuple|16.49|?>>
     <associate|diff left and right derivative are unique|<tuple|16.48|?>>
     <associate|diff limit of a function|<tuple|16.11|?>>
     <associate|diff limit of a function properties|<tuple|16.13|?>>
-    <associate|diff line segment [0,1]|<tuple|16.242|?>>
+    <associate|diff line segment [0,1]|<tuple|16.244|?>>
     <associate|diff linear isomorphism between Banach spaces are
-    diffeomorphisms|<tuple|16.354|?>>
+    diffeomorphisms|<tuple|16.356|?>>
     <associate|diff linear mapping is infinite times
-    differentiable|<tuple|16.193|?>>
+    differentiable|<tuple|16.195|?>>
     <associate|diff linear mappings are differentiable|<tuple|16.67|?>>
     <associate|diff linear to multilinear|<tuple|16.138|?>>
-    <associate|diff linear to multilinear (1)|<tuple|16.278|?>>
-    <associate|diff linesegement|<tuple|16.240|?>>
-    <associate|diff little o|<tuple|16.381|?>>
-    <associate|diff little o and limits|<tuple|16.383|?>>
-    <associate|diff local diffeomorphism|<tuple|16.362|?>>
+    <associate|diff linear to multilinear (1)|<tuple|16.280|?>>
+    <associate|diff linesegement|<tuple|16.242|?>>
+    <associate|diff little o|<tuple|16.383|?>>
+    <associate|diff little o and limits|<tuple|16.385|?>>
+    <associate|diff local diffeomorphism|<tuple|16.364|?>>
     <associate|diff mean value theorem (0)|<tuple|mean value theorem|?>>
-    <associate|diff mean value theorem (1)|<tuple|16.235|?>>
-    <associate|diff mean value theorem (2)|<tuple|16.238|?>>
-    <associate|diff mean value theorem (2.1)|<tuple|16.244|?>>
-    <associate|diff mean value theorem (3)|<tuple|16.245|?>>
-    <associate|diff mean value theorem (3.1)|<tuple|16.246|?>>
-    <associate|diff mean value theorem (4)|<tuple|16.247|?>>
-    <associate|diff mean value theorem (5)|<tuple|16.250|?>>
-    <associate|diff mean value theorem (6)|<tuple|16.251|?>>
-    <associate|diff mean value theorem (7)|<tuple|16.252|?>>
-    <associate|diff minimum maximum|<tuple|16.218|?>>
-    <associate|diff n+m derivative|<tuple|16.189|?>>
-    <associate|diff n+m derivative (1)|<tuple|16.190|?>>
-    <associate|diff n+m differentiation|<tuple|16.186|?>>
-    <associate|diff n+m differentiation (1)|<tuple|16.187|?>>
-    <associate|diff n-times and m-times derivating|<tuple|16.182|?>>
+    <associate|diff mean value theorem (1)|<tuple|16.237|?>>
+    <associate|diff mean value theorem (2)|<tuple|16.240|?>>
+    <associate|diff mean value theorem (2.1)|<tuple|16.246|?>>
+    <associate|diff mean value theorem (3)|<tuple|16.247|?>>
+    <associate|diff mean value theorem (3.1)|<tuple|16.248|?>>
+    <associate|diff mean value theorem (4)|<tuple|16.249|?>>
+    <associate|diff mean value theorem (5)|<tuple|16.252|?>>
+    <associate|diff mean value theorem (6)|<tuple|16.253|?>>
+    <associate|diff mean value theorem (7)|<tuple|16.254|?>>
+    <associate|diff minimum maximum|<tuple|16.220|?>>
+    <associate|diff n+m derivative|<tuple|16.191|?>>
+    <associate|diff n+m derivative (1)|<tuple|16.192|?>>
+    <associate|diff n+m differentiation|<tuple|16.188|?>>
+    <associate|diff n+m differentiation (1)|<tuple|16.189|?>>
+    <associate|diff n-times and m-times derivating|<tuple|16.184|?>>
     <associate|diff n-times and m-times differentiability|<tuple|16.150|?>>
     <associate|diff partial derivate|<tuple|16.103|?>>
     <associate|diff partial derivate and partial
     differential|<tuple|16.107|?>>
     <associate|diff partial derivate and partial differential of higher
-    order|<tuple|16.318|?>>
+    order|<tuple|16.320|?>>
     <associate|diff partial derivate and partial differential of higher order
-    (1)|<tuple|16.322|?>>
+    (1)|<tuple|16.324|?>>
     <associate|diff partial derivate and partial differential of higher order
-    (2)|<tuple|16.323|?>>
+    (2)|<tuple|16.325|?>>
     <associate|diff partial derivate definition|<tuple|16.100|?>>
     <associate|diff partial derivative on a set|<tuple|16.106|?>>
     <associate|diff partial differentiability does not mean
@@ -33490,20 +33527,20 @@
     <associate|diff partial differential properties|<tuple|16.98|?>>
     <associate|diff partial differentiation is local|<tuple|16.94|?>>
     <associate|diff power|<tuple|16.120|?>>
-    <associate|diff power of composition|<tuple|16.340|?>>
+    <associate|diff power of composition|<tuple|16.342|?>>
     <associate|diff projection functon is infinite times
-    differentiable|<tuple|16.198|?>>
+    differentiable|<tuple|16.200|?>>
     <associate|diff restriction of a diffeomorphism is a
-    diffeomorphism|<tuple|16.357|?>>
+    diffeomorphism|<tuple|16.359|?>>
     <associate|diff scalar product function has a derivate|<tuple|16.35|?>>
-    <associate|diff second derivate convex concave|<tuple|16.230|?>>
-    <associate|diff space of toplinear isomorphism|<tuple|16.336|?>>
+    <associate|diff second derivate convex concave|<tuple|16.232|?>>
+    <associate|diff space of toplinear isomorphism|<tuple|16.338|?>>
     <associate|diff toplinear isomorphism between Banach
-    spaces|<tuple|16.335|?>>
-    <associate|diff translation is infinite differentiable|<tuple|16.197|?>>
+    spaces|<tuple|16.337|?>>
+    <associate|diff translation is infinite differentiable|<tuple|16.199|?>>
     <associate|diff unprojection|<tuple|16.82|?>>
     <associate|diff unprojection is infinite times
-    differentiable|<tuple|16.196|?>>
+    differentiable|<tuple|16.198|?>>
     <associate|diff vector functions|<tuple|16.109|?>>
     <associate|diff vector functions (1)|<tuple|16.112|?>>
     <associate|diff vector functions (2)|<tuple|16.114|?>>
@@ -33627,7 +33664,7 @@
     <associate|eq 16.173.16|<tuple|16.195|?>>
     <associate|eq 16.174.16|<tuple|16.196|?>>
     <associate|eq 16.175.16|<tuple|16.197|?>>
-    <associate|eq 16.176.211|<tuple|16.271|?>>
+    <associate|eq 16.176.211|<tuple|16.273|?>>
     <associate|eq 16.177.16|<tuple|16.198|?>>
     <associate|eq 16.178.16|<tuple|16.199|?>>
     <associate|eq 16.179.16|<tuple|16.200|?>>
@@ -34182,56 +34219,56 @@
     <associate|eq 23.150.18|<tuple|16.16|?>>
     <associate|fig 4.311|<tuple|16.4|?>>
     <associate|fig 5.311|<tuple|16.5|?>>
-    <associate|inverse function and derivate|<tuple|16.373|?>>
-    <associate|lemma 16.101.194|<tuple|16.209|?>>
-    <associate|lemma 16.104.194|<tuple|16.259|?>>
-    <associate|lemma 16.105.194|<tuple|16.260|?>>
+    <associate|inverse function and derivate|<tuple|16.375|?>>
+    <associate|lemma 16.101.194|<tuple|16.211|?>>
+    <associate|lemma 16.104.194|<tuple|16.261|?>>
+    <associate|lemma 16.105.194|<tuple|16.262|?>>
     <associate|lemma 16.11.500|<tuple|16.6|?>>
-    <associate|lemma 16.135.200|<tuple|16.234|?>>
-    <associate|lemma 16.144.201|<tuple|16.243|?>>
-    <associate|lemma 16.155.203|<tuple|16.254|?>>
-    <associate|lemma 16.157.205|<tuple|16.253|?>>
-    <associate|lemma 16.159.206|<tuple|16.256|?>>
-    <associate|lemma 16.160.206|<tuple|16.257|?>>
-    <associate|lemma 16.166.210|<tuple|16.261|?>>
-    <associate|lemma 16.167.210|<tuple|16.262|?>>
-    <associate|lemma 16.173.211|<tuple|16.268|?>>
-    <associate|lemma 16.174.211|<tuple|16.269|?>>
-    <associate|lemma 16.177.211|<tuple|16.272|?>>
-    <associate|lemma 16.178.210|<tuple|16.273|?>>
-    <associate|lemma 16.179.210|<tuple|16.274|?>>
+    <associate|lemma 16.135.200|<tuple|16.236|?>>
+    <associate|lemma 16.144.201|<tuple|16.245|?>>
+    <associate|lemma 16.155.203|<tuple|16.256|?>>
+    <associate|lemma 16.157.205|<tuple|16.255|?>>
+    <associate|lemma 16.159.206|<tuple|16.258|?>>
+    <associate|lemma 16.160.206|<tuple|16.259|?>>
+    <associate|lemma 16.166.210|<tuple|16.263|?>>
+    <associate|lemma 16.167.210|<tuple|16.264|?>>
+    <associate|lemma 16.173.211|<tuple|16.270|?>>
+    <associate|lemma 16.174.211|<tuple|16.271|?>>
+    <associate|lemma 16.177.211|<tuple|16.274|?>>
+    <associate|lemma 16.178.210|<tuple|16.275|?>>
+    <associate|lemma 16.179.210|<tuple|16.276|?>>
     <associate|lemma 16.18.2|<tuple|16.20|?>>
-    <associate|lemma 16.180.210|<tuple|16.275|?>>
-    <associate|lemma 16.181.210|<tuple|16.276|?>>
-    <associate|lemma 16.182.210|<tuple|16.277|?>>
+    <associate|lemma 16.180.210|<tuple|16.277|?>>
+    <associate|lemma 16.181.210|<tuple|16.278|?>>
+    <associate|lemma 16.182.210|<tuple|16.279|?>>
     <associate|lemma 16.19.2|<tuple|16.21|?>>
-    <associate|lemma 16.192.122|<tuple|16.290|?>>
-    <associate|lemma 16.195.124|<tuple|16.291|?>>
-    <associate|lemma 16.200.126|<tuple|16.299|?>>
-    <associate|lemma 16.202.127|<tuple|16.300|?>>
-    <associate|lemma 16.211.127|<tuple|16.321|?>>
-    <associate|lemma 16.216.144|<tuple|16.327|?>>
-    <associate|lemma 16.227.23|<tuple|16.249|?>>
-    <associate|lemma 16.228.127|<tuple|16.342|?>>
-    <associate|lemma 16.229.127|<tuple|16.343|?>>
-    <associate|lemma 16.232.301|<tuple|16.248|?>>
+    <associate|lemma 16.192.122|<tuple|16.292|?>>
+    <associate|lemma 16.195.124|<tuple|16.293|?>>
+    <associate|lemma 16.200.126|<tuple|16.301|?>>
+    <associate|lemma 16.202.127|<tuple|16.302|?>>
+    <associate|lemma 16.211.127|<tuple|16.323|?>>
+    <associate|lemma 16.216.144|<tuple|16.329|?>>
+    <associate|lemma 16.227.23|<tuple|16.251|?>>
+    <associate|lemma 16.228.127|<tuple|16.344|?>>
+    <associate|lemma 16.229.127|<tuple|16.345|?>>
+    <associate|lemma 16.232.301|<tuple|16.250|?>>
     <associate|lemma 16.24.178|<tuple|16.83|?>>
-    <associate|lemma 16.254.143|<tuple|16.374|?>>
-    <associate|lemma 16.313.310|<tuple|16.303|?>>
-    <associate|lemma 16.314.320|<tuple|16.304|?>>
-    <associate|lemma 16.315.320|<tuple|16.305|?>>
-    <associate|lemma 16.316.320|<tuple|16.306|?>>
-    <associate|lemma 16.318.320|<tuple|16.308|?>>
+    <associate|lemma 16.254.143|<tuple|16.376|?>>
+    <associate|lemma 16.313.310|<tuple|16.305|?>>
+    <associate|lemma 16.314.320|<tuple|16.306|?>>
+    <associate|lemma 16.315.320|<tuple|16.307|?>>
+    <associate|lemma 16.316.320|<tuple|16.308|?>>
+    <associate|lemma 16.318.320|<tuple|16.310|?>>
     <associate|lemma 16.37.4|<tuple|16.57|?>>
-    <associate|lemma 16.380.312|<tuple|16.406|?>>
-    <associate|lemma 16.380.315|<tuple|16.389|?>>
-    <associate|lemma 16.381.315|<tuple|16.390|?>>
-    <associate|lemma 16.382.315|<tuple|16.391|?>>
-    <associate|lemma 16.383.23|<tuple|16.412|?>>
-    <associate|lemma 16.383.315|<tuple|16.392|?>>
-    <associate|lemma 16.389.316|<tuple|16.400|?>>
-    <associate|lemma 16.391.316|<tuple|16.401|?>>
-    <associate|lemma 16.392.316|<tuple|16.402|?>>
+    <associate|lemma 16.380.312|<tuple|16.408|?>>
+    <associate|lemma 16.380.315|<tuple|16.391|?>>
+    <associate|lemma 16.381.315|<tuple|16.392|?>>
+    <associate|lemma 16.382.315|<tuple|16.393|?>>
+    <associate|lemma 16.383.23|<tuple|16.414|?>>
+    <associate|lemma 16.383.315|<tuple|16.394|?>>
+    <associate|lemma 16.389.316|<tuple|16.402|?>>
+    <associate|lemma 16.391.316|<tuple|16.403|?>>
+    <associate|lemma 16.392.316|<tuple|16.404|?>>
     <associate|lemma 16.51.186|<tuple|16.129|?>>
     <associate|lemma 16.53.186|<tuple|16.131|?>>
     <associate|lemma 16.54.187|<tuple|16.132|?>>
@@ -34242,17 +34279,17 @@
     <associate|lemma 16.59.188|<tuple|16.137|?>>
     <associate|lemma 16.61.207|<tuple|16.124|?>>
     <associate|lemma 16.69.4|<tuple|16.85|?>>
-    <associate|lemma 16.72.189|<tuple|16.183|?>>
-    <associate|lemma 16.83.197|<tuple|16.172|?>>
-    <associate|lemma 16.93.193|<tuple|16.201|?>>
-    <associate|lemma 16.96.193|<tuple|16.202|?>>
-    <associate|lemma 16.97.193|<tuple|16.203|?>>
-    <associate|lemma 16.98.194|<tuple|16.205|?>>
+    <associate|lemma 16.72.189|<tuple|16.185|?>>
+    <associate|lemma 16.83.197|<tuple|16.174|?>>
+    <associate|lemma 16.93.193|<tuple|16.203|?>>
+    <associate|lemma 16.96.193|<tuple|16.204|?>>
+    <associate|lemma 16.97.193|<tuple|16.205|?>>
+    <associate|lemma 16.98.194|<tuple|16.207|?>>
     <associate|normed space are assumed to be non trivial|<tuple|16.1|?>>
-    <associate|note 16.210.127|<tuple|16.320|?>>
-    <associate|proposition 16.244.134|<tuple|16.365|?>>
-    <associate|proposition 16.249.138|<tuple|16.370|?>>
-    <associate|toplinear isomorphism|<tuple|16.332|?>>
+    <associate|note 16.210.127|<tuple|16.322|?>>
+    <associate|proposition 16.244.134|<tuple|16.367|?>>
+    <associate|proposition 16.249.138|<tuple|16.372|?>>
+    <associate|toplinear isomorphism|<tuple|16.334|?>>
     <associate|topology every element of a generalized interval is a limit
     point|<tuple|16.10|?>>
     <associate|topology every element of a open or closed ball is a limit
@@ -34262,29 +34299,29 @@
     <associate|topology interior point is a limit point in a normed
     space|<tuple|16.8|?>>
     <associate|topology normed space is a topological vector
-    space|<tuple|16.331|?>>
+    space|<tuple|16.333|?>>
     <associate|topology toplinear isomorphism in a normed
-    space|<tuple|16.334|?>>
-    <associate|topology topological vector space|<tuple|16.329|?>>
+    space|<tuple|16.336|?>>
+    <associate|topology topological vector space|<tuple|16.331|?>>
   </collection>
 </references>
 
 <\auxiliary>
   <\collection>
     <\associate|figure>
-      <tuple|normal|<surround|<hidden-binding|<tuple>|16.1>||>|<pageref|auto-73>>
+      <tuple|normal|<surround|<hidden-binding|<tuple>|16.1>||>|<pageref|auto-72>>
 
-      <tuple|normal|<surround|<hidden-binding|<tuple>|16.2>||>|<pageref|auto-74>>
+      <tuple|normal|<surround|<hidden-binding|<tuple>|16.2>||>|<pageref|auto-73>>
 
-      <tuple|normal|<surround|<hidden-binding|<tuple>|16.3>||>|<pageref|auto-77>>
+      <tuple|normal|<surround|<hidden-binding|<tuple>|16.3>||>|<pageref|auto-76>>
 
       <tuple|normal|<\surround|<hidden-binding|<tuple>|16.4>|>
         \;
-      </surround>|<pageref|auto-120>>
+      </surround>|<pageref|auto-119>>
 
       <tuple|normal|<\surround|<hidden-binding|<tuple>|16.5>|>
         \;
-      </surround>|<pageref|auto-121>>
+      </surround>|<pageref|auto-120>>
     </associate>
     <\associate|idx>
       <tuple|<tuple|convergence of a function>|<pageref|auto-4>>
@@ -34370,122 +34407,120 @@
 
       <tuple|<tuple|<with|mode|<quote|math>|C<rsup|0>>>|<pageref|auto-55>>
 
-      <tuple|<tuple|<with|mode|<quote|math>|C<rsup|\<infty\>>>>|<pageref|auto-56>>
+      <tuple|<tuple|higher order derivative>|<pageref|auto-57>>
 
-      <tuple|<tuple|higher order derivative>|<pageref|auto-58>>
+      <tuple|<tuple|<with|mode|<quote|math>|\<cal-D\><rsup|n><rsub|f>>>|<pageref|auto-58>>
 
-      <tuple|<tuple|<with|mode|<quote|math>|\<cal-D\><rsup|n><rsub|f>>>|<pageref|auto-59>>
+      <tuple|<tuple|<with|mode|<quote|math>|f<rsup|<around*|(|n|)>>>>|<pageref|auto-59>>
 
-      <tuple|<tuple|<with|mode|<quote|math>|f<rsup|<around*|(|n|)>>>>|<pageref|auto-60>>
+      <tuple|<tuple|higher order derivative at a point>|<pageref|auto-60>>
 
-      <tuple|<tuple|higher order derivative at a point>|<pageref|auto-61>>
-
-      <tuple|<tuple|<with|mode|<quote|math>|f<rsup|<around*|(|n|)>><rsub|x>>>|<pageref|auto-62>>
+      <tuple|<tuple|<with|mode|<quote|math>|f<rsup|<around*|(|n|)>><rsub|x>>>|<pageref|auto-61>>
 
       <tuple|<tuple|chain rule higher order
-      differentiation>|<pageref|auto-66>>
+      differentiation>|<pageref|auto-65>>
 
       <tuple|<tuple|higher order differentiation chain
-      rule>|<pageref|auto-67>>
+      rule>|<pageref|auto-66>>
 
-      <tuple|<tuple|local weak minimum>|<pageref|auto-70>>
+      <tuple|<tuple|local weak minimum>|<pageref|auto-69>>
 
-      <tuple|<tuple|local weak maximum>|<pageref|auto-71>>
+      <tuple|<tuple|local weak maximum>|<pageref|auto-70>>
 
-      <tuple|<tuple|local extremum>|<pageref|auto-72>>
+      <tuple|<tuple|local extremum>|<pageref|auto-71>>
 
-      <tuple|<tuple|concave function>|<pageref|auto-75>>
+      <tuple|<tuple|concave function>|<pageref|auto-74>>
 
-      <tuple|<tuple|convex function>|<pageref|auto-76>>
+      <tuple|<tuple|convex function>|<pageref|auto-75>>
 
-      <tuple|<tuple|fundamental theorem of calculus (I)>|<pageref|auto-79>>
+      <tuple|<tuple|fundamental theorem of calculus (I)>|<pageref|auto-78>>
 
-      <tuple|<tuple|fundamental theorem of calculus (II)>|<pageref|auto-80>>
+      <tuple|<tuple|fundamental theorem of calculus (II)>|<pageref|auto-79>>
 
-      <tuple|<tuple|integration by parts>|<pageref|auto-81>>
+      <tuple|<tuple|integration by parts>|<pageref|auto-80>>
 
-      <tuple|<tuple|mean value theorem (I)>|<pageref|auto-83>>
+      <tuple|<tuple|mean value theorem (I)>|<pageref|auto-82>>
 
-      <tuple|<tuple|convex set>|<pageref|auto-84>>
+      <tuple|<tuple|convex set>|<pageref|auto-83>>
 
-      <tuple|<tuple|mean value theorem>|<pageref|auto-85>>
+      <tuple|<tuple|mean value theorem>|<pageref|auto-84>>
 
-      <tuple|<tuple|mean value theorem (III)>|<pageref|auto-86>>
+      <tuple|<tuple|mean value theorem (III)>|<pageref|auto-85>>
 
-      <tuple|<tuple|mean value theorem (IV)>|<pageref|auto-87>>
+      <tuple|<tuple|mean value theorem (IV)>|<pageref|auto-86>>
 
-      <tuple|<tuple|mean value theorem (V)>|<pageref|auto-88>>
+      <tuple|<tuple|mean value theorem (V)>|<pageref|auto-87>>
 
-      <tuple|<tuple|mean value theorem (VI)>|<pageref|auto-89>>
+      <tuple|<tuple|mean value theorem (VI)>|<pageref|auto-88>>
 
-      <tuple|<tuple|mean value theorem (VII)>|<pageref|auto-90>>
+      <tuple|<tuple|mean value theorem (VII)>|<pageref|auto-89>>
 
-      <tuple|<tuple|<with|mode|<quote|math>|ev<rsub|v<rsub|1>,\<ldots\>,v<rsub|n>>>>|<pageref|auto-92>>
+      <tuple|<tuple|<with|mode|<quote|math>|ev<rsub|v<rsub|1>,\<ldots\>,v<rsub|n>>>>|<pageref|auto-91>>
 
-      <tuple|<tuple|evaluation operator>|<pageref|auto-93>>
+      <tuple|<tuple|evaluation operator>|<pageref|auto-92>>
 
-      <tuple|<tuple|<with|mode|<quote|math>|L<rsub|n><around*|(|X<rsub|1>,\<ldots\>,X<rsub|n>;Y|)>>>|<pageref|auto-96>>
+      <tuple|<tuple|<with|mode|<quote|math>|L<rsub|n><around*|(|X<rsub|1>,\<ldots\>,X<rsub|n>;Y|)>>>|<pageref|auto-95>>
 
-      <tuple|<tuple|<with|mode|<quote|math>|L<around*|(|x<rsub|1>:\<ldots\>:x<rsub|n>|)>>>|<pageref|auto-97>>
+      <tuple|<tuple|<with|mode|<quote|math>|L<around*|(|x<rsub|1>:\<ldots\>:x<rsub|n>|)>>>|<pageref|auto-96>>
 
-      <tuple|<tuple|higher order partial differential>|<pageref|auto-99>>
+      <tuple|<tuple|higher order partial differential>|<pageref|auto-98>>
 
-      <tuple|<tuple|<with|mode|<quote|math>|\<frak-D\><rsub|<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>,f>>>|<pageref|auto-100>>
+      <tuple|<tuple|<with|mode|<quote|math>|\<frak-D\><rsub|<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>,f>>>|<pageref|auto-99>>
 
-      <tuple|<tuple|<with|mode|<quote|math>|D<rsub|<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>>f>>|<pageref|auto-101>>
+      <tuple|<tuple|<with|mode|<quote|math>|D<rsub|<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>>f>>|<pageref|auto-100>>
 
       <tuple|<tuple|higher order partial differential at a
-      point>|<pageref|auto-102>>
+      point>|<pageref|auto-101>>
 
-      <tuple|<tuple|<with|mode|<quote|math>|D<rsub|x,<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>>f>>|<pageref|auto-103>>
+      <tuple|<tuple|<with|mode|<quote|math>|D<rsub|x,<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>>f>>|<pageref|auto-102>>
 
-      <tuple|<tuple|higher order partial derivative>|<pageref|auto-105>>
+      <tuple|<tuple|higher order partial derivative>|<pageref|auto-104>>
 
-      <tuple|<tuple|<with|mode|<quote|math>|\<cal-D\><rsub|<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>,f>>>|<pageref|auto-106>>
+      <tuple|<tuple|<with|mode|<quote|math>|\<cal-D\><rsub|<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>,f>>>|<pageref|auto-105>>
 
-      <tuple|<tuple|<with|mode|<quote|math>|\<partial\><rsub|<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>>f>>|<pageref|auto-107>>
+      <tuple|<tuple|<with|mode|<quote|math>|\<partial\><rsub|<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>>f>>|<pageref|auto-106>>
 
-      <tuple|<tuple|higher partial derivative at a point>|<pageref|auto-108>>
+      <tuple|<tuple|higher partial derivative at a point>|<pageref|auto-107>>
 
-      <tuple|<tuple|<with|mode|<quote|math>|\<partial\><rsub|x,<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>>f>>|<pageref|auto-109>>
+      <tuple|<tuple|<with|mode|<quote|math>|\<partial\><rsub|x,<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>>f>>|<pageref|auto-108>>
 
-      <tuple|<tuple|topological vector space>|<pageref|auto-112>>
+      <tuple|<tuple|topological vector space>|<pageref|auto-111>>
 
-      <tuple|<tuple|toplinear isomorphism>|<pageref|auto-113>>
+      <tuple|<tuple|toplinear isomorphism>|<pageref|auto-112>>
 
-      <tuple|<tuple|<with|mode|<quote|math>|\<cal-G\>L<around*|(|X|)>>>|<pageref|auto-114>>
+      <tuple|<tuple|<with|mode|<quote|math>|\<cal-G\>L<around*|(|X|)>>>|<pageref|auto-113>>
 
-      <tuple|<tuple|<with|mode|<quote|math>|H<rsup|n>>>|<pageref|auto-115>>
+      <tuple|<tuple|<with|mode|<quote|math>|H<rsup|n>>>|<pageref|auto-114>>
 
-      <tuple|<tuple|diff diffeomorphism>|<pageref|auto-116>>
+      <tuple|<tuple|diff diffeomorphism>|<pageref|auto-115>>
 
-      <tuple|<tuple|local diffeomorphism>|<pageref|auto-117>>
+      <tuple|<tuple|local diffeomorphism>|<pageref|auto-116>>
 
-      <tuple|<tuple|inverse function theorem>|<pageref|auto-118>>
+      <tuple|<tuple|inverse function theorem>|<pageref|auto-117>>
 
-      <tuple|<tuple|implicit function theorem (1)>|<pageref|auto-122>>
+      <tuple|<tuple|implicit function theorem (1)>|<pageref|auto-121>>
 
-      <tuple|<tuple|implict function theorem (2)>|<pageref|auto-123>>
+      <tuple|<tuple|implict function theorem (2)>|<pageref|auto-122>>
 
-      <tuple|<tuple|Taylor's theorem (I)>|<pageref|auto-125>>
+      <tuple|<tuple|Taylor's theorem (I)>|<pageref|auto-124>>
 
-      <tuple|<tuple|Taylor's theorem (I.1)>|<pageref|auto-126>>
+      <tuple|<tuple|Taylor's theorem (I.1)>|<pageref|auto-125>>
 
-      <tuple|<tuple|<with|mode|<quote|math>|<below|ord|x<below|\<rightarrow\>|A>x<rsub|0>>g<around*|(|x|)>>>|<pageref|auto-127>>
+      <tuple|<tuple|<with|mode|<quote|math>|<below|ord|x<below|\<rightarrow\>|A>x<rsub|0>>g<around*|(|x|)>>>|<pageref|auto-126>>
 
-      <tuple|<tuple|Taylor's theorem (I.2)>|<pageref|auto-128>>
+      <tuple|<tuple|Taylor's theorem (I.2)>|<pageref|auto-127>>
 
-      <tuple|<tuple|Taylor's theorem (I.3)>|<pageref|auto-129>>
+      <tuple|<tuple|Taylor's theorem (I.3)>|<pageref|auto-128>>
 
-      <tuple|<tuple|Taylor's theorem (I.4)>|<pageref|auto-130>>
+      <tuple|<tuple|Taylor's theorem (I.4)>|<pageref|auto-129>>
 
-      <tuple|<tuple|Taylor's theorem (II.1)>|<pageref|auto-131>>
+      <tuple|<tuple|Taylor's theorem (II.1)>|<pageref|auto-130>>
 
-      <tuple|<tuple|Taylor's theorem (II.2)>|<pageref|auto-132>>
+      <tuple|<tuple|Taylor's theorem (II.2)>|<pageref|auto-131>>
 
-      <tuple|<tuple|Taylor's theorem (III)>|<pageref|auto-133>>
+      <tuple|<tuple|Taylor's theorem (III)>|<pageref|auto-132>>
 
-      <tuple|<tuple|Taylor's theorem (IV)>|<pageref|auto-134>>
+      <tuple|<tuple|Taylor's theorem (IV)>|<pageref|auto-133>>
     </associate>
     <\associate|toc>
       <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|16<space|2spc>Differentiation
@@ -34546,72 +34581,72 @@
 
       <with|par-left|<quote|1tab>|16.2.3<space|2spc>Higher order derivatives
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-57>>
+      <no-break><pageref|auto-56>>
 
       <with|par-left|<quote|1tab>|16.2.4<space|2spc>Properties of higher
       order differentials and derivatives.
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-63>>
+      <no-break><pageref|auto-62>>
 
       <with|par-left|<quote|1tab>|16.2.5<space|2spc>Examples of
       <with|mode|<quote|math>|\<infty\>>-times differentiable functions
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-64>>
+      <no-break><pageref|auto-63>>
 
       <with|par-left|<quote|1tab>|16.2.6<space|2spc>The chain rule for higher
       order differentials an derivatives <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-65>>
+      <no-break><pageref|auto-64>>
 
       16.3<space|2spc>Intermediate value and main value theorems.
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-68>
+      <no-break><pageref|auto-67>
 
       <with|par-left|<quote|1tab>|16.3.1<space|2spc>Derivatives, extremums,
       concavity, and convexity <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-69>>
+      <no-break><pageref|auto-68>>
 
       <with|par-left|<quote|1tab>|16.3.2<space|2spc>Fundamental theorem of
       Calculus for the Riemann Integral <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-78>>
+      <no-break><pageref|auto-77>>
 
       <with|par-left|<quote|1tab>|16.3.3<space|2spc>Mean Value Theorems
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-82>>
+      <no-break><pageref|auto-81>>
 
       16.4<space|2spc>Symmetry of Higher Order Differentials
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-91>
+      <no-break><pageref|auto-90>
 
       16.5<space|2spc>Higher Order Partial Differentiation
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-94>
+      <no-break><pageref|auto-93>
 
       <with|par-left|<quote|1tab>|16.5.1<space|2spc>Linear and multilinear
       mappings. <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-95>>
+      <no-break><pageref|auto-94>>
 
       <with|par-left|<quote|1tab>|16.5.2<space|2spc>Higher Order Partial
       Differentiation <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-98>>
+      <no-break><pageref|auto-97>>
 
       <with|par-left|<quote|1tab>|16.5.3<space|2spc>Higher Order Partial
       Derivatives <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-104>>
+      <no-break><pageref|auto-103>>
 
       16.6<space|2spc>Inverse Function Theorem
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-110>
+      <no-break><pageref|auto-109>
 
       <with|par-left|<quote|1tab>|16.6.1<space|2spc>Prerequisites
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-111>>
+      <no-break><pageref|auto-110>>
 
       <with|par-left|<quote|1tab>|16.6.2<space|2spc>Implicit Function Theorem
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-119>>
+      <no-break><pageref|auto-118>>
 
       16.7<space|2spc>Taylor Expansion <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-124>
+      <no-break><pageref|auto-123>
     </associate>
   </collection>
 </auxiliary>
