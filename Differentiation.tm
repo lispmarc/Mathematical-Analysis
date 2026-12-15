@@ -8512,23 +8512,6 @@
       If <math|dom<around*|(|f|)>=A=U> then we say that <math|f> is
       <math|n>-times differentiable.
     </note>
-
-    <\note>
-      You can ask yourself why we limit our self to open sets and not use
-      more general sets. Assume that <math|B> is a set such that
-      <math|\<forall\>x\<in\>B> <math|f> is <math|n>-times differentiable at
-      <math|x>. Let <math|x\<in\>B> then by [theorem: <reference|diff n-times
-      and m-times differentiability>] <math|f> is <math|1>-times
-      differentiable at <math|x> and by [theorem: <reference|diff higher
-      order differentiation (1)>] <math|f> is Fréchet differentiable at
-      <math|x>. Hence by the definition of Fréchet differentiability [see
-      definition: <reference|diff differentiability>]
-      <math|x\<in\>B<rsup|\<circ\>>>. So we have that
-      <math|B\<subseteq\>B<rsup|\<circ\>>\<subseteq\>B> so that by [theorem:
-      <reference|topology open set and interior>] <math|B> is a open set. In
-      other words we gain nothing by removing the condition that <math|B>
-      must be open.\ 
-    </note>
   </definition>
 
   Using the above definition with [theorem: <reference|diff higher order
@@ -9037,6 +9020,37 @@
       \<forall\>x\<in\>U<text| we have >f<text| is >C<rsup|n><text| at >x
     </equation*>
   </definition>
+
+  TODO
+
+  We have the following trival equivalent definition for the above definition
+
+  <\theorem>
+    <label|diff class C^n on a open set (1)>Let
+    <math|<around*|\<langle\>|X,<around*|\<\|\|\>||\<\|\|\>><rsub|X>|\<rangle\>>>,
+    <math|<around*|\<langle\>|Y,<around*|\<\|\|\>||\<\|\|\>><rsub|Y>|\<rangle\>>>
+    be normed spaces, <math|A\<subseteq\>X>, <math|f:A\<rightarrow\>Y> a
+    function and <math|U\<in\>\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|X>>>
+    with <math|U\<subseteq\>A> then we have:\ 
+
+    <\enumerate>
+      <item><math|f> is <math|C<rsup|0>> on <math|U>
+      <math|\<Leftrightarrow\>f<text| is continuous on >U>
+
+      <item>If <math|n\<in\>\<bbb-N\>> then we have that\ 
+
+      <\eqnarray*>
+        <tformat|<table|<row|<cell|>|<cell|f<text| is >C<rsup|n><text| on
+        >U>|<cell|>>|<row|<cell|>|<cell|\<Updownarrow\>>|<cell|>>|<row|<cell|>|<cell|f<text|
+        is >n<text|-times differentiable on >U<text| and
+        >D<rsup|<around*|[|n|]>>f<text| is continuous on >U>|<cell|>>>>
+      </eqnarray*>
+    </enumerate>
+
+    <\proof>
+      \;
+    </proof>
+  </theorem>
 
   In the special case where the open set is the domain of the function we say
   that the function is of class <math|C<rsup|n>> as is show in the following
@@ -11300,9 +11314,7 @@
     </description>
   </proof>
 
-  TODO
-
-  <\theorem>
+  <\corollary>
     <label|diff C^(n+m)>Let <math|n,m\<in\>\<bbb-N\>>,
     <math|<around*|\<langle\>|X,<around*|\<\|\|\>||\<\|\|\>><rsub|X>|\<rangle\>>>,
     <math|<around*|\<langle\>|Y,<around*|\<\|\|\>||\<\|\|\>><rsub|Y>|\<rangle\>>>
@@ -11312,87 +11324,59 @@
     then we have\ 
 
     <\eqnarray*>
-      <tformat|<table|<row|<cell|>|<cell|f<text| is of class
-      >C<rsup|n+m><text| on >U>|<cell|>>|<row|<cell|>|<cell|\<Updownarrow\>>|<cell|>>|<row|<cell|>|<cell|D<rsup|<around*|[|n|]>>f<text|
-      is of class >C<rsup|m><text| on >U>|<cell|>>>>
+      <tformat|<table|<row|<cell|>|<cell|f<text| is >C<rsup|n+m><text| on
+      >U>|<cell|>>|<row|<cell|>|<cell|\<Updownarrow\>>|<cell|>>|<row|<cell|>|<cell|D<rsup|<around*|[|n|]>>f<text|
+      is >C<rsup|m><text| on >U>|<cell|>>>>
     </eqnarray*>
-  </theorem>
-
-  <\proof>
-    TODO prove this using [theorem: <reference|diff C^(n+m) (1)>]
-  </proof>
+  </corollary>
 
   <\proof>
     \ 
 
     <\description>
-      <item*|<math|\<Rightarrow\>>>As <math|f> is of class <math|C<rsup|n+m>>
-      we have by definition that <math|f> is <math|<around*|(|n+m|)>>-times
-      differentiable on <math|U> and <math|<around*|(|D<rsup|<around*|[|n+m|]>>f|)><rsub|\|U>>
-      is continuous. Using [theorem: <reference|diff n+m differentiation
-      (1)>(2) we have that\ 
-
-      <\equation>
-        <label|eq 16.120.11>D<rsup|<around*|[|n|]>>f<text| is >m<text|-times
-        differentiable on >U
-      </equation>
-
-      Further using [theorem: <reference|diff n+m differentiation>] we have
-      that <math|D<rsup|<around*|[|n+m|]>>f=D<rsup|<around*|[|m|]>><around*|(|D<rsup|<around*|[|n|]>>f|)>>
-      so that
+      <item*|<math|\<Rightarrow\>>>As <math|f> is <math|C<rsup|n+m>> on
+      <math|U> it follows from [definition: <reference|diff class C^n on a
+      open set>] that\ 
 
       <\equation*>
-        <around*|(|D<rsup|<around*|[|n+m|]>>f|)><rsub|\|U>=<around*|(|D<rsup|<around*|[|m|]>><around*|(|D<rsup|<around*|[|n|]>>f|)>|)><rsub|\|U>
+        \<forall\>x\<in\>U<text| >f<text| is >C<rsup|n+m><text| at >x
       </equation*>
 
-      which as <math|><math|<around*|(|D<rsup|<around*|[|n+m|]>>f|)><rsub|\|U>>
-      is continuous proves that\ 
-
-      <\equation>
-        <label|eq 16.121.11><around*|(|D<rsup|<around*|[|m|]>><around*|(|D<rsup|<around*|[|n|]>>f|)>|)><text|
-        is continuous>
-      </equation>
-
-      Combining [eqs: <reference|eq 16.120.11>, <reference|eq 16.121.11>] it
-      follows that\ 
+      Using [theorem: <reference|diff C^(n+m) (1)>] on the above gives
 
       <\equation*>
-        D<rsup|<around*|[|n|]>>f<text| is of class >C<rsup|m><text| on >U
+        \<forall\>x\<in\>U<text| >D<rsup|<around*|[|n|]>>f<text| is
+        >C<rsup|m><text| at <math|x>>
       </equation*>
 
-      <item*|<math|\<Leftarrow\>>>As <math|D<rsup|<around*|[|n|]>>f> is of
-      class <math|C<rsup|m>> we have by definition that
-      <math|D<rsup|<around*|[|n|]>>f> is <math|m>-times differentiable on
-      <math|U> and <math|<around*|(|D<rsup|<around*|[|m|]>><around*|(|D<rsup|<around*|[|n|]>>f|)>|)><rsub|\|U>>
-      is continuous. Using [theorem: <reference|diff n+m differentiation
-      (1)>(2) we have that\ 
-
-      <\equation>
-        <label|eq 16.122.11>f<text| is ><around*|(|n+m|)><text|-times
-        differentiable on >U
-      </equation>
-
-      Further using [theorem: <reference|diff n+m differentiation>] we have
-      that <math|D<rsup|<around*|[|n+m|]>>f=D<rsup|<around*|[|m|]>><around*|(|D<rsup|<around*|[|n|]>>f|)>>
-      so that
+      which by [definition: <reference|diff class C^n on a open set>] proves
+      that\ 
 
       <\equation*>
-        <around*|(|D<rsup|<around*|[|n+m|]>>f|)><rsub|\|U>=<around*|(|D<rsup|<around*|[|m|]>><around*|(|D<rsup|<around*|[|n|]>>f|)>|)><rsub|\|U>
+        D<rsup|<around*|[|n|]>>f<text| is >C<rsup|m><text| on >U
       </equation*>
 
-      which as <math|><math|<around*|(|D<rsup|<around*|[|m|]>><around*|(|D<rsup|<around*|[|n|]>>f|)>|)><rsub|\|U>>
-      is continuous proves that\ 
-
-      <\equation>
-        <label|eq 16.123.11><around*|(|D<rsup|<around*|[|n+m|]>>f|)><rsub|\|U><text|
-        is continuous>
-      </equation>
-
-      Combining [eqs: <reference|eq 16.122.11>, <reference|eq 16.123.11>]
-      proves that\ 
+      <item*|<math|\<Leftarrow\>>>As <math|D<rsup|<around*|[|n|]>>f> is
+      <math|C<rsup|m>> on <math|U> it follows from [definition:
+      <reference|diff class C^n on a open set>] that\ 
 
       <\equation*>
-        f<text| is of class >C<rsup|n+m><text| on >U
+        \<forall\>x\<in\>U<text| >D<rsup|<around*|[|n|]>>f<text| is
+        >C<rsup|n><text| at >x
+      </equation*>
+
+      Using [theorem: <reference|diff C^(n+m) (1)>] on the above gives
+
+      <\equation*>
+        \<forall\>x\<in\>U<text| >D<rsup|<around*|[|n|]>>f<text| is
+        >C<rsup|n+m><text| at <math|x>>
+      </equation*>
+
+      which by [definition: <reference|diff class C^n on a open set>] proves
+      that\ 
+
+      <\equation*>
+        D<rsup|<around*|[|n+m|]>>f<text| is >C<rsup|m><text| on >U
       </equation*>
     </description>
   </proof>
@@ -11683,17 +11667,18 @@
 
   <\theorem>
     <label|diff higher order differential is linear>Let
-    <math|n\<in\>\<bbb-N\>>, <math|<around*|\<langle\>|X,<around*|\<\|\|\>||\<\|\|\>><rsub|X>|\<rangle\>>>,
+    <math|<around*|\<langle\>|X,<around*|\<\|\|\>||\<\|\|\>><rsub|X>|\<rangle\>>>,
     <math|<around*|\<langle\>|Y,<around*|\<\|\|\>||\<\|\|\>><rsub|Y>|\<rangle\>>>
     be normed spaces and <math|A\<subseteq\>X> then we have:
 
     <\enumerate>
-      <item>If <math|f:A\<rightarrow\>Y>, <math|g:A\<rightarrow\>Y> are
-      functions such that <math|f,g> are <math|n>-times differentiable at
-      <math|x\<in\>A> then <math|f+g> is <math|n>-times differentiable at
-      <math|x> and <math|D<rsub|x><rsup|<around*|[|n|]>><around*|(|f+g|)>=D<rsub|x><rsup|<around*|[|n|]>>f+D<rsub|x><rsup|<around*|[|n|]>>g>.
+      <item>Let <math|n\<in\>\<bbb-N\>>. If <math|f:A\<rightarrow\>Y>,
+      <math|g:A\<rightarrow\>Y> are functions such that <math|f,g> are
+      <math|n>-times differentiable at <math|x\<in\>A> then <math|f+g> is
+      <math|n>-times differentiable at <math|x> and
+      <math|D<rsub|x><rsup|<around*|[|n|]>><around*|(|f+g|)>=D<rsub|x><rsup|<around*|[|n|]>>f+D<rsub|x><rsup|<around*|[|n|]>>g>.
 
-      <item>If <math|k\<in\>\<bbb-N\>> and
+      <item>Let <math|n\<in\>\<bbb-N\>>. If <math|k\<in\>\<bbb-N\>> and
       <math|<around*|{|f<rsub|i>:A\<rightarrow\>Y|}><rsub|i\<in\><around*|{|1,\<ldots\>,k|}>>>
       is a family of functions such that <math|\<forall\>i\<in\><around*|{|1,\<ldots\>,k|}>>
       <math|f<rsub|i>> is <math|n>-times differentiable at
@@ -11704,30 +11689,31 @@
         D<rsub|x<rsub|>><rsup|<around*|[|n|]>><around*|(|<big|sum><rsub|i=1><rsup|k>f<rsub|i>|)>=<big|sum><rsub|i=1><rsup|k>D<rsub|x><rsup|<around*|[|n|]>>f
       </equation*>
 
-      <item>If <math|\<alpha\>\<in\>\<bbb-K\>>, <math|f:A\<rightarrow\>Y> is
-      a function that is <math|n>-times differentiable at <math|x\<in\>A>
-      then <math|\<alpha\>\<cdot\>f> is <math|n>-times differentiable at
-      <math|x> and <math|D<rsub|x><rsup|<around*|[|n|]>><around*|(|\<alpha\>\<cdot\>f|)>=\<alpha\>\<cdot\>D<rsub|x><rsup|<around*|[|n|]>>f>.
+      <item>Let <math|n\<in\>\<bbb-N\>>. If <math|\<alpha\>\<in\>\<bbb-K\>>,
+      <math|f:A\<rightarrow\>Y> is a function that is <math|n>-times
+      differentiable at <math|x\<in\>A> then <math|\<alpha\>\<cdot\>f> is
+      <math|n>-times differentiable at <math|x> and
+      <math|D<rsub|x><rsup|<around*|[|n|]>><around*|(|\<alpha\>\<cdot\>f|)>=\<alpha\>\<cdot\>D<rsub|x><rsup|<around*|[|n|]>>f>.
 
-      <item>If <math|U> is a open set in the topology
-      <math|\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|X>>> with
-      <math|U\<subseteq\>A> and <math|f:A\<rightarrow\>Y> and
-      <math|g:A\<rightarrow\>Y> functions that are of class <math|C<rsup|n>>
-      on <math|U> then <math|f+g> is of class <math|C<rsup|n>>.
+      <item>Let <math|n\<in\>\<bbb-N\><rsub|0>>. If <math|U> is a open set in
+      the topology <math|\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|X>>>
+      with <math|U\<subseteq\>A> and <math|f:A\<rightarrow\>Y> and
+      <math|g:A\<rightarrow\>Y> functions that are <math|C<rsup|n>> on
+      <math|U> then <math|f+g> is of \ <math|C<rsup|n>> on <math|U>.
 
-      <item>If <math|U> is a open set in the topology
-      <math|\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|X>>> and
-      <math|<around*|{|f<rsub|i>:A\<rightarrow\>Y|}><rsub|i\<in\><around*|{|1,\<ldots\>,k|}>>>
+      <item>Let <math|n\<in\>\<bbb-N\><rsub|0>>. If <math|U> is a open set in
+      the topology <math|\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|X>>>
+      and <math|<around*|{|f<rsub|i>:A\<rightarrow\>Y|}><rsub|i\<in\><around*|{|1,\<ldots\>,k|}>>>
       is a family of functions such that <math|\<forall\>i\<in\><around*|{|1,\<ldots\>,k|}>>
-      <math|f<rsub|i>> is of class <math|C<rsup|n>> on <math|U> then
+      <math|f<rsub|i>> is <math|C<rsup|n>> on <math|U> then
       <math|<big|sum><rsub|i=1><rsup|k>f<rsub|i>> is of class
       <math|C<rsup|n>> on <math|U>.
 
-      <item>If <math|U> is a open set in the topology
-      <math|\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|X>>>,
-      <math|\<alpha\>\<in\>\<bbb-K\>> and <math|f:A\<rightarrow\>Y> is of
-      class <math|C<rsup|n>> on <math|U> then <math|\<alpha\>\<cdot\>f> is of
-      class <math|C<rsup|n>> of <math|U>.
+      <item>Let <math|n\<in\>\<bbb-N\><rsub|0>>. If <math|U> is a open set in
+      the topology <math|\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|X>>>,
+      <math|\<alpha\>\<in\>\<bbb-K\>> and <math|f:A\<rightarrow\>Y> is
+      <math|C<rsup|n>> on <math|U> then <math|\<alpha\>\<cdot\>f> is
+      <math|C<rsup|n>> on <math|U>.
     </enumerate>
   </theorem>
 
@@ -12090,62 +12076,122 @@
         </equation*>
       </description>
 
-      <item>If <math|f:A\<rightarrow\>Y> and <math|g:A\<rightarrow\>Y> are of
-      class <math|C<rsup|n>> on <math|U> then we have two cases to consider
-      for <math|n>:
+      <item>Let <math|f:A\<rightarrow\>Y> and <math|g:A\<rightarrow\>Y> be
+      <math|C<rsup|n>> on <math|U>. For <math|n\<in\>\<bbb-N\><rsub|0>> then
+      we have two cases to consider:\ 
 
       <\description>
-        <item*|<math|n=0>>Then <math|f,g<rsub|>> are continuous so that by
-        [theorem: <reference|continuity of sum of continuous functions>]
-        <math|<rigid|f+g>> is continuous. Hence <math|f+g> is
-        <math|C<rsup|0>> at <math|x>.
-
-        <item*|<math|1\<leqslant\>n>>As <math|f> and <math|g> are of class
-        <math|C<rsup|n>> on <math|U> we have by [definition: <reference|diff
-        class C^n>] that <math|f> and <math|g> are <math|n>-times
-        differentiable on <math|U> [or equivalently
-        <math|U\<subseteq\>\<frak-D\><rsup|n><rsub|f>\<wedge\>U\<subseteq\>\<frak-D\><rsup|n>>g]
-        and that <math|<around*|(|D<rsup|<around*|[|n|]>>f|)><rsub|\|U>> and
-        <math|<around*|(|D<rsup|<around*|[|n|]>>g|)><rsub|\|U>> are
-        continuous. Hence <math|\<forall\>x\<in\>U> we have that <math|f>,
-        <math|g> are differentiable at <math|x>, so that by (1) <math|f+g> is
-        <math|n>-times differentiable at <math|x> with
-        <math|D<rsub|x><rsup|<around*|[|n|]>><around*|(|f+g|)>=D<rsup|<around*|[|n|]>><rsub|x>f+D<rsup|<around*|[|n|]>><rsub|x>g>.
-        In other words using [definition: <reference|diff higher order
-        differentiation on a open set>]
+        <item*|<math|n=0>>Then by [definitions: <reference|diff class C^n at
+        a point>, <reference|diff class C^n on a open set>] we have that\ 
 
         <\equation*>
-          f+g<text| is >n<text|-times differentiable on <math|U<text| or
-          equivalent >>>U\<subseteq\>\<frak-D\><rsup|n><rsub|f+g>
+          \<forall\>x\<in\>U<text| >f,g<text| are continuous at >x
         </equation*>
 
-        and using [definition: <reference|diff higher order differentiation>]\ 
+        By [theorem: <reference|continuity of sum of continuous functions>]
+        it follows that\ 
 
         <\equation*>
-          \<forall\>x\<in\>U<text| we have
-          >D<rsup|<around*|[|n|]>><around*|(|f+g|)><around*|(|x|)>=D<rsup|<around*|[|n|]>>f<around*|(|x|)>+D<rsup|<around*|[|n|]>>g<around*|(|x|)>
+          \<forall\>x\<in\>U<text| >f+g<text| is continuous at <math|x>>
         </equation*>
 
-        So that\ 
+        so that by \ [definitions: <reference|diff class C^n at a point>,
+        <reference|diff class C^n on a open set>]\ 
 
         <\equation*>
-          <around*|(|D<rsup|<around*|[|n|]>><around*|(|f+g|)>|)><rsub|\|U>=<around*|(|D<rsup|<around*|[|n|]>>f|)><rsub|\|U>+<around*|(|D<rsup|<around*|[|n|]>>g|)><rsub|\|U>
+          f+g<text| is >C<rsup|0><text| on >U
         </equation*>
 
-        As <math|<around*|(|D<rsup|<around*|[|n|]>>f|)><rsub|\|U>> and
-        <math|<around*|(|D<rsup|<around*|[|n|]>>g|)><rsub|\|U>> are
-        continuous it follows from [theorem: <reference|continuity of sum of
-        continuous functions>] that\ 
+        <item*|<math|n\<in\>\<bbb-N\>>>Then by [definitions: <reference|diff
+        class C^n at a point>, <reference|diff class C^n on a open set>] we
+        have that\ 
+
+        <\equation>
+          <label|eq 16.155>\<forall\>x\<in\>U<text| >f,g<text| are
+          >n<text|-times differentiable at >x
+        </equation>
+
+        and\ 
+
+        <\equation>
+          <label|eq 16.156>\<forall\>x\<in\>U<text|
+          >D<rsup|<around*|[|n|]>>f,D<rsup|<around*|[|n|]>>g<text| are
+          continuous> at x
+        </equation>
+
+        Using (1) on [eq: <reference|eq 16.155>] it follows that\ 
+
+        <\equation>
+          <label|eq 16.157>\<forall\>x\<in\>U<text| >f+g<text| is
+          >n<text|-times differentiable at >x<text| and
+          >D<rsup|<around*|[|n|]>><rsub|x><around*|(|f+g|)>=D<rsup|<around*|[|n|]>><rsub|x>f+D<rsup|<around*|[|n|]>><rsub|x>g
+        </equation>
+
+        Using [definition: <reference|diff higher order differentiation on a
+        open set>] on the above it follows that\ 
+
+        <\equation>
+          <label|eq 16.158>U\<subseteq\>\<frak-D\><rsup|n><rsub|f+g>
+        </equation>
+
+        Further using [definition: <reference|diff higher order
+        differentiation on a open set>] on [eq: <reference|eq 16.155>] proves
+        that\ 
+
+        <\equation>
+          <label|eq 16.159>U\<subseteq\>\<frak-D\><rsup|n>f<text| and
+          >U\<subseteq\>\<frak-D\><rsup|n>g
+        </equation>
+
+        Now <math|\<forall\>x\<in\>U> we have\ 
+
+        <\eqnarray*>
+          <tformat|<table|<row|<cell|<around*|(|D<rsup|<around*|[|n|]>><around*|(|f+g|)>|)><rsub|\|U><around*|(|x|)>>|<cell|<below|=|<text|[eq:
+          <reference|eq 16.158>]>>>|<cell|D<rsup|<around*|[|n|]>><around*|(|f+g|)><around*|(|x|)>>>|<row|<cell|>|<cell|<below|=|<text|[definition:
+          <reference|diff higher order differentiation>]>>>|<cell|D<rsup|<around*|[|n|]>><rsub|x><around*|(|f+g|)>>>|<row|<cell|>|<cell|<below|=|<text|[eq:
+          <reference|eq 16.157>]>>>|<cell|D<rsup|<around*|[|n|]>><rsub|x>f+D<rsup|<around*|[|n|]>><rsub|x>g>>|<row|<cell|>|<cell|<below|=|<text|[definition:
+          <reference|diff higher order differentiation>]>>>|<cell|D<rsup|<around*|[|n|]>>f<around*|(|x|)>+D<rsup|<around*|[|n|]>>g<around*|(|x|)>>>|<row|<cell|>|<cell|<below|=|<text|[eq:
+          <reference|eq 16.159>]>>>|<cell|<around*|(|D<rsup|<around*|[|n|]>>f|)><rsub|\|U><around*|(|x|)>+<around*|(|D<rsup|<around*|[|n|]>>g|)><rsub|\|U><around*|(|x|)>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|<around*|(|D<rsup|<around*|[|n|]>>f|)><rsub|\|U>+<around*|(|D<rsup|<around*|[|n|]>>g|)><rsub|\|U>|)><around*|(|x|)>>>>>
+        </eqnarray*>
+
+        which proves that\ 
+
+        <\equation>
+          <label|eq 16.160><around*|(|D<rsup|<around*|[|n|]>><around*|(|f+g|)>|)><rsub|\|U>=<around*|(|D<rsup|<around*|[|n|]>>f|)><rsub|\|U>+<around*|(|D<rsup|<around*|[|n|]>>g|)><rsub|\|U>
+        </equation>
+
+        As <math|\<forall\>x\<in\>U> <math|D<rsup|<around*|[|n|]>>f,D<rsup|<around*|[|n|]>>g>
+        are continuous at <math|x> [see eq: <reference|eq 16.156>] it follows
+        from [theorem: <reference|continuity and subspace topology (1)>] that
+        <math|\<forall\>x\<in\>U> <math|<around*|(|D<rsup|<around*|[|n|]>>f|)><rsub|\|U>,<around*|(|D<rsup|<around*|[|n|]>>g|)><rsub|\|U>>
+        are continuous at <math|x>. Using this result on [eq: <reference|eq
+        16.100>] proves that\ 
 
         <\equation*>
-          <around*|(|D<rsup|<around*|[|n|]>><around*|(|f+g|)>|)><rsub|\|U><text|
-          is continuous>
+          \<forall\>x\<in\>U<text| ><around*|(|D<rsup|<around*|[|n|]>><around*|(|f+g|)>|)><rsub|\|U><text|
+          is continuous at >x
         </equation*>
 
-        Hence we have that\ 
+        Using now [theorem: <reference|continuity and subspace topology (6)>]
+        on the above proves that\ 
 
         <\equation*>
-          f+g<text| is of class >C<rsup|n><text| on >U
+          \<forall\>x\<in\>U<text| >D<rsup|<around*|[|n|]>><around*|(|f+g|)><text|
+          is continuous at >x
+        </equation*>
+
+        As by [eq: <reference|eq 16.157>]
+
+        <\equation*>
+          \<forall\>x\<in\>U<text| ><around*|(|f+g|)><text| is >n<text|-times
+          differentiable at >x
+        </equation*>
+
+        it follows then from [definitions: <reference|diff class C^n at a
+        point>, <reference|diff class C^n on a open set>] that
+
+        <\equation*>
+          f+g<text| is >C<rsup|n><text| on >U
         </equation*>
       </description>
 
@@ -12180,61 +12226,108 @@
         <math|k+1\<in\>S>.
       </description>
 
-      <item>As <math|f> is of class <math|C<rsup|n>> on <math|U> we have by
-      [definition: <reference|diff class C^n>] two cases to consider:
+      <item>We have for <math|n\<in\>\<bbb-N\><rsub|0>> two cases to
+      consider:\ 
 
       <\description>
-        <item*|<math|n=0>>Then <math|f> is continuous so that by [theorem:
-        <reference|continuity of sum of continuous functions>]
-        \ <math|\<alpha\>\<cdot\>f> is continuous which proves that
-        <math|\<alpha\>\<cdot\>f> is of class <math|C<rsup|0>> on <math|U>.
-
-        <item*|<math|1\<less\>n>>Then <math|f> is <math|n>-times
-        differentiable on <math|U>[or equivalently
-        <math|U\<subseteq\>\<frak-D\><rsup|n><rsub|f>>] and
-        <math|<around*|(|D<rsup|<around*|[|n|]>>f|)><rsub|\|U>> is
-        continuous. Hence <math|\<forall\>x\<in\>U> we have that <math|f> is
-        <math|n>-times differentiable at <math|x> which by (3) proves that
-        <math|\<alpha\>\<cdot\>f> is <math|n>-times differentiable at
-        <math|x> with <math|D<rsup|<around*|[|n|]>><rsub|x><around*|(|\<alpha\>\<cdot\>f|)>=\<alpha\>\<cdot\>D<rsup|<around*|[|n|]>><rsub|x>f>.
-        In other words using [definition: <reference|diff higher order
-        differentiation on a open set>]
+        <item*|<math|n=0>>As <math|f> is <math|C<rsup|0>> on <math|U> it
+        follows from \ [definitions: <reference|diff class C^n at a point>,
+        <reference|diff class C^n on a open set>] that\ 
 
         <\equation*>
-          \<alpha\>\<cdot\>f<text| is >n<text|-times differentiable on
-          >U<text| or equivalently >U\<subseteq\>\<frak-D\><rsup|n><rsub|\<alpha\>\<cdot\>f>
+          \<forall\>x\<in\>U<text| >f<text| i continuous at >x
         </equation*>
 
-        \;
-
-        and using [definition: <reference|diff higher order differentiation>]\ 
+        Using [theorem: <reference|continuity of sum of continuous
+        functions>] on the above proves then that\ 
 
         <\equation*>
-          \<forall\>x\<in\>U<text| we have
-          >D<rsup|<around*|[|n|]>><rsub|><around*|(|\<alpha\>\<cdot\>f|)><around*|(|x|)>=\<alpha\>\<cdot\>D<rsup|<around*|[|n|]>>f<around*|(|x|)>
+          \<forall\>x\<in\>U<text| >\<alpha\>\<cdot\>f<text| is continuous at
+          >x
         </equation*>
 
-        so that\ 
+        Hence using [definitions: <reference|diff class C^n at a point>,
+        <reference|diff class C^n on a open set>] again it follows that\ 
 
         <\equation*>
-          <around*|(|D<rsup|<around*|[|n|]>><around*|(|\<alpha\>\<cdot\>f|)>|)><rsub|\|U>=\<alpha\>*\<cdot\><around*|(|D<rsup|<around*|[|n|]>>f|)><rsub|\|U>
+          \<alpha\>\<cdot\>f<text| is >C<rsup|0><text| on >U
         </equation*>
 
-        \ As <math|<around*|(|D<rsup|<around*|[|n|]>>f|)><rsub|\|U>> is
-        continuous it follows from [theorem: <reference|continuity of sum of
-        continuous functions>] that <math|\<alpha\>\<cdot\><around*|(|D<rsup|<around*|[|n|]>>f|)><rsub|\|U>>
-        is continuous which by the above proves that
+        <item*|<math|n\<in\>\<bbb-N\>>>As <math|f> is <math|C<rsup|n>> on
+        <math|U> it follows from [definitions: <reference|diff class C^n at a
+        point>, <reference|diff class C^n on a open set>] that\ 
+
+        <\equation>
+          <label|eq 16.161>\<forall\>x\<in\>U<text| >f<text| is
+          >n<text|-times differentiable at >x<text| and
+          >D<rsup|<around*|[|n|]>>f<text| is continuous at >x
+        </equation>
+
+        Using (3) on the above it follows that\ 
+
+        <\equation>
+          <label|eq 16.162>\<forall\>x\<in\>U<text| >\<alpha\>\<cdot\>f<text|
+          is differentiable at >x<text| with
+          >D<rsup|<around*|[|n|]>><rsub|x><around*|(|\<alpha\>\<cdot\>f|)>=\<alpha\>\<cdot\>D<rsup|<around*|[|n|]>><rsub|x>f
+        </equation>
+
+        Using [definition: <reference|diff higher order differentiation on a
+        open set>] on [eqs: <reference|eq 16.161>, <reference|eq 16.102>] it
+        follows that\ 
+
+        <\equation*>
+          <label|eq 16.163>U\<subseteq\>\<frak-D\><rsup|n><rsub|f><text| and
+          >U\<subseteq\>\<frak-D\><rsup|n><rsub|\<alpha\>\<cdot\>f>
+        </equation*>
+
+        Let <math|x\<in\>U> then we have\ 
+
+        <\eqnarray*>
+          <tformat|<table|<row|<cell|<around*|(|D<rsup|<around*|[|n|]>><around*|(|\<alpha\>\<cdot\>f|)>|)><rsub|\|U><around*|(|x|)>>|<cell|<below|=|<text|[eq:
+          <reference|eq 16.163>]>>>|<cell|D<rsup|<around*|[|n|]>><around*|(|\<alpha\>\<cdot\>f|)><around*|(|x|)>>>|<row|<cell|>|<cell|<below|=|<text|[definition:
+          <reference|diff higher order differentiation>]>>>|<cell|D<rsup|<around*|[|n|]>><rsub|x><around*|(|\<alpha\>\<cdot\>f|)>>>|<row|<cell|>|<cell|<below|=|<text|[eq:
+          <reference|eq 16.162>]>>>|<cell|\<alpha\>\<cdot\>D<rsup|<around*|[|n|]>><rsub|x>f>>|<row|<cell|>|<cell|<below|=|<text|[definition:
+          <reference|diff higher order differentiation>]>>>|<cell|\<alpha\>\<cdot\>D<rsup|<around*|[|n|]>>f<around*|(|x|)>>>|<row|<cell|>|<cell|<below|=|<text|[eq:
+          <reference|eq 16.163>]>>>|<cell|\<alpha\>\<cdot\><around*|(|D<rsup|<around*|[|n|]>>f|)><rsub|\|U><around*|(|x|)>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|\<alpha\>\<cdot\><around*|(|D<rsup|<around*|[|n|]>>f|)><rsub|\|U>|)><around*|(|x|)>>>>>
+        </eqnarray*>
+
+        which proves that\ 
+
+        <\equation>
+          <label|eq 16.164><around*|(|D<rsup|<around*|[|n|]>><around*|(|\<alpha\>\<cdot\>f|)>|)><rsub|\|U>=\<alpha\>\<cdot\><around*|(|D<rsup|<around*|[|n|]>>f|)><rsub|\|U>
+        </equation>
+
+        As by [eq: <reference|eq 16.161>] <math|\<forall\>x\<in\>U>
+        <math|D<rsup|<around*|[|n|]>>f> is continuous at <math|x> it follows
+        from [theorem: <reference|continuity and subspace topology (1)>] that
+        <math|\<forall\>x\<in\>U> <math|<around*|(|D<rsup|<around*|[|n|]>>f|)><rsub|\|U>>
+        is continuous at <math|x>. Using this on [eq: <reference|eq 16.164>]
+        proves that <math|\<forall\>x\<in\>A>
         <math|<around*|(|D<rsup|<around*|[|n|]>><around*|(|\<alpha\>\<cdot\>f|)>|)><rsub|\|U>>
-        is continuous. Hence we have that\ 
+        is continuous at <math|x>. Hence we have by [theorem:
+        <reference|continuity and subspace topology (6)>] that\ 
 
         <\equation*>
-          \<alpha\>\<cdot\>f<text| is of class >C<rsup|n><text| on >U
+          \<forall\>x\<in\>U<text| >D<rsup|<around*|[|n|]>><around*|(|\<alpha\>\<cdot\>f|)><text|
+          is continuous at >x
+        </equation*>
+
+        Recall that by [eq: <reference|eq 16.162>]\ 
+
+        <\equation*>
+          \<forall\>x\<in\>U<text| >\<alpha\>\<cdot\>f<text| is
+          >n<text|-times differentiable at >x
+        </equation*>
+
+        Hence using [definitions: <reference|diff class C^n at a point>,
+        <reference|diff class C^n on a open set>]\ 
+
+        <\equation*>
+          \<alpha\>\<cdot\>f<text| is >C<rsup|n><text| on >U
         </equation*>
       </description>
     </enumerate>
   </proof>
-
-  \;
 
   <subsection|Examples of <math|\<infty\>>-times differentiable functions>
 
@@ -12242,6 +12335,8 @@
   or equivalent functions that are of class <math|C<rsup|\<infty\>>> or
   equivalently <math|\<infty\>>-times differentiable [see theorem:
   <reference|diff C-infinity condition>].
+
+  TODO
 
   <\example>
     <label|diff constant function is infinitely times differentiable>Let
@@ -33505,7 +33600,7 @@
     <associate|conjecture 16.252|<tuple|16.376|?>>
     <associate|continuity limit of composition of linear
     maps|<tuple|16.343|?>>
-    <associate|convention 16.161|<tuple|16.161|?>>
+    <associate|convention 16.161|<tuple|16.160|?>>
     <associate|convergence of a function to a point|<tuple|16.3|?>>
     <associate|corollary 16.50.192|<tuple|16.125|?>>
     <associate|diff (f+g)'=f'+g'|<tuple|16.44|?>>
@@ -33561,15 +33656,16 @@
     <associate|diff chain rule calculus|<tuple|16.80|?>>
     <associate|diff chain rule higher order|<tuple|16.215|?>>
     <associate|diff chain rule higher order class|<tuple|16.216|?>>
-    <associate|diff class C^@@ at a point|<tuple|16.163|?>>
+    <associate|diff class C^@@ at a point|<tuple|16.162|?>>
     <associate|diff class C^m is equivalent with continuous partial
     differentials|<tuple|16.316|?>>
     <associate|diff class C^n (2)|<tuple|16.166|?>>
     <associate|diff class C^n (domain)|<tuple|16.165|?>>
-    <associate|diff class C^n at a point|<tuple|16.162|?>>
+    <associate|diff class C^n at a point|<tuple|16.161|?>>
     <associate|diff class C^n is equivalent with continuous
     derivatives|<tuple|16.330|?>>
-    <associate|diff class C^n on a open set|<tuple|16.164|?>>
+    <associate|diff class C^n on a open set|<tuple|16.163|?>>
+    <associate|diff class C^n on a open set (1)|<tuple|16.164|?>>
     <associate|diff class C^n sub-sets|<tuple|16.171|?>>
     <associate|diff composition with a linear mapping|<tuple|16.81|?>>
     <associate|diff constant function and partial
@@ -33665,7 +33761,7 @@
     <associate|diff higher order differentiation|<tuple|16.148|?>>
     <associate|diff higher order differentiation (1)|<tuple|16.152|?>>
     <associate|diff higher order differentiation (2)|<tuple|16.145|?>>
-    <associate|diff higher order differentiation (4)|<tuple|16.156|?>>
+    <associate|diff higher order differentiation (4)|<tuple|16.155|?>>
     <associate|diff higher order differentiation and vector
     functions|<tuple|16.211|?>>
     <associate|diff higher order differentiation classes|<tuple|16.212|?>>
@@ -33673,15 +33769,15 @@
     derivates|<tuple|16.333|?>>
     <associate|diff higher order differentiation implies higher order partial
     differation (1)|<tuple|16.298|?>>
-    <associate|diff higher order differentiation is local|<tuple|16.157|?>>
+    <associate|diff higher order differentiation is local|<tuple|16.156|?>>
     <associate|diff higher order differentiation is local
-    (1)|<tuple|16.159|?>>
+    (1)|<tuple|16.158|?>>
     <associate|diff higher order differentiation is local
     (2)|<tuple|16.169|?>>
     <associate|diff higher order differentiation on a open
     set|<tuple|16.153|?>>
     <associate|diff higher order differentiation on a open set
-    condition|<tuple|16.160|?>>
+    condition|<tuple|16.159|?>>
     <associate|diff higher order partial derivative (1)|<tuple|16.320|?>>
     <associate|diff higher order partial derivative (3)|<tuple|16.321|?>>
     <associate|diff higher order partial derivative (4)|<tuple|16.322|?>>
@@ -33787,7 +33883,7 @@
     <associate|diff vector functions (1)|<tuple|16.112|?>>
     <associate|diff vector functions (2)|<tuple|16.114|?>>
     <associate|diff vector functions and linearity|<tuple|16.111|?>>
-    <associate|eq 14.411.143|<tuple|16.565|?>>
+    <associate|eq 14.411.143|<tuple|16.570|?>>
     <associate|eq 16.1.177|<tuple|16.20|?>>
     <associate|eq 16.1.2|<tuple|16.1|?>>
     <associate|eq 16.10.178|<tuple|16.29|?>>
@@ -33826,516 +33922,522 @@
     <associate|eq 16.12.178|<tuple|16.31|?>>
     <associate|eq 16.12.5|<tuple|16.12|?>>
     <associate|eq 16.120.1|<tuple|16.126|?>>
-    <associate|eq 16.120.11|<tuple|16.140|?>>
     <associate|eq 16.121.1|<tuple|16.127|?>>
-    <associate|eq 16.121.11|<tuple|16.141|?>>
     <associate|eq 16.121.6|<tuple|16.79|?>>
     <associate|eq 16.122.1|<tuple|16.128|?>>
-    <associate|eq 16.122.11|<tuple|16.142|?>>
-    <associate|eq 16.122.12|<tuple|16.151|?>>
-    <associate|eq 16.122.194|<tuple|16.312|?>>
+    <associate|eq 16.122.12|<tuple|16.147|?>>
+    <associate|eq 16.122.194|<tuple|16.317|?>>
     <associate|eq 16.123.1|<tuple|16.129|?>>
-    <associate|eq 16.123.11|<tuple|16.143|?>>
-    <associate|eq 16.123.12|<tuple|16.152|?>>
-    <associate|eq 16.123.194|<tuple|16.313|?>>
-    <associate|eq 16.123.195|<tuple|16.230|?>>
+    <associate|eq 16.123.12|<tuple|16.148|?>>
+    <associate|eq 16.123.194|<tuple|16.318|?>>
+    <associate|eq 16.123.195|<tuple|16.235|?>>
     <associate|eq 16.124.1|<tuple|16.130|?>>
-    <associate|eq 16.124.11|<tuple|16.144|?>>
-    <associate|eq 16.124.12|<tuple|16.153|?>>
-    <associate|eq 16.124.194|<tuple|16.314|?>>
-    <associate|eq 16.124.195|<tuple|16.231|?>>
-    <associate|eq 16.125.11|<tuple|16.145|?>>
-    <associate|eq 16.125.12|<tuple|16.154|?>>
-    <associate|eq 16.125.194|<tuple|16.315|?>>
-    <associate|eq 16.125.195|<tuple|16.232|?>>
-    <associate|eq 16.126.11|<tuple|16.146|?>>
-    <associate|eq 16.126.195|<tuple|16.233|?>>
-    <associate|eq 16.126\<point\>12|<tuple|16.155|?>>
-    <associate|eq 16.127.11|<tuple|16.147|?>>
-    <associate|eq 16.127.12|<tuple|16.156|?>>
-    <associate|eq 16.127.195|<tuple|16.234|?>>
-    <associate|eq 16.128.11|<tuple|16.148|?>>
-    <associate|eq 16.128.12|<tuple|16.157|?>>
-    <associate|eq 16.128.195|<tuple|16.235|?>>
-    <associate|eq 16.129.11|<tuple|16.149|?>>
-    <associate|eq 16.129.12|<tuple|16.158|?>>
-    <associate|eq 16.129.195|<tuple|16.236|?>>
+    <associate|eq 16.124.11|<tuple|16.140|?>>
+    <associate|eq 16.124.12|<tuple|16.149|?>>
+    <associate|eq 16.124.194|<tuple|16.319|?>>
+    <associate|eq 16.124.195|<tuple|16.236|?>>
+    <associate|eq 16.125.11|<tuple|16.141|?>>
+    <associate|eq 16.125.12|<tuple|16.150|?>>
+    <associate|eq 16.125.194|<tuple|16.320|?>>
+    <associate|eq 16.125.195|<tuple|16.237|?>>
+    <associate|eq 16.126.11|<tuple|16.142|?>>
+    <associate|eq 16.126.195|<tuple|16.238|?>>
+    <associate|eq 16.126\<point\>12|<tuple|16.151|?>>
+    <associate|eq 16.127.11|<tuple|16.143|?>>
+    <associate|eq 16.127.12|<tuple|16.152|?>>
+    <associate|eq 16.127.195|<tuple|16.239|?>>
+    <associate|eq 16.128.11|<tuple|16.144|?>>
+    <associate|eq 16.128.12|<tuple|16.153|?>>
+    <associate|eq 16.128.195|<tuple|16.240|?>>
+    <associate|eq 16.129.11|<tuple|16.145|?>>
+    <associate|eq 16.129.12|<tuple|16.154|?>>
+    <associate|eq 16.129.195|<tuple|16.241|?>>
     <associate|eq 16.13.178|<tuple|16.32|?>>
-    <associate|eq 16.130.12|<tuple|16.159|?>>
-    <associate|eq 16.130.195|<tuple|16.237|?>>
-    <associate|eq 16.130\<point\>11|<tuple|16.150|?>>
+    <associate|eq 16.130.12|<tuple|16.164|?>>
+    <associate|eq 16.130.195|<tuple|16.242|?>>
+    <associate|eq 16.130\<point\>11|<tuple|16.146|?>>
     <associate|eq 16.131.11|<tuple|16.95|?>>
-    <associate|eq 16.131.12|<tuple|16.160|?>>
-    <associate|eq 16.131.195|<tuple|16.241|?>>
-    <associate|eq 16.133.12|<tuple|16.163|?>>
-    <associate|eq 16.13412|<tuple|16.164|?>>
-    <associate|eq 16.137.13|<tuple|16.167|?>>
+    <associate|eq 16.131.12|<tuple|16.165|?>>
+    <associate|eq 16.131.195|<tuple|16.246|?>>
+    <associate|eq 16.133.12|<tuple|16.168|?>>
+    <associate|eq 16.13412|<tuple|16.169|?>>
+    <associate|eq 16.137.13|<tuple|16.172|?>>
     <associate|eq 16.138|<tuple|16.138|?>>
-    <associate|eq 16.138.13|<tuple|16.168|?>>
+    <associate|eq 16.138.13|<tuple|16.173|?>>
     <associate|eq 16.139|<tuple|16.139|?>>
-    <associate|eq 16.139.13|<tuple|16.169|?>>
+    <associate|eq 16.139.13|<tuple|16.174|?>>
     <associate|eq 16.14.178|<tuple|16.33|?>>
-    <associate|eq 16.140.13|<tuple|16.170|?>>
-    <associate|eq 16.141.13|<tuple|16.172|?>>
-    <associate|eq 16.142.13|<tuple|16.174|?>>
-    <associate|eq 16.142.13.1|<tuple|16.173|?>>
-    <associate|eq 16.143.13|<tuple|16.175|?>>
-    <associate|eq 16.145.13|<tuple|16.176|?>>
-    <associate|eq 16.145.17|<tuple|16.171|?>>
-    <associate|eq 16.146.13|<tuple|16.177|?>>
-    <associate|eq 16.147.13|<tuple|16.178|?>>
-    <associate|eq 16.148.13|<tuple|16.180|?>>
+    <associate|eq 16.140.13|<tuple|16.175|?>>
+    <associate|eq 16.141.13|<tuple|16.177|?>>
+    <associate|eq 16.142.13|<tuple|16.179|?>>
+    <associate|eq 16.142.13.1|<tuple|16.178|?>>
+    <associate|eq 16.143.13|<tuple|16.180|?>>
+    <associate|eq 16.145.13|<tuple|16.181|?>>
+    <associate|eq 16.145.17|<tuple|16.176|?>>
+    <associate|eq 16.146.13|<tuple|16.182|?>>
+    <associate|eq 16.147.13|<tuple|16.183|?>>
+    <associate|eq 16.148.13|<tuple|16.185|?>>
     <associate|eq 16.15.178|<tuple|16.34|?>>
-    <associate|eq 16.150.152|<tuple|16.242|?>>
+    <associate|eq 16.150.152|<tuple|16.247|?>>
     <associate|eq 16.150.7|<tuple|16.108|?>>
-    <associate|eq 16.151.152|<tuple|16.243|?>>
-    <associate|eq 16.152.15|<tuple|16.179|?>>
-    <associate|eq 16.154.16|<tuple|16.181|?>>
-    <associate|eq 16.156.315|<tuple|16.182|?>>
-    <associate|eq 16.157.15|<tuple|16.183|?>>
-    <associate|eq 16.158.15|<tuple|16.184|?>>
-    <associate|eq 16.158.29|<tuple|16.162|?>>
-    <associate|eq 16.159.15|<tuple|16.185|?>>
-    <associate|eq 16.159.16|<tuple|16.186|?>>
+    <associate|eq 16.151.152|<tuple|16.248|?>>
+    <associate|eq 16.152.15|<tuple|16.184|?>>
+    <associate|eq 16.154.16|<tuple|16.186|?>>
+    <associate|eq 16.155|<tuple|16.155|?>>
+    <associate|eq 16.156|<tuple|16.156|?>>
+    <associate|eq 16.156.315|<tuple|16.187|?>>
+    <associate|eq 16.157|<tuple|16.157|?>>
+    <associate|eq 16.157.15|<tuple|16.188|?>>
+    <associate|eq 16.158|<tuple|16.158|?>>
+    <associate|eq 16.158.15|<tuple|16.189|?>>
+    <associate|eq 16.158.29|<tuple|16.167|?>>
+    <associate|eq 16.159|<tuple|16.159|?>>
+    <associate|eq 16.159.15|<tuple|16.190|?>>
+    <associate|eq 16.159.16|<tuple|16.191|?>>
     <associate|eq 16.16.180|<tuple|16.64|?>>
-    <associate|eq 16.160.15|<tuple|16.187|?>>
-    <associate|eq 16.161.16|<tuple|16.188|?>>
-    <associate|eq 16.162.16|<tuple|16.189|?>>
-    <associate|eq 16.163.16|<tuple|16.190|?>>
-    <associate|eq 16.164.16|<tuple|16.191|?>>
-    <associate|eq 16.165.16|<tuple|16.192|?>>
-    <associate|eq 16.166.16|<tuple|16.193|?>>
-    <associate|eq 16.167.16|<tuple|16.194|?>>
-    <associate|eq 16.168.16|<tuple|16.195|?>>
-    <associate|eq 16.169.16|<tuple|16.196|?>>
+    <associate|eq 16.160|<tuple|16.160|?>>
+    <associate|eq 16.160.15|<tuple|16.192|?>>
+    <associate|eq 16.161|<tuple|16.161|?>>
+    <associate|eq 16.161.16|<tuple|16.193|?>>
+    <associate|eq 16.162|<tuple|16.162|?>>
+    <associate|eq 16.162.16|<tuple|16.194|?>>
+    <associate|eq 16.163|<tuple|16.162|?>>
+    <associate|eq 16.163.16|<tuple|16.195|?>>
+    <associate|eq 16.164|<tuple|16.163|?>>
+    <associate|eq 16.164.16|<tuple|16.196|?>>
+    <associate|eq 16.165.16|<tuple|16.197|?>>
+    <associate|eq 16.166.16|<tuple|16.198|?>>
+    <associate|eq 16.167.16|<tuple|16.199|?>>
+    <associate|eq 16.168.16|<tuple|16.200|?>>
+    <associate|eq 16.169.16|<tuple|16.201|?>>
     <associate|eq 16.17.180|<tuple|16.65|?>>
-    <associate|eq 16.170.16|<tuple|16.197|?>>
-    <associate|eq 16.171.16|<tuple|16.198|?>>
-    <associate|eq 16.173.16|<tuple|16.199|?>>
-    <associate|eq 16.174.16|<tuple|16.200|?>>
-    <associate|eq 16.175.16|<tuple|16.201|?>>
+    <associate|eq 16.170.16|<tuple|16.202|?>>
+    <associate|eq 16.171.16|<tuple|16.203|?>>
+    <associate|eq 16.173.16|<tuple|16.204|?>>
+    <associate|eq 16.174.16|<tuple|16.205|?>>
+    <associate|eq 16.175.16|<tuple|16.206|?>>
     <associate|eq 16.176.211|<tuple|16.276|?>>
-    <associate|eq 16.177.16|<tuple|16.202|?>>
-    <associate|eq 16.178.16|<tuple|16.203|?>>
-    <associate|eq 16.179.16|<tuple|16.204|?>>
-    <associate|eq 16.179.200|<tuple|16.254|?>>
+    <associate|eq 16.177.16|<tuple|16.207|?>>
+    <associate|eq 16.178.16|<tuple|16.208|?>>
+    <associate|eq 16.179.16|<tuple|16.209|?>>
+    <associate|eq 16.179.200|<tuple|16.259|?>>
     <associate|eq 16.18.179|<tuple|16.41|?>>
     <associate|eq 16.18.180|<tuple|16.66|?>>
     <associate|eq 16.18.5|<tuple|16.22|?>>
-    <associate|eq 16.180.16|<tuple|16.205|?>>
-    <associate|eq 16.180.200|<tuple|16.255|?>>
-    <associate|eq 16.181.16|<tuple|16.206|?>>
-    <associate|eq 16.181.200|<tuple|16.256|?>>
-    <associate|eq 16.182.16|<tuple|16.207|?>>
-    <associate|eq 16.183\<point\>16|<tuple|16.208|?>>
-    <associate|eq 16.184.16|<tuple|16.209|?>>
-    <associate|eq 16.185.16|<tuple|16.210|?>>
-    <associate|eq 16.186.16|<tuple|16.211|?>>
-    <associate|eq 16.187.16|<tuple|16.212|?>>
-    <associate|eq 16.187.200|<tuple|16.264|?>>
-    <associate|eq 16.188.16|<tuple|16.213|?>>
-    <associate|eq 16.189.16|<tuple|16.214|?>>
+    <associate|eq 16.180.16|<tuple|16.210|?>>
+    <associate|eq 16.180.200|<tuple|16.260|?>>
+    <associate|eq 16.181.16|<tuple|16.211|?>>
+    <associate|eq 16.181.200|<tuple|16.261|?>>
+    <associate|eq 16.182.16|<tuple|16.212|?>>
+    <associate|eq 16.183\<point\>16|<tuple|16.213|?>>
+    <associate|eq 16.184.16|<tuple|16.214|?>>
+    <associate|eq 16.185.16|<tuple|16.215|?>>
+    <associate|eq 16.186.16|<tuple|16.216|?>>
+    <associate|eq 16.187.16|<tuple|16.217|?>>
+    <associate|eq 16.187.200|<tuple|16.269|?>>
+    <associate|eq 16.188.16|<tuple|16.218|?>>
+    <associate|eq 16.189.16|<tuple|16.219|?>>
     <associate|eq 16.19.179|<tuple|16.42|?>>
     <associate|eq 16.19.180|<tuple|16.67|?>>
-    <associate|eq 16.190.16|<tuple|16.215|?>>
-    <associate|eq 16.191.16|<tuple|16.216|?>>
-    <associate|eq 16.192.16|<tuple|16.217|?>>
-    <associate|eq 16.193.16|<tuple|16.218|?>>
-    <associate|eq 16.194.16|<tuple|16.219|?>>
-    <associate|eq 16.194.201|<tuple|16.274|?>>
-    <associate|eq 16.195.201|<tuple|16.275|?>>
+    <associate|eq 16.190.16|<tuple|16.220|?>>
+    <associate|eq 16.191.16|<tuple|16.221|?>>
+    <associate|eq 16.192.16|<tuple|16.222|?>>
+    <associate|eq 16.193.16|<tuple|16.223|?>>
+    <associate|eq 16.194.16|<tuple|16.224|?>>
+    <associate|eq 16.194.201|<tuple|16.279|?>>
+    <associate|eq 16.195.201|<tuple|16.280|?>>
     <associate|eq 16.2.177|<tuple|16.21|?>>
     <associate|eq 16.2.2|<tuple|16.2|?>>
     <associate|eq 16.20.178|<tuple|16.57|?>>
     <associate|eq 16.20.181|<tuple|16.68|?>>
-    <associate|eq 16.20317|<tuple|16.346|?>>
+    <associate|eq 16.20317|<tuple|16.351|?>>
     <associate|eq 16.21.5|<tuple|16.25|?>>
-    <associate|eq 16.211.1|<tuple|16.220|?>>
-    <associate|eq 16.212.1|<tuple|16.222|?>>
-    <associate|eq 16.212.2|<tuple|16.221|?>>
-    <associate|eq 16.212.203|<tuple|16.292|?>>
-    <associate|eq 16.213.1|<tuple|16.223|?>>
-    <associate|eq 16.213.203|<tuple|16.293|?>>
-    <associate|eq 16.214.1|<tuple|16.224|?>>
-    <associate|eq 16.214.203|<tuple|16.294|?>>
-    <associate|eq 16.215.1|<tuple|16.225|?>>
-    <associate|eq 16.215.17|<tuple|16.251|?>>
-    <associate|eq 16.215.203|<tuple|16.295|?>>
-    <associate|eq 16.216.1|<tuple|16.226|?>>
-    <associate|eq 16.216.203|<tuple|16.296|?>>
-    <associate|eq 16.217.1|<tuple|16.227|?>>
-    <associate|eq 16.217.203|<tuple|16.298|?>>
-    <associate|eq 16.217.204|<tuple|16.297|?>>
-    <associate|eq 16.218.1|<tuple|16.228|?>>
-    <associate|eq 16.218.203|<tuple|16.299|?>>
-    <associate|eq 16.219.1|<tuple|16.229|?>>
-    <associate|eq 16.219.203|<tuple|16.300|?>>
-    <associate|eq 16.220.203|<tuple|16.301|?>>
-    <associate|eq 16.221.203|<tuple|16.302|?>>
-    <associate|eq 16.223.204|<tuple|16.303|?>>
-    <associate|eq 16.224.17|<tuple|16.260|?>>
-    <associate|eq 16.224.204|<tuple|16.304|?>>
-    <associate|eq 16.225.17|<tuple|16.261|?>>
-    <associate|eq 16.225.204|<tuple|16.306|?>>
-    <associate|eq 16.225.205|<tuple|16.305|?>>
-    <associate|eq 16.226.141|<tuple|16.311|?>>
-    <associate|eq 16.226.17|<tuple|16.262|?>>
-    <associate|eq 16.226.204|<tuple|16.307|?>>
-    <associate|eq 16.227.17|<tuple|16.263|?>>
-    <associate|eq 16.227.204|<tuple|16.308|?>>
-    <associate|eq 16.228.204|<tuple|16.309|?>>
-    <associate|eq 16.229.17|<tuple|16.265|?>>
+    <associate|eq 16.211.1|<tuple|16.225|?>>
+    <associate|eq 16.212.1|<tuple|16.227|?>>
+    <associate|eq 16.212.2|<tuple|16.226|?>>
+    <associate|eq 16.212.203|<tuple|16.297|?>>
+    <associate|eq 16.213.1|<tuple|16.228|?>>
+    <associate|eq 16.213.203|<tuple|16.298|?>>
+    <associate|eq 16.214.1|<tuple|16.229|?>>
+    <associate|eq 16.214.203|<tuple|16.299|?>>
+    <associate|eq 16.215.1|<tuple|16.230|?>>
+    <associate|eq 16.215.17|<tuple|16.256|?>>
+    <associate|eq 16.215.203|<tuple|16.300|?>>
+    <associate|eq 16.216.1|<tuple|16.231|?>>
+    <associate|eq 16.216.203|<tuple|16.301|?>>
+    <associate|eq 16.217.1|<tuple|16.232|?>>
+    <associate|eq 16.217.203|<tuple|16.303|?>>
+    <associate|eq 16.217.204|<tuple|16.302|?>>
+    <associate|eq 16.218.1|<tuple|16.233|?>>
+    <associate|eq 16.218.203|<tuple|16.304|?>>
+    <associate|eq 16.219.1|<tuple|16.234|?>>
+    <associate|eq 16.219.203|<tuple|16.305|?>>
+    <associate|eq 16.220.203|<tuple|16.306|?>>
+    <associate|eq 16.221.203|<tuple|16.307|?>>
+    <associate|eq 16.223.204|<tuple|16.308|?>>
+    <associate|eq 16.224.17|<tuple|16.265|?>>
+    <associate|eq 16.224.204|<tuple|16.309|?>>
+    <associate|eq 16.225.17|<tuple|16.266|?>>
+    <associate|eq 16.225.204|<tuple|16.311|?>>
+    <associate|eq 16.225.205|<tuple|16.310|?>>
+    <associate|eq 16.226.141|<tuple|16.316|?>>
+    <associate|eq 16.226.17|<tuple|16.267|?>>
+    <associate|eq 16.226.204|<tuple|16.312|?>>
+    <associate|eq 16.227.17|<tuple|16.268|?>>
+    <associate|eq 16.227.204|<tuple|16.313|?>>
+    <associate|eq 16.228.204|<tuple|16.314|?>>
+    <associate|eq 16.229.17|<tuple|16.270|?>>
     <associate|eq 16.23.178|<tuple|16.61|?>>
-    <associate|eq 16.230.17|<tuple|16.266|?>>
-    <associate|eq 16.230.206|<tuple|16.310|?>>
-    <associate|eq 16.231.17|<tuple|16.267|?>>
-    <associate|eq 16.232.141|<tuple|16.317|?>>
-    <associate|eq 16.232.17|<tuple|16.268|?>>
-    <associate|eq 16.233.17|<tuple|16.269|?>>
-    <associate|eq 16.234.17|<tuple|16.270|?>>
-    <associate|eq 16.235.17|<tuple|16.271|?>>
-    <associate|eq 16.236.17|<tuple|16.272|?>>
-    <associate|eq 16.236.210|<tuple|16.316|?>>
-    <associate|eq 16.237.17|<tuple|16.273|?>>
-    <associate|eq 16.237.210|<tuple|16.318|?>>
-    <associate|eq 16.238.210|<tuple|16.319|?>>
-    <associate|eq 16.239.141|<tuple|16.324|?>>
+    <associate|eq 16.230.17|<tuple|16.271|?>>
+    <associate|eq 16.230.206|<tuple|16.315|?>>
+    <associate|eq 16.231.17|<tuple|16.272|?>>
+    <associate|eq 16.232.141|<tuple|16.322|?>>
+    <associate|eq 16.232.17|<tuple|16.273|?>>
+    <associate|eq 16.233.17|<tuple|16.274|?>>
+    <associate|eq 16.234.17|<tuple|16.275|?>>
+    <associate|eq 16.235.17|<tuple|16.276|?>>
+    <associate|eq 16.236.17|<tuple|16.277|?>>
+    <associate|eq 16.236.210|<tuple|16.321|?>>
+    <associate|eq 16.237.17|<tuple|16.278|?>>
+    <associate|eq 16.237.210|<tuple|16.323|?>>
+    <associate|eq 16.238.210|<tuple|16.324|?>>
+    <associate|eq 16.239.141|<tuple|16.329|?>>
     <associate|eq 16.24.178|<tuple|16.62|?>>
-    <associate|eq 16.242.310|<tuple|16.244|?>>
-    <associate|eq 16.243.310|<tuple|16.245|?>>
-    <associate|eq 16.244.310|<tuple|16.246|?>>
-    <associate|eq 16.245.210|<tuple|16.320|?>>
-    <associate|eq 16.245.310|<tuple|16.249|?>>
-    <associate|eq 16.245.310.1|<tuple|16.247|?>>
-    <associate|eq 16.246.210|<tuple|16.321|?>>
-    <associate|eq 16.246.310|<tuple|16.250|?>>
-    <associate|eq 16.246.310.1|<tuple|16.248|?>>
-    <associate|eq 16.247.210|<tuple|16.322|?>>
-    <associate|eq 16.248.210|<tuple|16.323|?>>
-    <associate|eq 16.249.210|<tuple|16.325|?>>
+    <associate|eq 16.242.310|<tuple|16.249|?>>
+    <associate|eq 16.243.310|<tuple|16.250|?>>
+    <associate|eq 16.244.310|<tuple|16.251|?>>
+    <associate|eq 16.245.210|<tuple|16.325|?>>
+    <associate|eq 16.245.310|<tuple|16.254|?>>
+    <associate|eq 16.245.310.1|<tuple|16.252|?>>
+    <associate|eq 16.246.210|<tuple|16.326|?>>
+    <associate|eq 16.246.310|<tuple|16.255|?>>
+    <associate|eq 16.246.310.1|<tuple|16.253|?>>
+    <associate|eq 16.247.210|<tuple|16.327|?>>
+    <associate|eq 16.248.210|<tuple|16.328|?>>
+    <associate|eq 16.249.210|<tuple|16.330|?>>
     <associate|eq 16.25.178|<tuple|16.63|?>>
     <associate|eq 16.25.4|<tuple|16.35|?>>
-    <associate|eq 16.250.210|<tuple|16.326|?>>
-    <associate|eq 16.250.23|<tuple|16.278|?>>
-    <associate|eq 16.251.210|<tuple|16.327|?>>
-    <associate|eq 16.252.210|<tuple|16.328|?>>
-    <associate|eq 16.253.210|<tuple|16.329|?>>
-    <associate|eq 16.254.210|<tuple|16.330|?>>
-    <associate|eq 16.255.210|<tuple|16.331|?>>
-    <associate|eq 16.255.312|<tuple|16.257|?>>
-    <associate|eq 16.256.210|<tuple|16.332|?>>
-    <associate|eq 16.256.312|<tuple|16.258|?>>
-    <associate|eq 16.257.210|<tuple|16.333|?>>
-    <associate|eq 16.257.312|<tuple|16.259|?>>
-    <associate|eq 16.258.210|<tuple|16.334|?>>
-    <associate|eq 16.259.210|<tuple|16.335|?>>
+    <associate|eq 16.250.210|<tuple|16.331|?>>
+    <associate|eq 16.250.23|<tuple|16.283|?>>
+    <associate|eq 16.251.210|<tuple|16.332|?>>
+    <associate|eq 16.252.210|<tuple|16.333|?>>
+    <associate|eq 16.253.210|<tuple|16.334|?>>
+    <associate|eq 16.254.210|<tuple|16.335|?>>
+    <associate|eq 16.255.210|<tuple|16.336|?>>
+    <associate|eq 16.255.312|<tuple|16.262|?>>
+    <associate|eq 16.256.210|<tuple|16.337|?>>
+    <associate|eq 16.256.312|<tuple|16.263|?>>
+    <associate|eq 16.257.210|<tuple|16.338|?>>
+    <associate|eq 16.257.312|<tuple|16.264|?>>
+    <associate|eq 16.258.210|<tuple|16.339|?>>
+    <associate|eq 16.259.210|<tuple|16.340|?>>
     <associate|eq 16.26.4|<tuple|16.36|?>>
-    <associate|eq 16.262.12|<tuple|16.238|?>>
-    <associate|eq 16.263.12|<tuple|16.239|?>>
-    <associate|eq 16.264.12|<tuple|16.240|?>>
+    <associate|eq 16.262.12|<tuple|16.243|?>>
+    <associate|eq 16.263.12|<tuple|16.244|?>>
+    <associate|eq 16.264.12|<tuple|16.245|?>>
     <associate|eq 16.27.4|<tuple|16.37|?>>
-    <associate|eq 16.272.12|<tuple|16.252|?>>
-    <associate|eq 16.273.12|<tuple|16.253|?>>
-    <associate|eq 16.275.142|<tuple|16.376|?>>
-    <associate|eq 16.279.124|<tuple|16.336|?>>
+    <associate|eq 16.272.12|<tuple|16.257|?>>
+    <associate|eq 16.273.12|<tuple|16.258|?>>
+    <associate|eq 16.275.142|<tuple|16.381|?>>
+    <associate|eq 16.279.124|<tuple|16.341|?>>
     <associate|eq 16.28.4|<tuple|16.38|?>>
-    <associate|eq 16.280.124|<tuple|16.337|?>>
-    <associate|eq 16.281.124|<tuple|16.338|?>>
-    <associate|eq 16.282.124|<tuple|16.339|?>>
+    <associate|eq 16.280.124|<tuple|16.342|?>>
+    <associate|eq 16.281.124|<tuple|16.343|?>>
+    <associate|eq 16.282.124|<tuple|16.344|?>>
     <associate|eq 16.282.125|<tuple|<with|mode|<quote|math>|k\<in\><around*|{|i+1,\<ldots\>,n|}>>|?>>
-    <associate|eq 16.283.124|<tuple|16.340|?>>
-    <associate|eq 16.284.124|<tuple|16.341|?>>
-    <associate|eq 16.284.126|<tuple|16.377|?>>
-    <associate|eq 16.285.124|<tuple|16.342|?>>
-    <associate|eq 16.285.126|<tuple|16.378|?>>
-    <associate|eq 16.286.124|<tuple|16.343|?>>
-    <associate|eq 16.286.126|<tuple|16.379|?>>
-    <associate|eq 16.287.126|<tuple|16.381|?>>
-    <associate|eq 16.288.126|<tuple|16.382|?>>
-    <associate|eq 16.289.126|<tuple|16.383|?>>
+    <associate|eq 16.283.124|<tuple|16.345|?>>
+    <associate|eq 16.284.124|<tuple|16.346|?>>
+    <associate|eq 16.284.126|<tuple|16.382|?>>
+    <associate|eq 16.285.124|<tuple|16.347|?>>
+    <associate|eq 16.285.126|<tuple|16.383|?>>
+    <associate|eq 16.286.124|<tuple|16.348|?>>
+    <associate|eq 16.286.126|<tuple|16.384|?>>
+    <associate|eq 16.287.126|<tuple|16.386|?>>
+    <associate|eq 16.288.126|<tuple|16.387|?>>
+    <associate|eq 16.289.126|<tuple|16.388|?>>
     <associate|eq 16.29.4|<tuple|16.40|?>>
-    <associate|eq 16.290.126|<tuple|16.384|?>>
-    <associate|eq 16.291.126|<tuple|16.385|?>>
-    <associate|eq 16.292.126|<tuple|16.386|?>>
-    <associate|eq 16.292.17|<tuple|16.344|?>>
-    <associate|eq 16.293.126|<tuple|16.387|?>>
-    <associate|eq 16.293.128|<tuple|16.388|?>>
-    <associate|eq 16.293.18|<tuple|16.345|?>>
-    <associate|eq 16.294.17|<tuple|16.347|?>>
-    <associate|eq 16.295.128|<tuple|16.389|?>>
-    <associate|eq 16.295.17|<tuple|16.348|?>>
-    <associate|eq 16.296.17|<tuple|16.349|?>>
-    <associate|eq 16.297.126|<tuple|16.390|?>>
-    <associate|eq 16.297.17|<tuple|16.350|?>>
-    <associate|eq 16.298.126|<tuple|16.391|?>>
-    <associate|eq 16.298.17|<tuple|16.351|?>>
-    <associate|eq 16.299.126|<tuple|16.392|?>>
-    <associate|eq 16.299.17|<tuple|16.352|?>>
+    <associate|eq 16.290.126|<tuple|16.389|?>>
+    <associate|eq 16.291.126|<tuple|16.390|?>>
+    <associate|eq 16.292.126|<tuple|16.391|?>>
+    <associate|eq 16.292.17|<tuple|16.349|?>>
+    <associate|eq 16.293.126|<tuple|16.392|?>>
+    <associate|eq 16.293.128|<tuple|16.393|?>>
+    <associate|eq 16.293.18|<tuple|16.350|?>>
+    <associate|eq 16.294.17|<tuple|16.352|?>>
+    <associate|eq 16.295.128|<tuple|16.394|?>>
+    <associate|eq 16.295.17|<tuple|16.353|?>>
+    <associate|eq 16.296.17|<tuple|16.354|?>>
+    <associate|eq 16.297.126|<tuple|16.395|?>>
+    <associate|eq 16.297.17|<tuple|16.355|?>>
+    <associate|eq 16.298.126|<tuple|16.396|?>>
+    <associate|eq 16.298.17|<tuple|16.356|?>>
+    <associate|eq 16.299.126|<tuple|16.397|?>>
+    <associate|eq 16.299.17|<tuple|16.357|?>>
     <associate|eq 16.3.177|<tuple|16.23|?>>
     <associate|eq 16.3.2|<tuple|16.3|?>>
-    <associate|eq 16.300.126|<tuple|16.393|?>>
-    <associate|eq 16.300.127|<tuple|16.394|?>>
-    <associate|eq 16.300.142|<tuple|16.535|?>>
-    <associate|eq 16.300.17|<tuple|16.353|?>>
-    <associate|eq 16.301.127|<tuple|16.395|?>>
-    <associate|eq 16.301.144|<tuple|16.449|?>>
-    <associate|eq 16.301.144.1|<tuple|16.448|?>>
-    <associate|eq 16.302.144|<tuple|16.450|?>>
-    <associate|eq 16.302.18|<tuple|16.354|?>>
-    <associate|eq 16.303.144|<tuple|16.451|?>>
-    <associate|eq 16.303.18|<tuple|16.355|?>>
-    <associate|eq 16.304.18|<tuple|16.356|?>>
-    <associate|eq 16.305.144|<tuple|16.452|?>>
-    <associate|eq 16.305.302|<tuple|16.276|?>>
-    <associate|eq 16.306.302|<tuple|16.277|?>>
-    <associate|eq 16.307.18|<tuple|16.359|?>>
-    <associate|eq 16.307.302|<tuple|16.279|?>>
-    <associate|eq 16.308.127|<tuple|16.454|?>>
-    <associate|eq 16.308.128|<tuple|16.453|?>>
-    <associate|eq 16.308.18|<tuple|16.360|?>>
-    <associate|eq 16.308.302|<tuple|16.280|?>>
-    <associate|eq 16.309.127|<tuple|16.455|?>>
-    <associate|eq 16.309.302|<tuple|16.281|?>>
-    <associate|eq 16.310.127|<tuple|16.457|?>>
-    <associate|eq 16.310.128|<tuple|16.456|?>>
-    <associate|eq 16.310.302|<tuple|16.282|?>>
-    <associate|eq 16.311.127|<tuple|16.458|?>>
-    <associate|eq 16.311.302|<tuple|16.283|?>>
-    <associate|eq 16.312.127|<tuple|16.459|?>>
-    <associate|eq 16.312.301|<tuple|16.284|?>>
-    <associate|eq 16.313.302|<tuple|16.285|?>>
-    <associate|eq 16.314.128|<tuple|16.460|?>>
-    <associate|eq 16.314.302|<tuple|16.286|?>>
-    <associate|eq 16.315.128|<tuple|16.461|?>>
-    <associate|eq 16.315.302|<tuple|16.287|?>>
-    <associate|eq 16.316.302|<tuple|16.289|?>>
-    <associate|eq 16.316.303|<tuple|16.288|?>>
-    <associate|eq 16.317.128|<tuple|16.462|?>>
-    <associate|eq 16.317.19|<tuple|16.369|?>>
-    <associate|eq 16.317.302|<tuple|16.290|?>>
-    <associate|eq 16.318.128|<tuple|16.464|?>>
-    <associate|eq 16.318.129|<tuple|16.463|?>>
-    <associate|eq 16.318.302|<tuple|16.291|?>>
-    <associate|eq 16.319.128|<tuple|16.465|?>>
-    <associate|eq 16.319.129|<tuple|16.464|?>>
-    <associate|eq 16.320.128|<tuple|16.466|?>>
-    <associate|eq 16.321.128|<tuple|16.467|?>>
-    <associate|eq 16.322.128|<tuple|16.468|?>>
-    <associate|eq 16.325.129|<tuple|16.470|?>>
-    <associate|eq 16.325.131|<tuple|16.469|?>>
-    <associate|eq 16.327.130|<tuple|16.471|?>>
-    <associate|eq 16.327.134|<tuple|16.472|?>>
-    <associate|eq 16.329.131|<tuple|16.473|?>>
-    <associate|eq 16.329.133|<tuple|16.474|?>>
+    <associate|eq 16.300.126|<tuple|16.398|?>>
+    <associate|eq 16.300.127|<tuple|16.399|?>>
+    <associate|eq 16.300.142|<tuple|16.540|?>>
+    <associate|eq 16.300.17|<tuple|16.358|?>>
+    <associate|eq 16.301.127|<tuple|16.400|?>>
+    <associate|eq 16.301.144|<tuple|16.454|?>>
+    <associate|eq 16.301.144.1|<tuple|16.453|?>>
+    <associate|eq 16.302.144|<tuple|16.455|?>>
+    <associate|eq 16.302.18|<tuple|16.359|?>>
+    <associate|eq 16.303.144|<tuple|16.456|?>>
+    <associate|eq 16.303.18|<tuple|16.360|?>>
+    <associate|eq 16.304.18|<tuple|16.361|?>>
+    <associate|eq 16.305.144|<tuple|16.457|?>>
+    <associate|eq 16.305.302|<tuple|16.281|?>>
+    <associate|eq 16.306.302|<tuple|16.282|?>>
+    <associate|eq 16.307.18|<tuple|16.364|?>>
+    <associate|eq 16.307.302|<tuple|16.284|?>>
+    <associate|eq 16.308.127|<tuple|16.459|?>>
+    <associate|eq 16.308.128|<tuple|16.458|?>>
+    <associate|eq 16.308.18|<tuple|16.365|?>>
+    <associate|eq 16.308.302|<tuple|16.285|?>>
+    <associate|eq 16.309.127|<tuple|16.460|?>>
+    <associate|eq 16.309.302|<tuple|16.286|?>>
+    <associate|eq 16.310.127|<tuple|16.462|?>>
+    <associate|eq 16.310.128|<tuple|16.461|?>>
+    <associate|eq 16.310.302|<tuple|16.287|?>>
+    <associate|eq 16.311.127|<tuple|16.463|?>>
+    <associate|eq 16.311.302|<tuple|16.288|?>>
+    <associate|eq 16.312.127|<tuple|16.464|?>>
+    <associate|eq 16.312.301|<tuple|16.289|?>>
+    <associate|eq 16.313.302|<tuple|16.290|?>>
+    <associate|eq 16.314.128|<tuple|16.465|?>>
+    <associate|eq 16.314.302|<tuple|16.291|?>>
+    <associate|eq 16.315.128|<tuple|16.466|?>>
+    <associate|eq 16.315.302|<tuple|16.292|?>>
+    <associate|eq 16.316.302|<tuple|16.294|?>>
+    <associate|eq 16.316.303|<tuple|16.293|?>>
+    <associate|eq 16.317.128|<tuple|16.467|?>>
+    <associate|eq 16.317.19|<tuple|16.374|?>>
+    <associate|eq 16.317.302|<tuple|16.295|?>>
+    <associate|eq 16.318.128|<tuple|16.469|?>>
+    <associate|eq 16.318.129|<tuple|16.468|?>>
+    <associate|eq 16.318.302|<tuple|16.296|?>>
+    <associate|eq 16.319.128|<tuple|16.470|?>>
+    <associate|eq 16.319.129|<tuple|16.469|?>>
+    <associate|eq 16.320.128|<tuple|16.471|?>>
+    <associate|eq 16.321.128|<tuple|16.472|?>>
+    <associate|eq 16.322.128|<tuple|16.473|?>>
+    <associate|eq 16.325.129|<tuple|16.475|?>>
+    <associate|eq 16.325.131|<tuple|16.474|?>>
+    <associate|eq 16.327.130|<tuple|16.476|?>>
+    <associate|eq 16.327.134|<tuple|16.477|?>>
+    <associate|eq 16.329.131|<tuple|16.478|?>>
+    <associate|eq 16.329.133|<tuple|16.479|?>>
     <associate|eq 16.33.181|<tuple|16.69|?>>
-    <associate|eq 16.330.130|<tuple|16.475|?>>
-    <associate|eq 16.330.131|<tuple|16.476|?>>
-    <associate|eq 16.331.131|<tuple|16.477|?>>
-    <associate|eq 16.334.133|<tuple|16.478|?>>
-    <associate|eq 16.335.133|<tuple|16.479|?>>
-    <associate|eq 16.336.133|<tuple|16.481|?>>
-    <associate|eq 16.336.134|<tuple|16.480|?>>
-    <associate|eq 16.337.133|<tuple|16.482|?>>
-    <associate|eq 16.338.133|<tuple|16.483|?>>
+    <associate|eq 16.330.130|<tuple|16.480|?>>
+    <associate|eq 16.330.131|<tuple|16.481|?>>
+    <associate|eq 16.331.131|<tuple|16.482|?>>
+    <associate|eq 16.334.133|<tuple|16.483|?>>
+    <associate|eq 16.335.133|<tuple|16.484|?>>
+    <associate|eq 16.336.133|<tuple|16.486|?>>
+    <associate|eq 16.336.134|<tuple|16.485|?>>
+    <associate|eq 16.337.133|<tuple|16.487|?>>
+    <associate|eq 16.338.133|<tuple|16.488|?>>
     <associate|eq 16.34.181|<tuple|16.70|?>>
-    <associate|eq 16.340.133|<tuple|16.485|?>>
-    <associate|eq 16.340.134|<tuple|16.484|?>>
-    <associate|eq 16.341.133|<tuple|16.486|?>>
-    <associate|eq 16.342.133|<tuple|16.487|?>>
-    <associate|eq 16.343.133|<tuple|16.488|?>>
-    <associate|eq 16.344.133|<tuple|16.489|?>>
-    <associate|eq 16.346.134|<tuple|16.493|?>>
-    <associate|eq 16.346.134.1|<tuple|16.490|?>>
-    <associate|eq 16.346.18|<tuple|16.398|?>>
-    <associate|eq 16.347.134|<tuple|16.496|?>>
-    <associate|eq 16.347.135|<tuple|16.495|?>>
-    <associate|eq 16.347.136|<tuple|16.494|?>>
-    <associate|eq 16.348.134|<tuple|16.497|?>>
-    <associate|eq 16.348.18|<tuple|16.400|?>>
-    <associate|eq 16.349.134|<tuple|16.498|?>>
-    <associate|eq 16.349.18|<tuple|16.401|?>>
-    <associate|eq 16.350.18|<tuple|16.402|?>>
-    <associate|eq 16.351.134|<tuple|16.501|?>>
-    <associate|eq 16.352.18|<tuple|16.404|?>>
-    <associate|eq 16.354.136|<tuple|16.504|?>>
-    <associate|eq 16.355.18|<tuple|16.407|?>>
-    <associate|eq 16.356.136|<tuple|16.505|?>>
-    <associate|eq 16.356.18|<tuple|16.408|?>>
-    <associate|eq 16.357.137|<tuple|16.506|?>>
-    <associate|eq 16.357.18|<tuple|16.409|?>>
-    <associate|eq 16.358.136|<tuple|16.507|?>>
-    <associate|eq 16.358.18|<tuple|16.410|?>>
-    <associate|eq 16.359.136|<tuple|16.509|?>>
-    <associate|eq 16.359.18|<tuple|16.411|?>>
+    <associate|eq 16.340.133|<tuple|16.490|?>>
+    <associate|eq 16.340.134|<tuple|16.489|?>>
+    <associate|eq 16.341.133|<tuple|16.491|?>>
+    <associate|eq 16.342.133|<tuple|16.492|?>>
+    <associate|eq 16.343.133|<tuple|16.493|?>>
+    <associate|eq 16.344.133|<tuple|16.494|?>>
+    <associate|eq 16.346.134|<tuple|16.498|?>>
+    <associate|eq 16.346.134.1|<tuple|16.495|?>>
+    <associate|eq 16.346.18|<tuple|16.403|?>>
+    <associate|eq 16.347.134|<tuple|16.501|?>>
+    <associate|eq 16.347.135|<tuple|16.500|?>>
+    <associate|eq 16.347.136|<tuple|16.499|?>>
+    <associate|eq 16.348.134|<tuple|16.502|?>>
+    <associate|eq 16.348.18|<tuple|16.405|?>>
+    <associate|eq 16.349.134|<tuple|16.503|?>>
+    <associate|eq 16.349.18|<tuple|16.406|?>>
+    <associate|eq 16.350.18|<tuple|16.407|?>>
+    <associate|eq 16.351.134|<tuple|16.506|?>>
+    <associate|eq 16.352.18|<tuple|16.409|?>>
+    <associate|eq 16.354.136|<tuple|16.509|?>>
+    <associate|eq 16.355.18|<tuple|16.412|?>>
+    <associate|eq 16.356.136|<tuple|16.510|?>>
+    <associate|eq 16.356.18|<tuple|16.413|?>>
+    <associate|eq 16.357.137|<tuple|16.511|?>>
+    <associate|eq 16.357.18|<tuple|16.414|?>>
+    <associate|eq 16.358.136|<tuple|16.512|?>>
+    <associate|eq 16.358.18|<tuple|16.415|?>>
+    <associate|eq 16.359.136|<tuple|16.514|?>>
+    <associate|eq 16.359.18|<tuple|16.416|?>>
     <associate|eq 16.36.182|<tuple|16.73|?>>
     <associate|eq 16.36.20|<tuple|16.39|?>>
-    <associate|eq 16.360.136|<tuple|16.510|?>>
-    <associate|eq 16.360.18|<tuple|16.412|?>>
-    <associate|eq 16.361.136|<tuple|16.511|?>>
-    <associate|eq 16.361.18|<tuple|16.413|?>>
-    <associate|eq 16.362.136|<tuple|16.512|?>>
-    <associate|eq 16.362.18|<tuple|16.415|?>>
-    <associate|eq 16.362.19|<tuple|16.414|?>>
-    <associate|eq 16.362.310|<tuple|16.363|?>>
-    <associate|eq 16.363.136|<tuple|16.513|?>>
-    <associate|eq 16.363.18|<tuple|16.416|?>>
-    <associate|eq 16.363.310|<tuple|16.364|?>>
-    <associate|eq 16.364.136|<tuple|16.514|?>>
-    <associate|eq 16.364.18|<tuple|16.417|?>>
-    <associate|eq 16.364.310|<tuple|16.365|?>>
-    <associate|eq 16.365.18|<tuple|16.418|?>>
-    <associate|eq 16.365.310|<tuple|16.366|?>>
-    <associate|eq 16.366.137|<tuple|16.516|?>>
-    <associate|eq 16.366.138|<tuple|16.515|?>>
-    <associate|eq 16.366.18|<tuple|16.419|?>>
-    <associate|eq 16.366.310|<tuple|16.367|?>>
-    <associate|eq 16.367.137|<tuple|16.517|?>>
-    <associate|eq 16.367.310|<tuple|16.368|?>>
-    <associate|eq 16.368.137|<tuple|16.518|?>>
-    <associate|eq 16.368.310|<tuple|16.370|?>>
-    <associate|eq 16.369.137|<tuple|16.519|?>>
-    <associate|eq 16.369.310|<tuple|16.371|?>>
+    <associate|eq 16.360.136|<tuple|16.515|?>>
+    <associate|eq 16.360.18|<tuple|16.417|?>>
+    <associate|eq 16.361.136|<tuple|16.516|?>>
+    <associate|eq 16.361.18|<tuple|16.418|?>>
+    <associate|eq 16.362.136|<tuple|16.517|?>>
+    <associate|eq 16.362.18|<tuple|16.420|?>>
+    <associate|eq 16.362.19|<tuple|16.419|?>>
+    <associate|eq 16.362.310|<tuple|16.368|?>>
+    <associate|eq 16.363.136|<tuple|16.518|?>>
+    <associate|eq 16.363.18|<tuple|16.421|?>>
+    <associate|eq 16.363.310|<tuple|16.369|?>>
+    <associate|eq 16.364.136|<tuple|16.519|?>>
+    <associate|eq 16.364.18|<tuple|16.422|?>>
+    <associate|eq 16.364.310|<tuple|16.370|?>>
+    <associate|eq 16.365.18|<tuple|16.423|?>>
+    <associate|eq 16.365.310|<tuple|16.371|?>>
+    <associate|eq 16.366.137|<tuple|16.521|?>>
+    <associate|eq 16.366.138|<tuple|16.520|?>>
+    <associate|eq 16.366.18|<tuple|16.424|?>>
+    <associate|eq 16.366.310|<tuple|16.372|?>>
+    <associate|eq 16.367.137|<tuple|16.522|?>>
+    <associate|eq 16.367.310|<tuple|16.373|?>>
+    <associate|eq 16.368.137|<tuple|16.523|?>>
+    <associate|eq 16.368.310|<tuple|16.375|?>>
+    <associate|eq 16.369.137|<tuple|16.524|?>>
+    <associate|eq 16.369.310|<tuple|16.376|?>>
     <associate|eq 16.37.182|<tuple|16.74|?>>
-    <associate|eq 16.370.137|<tuple|16.520|?>>
-    <associate|eq 16.371.137|<tuple|16.521|?>>
-    <associate|eq 16.372.137|<tuple|16.524|?>>
-    <associate|eq 16.372.20|<tuple|16.424|?>>
-    <associate|eq 16.372.310|<tuple|16.372|?>>
-    <associate|eq 16.373.300|<tuple|16.375|?>>
-    <associate|eq 16.373.310|<tuple|16.373|?>>
-    <associate|eq 16.374.138|<tuple|16.526|?>>
-    <associate|eq 16.374.310|<tuple|16.374|?>>
-    <associate|eq 16.375\<point\>139|<tuple|16.528|?>>
-    <associate|eq 16.376.138|<tuple|16.529|?>>
-    <associate|eq 16.377.138|<tuple|16.530|?>>
-    <associate|eq 16.378.138|<tuple|16.531|?>>
-    <associate|eq 16.379.138|<tuple|16.532|?>>
+    <associate|eq 16.370.137|<tuple|16.525|?>>
+    <associate|eq 16.371.137|<tuple|16.526|?>>
+    <associate|eq 16.372.137|<tuple|16.529|?>>
+    <associate|eq 16.372.20|<tuple|16.429|?>>
+    <associate|eq 16.372.310|<tuple|16.377|?>>
+    <associate|eq 16.373.300|<tuple|16.380|?>>
+    <associate|eq 16.373.310|<tuple|16.378|?>>
+    <associate|eq 16.374.138|<tuple|16.531|?>>
+    <associate|eq 16.374.310|<tuple|16.379|?>>
+    <associate|eq 16.375\<point\>139|<tuple|16.533|?>>
+    <associate|eq 16.376.138|<tuple|16.534|?>>
+    <associate|eq 16.377.138|<tuple|16.535|?>>
+    <associate|eq 16.378.138|<tuple|16.536|?>>
+    <associate|eq 16.379.138|<tuple|16.537|?>>
     <associate|eq 16.38.182|<tuple|16.75|?>>
-    <associate|eq 16.380.138|<tuple|16.533|?>>
-    <associate|eq 16.380.310|<tuple|16.380|?>>
-    <associate|eq 16.381.138|<tuple|16.534|?>>
-    <associate|eq 16.382.145|<tuple|16.538|?>>
-    <associate|eq 16.382.21|<tuple|16.426|?>>
-    <associate|eq 16.383.21|<tuple|16.427|?>>
-    <associate|eq 16.384.21|<tuple|16.428|?>>
-    <associate|eq 16.385.21|<tuple|16.429|?>>
-    <associate|eq 16.386.21|<tuple|16.430|?>>
-    <associate|eq 16.387.21|<tuple|16.431|?>>
-    <associate|eq 16.388.21|<tuple|16.432|?>>
-    <associate|eq 16.389.21|<tuple|16.433|?>>
-    <associate|eq 16.389.320|<tuple|16.396|?>>
+    <associate|eq 16.380.138|<tuple|16.538|?>>
+    <associate|eq 16.380.310|<tuple|16.385|?>>
+    <associate|eq 16.381.138|<tuple|16.539|?>>
+    <associate|eq 16.382.145|<tuple|16.543|?>>
+    <associate|eq 16.382.21|<tuple|16.431|?>>
+    <associate|eq 16.383.21|<tuple|16.432|?>>
+    <associate|eq 16.384.21|<tuple|16.433|?>>
+    <associate|eq 16.385.21|<tuple|16.434|?>>
+    <associate|eq 16.386.21|<tuple|16.435|?>>
+    <associate|eq 16.387.21|<tuple|16.436|?>>
+    <associate|eq 16.388.21|<tuple|16.437|?>>
+    <associate|eq 16.389.21|<tuple|16.438|?>>
+    <associate|eq 16.389.320|<tuple|16.401|?>>
     <associate|eq 16.39.182|<tuple|16.76|?>>
-    <associate|eq 16.390.21|<tuple|16.434|?>>
-    <associate|eq 16.390.320|<tuple|16.397|?>>
-    <associate|eq 16.391.142|<tuple|16.536|?>>
-    <associate|eq 16.391.21|<tuple|16.435|?>>
-    <associate|eq 16.391.320|<tuple|16.399|?>>
-    <associate|eq 16.392.142|<tuple|16.537|?>>
-    <associate|eq 16.392.21|<tuple|16.436|?>>
-    <associate|eq 16.392.320|<tuple|16.403|?>>
-    <associate|eq 16.393.142|<tuple|16.539|?>>
-    <associate|eq 16.393.21|<tuple|16.437|?>>
-    <associate|eq 16.393.321|<tuple|16.405|?>>
-    <associate|eq 16.394.142|<tuple|16.540|?>>
-    <associate|eq 16.394.21|<tuple|16.438|?>>
-    <associate|eq 16.394.321|<tuple|16.406|?>>
-    <associate|eq 16.395.142|<tuple|16.541|?>>
-    <associate|eq 16.395.21|<tuple|16.439|?>>
-    <associate|eq 16.396.142|<tuple|16.542|?>>
-    <associate|eq 16.396.21|<tuple|16.440|?>>
-    <associate|eq 16.397.142|<tuple|16.543|?>>
-    <associate|eq 16.397.21|<tuple|16.441|?>>
-    <associate|eq 16.398.142|<tuple|16.544|?>>
-    <associate|eq 16.398.21|<tuple|16.442|?>>
-    <associate|eq 16.399.142|<tuple|16.545|?>>
-    <associate|eq 16.399.21|<tuple|16.443|?>>
-    <associate|eq 16.399.321|<tuple|16.421|?>>
+    <associate|eq 16.390.21|<tuple|16.439|?>>
+    <associate|eq 16.390.320|<tuple|16.402|?>>
+    <associate|eq 16.391.142|<tuple|16.541|?>>
+    <associate|eq 16.391.21|<tuple|16.440|?>>
+    <associate|eq 16.391.320|<tuple|16.404|?>>
+    <associate|eq 16.392.142|<tuple|16.542|?>>
+    <associate|eq 16.392.21|<tuple|16.441|?>>
+    <associate|eq 16.392.320|<tuple|16.408|?>>
+    <associate|eq 16.393.142|<tuple|16.544|?>>
+    <associate|eq 16.393.21|<tuple|16.442|?>>
+    <associate|eq 16.393.321|<tuple|16.410|?>>
+    <associate|eq 16.394.142|<tuple|16.545|?>>
+    <associate|eq 16.394.21|<tuple|16.443|?>>
+    <associate|eq 16.394.321|<tuple|16.411|?>>
+    <associate|eq 16.395.142|<tuple|16.546|?>>
+    <associate|eq 16.395.21|<tuple|16.444|?>>
+    <associate|eq 16.396.142|<tuple|16.547|?>>
+    <associate|eq 16.396.21|<tuple|16.445|?>>
+    <associate|eq 16.397.142|<tuple|16.548|?>>
+    <associate|eq 16.397.21|<tuple|16.446|?>>
+    <associate|eq 16.398.142|<tuple|16.549|?>>
+    <associate|eq 16.398.21|<tuple|16.447|?>>
+    <associate|eq 16.399.142|<tuple|16.550|?>>
+    <associate|eq 16.399.21|<tuple|16.448|?>>
+    <associate|eq 16.399.321|<tuple|16.426|?>>
     <associate|eq 16.4.1|<tuple|16.4|?>>
     <associate|eq 16.4.177|<tuple|16.24|?>>
-    <associate|eq 16.400.142|<tuple|16.546|?>>
-    <associate|eq 16.400.21|<tuple|16.444|?>>
-    <associate|eq 16.400.321|<tuple|16.422|?>>
-    <associate|eq 16.401.142|<tuple|16.547|?>>
-    <associate|eq 16.401.21|<tuple|16.445|?>>
-    <associate|eq 16.401.321|<tuple|16.423|?>>
-    <associate|eq 16.401.322|<tuple|16.420|?>>
-    <associate|eq 16.402.142|<tuple|16.548|?>>
-    <associate|eq 16.402.143|<tuple|16.556|?>>
-    <associate|eq 16.402.21|<tuple|16.446|?>>
-    <associate|eq 16.402.321|<tuple|16.425|?>>
-    <associate|eq 16.403.142|<tuple|16.549|?>>
-    <associate|eq 16.403.143|<tuple|16.557|?>>
-    <associate|eq 16.403.21|<tuple|16.447|?>>
-    <associate|eq 16.404.142|<tuple|16.550|?>>
-    <associate|eq 16.404.143|<tuple|16.558|?>>
-    <associate|eq 16.405.142|<tuple|16.551|?>>
-    <associate|eq 16.405.143|<tuple|16.559|?>>
-    <associate|eq 16.406.142|<tuple|16.552|?>>
-    <associate|eq 16.406.143|<tuple|16.560|?>>
-    <associate|eq 16.407.142|<tuple|16.553|?>>
-    <associate|eq 16.407.143|<tuple|16.561|?>>
-    <associate|eq 16.408.142|<tuple|16.554|?>>
-    <associate|eq 16.408.143|<tuple|16.562|?>>
-    <associate|eq 16.409.142|<tuple|16.555|?>>
-    <associate|eq 16.409.143|<tuple|16.563|?>>
+    <associate|eq 16.400.142|<tuple|16.551|?>>
+    <associate|eq 16.400.21|<tuple|16.449|?>>
+    <associate|eq 16.400.321|<tuple|16.427|?>>
+    <associate|eq 16.401.142|<tuple|16.552|?>>
+    <associate|eq 16.401.21|<tuple|16.450|?>>
+    <associate|eq 16.401.321|<tuple|16.428|?>>
+    <associate|eq 16.401.322|<tuple|16.425|?>>
+    <associate|eq 16.402.142|<tuple|16.553|?>>
+    <associate|eq 16.402.143|<tuple|16.561|?>>
+    <associate|eq 16.402.21|<tuple|16.451|?>>
+    <associate|eq 16.402.321|<tuple|16.430|?>>
+    <associate|eq 16.403.142|<tuple|16.554|?>>
+    <associate|eq 16.403.143|<tuple|16.562|?>>
+    <associate|eq 16.403.21|<tuple|16.452|?>>
+    <associate|eq 16.404.142|<tuple|16.555|?>>
+    <associate|eq 16.404.143|<tuple|16.563|?>>
+    <associate|eq 16.405.142|<tuple|16.556|?>>
+    <associate|eq 16.405.143|<tuple|16.564|?>>
+    <associate|eq 16.406.142|<tuple|16.557|?>>
+    <associate|eq 16.406.143|<tuple|16.565|?>>
+    <associate|eq 16.407.142|<tuple|16.558|?>>
+    <associate|eq 16.407.143|<tuple|16.566|?>>
+    <associate|eq 16.408.142|<tuple|16.559|?>>
+    <associate|eq 16.408.143|<tuple|16.567|?>>
+    <associate|eq 16.409.142|<tuple|16.560|?>>
+    <associate|eq 16.409.143|<tuple|16.568|?>>
     <associate|eq 16.41.182|<tuple|16.78|?>>
-    <associate|eq 16.410.143|<tuple|16.564|?>>
-    <associate|eq 16.413.143|<tuple|16.568|?>>
-    <associate|eq 16.414.144|<tuple|16.569|?>>
-    <associate|eq 16.415.143|<tuple|16.572|?>>
-    <associate|eq 16.415.144|<tuple|16.570|?>>
-    <associate|eq 16.417.143|<tuple|16.575|?>>
-    <associate|eq 16.417.145|<tuple|16.574|?>>
-    <associate|eq 16.418.143|<tuple|16.576|?>>
-    <associate|eq 16.419\<point\>143|<tuple|16.577|?>>
+    <associate|eq 16.410.143|<tuple|16.569|?>>
+    <associate|eq 16.413.143|<tuple|16.573|?>>
+    <associate|eq 16.414.144|<tuple|16.574|?>>
+    <associate|eq 16.415.143|<tuple|16.577|?>>
+    <associate|eq 16.415.144|<tuple|16.575|?>>
+    <associate|eq 16.417.143|<tuple|16.580|?>>
+    <associate|eq 16.417.145|<tuple|16.579|?>>
+    <associate|eq 16.418.143|<tuple|16.581|?>>
+    <associate|eq 16.419\<point\>143|<tuple|16.582|?>>
     <associate|eq 16.42.187|<tuple|16.81|?>>
-    <associate|eq 16.422.143|<tuple|16.580|?>>
-    <associate|eq 16.422.143.1|<tuple|16.578|?>>
-    <associate|eq 16.422.145|<tuple|16.579|?>>
-    <associate|eq 16.423.143|<tuple|16.581|?>>
-    <associate|eq 16.424.143|<tuple|16.582|?>>
-    <associate|eq 16.427.144|<tuple|16.583|?>>
-    <associate|eq 16.428.144|<tuple|16.584|?>>
+    <associate|eq 16.422.143|<tuple|16.585|?>>
+    <associate|eq 16.422.143.1|<tuple|16.583|?>>
+    <associate|eq 16.422.145|<tuple|16.584|?>>
+    <associate|eq 16.423.143|<tuple|16.586|?>>
+    <associate|eq 16.424.143|<tuple|16.587|?>>
+    <associate|eq 16.427.144|<tuple|16.588|?>>
+    <associate|eq 16.428.144|<tuple|16.589|?>>
     <associate|eq 16.43.187|<tuple|16.82|?>>
     <associate|eq 16.43.21|<tuple|16.46|?>>
-    <associate|eq 16.430.144|<tuple|16.585|?>>
-    <associate|eq 16.430.144.1|<tuple|16.586|?>>
-    <associate|eq 16.431.144|<tuple|16.587|?>>
-    <associate|eq 16.432.144|<tuple|16.588|?>>
-    <associate|eq 16.433.144|<tuple|16.589|?>>
-    <associate|eq 16.434.144|<tuple|16.590|?>>
-    <associate|eq 16.435.144|<tuple|16.591|?>>
-    <associate|eq 16.436.144|<tuple|16.592|?>>
-    <associate|eq 16.438.145|<tuple|16.594|?>>
-    <associate|eq 16.439.145|<tuple|16.595|?>>
+    <associate|eq 16.430.144|<tuple|16.590|?>>
+    <associate|eq 16.430.144.1|<tuple|16.591|?>>
+    <associate|eq 16.431.144|<tuple|16.592|?>>
+    <associate|eq 16.432.144|<tuple|16.593|?>>
+    <associate|eq 16.433.144|<tuple|16.594|?>>
+    <associate|eq 16.434.144|<tuple|16.595|?>>
+    <associate|eq 16.435.144|<tuple|16.596|?>>
+    <associate|eq 16.436.144|<tuple|16.597|?>>
+    <associate|eq 16.438.145|<tuple|16.599|?>>
+    <associate|eq 16.439.145|<tuple|16.600|?>>
     <associate|eq 16.44.188|<tuple|16.83|?>>
     <associate|eq 16.44.21|<tuple|16.47|?>>
-    <associate|eq 16.440.145|<tuple|16.596|?>>
-    <associate|eq 16.442.145|<tuple|16.598|?>>
-    <associate|eq 16.443.145|<tuple|16.599|?>>
-    <associate|eq 16.444.145|<tuple|16.600|?>>
-    <associate|eq 16.445.145|<tuple|16.601|?>>
-    <associate|eq 16.446.145|<tuple|16.602|?>>
+    <associate|eq 16.440.145|<tuple|16.601|?>>
+    <associate|eq 16.442.145|<tuple|16.603|?>>
+    <associate|eq 16.443.145|<tuple|16.604|?>>
+    <associate|eq 16.444.145|<tuple|16.605|?>>
+    <associate|eq 16.445.145|<tuple|16.606|?>>
+    <associate|eq 16.446.145|<tuple|16.607|?>>
     <associate|eq 16.45.153|<tuple|16.80|?>>
     <associate|eq 16.45.188|<tuple|16.84|?>>
     <associate|eq 16.45.21|<tuple|16.48|?>>
-    <associate|eq 16.454.300|<tuple|16.499|?>>
-    <associate|eq 16.455.300|<tuple|16.500|?>>
-    <associate|eq 16.457.300|<tuple|16.502|?>>
+    <associate|eq 16.454.300|<tuple|16.504|?>>
+    <associate|eq 16.455.300|<tuple|16.505|?>>
+    <associate|eq 16.457.300|<tuple|16.507|?>>
     <associate|eq 16.46.188|<tuple|16.85|?>>
     <associate|eq 16.46.21|<tuple|16.49|?>>
-    <associate|eq 16.462.311|<tuple|16.503|?>>
-    <associate|eq 16.462\<point\>300|<tuple|16.508|?>>
-    <associate|eq 16.466\<point\>1|<tuple|16.491|?>>
-    <associate|eq 16.467.1|<tuple|16.492|?>>
+    <associate|eq 16.462.311|<tuple|16.508|?>>
+    <associate|eq 16.462\<point\>300|<tuple|16.513|?>>
+    <associate|eq 16.466\<point\>1|<tuple|16.496|?>>
+    <associate|eq 16.467.1|<tuple|16.497|?>>
     <associate|eq 16.47.188|<tuple|16.86|?>>
     <associate|eq 16.47.21|<tuple|16.50|?>>
-    <associate|eq 16.476.22|<tuple|16.522|?>>
-    <associate|eq 16.477.22|<tuple|16.523|?>>
-    <associate|eq 16.478.300|<tuple|16.527|?>>
+    <associate|eq 16.476.22|<tuple|16.527|?>>
+    <associate|eq 16.477.22|<tuple|16.528|?>>
+    <associate|eq 16.478.300|<tuple|16.532|?>>
     <associate|eq 16.48.188|<tuple|16.87|?>>
     <associate|eq 16.48.21|<tuple|16.51|?>>
-    <associate|eq 16.482.311|<tuple|16.525|?>>
+    <associate|eq 16.482.311|<tuple|16.530|?>>
     <associate|eq 16.49.189|<tuple|16.88|?>>
     <associate|eq 16.49.21|<tuple|16.52|?>>
     <associate|eq 16.5.1|<tuple|16.5|?>>
@@ -34344,91 +34446,91 @@
     <associate|eq 16.51.21|<tuple|16.54|?>>
     <associate|eq 16.51\<point\>189|<tuple|16.90|?>>
     <associate|eq 16.52.190|<tuple|16.119|?>>
-    <associate|eq 16.521.22|<tuple|16.567|?>>
-    <associate|eq 16.525.22|<tuple|16.571|?>>
-    <associate|eq 16.527.22|<tuple|16.573|?>>
-    <associate|eq 16.569.318|<tuple|16.623|?>>
-    <associate|eq 16.570.311|<tuple|16.638|?>>
-    <associate|eq 16.571.311|<tuple|16.639|?>>
-    <associate|eq 16.572.22|<tuple|16.603|?>>
-    <associate|eq 16.572.311|<tuple|16.640|?>>
-    <associate|eq 16.573.22|<tuple|16.604|?>>
-    <associate|eq 16.573.311|<tuple|16.641|?>>
-    <associate|eq 16.573.316|<tuple|16.629|?>>
-    <associate|eq 16.574.22|<tuple|16.605|?>>
-    <associate|eq 16.574.311|<tuple|16.642|?>>
-    <associate|eq 16.574.315|<tuple|16.615|?>>
-    <associate|eq 16.574.316|<tuple|16.630|?>>
-    <associate|eq 16.575.311|<tuple|16.643|?>>
-    <associate|eq 16.575.315|<tuple|16.616|?>>
-    <associate|eq 16.575.316|<tuple|16.631|?>>
-    <associate|eq 16.576.311|<tuple|16.644|?>>
-    <associate|eq 16.576.315|<tuple|16.617|?>>
-    <associate|eq 16.576.316|<tuple|16.632|?>>
-    <associate|eq 16.577.311|<tuple|16.645|?>>
-    <associate|eq 16.577.315|<tuple|16.618|?>>
-    <associate|eq 16.577.316|<tuple|16.633|?>>
-    <associate|eq 16.578.315|<tuple|16.619|?>>
-    <associate|eq 16.578.316|<tuple|16.635|?>>
-    <associate|eq 16.579.315|<tuple|16.620|?>>
-    <associate|eq 16.579.316|<tuple|16.636|?>>
-    <associate|eq 16.580.315|<tuple|16.621|?>>
-    <associate|eq 16.580.316|<tuple|16.637|?>>
-    <associate|eq 16.581.315|<tuple|16.622|?>>
-    <associate|eq 16.582.313|<tuple|16.673|?>>
-    <associate|eq 16.582.315|<tuple|16.624|?>>
-    <associate|eq 16.583.315|<tuple|16.625|?>>
-    <associate|eq 16.584.315.1|<tuple|16.626|?>>
-    <associate|eq 16.585.313|<tuple|16.680|?>>
-    <associate|eq 16.585.315|<tuple|16.627|?>>
-    <associate|eq 16.589.316|<tuple|16.646|?>>
-    <associate|eq 16.590.316|<tuple|16.647|?>>
-    <associate|eq 16.592.505|<tuple|16.606|?>>
-    <associate|eq 16.593.505|<tuple|16.607|?>>
-    <associate|eq 16.594.305|<tuple|16.608|?>>
-    <associate|eq 16.596.505|<tuple|16.609|?>>
-    <associate|eq 16.597.505|<tuple|16.610|?>>
-    <associate|eq 16.598.23|<tuple|16.628|?>>
-    <associate|eq 16.598.505|<tuple|16.611|?>>
-    <associate|eq 16.599.305|<tuple|16.612|?>>
+    <associate|eq 16.521.22|<tuple|16.572|?>>
+    <associate|eq 16.525.22|<tuple|16.576|?>>
+    <associate|eq 16.527.22|<tuple|16.578|?>>
+    <associate|eq 16.569.318|<tuple|16.628|?>>
+    <associate|eq 16.570.311|<tuple|16.643|?>>
+    <associate|eq 16.571.311|<tuple|16.644|?>>
+    <associate|eq 16.572.22|<tuple|16.608|?>>
+    <associate|eq 16.572.311|<tuple|16.645|?>>
+    <associate|eq 16.573.22|<tuple|16.609|?>>
+    <associate|eq 16.573.311|<tuple|16.646|?>>
+    <associate|eq 16.573.316|<tuple|16.634|?>>
+    <associate|eq 16.574.22|<tuple|16.610|?>>
+    <associate|eq 16.574.311|<tuple|16.647|?>>
+    <associate|eq 16.574.315|<tuple|16.620|?>>
+    <associate|eq 16.574.316|<tuple|16.635|?>>
+    <associate|eq 16.575.311|<tuple|16.648|?>>
+    <associate|eq 16.575.315|<tuple|16.621|?>>
+    <associate|eq 16.575.316|<tuple|16.636|?>>
+    <associate|eq 16.576.311|<tuple|16.649|?>>
+    <associate|eq 16.576.315|<tuple|16.622|?>>
+    <associate|eq 16.576.316|<tuple|16.637|?>>
+    <associate|eq 16.577.311|<tuple|16.650|?>>
+    <associate|eq 16.577.315|<tuple|16.623|?>>
+    <associate|eq 16.577.316|<tuple|16.638|?>>
+    <associate|eq 16.578.315|<tuple|16.624|?>>
+    <associate|eq 16.578.316|<tuple|16.640|?>>
+    <associate|eq 16.579.315|<tuple|16.625|?>>
+    <associate|eq 16.579.316|<tuple|16.641|?>>
+    <associate|eq 16.580.315|<tuple|16.626|?>>
+    <associate|eq 16.580.316|<tuple|16.642|?>>
+    <associate|eq 16.581.315|<tuple|16.627|?>>
+    <associate|eq 16.582.313|<tuple|16.678|?>>
+    <associate|eq 16.582.315|<tuple|16.629|?>>
+    <associate|eq 16.583.315|<tuple|16.630|?>>
+    <associate|eq 16.584.315.1|<tuple|16.631|?>>
+    <associate|eq 16.585.313|<tuple|16.685|?>>
+    <associate|eq 16.585.315|<tuple|16.632|?>>
+    <associate|eq 16.589.316|<tuple|16.651|?>>
+    <associate|eq 16.590.316|<tuple|16.652|?>>
+    <associate|eq 16.592.505|<tuple|16.611|?>>
+    <associate|eq 16.593.505|<tuple|16.612|?>>
+    <associate|eq 16.594.305|<tuple|16.613|?>>
+    <associate|eq 16.596.505|<tuple|16.614|?>>
+    <associate|eq 16.597.505|<tuple|16.615|?>>
+    <associate|eq 16.598.23|<tuple|16.633|?>>
+    <associate|eq 16.598.505|<tuple|16.616|?>>
+    <associate|eq 16.599.305|<tuple|16.617|?>>
     <associate|eq 16.6.301|<tuple|16.6|?>>
-    <associate|eq 16.600.505|<tuple|16.613|?>>
-    <associate|eq 16.602.317|<tuple|16.667|?>>
-    <associate|eq 16.603.317|<tuple|16.668|?>>
-    <associate|eq 16.604.23|<tuple|16.634|?>>
-    <associate|eq 16.604.317|<tuple|16.669|?>>
-    <associate|eq 16.605.307|<tuple|16.614|?>>
-    <associate|eq 16.605.317|<tuple|16.670|?>>
-    <associate|eq 16.606.317|<tuple|16.671|?>>
-    <associate|eq 16.614.318|<tuple|16.672|?>>
-    <associate|eq 16.618.23|<tuple|16.648|?>>
-    <associate|eq 16.619.23|<tuple|16.649|?>>
-    <associate|eq 16.620.23|<tuple|16.650|?>>
-    <associate|eq 16.621.16.621.23|<tuple|16.651|?>>
-    <associate|eq 16.622.23|<tuple|16.652|?>>
-    <associate|eq 16.623.23|<tuple|16.653|?>>
-    <associate|eq 16.624.23|<tuple|16.654|?>>
-    <associate|eq 16.625.23|<tuple|16.655|?>>
-    <associate|eq 16.626.23|<tuple|16.656|?>>
-    <associate|eq 16.627.23|<tuple|16.657|?>>
-    <associate|eq 16.628.23|<tuple|16.658|?>>
-    <associate|eq 16.629.23|<tuple|16.659|?>>
-    <associate|eq 16.630.23|<tuple|16.660|?>>
-    <associate|eq 16.631.23|<tuple|16.661|?>>
-    <associate|eq 16.632.23|<tuple|16.662|?>>
-    <associate|eq 16.633.23|<tuple|16.663|?>>
-    <associate|eq 16.634.23|<tuple|16.664|?>>
-    <associate|eq 16.635.23|<tuple|16.665|?>>
-    <associate|eq 16.636.23|<tuple|16.666|?>>
+    <associate|eq 16.600.505|<tuple|16.618|?>>
+    <associate|eq 16.602.317|<tuple|16.672|?>>
+    <associate|eq 16.603.317|<tuple|16.673|?>>
+    <associate|eq 16.604.23|<tuple|16.639|?>>
+    <associate|eq 16.604.317|<tuple|16.674|?>>
+    <associate|eq 16.605.307|<tuple|16.619|?>>
+    <associate|eq 16.605.317|<tuple|16.675|?>>
+    <associate|eq 16.606.317|<tuple|16.676|?>>
+    <associate|eq 16.614.318|<tuple|16.677|?>>
+    <associate|eq 16.618.23|<tuple|16.653|?>>
+    <associate|eq 16.619.23|<tuple|16.654|?>>
+    <associate|eq 16.620.23|<tuple|16.655|?>>
+    <associate|eq 16.621.16.621.23|<tuple|16.656|?>>
+    <associate|eq 16.622.23|<tuple|16.657|?>>
+    <associate|eq 16.623.23|<tuple|16.658|?>>
+    <associate|eq 16.624.23|<tuple|16.659|?>>
+    <associate|eq 16.625.23|<tuple|16.660|?>>
+    <associate|eq 16.626.23|<tuple|16.661|?>>
+    <associate|eq 16.627.23|<tuple|16.662|?>>
+    <associate|eq 16.628.23|<tuple|16.663|?>>
+    <associate|eq 16.629.23|<tuple|16.664|?>>
+    <associate|eq 16.630.23|<tuple|16.665|?>>
+    <associate|eq 16.631.23|<tuple|16.666|?>>
+    <associate|eq 16.632.23|<tuple|16.667|?>>
+    <associate|eq 16.633.23|<tuple|16.668|?>>
+    <associate|eq 16.634.23|<tuple|16.669|?>>
+    <associate|eq 16.635.23|<tuple|16.670|?>>
+    <associate|eq 16.636.23|<tuple|16.671|?>>
     <associate|eq 16.644.23|<tuple|16.117|?>>
     <associate|eq 16.645.23|<tuple|16.118|?>>
-    <associate|eq 16.646.23|<tuple|16.674|?>>
-    <associate|eq 16.647.23|<tuple|16.675|?>>
-    <associate|eq 16.648.23|<tuple|16.676|?>>
-    <associate|eq 16.649.23|<tuple|16.677|?>>
-    <associate|eq 16.650.23|<tuple|16.678|?>>
-    <associate|eq 16.651.23|<tuple|16.679|?>>
-    <associate|eq 16.653.23|<tuple|16.681|?>>
+    <associate|eq 16.646.23|<tuple|16.679|?>>
+    <associate|eq 16.647.23|<tuple|16.680|?>>
+    <associate|eq 16.648.23|<tuple|16.681|?>>
+    <associate|eq 16.649.23|<tuple|16.682|?>>
+    <associate|eq 16.650.23|<tuple|16.683|?>>
+    <associate|eq 16.651.23|<tuple|16.684|?>>
+    <associate|eq 16.653.23|<tuple|16.686|?>>
     <associate|eq 16.67.140|<tuple|16.120|?>>
     <associate|eq 16.7.178|<tuple|16.26|?>>
     <associate|eq 16.7.301|<tuple|16.7|?>>
@@ -34443,12 +34545,12 @@
     <associate|eq 16.8.5|<tuple|16.8|?>>
     <associate|eq 16.80.5|<tuple|16.92|?>>
     <associate|eq 16.81.5|<tuple|16.93|?>>
-    <associate|eq 16.82.193|<tuple|16.161|?>>
+    <associate|eq 16.82.193|<tuple|16.166|?>>
     <associate|eq 16.82.5|<tuple|16.94|?>>
-    <associate|eq 16.83|<tuple|16.165|?>>
+    <associate|eq 16.83|<tuple|16.170|?>>
     <associate|eq 16.83.12|<tuple|16.96|?>>
     <associate|eq 16.84.12|<tuple|16.97|?>>
-    <associate|eq 16.84.193|<tuple|16.166|?>>
+    <associate|eq 16.84.193|<tuple|16.171|?>>
     <associate|eq 16.9.178|<tuple|16.28|?>>
     <associate|eq 16.9.4|<tuple|16.18|?>>
     <associate|eq 16.9.5|<tuple|16.9|?>>
