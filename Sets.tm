@@ -4017,6 +4017,27 @@
     </equation*>
   </definition>
 
+  <\example>
+    <label|function inverse of empty function>Given the exmpty function
+    <math|\<varnothing\>:\<varnothing\>\<rightarrow\>\<varnothing\>> [see
+    example: <reference|function empty function>] we have that\ 
+
+    <\equation*>
+      \<varnothing\><rsup|-1>\<equallim\>\<varnothing\>
+    </equation*>
+  </example>
+
+  <\proof>
+    If <math|z\<in\>\<varnothing\><rsup|-1>=<around*|{|z:z=<around*|(|x,y|)><text|
+    where ><around*|(|y,x|)>\<in\>\<varnothing\>|}>> then
+    <math|x=<around*|(|x,y|)>> where <math|<around*|(|y,x|)>\<in\>\<varnothing\>>
+    leading to a contradiction. Hence we must have\ 
+
+    <\equation*>
+      \<varnothing\><rsup|-1>=\<varnothing\>
+    </equation*>
+  </proof>
+
   <\theorem>
     <label|partial function inverse if injective>Let
     <math|f:A\<rightarrow\>B> be a <with|font-series|bold|injective >partial
@@ -15449,8 +15470,8 @@
     <associate|axiom of power|<tuple|1.70|?>>
     <associate|axiom of subsets|<tuple|1.8|?>>
     <associate|axiom of union|<tuple|1.67|?>>
-    <associate|bijection|<tuple|2.63|?>>
-    <associate|bijective classes|<tuple|2.64|?>>
+    <associate|bijection|<tuple|2.64|?>>
+    <associate|bijective classes|<tuple|2.65|?>>
     <associate|cartesian product|<tuple|1.51|?>>
     <associate|cartesian product and inclusion|<tuple|1.55|?>>
     <associate|cartesian product of the empty set|<tuple|1.53|?>>
@@ -15692,63 +15713,63 @@
     <associate|equivalence relation partition|<tuple|3.6|?>>
     <associate|equivalence relation partition alternative|<tuple|3.8|?>>
     <associate|equivalence relation subsets|<tuple|3.20|?>>
-    <associate|family|<tuple|2.110|?>>
-    <associate|family and function composition|<tuple|2.119|?>>
-    <associate|family de Morgan|<tuple|2.140|?>>
-    <associate|family definition (2)|<tuple|2.116|?>>
-    <associate|family definition (3)|<tuple|2.117|?>>
-    <associate|family distributivity|<tuple|2.138|?>>
-    <associate|family empty family|<tuple|2.113|?>>
-    <associate|family empty family condition|<tuple|2.114|?>>
-    <associate|family image and preimage|<tuple|2.144|?>>
-    <associate|family index set is a product|<tuple|2.118|?>>
-    <associate|family intersection (2)|<tuple|2.131|?>>
-    <associate|family intersection is a set|<tuple|2.132|?>>
-    <associate|family intersection(1)|<tuple|2.130|?>>
-    <associate|family product and index transformation|<tuple|2.153|?>>
-    <associate|family properties (1)|<tuple|2.135|?>>
-    <associate|family properties (2)|<tuple|2.136|?>>
-    <associate|family properties (3)|<tuple|2.141|?>>
-    <associate|family range|<tuple|2.120|?>>
-    <associate|family range (1)|<tuple|2.121|?>>
-    <associate|family set|<tuple|2.122|?>>
-    <associate|family trivial|<tuple|2.133|?>>
-    <associate|family union (1)|<tuple|2.123|?>>
-    <associate|family union (2)|<tuple|2.126|?>>
-    <associate|family union condition set|<tuple|2.128|?>>
-    <associate|family union intersection and empty set|<tuple|2.142|?>>
-    <associate|family union intersection and inclusion|<tuple|2.137|?>>
-    <associate|family union of a empty set|<tuple|2.129|?>>
-    <associate|family union of family of families|<tuple|2.143|?>>
-    <associate|family union of family set and surjections|<tuple|2.127|?>>
-    <associate|family union of union of two families|<tuple|2.139|?>>
-    <associate|family union{A,B}|<tuple|2.134|?>>
-    <associate|family {x}xeA|<tuple|2.115|?>>
+    <associate|family|<tuple|2.111|?>>
+    <associate|family and function composition|<tuple|2.120|?>>
+    <associate|family de Morgan|<tuple|2.141|?>>
+    <associate|family definition (2)|<tuple|2.117|?>>
+    <associate|family definition (3)|<tuple|2.118|?>>
+    <associate|family distributivity|<tuple|2.139|?>>
+    <associate|family empty family|<tuple|2.114|?>>
+    <associate|family empty family condition|<tuple|2.115|?>>
+    <associate|family image and preimage|<tuple|2.145|?>>
+    <associate|family index set is a product|<tuple|2.119|?>>
+    <associate|family intersection (2)|<tuple|2.132|?>>
+    <associate|family intersection is a set|<tuple|2.133|?>>
+    <associate|family intersection(1)|<tuple|2.131|?>>
+    <associate|family product and index transformation|<tuple|2.154|?>>
+    <associate|family properties (1)|<tuple|2.136|?>>
+    <associate|family properties (2)|<tuple|2.137|?>>
+    <associate|family properties (3)|<tuple|2.142|?>>
+    <associate|family range|<tuple|2.121|?>>
+    <associate|family range (1)|<tuple|2.122|?>>
+    <associate|family set|<tuple|2.123|?>>
+    <associate|family trivial|<tuple|2.134|?>>
+    <associate|family union (1)|<tuple|2.124|?>>
+    <associate|family union (2)|<tuple|2.127|?>>
+    <associate|family union condition set|<tuple|2.129|?>>
+    <associate|family union intersection and empty set|<tuple|2.143|?>>
+    <associate|family union intersection and inclusion|<tuple|2.138|?>>
+    <associate|family union of a empty set|<tuple|2.130|?>>
+    <associate|family union of family of families|<tuple|2.144|?>>
+    <associate|family union of family set and surjections|<tuple|2.128|?>>
+    <associate|family union of union of two families|<tuple|2.140|?>>
+    <associate|family union{A,B}|<tuple|2.135|?>>
+    <associate|family {x}xeA|<tuple|2.116|?>>
     <associate|function|<tuple|2.24|?>>
     <associate|function A^empty is empty|<tuple|2.34|?>>
     <associate|function B^A|<tuple|2.32|?>>
     <associate|function B^A and inclusion|<tuple|2.36|?>>
-    <associate|function P(A)=2^A|<tuple|2.80|?>>
+    <associate|function P(A)=2^A|<tuple|2.81|?>>
     <associate|function alternative for composition|<tuple|2.44|?>>
-    <associate|function and power|<tuple|2.79|?>>
+    <associate|function and power|<tuple|2.80|?>>
     <associate|function between {0,1} and {A,B}|<tuple|2.28|?>>
-    <associate|function bijection and inverse|<tuple|2.74|?>>
-    <associate|function bijection condition (2)|<tuple|2.73|?>>
-    <associate|function bijection f,f-1|<tuple|2.71|?>>
-    <associate|function bijection has a inverse|<tuple|2.69|?>>
-    <associate|function bijection removing element|<tuple|2.99|?>>
+    <associate|function bijection and inverse|<tuple|2.75|?>>
+    <associate|function bijection condition (2)|<tuple|2.74|?>>
+    <associate|function bijection f,f-1|<tuple|2.72|?>>
+    <associate|function bijection has a inverse|<tuple|2.70|?>>
+    <associate|function bijection removing element|<tuple|2.100|?>>
     <associate|function characteristics function|<tuple|2.48|?>>
-    <associate|function combining bijections|<tuple|2.87|?>>
-    <associate|function combining functions (1)|<tuple|2.84|?>>
-    <associate|function combining functions (2)|<tuple|2.86|?>>
-    <associate|function composition and restriction|<tuple|2.96|?>>
+    <associate|function combining bijections|<tuple|2.88|?>>
+    <associate|function combining functions (1)|<tuple|2.85|?>>
+    <associate|function combining functions (2)|<tuple|2.87|?>>
+    <associate|function composition and restriction|<tuple|2.97|?>>
     <associate|function composition injectivity, surjectivity and
-    bijectivity|<tuple|2.77|?>>
+    bijectivity|<tuple|2.78|?>>
     <associate|function composition injectivity, surjectivity and bijectivity
-    (1)|<tuple|2.78|?>>
+    (1)|<tuple|2.79|?>>
     <associate|function composition of Id function|<tuple|2.50|?>>
     <associate|function composition of function and inverse
-    function|<tuple|2.101|?>>
+    function|<tuple|2.102|?>>
     <associate|function composition of functions is a
     fucntion|<tuple|2.29|?>>
     <associate|function composition of functions is a fucntion
@@ -15756,50 +15777,51 @@
     <associate|function condition (1)|<tuple|2.27|?>>
     <associate|function constant function|<tuple|2.47|?>>
     <associate|function empty function|<tuple|2.46|?>>
-    <associate|function empty function bijection|<tuple|2.65|?>>
+    <associate|function empty function bijection|<tuple|2.66|?>>
     <associate|function equality (1)|<tuple|2.40|?>>
     <associate|function equality (2)|<tuple|2.43|?>>
     <associate|function extend target|<tuple|2.35|?>>
-    <associate|function extending funtion domain|<tuple|2.88|?>>
+    <associate|function extending funtion domain|<tuple|2.89|?>>
     <associate|function f(x)|<tuple|2.41|?>>
     <associate|function from partial function|<tuple|2.25|?>>
-    <associate|function function and intersection and union|<tuple|2.103|?>>
+    <associate|function function and intersection and union|<tuple|2.104|?>>
     <associate|function identity function|<tuple|2.49|?>>
-    <associate|function identity map is a bijection|<tuple|2.66|?>>
+    <associate|function identity map is a bijection|<tuple|2.67|?>>
     <associate|function image preimage|<tuple|2.51|?>>
     <associate|function image preimage alternative|<tuple|2.45|?>>
     <associate|function inclusion function|<tuple|2.55|?>>
-    <associate|function indexed set|<tuple|2.107|?>>
-    <associate|function indexed set example|<tuple|2.109|?>>
-    <associate|function indexed set unique|<tuple|2.108|?>>
-    <associate|function injection condition|<tuple|2.62|?>>
-    <associate|function injective inverse is a function|<tuple|2.61|?>>
-    <associate|function injectivity to bijection|<tuple|2.68|?>>
+    <associate|function indexed set|<tuple|2.108|?>>
+    <associate|function indexed set example|<tuple|2.110|?>>
+    <associate|function indexed set unique|<tuple|2.109|?>>
+    <associate|function injection condition|<tuple|2.63|?>>
+    <associate|function injective inverse is a function|<tuple|2.62|?>>
+    <associate|function injectivity to bijection|<tuple|2.69|?>>
     <associate|function injectivity, surjectivity|<tuple|2.54|?>>
-    <associate|function inverse and restriction|<tuple|2.95|?>>
-    <associate|function inverse function and bijection|<tuple|2.100|?>>
-    <associate|function inverse function and f(x)|<tuple|2.72|?>>
-    <associate|function inverse image preimage|<tuple|2.70|?>>
-    <associate|function inverse of Id|<tuple|2.76|?>>
-    <associate|function inverse of a bijection is unique|<tuple|2.75|?>>
+    <associate|function inverse and restriction|<tuple|2.96|?>>
+    <associate|function inverse function and bijection|<tuple|2.101|?>>
+    <associate|function inverse function and f(x)|<tuple|2.73|?>>
+    <associate|function inverse image preimage|<tuple|2.71|?>>
+    <associate|function inverse of Id|<tuple|2.77|?>>
+    <associate|function inverse of a bijection is unique|<tuple|2.76|?>>
+    <associate|function inverse of empty function|<tuple|2.59|?>>
     <associate|function power of intersection|<tuple|2.38|?>>
     <associate|function preimage of image|<tuple|2.57|?>>
     <associate|function preimage of image (1)|<tuple|2.26|?>>
-    <associate|function properties (1)|<tuple|2.102|?>>
+    <associate|function properties (1)|<tuple|2.103|?>>
     <associate|function range restriction|<tuple|2.39|?>>
-    <associate|function restricted function properties|<tuple|2.92|?>>
-    <associate|function restriction and composition|<tuple|2.82|?>>
-    <associate|function restriction and composition (1)|<tuple|2.83|?>>
-    <associate|function restriction and domain|<tuple|2.93|?>>
-    <associate|function restriction of a function|<tuple|2.98|?>>
-    <associate|function restriction of a graph|<tuple|2.81|?>>
-    <associate|function simple definition|<tuple|2.104|?>>
-    <associate|function simple definition notation|<tuple|2.105|?>>
-    <associate|function stitching of functions|<tuple|2.90|?>>
+    <associate|function restricted function properties|<tuple|2.93|?>>
+    <associate|function restriction and composition|<tuple|2.83|?>>
+    <associate|function restriction and composition (1)|<tuple|2.84|?>>
+    <associate|function restriction and domain|<tuple|2.94|?>>
+    <associate|function restriction of a function|<tuple|2.99|?>>
+    <associate|function restriction of a graph|<tuple|2.82|?>>
+    <associate|function simple definition|<tuple|2.105|?>>
+    <associate|function simple definition notation|<tuple|2.106|?>>
+    <associate|function stitching of functions|<tuple|2.91|?>>
     <associate|function surjection and construction of inverse
     function|<tuple|3.105|?>>
     <associate|function surjection condition|<tuple|2.53|?>>
-    <associate|function trivial bijection|<tuple|2.67|?>>
+    <associate|function trivial bijection|<tuple|2.68|?>>
     <associate|function: A^B and sets|<tuple|2.37|?>>
     <associate|generalized intervals and boundaries|<tuple|3.145|?>>
     <associate|interval and inf or sup|<tuple|3.143|?>>
@@ -15895,25 +15917,25 @@
     compositions|<tuple|2.23|?>>
     <associate|partial function injectivity and surjectivity|<tuple|2.52|?>>
     <associate|partial function inverse graph|<tuple|2.58|?>>
-    <associate|partial function inverse if injective|<tuple|2.59|?>>
+    <associate|partial function inverse if injective|<tuple|2.60|?>>
     <associate|partial function preimage|<tuple|2.15|?>>
     <associate|partial function set domain range|<tuple|2.12|?>>
     <associate|partial functions image/preimage properties|<tuple|2.17|?>>
     <associate|parttial function graph|<tuple|2.6|?>>
     <associate|power set|<tuple|1.69|?>>
-    <associate|product|<tuple|2.145|?>>
-    <associate|product and intersection|<tuple|2.150|?>>
-    <associate|product and power|<tuple|2.152|?>>
-    <associate|product extension|<tuple|2.155|?>>
-    <associate|product inclusion|<tuple|2.149|?>>
-    <associate|product intersection of a product|<tuple|2.151|?>>
-    <associate|product of a empty set is empty|<tuple|2.146|?>>
-    <associate|product of family with one element|<tuple|2.147|?>>
-    <associate|product of family with two classes|<tuple|2.148|?>>
+    <associate|product|<tuple|2.146|?>>
+    <associate|product and intersection|<tuple|2.151|?>>
+    <associate|product and power|<tuple|2.153|?>>
+    <associate|product extension|<tuple|2.156|?>>
+    <associate|product inclusion|<tuple|2.150|?>>
+    <associate|product intersection of a product|<tuple|2.152|?>>
+    <associate|product of a empty set is empty|<tuple|2.147|?>>
+    <associate|product of family with one element|<tuple|2.148|?>>
+    <associate|product of family with two classes|<tuple|2.149|?>>
     <associate|product product is not empty|<tuple|3.110|?>>
-    <associate|product projection function|<tuple|2.156|?>>
+    <associate|product projection function|<tuple|2.157|?>>
     <associate|product projection is surjective|<tuple|3.109|?>>
-    <associate|product sub-product|<tuple|2.154|?>>
+    <associate|product sub-product|<tuple|2.155|?>>
     <associate|relation|<tuple|3.1|?>>
     <associate|relation properties|<tuple|3.4|?>>
     <associate|relation trivial|<tuple|3.3|?>>
