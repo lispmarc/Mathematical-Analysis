@@ -9021,7 +9021,8 @@
     </equation*>
   </definition>
 
-  We have the following trival equivalent definition for the above definition
+  We have the following trivial equivalent definition for the above
+  definition
 
   <\theorem>
     <label|diff class C^n on a open set (1)>Let
@@ -9406,7 +9407,7 @@
           <reference|diff higher order differentiation>]>>D<rsup|<around*|[|n|]>>f<rsub|\|U><around*|(|x|)>
         </equation*>
 
-        which proves taking iin account that
+        which proves taking in account that
         <math|dom<around*|(|D<rsup|<around*|[|n|]>>f<rsub|\|U>|)>=U> and
         <math|U\<subseteq\>dom<around*|(|D<rsup|<around*|[|n|]>>f|)>> [see
         eqs: <reference|eq 16.99.1>, <reference|eq 16.101.1>] proves that\ 
@@ -9674,7 +9675,7 @@
       </description>
 
       So we conclude that <math|\<forall\>n\<in\>\<bbb-N\><rsub|0>> we have
-      that <math|f> is <math|C<rsup|n>> at <math|x> so that by [defiinition:
+      that <math|f> is <math|C<rsup|n>> at <math|x> so that by [definition:
       <reference|diff class C^@@ at a point>]\ 
 
       <\equation*>
@@ -9682,7 +9683,7 @@
       </equation*>
 
       <item*|<math|\<Leftarrow\>>>Let <math|n\<in\>\<bbb-N\>> then as
-      <math|f> is <math|C<rsup|\<infty\>>> it follows from \ [defiinition:
+      <math|f> is <math|C<rsup|\<infty\>>> it follows from \ [definition:
       <reference|diff class C^@@ at a point>] that <math|f> is
       <math|C<rsup|n>> at <math|x>. Hence using [definition: <reference|diff
       class C^n at a point>] <math|f> is <math|n>-times differentiable at
@@ -9785,7 +9786,7 @@
         follows then that <math|f> is Fréchet differentiable at <math|x> so
         that by [theorem: <reference|diff differentiable function is
         continuous>] <math|f> is continuous at <math|x>. Hence using
-        [definitioon: <reference|diff class C^n at a point>] <math|f> is
+        [definition: <reference|diff class C^n at a point>] <math|f> is
         <math|C<rsup|0>> on <math|U> proving, as <math|m=0>, that
 
         <\equation*>
@@ -9804,7 +9805,7 @@
         <math|D<rsup|<around*|[|m1|]>>f<text| >>is Fréchet differentiable at
         <math|x>. Hence, using \ [theorem: <reference|diff differentiable
         function is continuous>], <math|D<rsup|<around*|[|m|]>>f> is
-        continuous at <math|x>. This proves by [definitioon: <reference|diff
+        continuous at <math|x>. This proves by [definition: <reference|diff
         class C^n at a point>] that\ 
 
         <\equation*>
@@ -11306,7 +11307,7 @@
         is continuous at >x
       </equation*>
 
-      Usin Using [theorem: <reference|diff n+m differentiation (1)>(1) we
+      Using Using [theorem: <reference|diff n+m differentiation (1)>(1) we
       have that
 
       <\equation>
@@ -11324,7 +11325,7 @@
       is continuous at <math|x> it follows from the above that\ 
 
       <\equation*>
-        D<rsup|<around*|[|n+m|]>>f<text| is continuus at >x
+        D<rsup|<around*|[|n+m|]>>f<text| is continuous at >x
       </equation*>
 
       Using [definition: <reference|diff class C^n on a open set>] on the
@@ -12369,7 +12370,7 @@
 
   <\proof>
     As <math|\<forall\>x\<in\>\<varnothing\>> <math|f<text|> is
-    C<rsup|\<infty\>>> is satified vacuously we have by [definition:
+    C<rsup|\<infty\>>> is satisfied vacuously we have by [definition:
     <reference|diff class C^n on a open set>] that <math|f> is
     <math|C<rsup|\<infty\>>> on <math|U>.
   </proof>
@@ -23760,7 +23761,7 @@
       </equation>
 
       which as <math|><math|D<rsub|<around*|[|l,i<rsub|1>\<ldots\>i<rsub|m>|]>>f>
-      is continous [see eq: <reference|eq 16.421>] proves that\ 
+      is continuous [see eq: <reference|eq 16.421>] proves that\ 
 
       <\equation>
         <label|eq 16.426>D<rsub|l><around*|(|D<rsub|<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>>f|)><text|
@@ -27192,7 +27193,7 @@
       bijection with inverse >\<varnothing\>:\<varnothing\>\<rightarrow\>\<varnothing\>
     </equation*>
 
-    Futher, using [example: <reference|diff empty function is C@@>] we have
+    Further, using [example: <reference|diff empty function is C@@>] we have
     that\ 
 
     <\equation*>
@@ -27206,8 +27207,6 @@
       \<varnothing\>:\<varnothing\>\<rightarrow\>\<varnothing\><text| is a
       >C<rsup|\<infty\>><text| diffeomorphism>
     </equation*>
-
-    \;
   </proof>
 
   <\example>

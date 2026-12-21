@@ -20,9 +20,56 @@
   differentiation, continuity, etc.. The idea of a manifold is that we have a
   abstract space of points that is locally homeomorphic with a open subset of
   <math|\<bbb-R\><rsup|n>> allowing us to use this rich framework on
-  <math|M>, even if <math|M> is not a vector space or normed space.
+  <math|M>, even if <math|M> is not a vector space or normed space.\ 
 
   <section|Topological Manifolds>
+
+  As we have to deal a lot with homeomorphisms between subsets of topological
+  spaces the following theorem will be usefully.
+
+  <\theorem>
+    <label|continuity homeomorphism and restriction (1)>Let
+    <math|<around*|\<langle\>|X,\<cal-T\><rsub|X>|\<rangle\>>> and
+    <math|<around*|\<langle\>|Y,\<cal-T\><rsub|Y>|\<rangle\>>> be topologies
+    and <math|B\<subseteq\>A\<subseteq\>X>, <math|C\<subseteq\>Y> and
+
+    <\equation*>
+      f:A\<rightarrow\>C<text| a homeomorphism using the topologies
+      ><around*|(|\<cal-T\><rsub|X>|)><rsub|\|A><text| and
+      ><around*|(|\<cal-T\><rsub|Y>|)><rsub|\|C>
+    </equation*>
+
+    then\ 
+
+    <\equation*>
+      f<rsub|\|B>:B\<rightarrow\>f<around*|(|B|)><text| is a homeomorphism
+      using the topologies ><around*|(|\<cal-T\><rsub|X>|)><rsub|\|B><text|
+      and ><around*|(|\<cal-T\><rsub|Y>|)><rsub|\|f<around*|(|B|)>>
+    </equation*>
+  </theorem>
+
+  <\proof>
+    Using [theorem: <reference|continuity homeomorphism and restriction>] it
+    follows that\ 
+
+    <\equation*>
+      f<rsub|\|B>:B\<rightarrow\>f<around*|(|B|)><text| is a homeomorphism
+      using the topologies ><around*|(|<around*|(|\<cal-T\><rsub|X>|)><rsub|\|A>|)><rsub|\|B><text|
+      and ><around*|(|<around*|(|\<cal-T\><rsub|Y>|)><rsub|\|C>|)><rsub|\|f<around*|(|B|)>>
+    </equation*>
+
+    As <math|B\<subseteq\>A> we have <math|f<around*|(|B|)>\<subseteq\>f<around*|(|A|)>=C>
+    hence using [theorem: <reference|topology subsubspace topology>] it
+    follows that <math|<around*|(|<around*|(|\<cal-T\><rsub|X>|)><rsub|\|A>|)><rsub|\|B>=<around*|(|\<cal-T\><rsub|X>|)><rsub|\|B>>
+    and <math|<around*|(|<around*|(|\<cal-T\><rsub|Y>|)><rsub|\|C>|)><rsub|\|f<around*|(|B|)>>=<around*|(|\<cal-T\><rsub|Y>|)><rsub|f<around*|(|B|)>>>
+    from which it follows that\ 
+
+    <\equation*>
+      f<rsub|\|B>:B\<rightarrow\>f<around*|(|B|)><text| is a homeomorphism
+      using the topologies ><around*|(|\<cal-T\><rsub|X>|)><rsub|\|B><text|
+      and ><around*|(|\<cal-T\><rsub|Y>|)><rsub|\|f<around*|(|B|)>>
+    </equation*>
+  </proof>
 
   <subsection|Definitions >
 
@@ -44,10 +91,49 @@
   </notation>
 
   <\definition>
+    <label|manifold topological><dueto|Topological Manifold>Let
+    <math|n\<in\>\<bbb-N\>> then <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>
+    is a <math|n>-dimensional topological manifold iif\ 
+
+    <\enumerate>
+      <item><math|\<cal-T\>> is a second countable Hausdorff topology
+
+      <item><math|\<forall\>p\<in\>M> <math|\<exists\><around*|(|U,\<varphi\>|)>\<in\>\<cal-T\>\<times\><around*|(|\<bbb-R\><rsup|n>|)><rsup|M>>
+      such that\ 
+
+      <\enumerate>
+        <item><math|p\<in\>U>
+
+        <item><math|\<varphi\><around*|(|U|)>\<in\>\<cal-T\><rsub|\<bbb-R\><rsup|n>>>
+
+        <item><math|\<varphi\>:U\<rightarrow\>\<varphi\><around*|(|U|)>> is a
+        homeomorphism using the subspace topologies
+        <math|\<cal-T\><rsub|\|U>> and <math|<around*|(|\<cal-T\><rsub|\<bbb-R\><rsup|n>>|)><rsub|\|\<varphi\><around*|(|U|)>>>
+        [see definition: <reference|topology subspace topology>].
+      </enumerate>
+    </enumerate>
+
+    <\enumerate>
+      <item><math|\<cal-T\>> is a second countable Hausdorff topology on
+      <math|M> [see definitions: <reference|separation Hausdorff>,
+      <reference|separation second countable topological space>].
+
+      <item><math|\<forall\>p\<in\>M> there exists a <math|n>-coordinate
+      chart <math|<around*|(|U,\<varphi\>|)>> such that <math|p\<in\>U>.
+    </enumerate>
+
+    <\note>
+      The Hausdorff and second countable requirement will be used later to
+      prove the existence of countable atlasses, partitions of unity and
+      Riemann metrics.
+    </note>
+  </definition>
+
+  <\definition>
     <label|manifold cooridinate chart><index|coordinate
     chart><dueto|Coordinate Chart>Let <math|n\<in\>\<bbb-N\>>,
-    <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> a topological space
-    then
+    <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> a <math|n>-dimensional
+    topological manifold then
 
     <\equation*>
       <around*|(|U,\<varphi\>|)>\<in\>\<cal-T\>\<times\><around*|(|\<bbb-R\><rsup|n>|)><rsup|M><text|
@@ -55,7 +141,7 @@
       <math|<around*|(|\<bbb-R\><rsup|n>|)><rsup|M>>]>
     </equation*>
 
-    is a <with|font-series|bold|<math|n>-coordinate chart on
+    is a <with|font-series|bold|<math|>coordinate chart on
     <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>> iff\ 
 
     <\enumerate>
@@ -149,62 +235,66 @@
     </enumerate>
   </proof>
 
-  <\definition>
-    <label|manifold topological><dueto|Topological Manifold>Let
-    <math|n\<in\>\<bbb-N\>> then <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>
-    is a <math|n>-dimensional topological manifold iif\ 
+  <\theorem>
+    <label|manifold restriction of a chart is a chart>Let
+    <math|n\<in\>\<bbb-N\>>, <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>
+    a <math|n>-dimensional topological space,
+    <math|<around*|(|U,\<varphi\>|)>> a chart on
+    <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> and
+    <math|V\<in\>\<cal-T\>> with <math|V\<subseteq\>U> then
+    <math|<around*|(|V,\<varphi\><rsub|\|V>|)>> is a coordinate chart on
+    <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>
+  </theorem>
 
-    <\enumerate>
-      <item><math|\<cal-T\>> is a second countable Hausdorff topology on
-      <math|M> [see definitions: <reference|separation Hausdorff>,
-      <reference|separation second countable topological space>].
+  <\proof>
+    As <math|<around*|(|U,\<varphi\>|)>> is a chart we have that\ 
 
-      <item><math|\<forall\>p\<in\>M> there exists a <math|n>-coordinate
-      chart <math|<around*|(|U,\<varphi\>|)>> such that <math|p\<in\>U>.
-    </enumerate>
+    <\equation*>
+      U\<in\>\<cal-T\><text|, >\<varphi\><around*|(|U|)>\<in\>\<cal-T\><rsub|\<bbb-R\><rsup|n>><text|
+      and >\<varphi\>:U\<rightarrow\>\<varphi\><around*|(|U|)><text| is a
+      homeomorphism [using topologies> \<cal-T\><rsub|\|U><text|,
+      ><around*|(|\<cal-T\><rsub|\|\<bbb-R\><rsup|n>>|)><rsub|\|\<varphi\><around*|(|U|)>><text|].>
+    </equation*>
 
-    <\note>
-      This definition is equal with\ 
+    Using [theorem: <reference|continuity homeomorphism and restriction (1)>]
+    it follows then that\ 
 
-      <\enumerate>
-        <item><math|\<cal-T\>> is a second countable Hausdorff topology
+    <\equation*>
+      \<varphi\><rsub|\|V>:V\<rightarrow\>\<varphi\><around*|(|V|)><below|=|<text|[theorem:
+      <reference|function restricted function
+      properties>]>>\<varphi\><rsub|\|V><around*|(|V|)><text| is a
+      homeomorphism> <text|[using >topologies \<cal-T\><rsub|\|V><text|,
+      ><around*|(|\<cal-T\><rsub|\<bbb-R\><rsup|n>>|)><rsub|\|\<varphi\><rsub|\|V><around*|(|U|)>><text|]>
+    </equation*>
 
-        <item><math|\<forall\>p\<in\>M> <math|\<exists\><around*|(|U,\<varphi\>|)>\<in\>\<cal-T\>\<times\><around*|(|\<bbb-R\><rsup|n>|)><rsup|M>>
-        such that\ 
+    As <math|V=U<big|cap>V> it follows from [lemma: <reference|lemma
+    23.5.10>] also that\ 
 
-        <\enumerate>
-          <item><math|p\<in\>U>
+    <\equation*>
+      \<varphi\><rsub|\|V><around*|(|V|)><below|=|<text|[theorem:
+      <reference|function restricted function
+      properties>(3)]>>\<varphi\><around*|(|V|)>\<in\>\<cal-T\><rsub|\<bbb-R\><rsup|n>>
+    </equation*>
 
-          <item><math|\<varphi\><around*|(|U|)>\<in\>\<cal-T\><rsub|\<bbb-R\><rsup|n>>>
-
-          <item><math|\<varphi\>:U\<rightarrow\>\<varphi\><around*|(|U|)>> is
-          a homeomorphism using the subspace topologies
-          <math|\<cal-T\><rsub|\|U>> and <math|<around*|(|\<cal-T\><rsub|\<bbb-R\><rsup|n>>|)><rsub|\|\<varphi\><around*|(|U|)>>>
-          [see definition: <reference|topology subspace topology>].
-        </enumerate>
-      </enumerate>
-    </note>
-
-    <\note>
-      The Hausdorff and second countable requirement will be used later to
-      prove the existence of countable atlasses, partitions of unity and
-      Riemann metrics.
-    </note>
-  </definition>
-
-  The above definition allows us to define atlasses, coordinate domains,
-  coordinate balls and coordinate cubes.\ 
+    To summarize we have that <math|V\<in\>\<cal-T\>>,
+    <math|\<varphi\><rsub|\|V><around*|(|V|)>\<in\>\<cal-T\><rsub|\<bbb-R\><rsup|n>>>
+    and <math|\<varphi\><rsub|\|V>:V\<rightarrow\>\<varphi\><rsub|\|V><around*|(|V|)>>
+    is a homeomorphism so that by definition
+    <math|<around*|(|V,\<varphi\><rsub|\|V>|)>> is a <math|n>-chart on
+    <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>.
+  </proof>
 
   <\definition>
     <label|manifold atlas><index|atlas><dueto|Atlas>Let
     <math|n\<in\>\<bbb-N\>> and <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>
-    a topology then <math|<rigid|\<cal-A\>\<subseteq\>\<cal-T\>\<times\><around*|(|\<bbb-R\><rsup|n>|)><rsup|M>>>
-    is a <with|font-series|bold|<math|n>-atlas on
+    a <math|n>-dimensional topological manifold then
+    <math|<rigid|\<cal-A\>\<subseteq\>\<cal-T\>\<times\><around*|(|\<bbb-R\><rsup|n>|)><rsup|M>>>
+    is a <with|font-series|bold|<math|>atlas on
     <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>> iff
 
     <\enumerate>
       <item><math|\<forall\><around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>> we
-      have that <math|<around*|(|U,\<varphi\>|)>> is a <math|n>-coordinate
+      have that <math|<around*|(|U,\<varphi\>|)>> is a coordinate
       <math|>chart on <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>
 
       <item><math|M=<big|cup><rsub|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>>U>
@@ -222,7 +312,7 @@
     <\eqnarray*>
       <tformat|<table|<row|<cell|>|<cell|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>><text|
       is a topological manifold>>|<cell|>>|<row|<cell|>|<cell|\<Updownarrow\>>|<cell|>>|<row|<cell|>|<cell|\<exists\>\<cal-A\>\<subseteq\>\<cal-T\>\<times\><around*|(|\<bbb-R\><rsup|n>|)><rsup|M><text|
-      such that >\<cal-A\><text| is a >n<text|-atlas on
+      such that >\<cal-A\><text| is a ><text|atlas on
       ><around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>|<cell|>>>>
     </eqnarray*>
   </theorem>
@@ -1284,13 +1374,1697 @@
     </equation*>
   </proof>
 
+  <subsection|Topological properties of a Topological Manifold>
+
+  As a topological manifold is locally like
+  <math|<around*|\<langle\>|\<bbb-R\><rsup|n>,\<cal-T\><rsub|\<bbb-R\><rsup|n>>|\<rangle\>>>
+  it follows that some of the topological properties of
+  <math|\<bbb-R\><rsup|n>> are translated in topological properties of the
+  topological manifold. In proving these properties it will turn out that the
+  requirements for a topological manifold to be Hausdorff and second
+  countable are necessary. In this section we will cover topological
+  properties like compactness, connectedness and paracompactness. First
+  remember that <math|\<bbb-Q\><rsup|n>> is dense in <math|\<bbb-R\><rsup|n>>
+  using the norm <math|<around*|\<\|\|\>||\<\|\|\>><rsub|e>> as the next
+  lemma shows.
+
+  <\lemma>
+    <label|lemma 23.10.2>Let <math|n\<in\>\<bbb-N\>> then
+    <math|\<forall\>x\<in\>\<bbb-R\><rsup|n>> and
+    <math|\<forall\>\<varepsilon\>\<in\>\<bbb-R\><rsup|+>> there exist a
+    <math|q\<in\>\<bbb-Q\><rsup|n>> such that
+    <math|<around*|\<\|\|\>|x-q|\<\|\|\>><rsub|e>\<less\>\<varepsilon\>>.\ 
+  </lemma>
+
+  <\proof>
+    Let <math|x\<in\>\<bbb-R\><rsup|n>> and
+    <math|\<varepsilon\>\<in\>\<bbb-R\><rsup|+>>. Let
+    <math|i\<in\><around*|{|1,\<ldots\>,n|}>> then as
+    <math|x<rsub|i>-<frac|\<varepsilon\>|<sqrt|n>>\<less\>x<rsub|i>+<frac|\<varepsilon\>|<sqrt|n>>>
+    there exist by the density of <math|\<bbb-Q\>> in <math|\<bbb-R\>> [see
+    theorem: <reference|complex densitiy theorem>] a
+    <math|q<rsub|i>\<in\>\<bbb-Q\>> such that
+    <math|><math|x<rsub|i>-<frac|\<varepsilon\>|<sqrt|n>>\<less\>q<rsub|i>\<less\>x<rsub|i>+<frac|\<varepsilon\>|<sqrt|n>>>.
+    Hence we have <math|x<rsub|i>-q<rsub|i>\<less\><frac|\<varepsilon\>|<sqrt|n>>\<wedge\>q<rsub|i>-x<rsub|i>\<less\><frac|\<varepsilon\>|<sqrt|n>>>
+    so that\ 
+
+    <\equation*>
+      0\<leqslant\><around*|\||x<rsub|i>-q<rsub|i>|\|>\<less\><frac|\<varepsilon\>|<sqrt|n>>
+    </equation*>
+
+    Hence we have
+
+    <\equation*>
+      <around*|\||x<rsub|i>-q<rsub|i>|\|><rsup|2><below|\<leqslant\>|0\<leqslant\><around*|\||x<rsub|y>-q<rsub|i>|\|>><frac|\<varepsilon\>|<sqrt|n>>\<cdot\><around*|\||x<rsub|i>-q<rsub|i>|\|><below|\<less\>|0\<less\><frac|\<varepsilon\>|2\<cdot\><sqrt|n>>><around*|(|<frac|\<varepsilon\>|<sqrt|n>>|)><rsup|2>=<frac|\<varepsilon\><rsup|2>|n>
+    </equation*>
+
+    so that for <math|q=<around*|(|q<rsub|1>,\<ldots\>,q<rsub|n>|)>\<in\>\<bbb-Q\><rsup|n>>
+    we have
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|<big|sum><rsub|i=1><rsup|n><around*|(|x<rsub|i>-q<rsub|i>|)><rsup|2>>|<cell|=>|<cell|<big|sum><rsub|i=1><rsup|n><around*|\||x<rsub|i>-q<rsub|i>|\|><rsup|2>>>|<row|<cell|>|<cell|\<less\>>|<cell|<big|sum><rsub|i=1><rsup|n><frac|\<varepsilon\><rsup|2>|n>>>|<row|<cell|>|<cell|=>|<cell|\<varepsilon\><rsup|2>>>>>
+    </eqnarray*>
+
+    As <math|<sqrt|\<cdot\>>> is strictly increasing [see theorem:
+    <reference|complex root is strictly increasing>] it follows from the
+    above that\ 
+
+    <\equation*>
+      <around*|\<\|\|\>|x<rsub|i>-q<rsub|i>|\<\|\|\>><rsub|e>=<sqrt|<big|sum><rsub|i=1><rsup|n><around*|(|x<rsub|I>-q<rsub|i>|)><rsup|2>>\<less\><sqrt|\<varepsilon\><rsup|2>>=\<varepsilon\>
+    </equation*>
+
+    \ 
+  </proof>
+
+  <\lemma>
+    <label|lemma 23.11.2>Let <math|n\<in\>\<bbb-N\>> and
+    <math|U\<in\>\<cal-T\><rsub|\<bbb-R\><rsup|n>>> a open set then\ 
+
+    <\equation*>
+      \<cal-B\>=<around*|{|B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|x,r|)>\|<around*|(|x,r|)>\<in\>\<bbb-Q\><rsup|n>\<times\>\<bbb-Q\><text|
+      such that >0\<less\>r\<wedge\>B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|x,2\<cdot\>r|)>\<subseteq\>U|}><text|>
+    </equation*>
+
+    is a countable basis of <math|<around*|(|\<cal-T\><rsub|\<bbb-R\><rsup|n>>|)><rsub|\|U>>.
+  </lemma>
+
+  <\proof>
+    Let <math|I=<around*|{|<around*|(|q,r|)>\<in\>\<bbb-Q\><rsup|n>\<times\>\<bbb-Q\>\|0\<less\>r\<wedge\>B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|q,2\<cdot\>r|)><rsub|>\<subseteq\>U|}>\<subseteq\>\<bbb-Q\><rsup|n>\<times\>\<bbb-Q\>>
+    then by [theorems: <reference|complex embedding>, <reference|countable
+    AUB and AxB>, <reference|countable subset of countable set is countable>]
+    <math|I> is countable. So that by [corollary: <reference|set of countable
+    family is countable>]\ 
+
+    <\equation>
+      <label|eq 23.15.2>\<cal-B\>=<around*|{|B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|q,r|)>\|<around*|(|q,r|)>\<in\>\<bbb-Q\><rsup|n>\<times\>\<bbb-Q\><text|
+      such that >0\<less\>r\<wedge\>B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|q,2\<cdot\>\<rho\>|)>\<subseteq\>U|}><text|
+      is countable>
+    </equation>
+
+    Using [theorem: <reference|topology subspace topology open subset>] we
+    have, as <math|U> is open, that\ 
+
+    <\equation*>
+      <around*|(|\<cal-T\><rsub|\<bbb-R\><rsup|n>>|)><rsub|\|U>\<subseteq\>\<cal-T\><rsub|\<bbb-R\><rsup|n>>
+    </equation*>
+
+    Let <math|V\<in\><around*|(|\<cal-T\><rsub|\<bbb-R\><rsup|n>>|)><rsub|\|U>>
+    then by the above it follows that <math|V\<in\>\<cal-T\><rsub|\<bbb-R\><rsup|n>>=\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>>>.
+    So if we take <math|x\<in\>V> there exist a
+    <math|\<delta\>\<in\>\<bbb-R\><rsup|+>> such that\ 
+
+    <\equation*>
+      x\<in\>B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|x,\<delta\>|)>\<subseteq\>V
+    </equation*>
+
+    As <math|0\<less\>\<delta\>> there exist by the density of
+    <math|\<bbb-Q\>> in <math|\<bbb-R\>> [see theorem: <reference|complex
+    densitiy theorem>] a <math|r<rprime|'>\<in\>\<bbb-Q\>> such that
+    <math|0\<less\>r<rprime|'>\<less\>\<delta\>> so that\ 
+
+    <\equation>
+      <label|eq 23.16.2>x\<in\>B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|x,r<rprime|'>|)>\<subseteq\>B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|x,\<delta\>|)>\<subseteq\>V
+    </equation>
+
+    Using the density of <math|\<bbb-Q\><rsup|n>> in <math|\<bbb-R\><rsup|n>>
+    [see lemma: <reference|lemma 23.10.2>] there exist a
+    <math|q\<in\>\<bbb-Q\><rsup|n>> such that
+    <math|<around*|\<\|\|\>|x-q|\<\|\|\>><rsub|e>\<less\><frac|r<rprime|'>|4>>.
+    Consider now <math|B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|q,<frac|r<rprime|'>|4>|)>>
+    then we have, as <math|<around*|\<\|\|\>|x-q|\<\|\|\>><rsub|e>\<less\><frac|r<rprime|'>|4>>,
+    that\ 
+
+    <\equation>
+      <label|eq 23.21.6>x\<in\>B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|q,<frac|r<rprime|'>|4>|)>
+    </equation>
+
+    Further if <math|y\<in\>B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|q,<frac|r<rprime|'>|2>|)>>
+    then <math|<around*|\<\|\|\>|y-q|\<\|\|\>><rsub|e>\<less\><frac|r<rprime|'>|2>>
+    so that\ 
+
+    <\equation*>
+      <around*|\<\|\|\>|y-x|\<\|\|\>><rsub|e>=<around*|\<\|\|\>|y-q+q-x|\<\|\|\>><rsub|e>\<leqslant\><around*|\<\|\|\>|y-q|\<\|\|\>><rsub|e>+<around*|\<\|\|\>|q-x|\<\|\|\>><rsub|e>\<less\><frac|r<rprime|'>|2>+<frac|r<rprime|'>|4>\<less\><frac|r<rprime|'>|2>+<frac|r<rprime|'>|2>\<less\>r<rprime|'>
+    </equation*>
+
+    which proves that <math|B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|q,<frac|r<rprime|'>|2>|)>\<subseteq\>B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|x,r<rprime|'>|)>>.
+    Summarized we have that
+
+    <\equation>
+      <label|eq 23.17.2>x<below|\<in\>|<text|[eq: <reference|eq
+      23.21.6>]>>B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|q,<frac|r<rprime|'>|4>|)>\<subseteq\>B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|q,<frac|r<rprime|'>|2>|)>\<subseteq\>B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|x,r<rprime|'>|)><below|\<subseteq\>|<text|[eq:
+      <reference|eq 23.16.2>]>>B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|x,\<delta\>|)>\<subseteq\>V
+    </equation>
+
+    Take <math|r=<frac|r<rprime|'>|4>> then <math|0\<less\>r\<in\>\<bbb-Q\>>,
+    <math|q\<in\>\<bbb-Q\><rsup|n>> and <math|B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|q,2\<cdot\>r|)>=B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|q,<frac|r<rprime|'>|2>|)><below|\<subseteq\>|<text|[eq:
+    <reference|eq 23.17.2>]>>V\<subseteq\>U> so that\ 
+
+    <\equation*>
+      B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|q,r|)>\<in\>\<cal-B\>
+    </equation*>
+
+    Further we have also <math|x\<in\>B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|q,<frac|r<rprime|'>|4>|)>=B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|q,r|)>=B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|q,<frac|r<rprime|'>|4>|)><below|\<subseteq\>|<text|[eq:
+    <reference|eq 23.17.2>]>>V> which as <math|V\<in\><around*|(|\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>>|)><rsub|\|U>>
+    and <math|x\<in\>V> was chosen arbitrary proves by [theorem:
+    <reference|topology basis alternative definition>] that\ 
+
+    <\equation*>
+      \<cal-B\><text| is a basis for ><around*|(|\<cal-T\><rsub|\<bbb-R\><rsup|n>>|)><rsub|\|U>
+    </equation*>
+  </proof>
+
+  <\lemma>
+    <label|lemma 23.13.2>Let <math|n\<in\>\<bbb-N\>> and
+    <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> a <math|n>-dimensional
+    topological manifold and <math|<around*|(|U,\<varphi\>|)>> a coordinate
+    chart on <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> then there
+    exist a countable basis <math|\<cal-B\>\<subseteq\>\<cal-T\><rsub|\|U>>
+    of <math|\<cal-T\><rsub|\|U>> such that <math|\<forall\>B\<in\>\<cal-B\>>
+    <math|B> is a pre-compact [using the topology <math|\<cal-T\>>]
+    coordinate ball.
+
+    <\note>
+      Remember that by [definition: <reference|compact precompact set>]
+      <math|A\<subseteq\>M> is pre-compact if <math|<wide|A|\<wide-bar\>>> is
+      compact.
+    </note>
+  </lemma>
+
+  <\proof>
+    As <math|<around*|(|U,\<varphi\>|)>> is a coordinate <math|n>-chart on
+    <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> we have that
+    <math|U\<in\>\<cal-T\>>, <math|\<varphi\><around*|(|U|)>\<in\>\<cal-T\><rsub|\<bbb-R\><rsup|n>>=\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>>>
+    and <math|<rigid|\<varphi\>:U\<rightarrow\>\<varphi\><around*|(|U|)>>> is
+    a homeomorphism using the topologies <math|\<cal-T\><rsub|\|U>> and
+    <math|<around*|(|\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>>|)><rsub|\|\<varphi\><around*|(|U|)>>>.
+    Using the previous lemma [see lemma: <reference|lemma 23.11.2>] we have
+    that\ 
+
+    <\equation*>
+      \<cal-A\>=<around*|{|B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|x,r|)>\|<around*|(|x,r|)>\<in\>\<bbb-Q\><rsup|n>\<times\>\<bbb-Q\><text|
+      such that >0\<less\>r\<wedge\>B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|x,2\<cdot\>r|)>\<subseteq\>U|}>
+    </equation*>
+
+    is a countable basis for <math|><math|<around*|(|\<cal-T\><rsub|\<bbb-R\><rsup|n>>|)><rsub|\|\<varphi\><around*|(|U|)>>=<around*|(|\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>>|)><rsub|\|\<varphi\><around*|(|U|)>>>.
+    Let <math|B\<in\>\<cal-A\>> then there exist a
+    <math|q\<in\>\<bbb-Q\><rsup|n>>, <math|0\<less\>r\<in\>\<bbb-Q\>> such
+    that <math|B=B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|q,r|)>>.
+    Further <math|B=B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|q,r|)>\<subseteq\><wide|B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|q,r|)>|\<wide-bar\>>\<subseteq\>B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|q,2\<cdot\>r|)>\<subseteq\>U>.
+    Hence we have that
+
+    <\equation*>
+      <wide|B|\<wide-bar\>>\<subseteq\><wide|<wide|B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|q,r|)>|\<wide-bar\>>|\<wide-bar\>><below|=|<text|[theorems:
+      <reference|topology closed set and closure>, <reference|metric closed
+      balls are closed>]>><wide|B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|q,r|)>|\<wide-bar\>>\<subseteq\>B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|q,2\<cdot\>r|)>\<subseteq\>U
+    </equation*>
+
+    As <math|<wide|B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|q,r|)>|\<wide-bar\>>>
+    is compact using the topology <math|\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>>>
+    [see theorem: <reference|compact ball in R^n>] it follows from [theorem:
+    <reference|compact every closed subset of a compact set is compact>] and
+    the fact that <math|<wide|B|\<wide-bar\>>> is closed that
+    <math|<wide|B|\<wide-bar\>>> is compact in
+    <math|\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>>>. Hence using
+    [theorem: <reference|compact subspace equivalences>] it follows that\ 
+
+    <\equation*>
+      <wide|B|\<wide-bar\>><text| is compact using the topology
+      ><around*|(|\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>>|)><rsub|\|\<varphi\><around*|(|U|)>>
+    </equation*>
+
+    As <math|\<varphi\>:U\<rightarrow\>\<varphi\><around*|(|U|)>> is a
+    homeomorphism <math|\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>U>
+    is continuous, hence it follows from [theorem: <reference|compact and
+    continuous functions>] that\ 
+
+    <\equation*>
+      \<varphi\><rsup|-1><around*|(|<wide|B|\<wide-bar\>>|)><below|=|<text|[theorem:
+      <reference|function inverse image preimage>]>><around*|(|\<varphi\><rsup|-1>|)><around*|(|<wide|B|\<wide-bar\>>|)><text|
+      is compact using the topology >\<cal-T\><rsub|\|U>
+    </equation*>
+
+    Further using [theorem: <reference|continuity homeomorphism and closure>]
+    we have that\ 
+
+    <\equation*>
+      \<varphi\><rsup|-1><around*|(|<wide|B|\<wide-bar\>>|)>=<wide|\<varphi\><rsup|-1><around*|(|B|)>|\<wide-bar\>>
+    </equation*>
+
+    Hence we have by [definition: <reference|compact precompact set>] that
+    <math|\<varphi\><rsup|-1><around*|(|B|)>> is pre-compact using the
+    topology <math|\<cal-T\><rsub|\|U>>. Using now [theorem:
+    <reference|topology precompact and subspace topology>] it follows that
+
+    <\equation*>
+      \<varphi\><rsup|-1><around*|(|B|)><text| is pre-compact using the
+      topology >\<cal-T\>
+    </equation*>
+
+    Using [theorems: <reference|topology subsubspace
+    topology>,<reference|continuity homeomorphism and restriction>] we have
+    that
+
+    <\equation*>
+      \<varphi\><rsub|\|\<varphi\><rsup|-1><around*|(|B|)>>:\<varphi\><rsup|-1><around*|(|B|)>\<rightarrow\>\<varphi\><around*|(|\<varphi\><rsup|-1><around*|(|B|)>|)><below|=|\<varphi\><text|
+      is bijective>>B=B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|q,r|)><text|>
+    </equation*>
+
+    is a homeomorphism using the topologies
+    <math|\<cal-T\><rsub|\|\<varphi\><rsup|-1><around*|(|B|)>>>,
+    <math|<around*|(|\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>>|)><rsub|\|B>>
+    \ so that by [definition: <reference|manifold coordinate ball and cube>]\ 
+
+    <\equation*>
+      \<varphi\><rsup|-1><around*|(|B|)><text| is a coordinate >n<text|-ball>
+    </equation*>
+
+    Further as <math|\<cal-A\>> is countable we have by [theorem:
+    <reference|set of countable family is countable>] that\ 
+
+    <\equation*>
+      \<cal-B\>=<around*|{|\<varphi\><rsup|-1><around*|(|B|)>\|B\<in\>\<cal-B\>|}><text|
+      is countable >
+    </equation*>
+
+    To summarize we have that\ 
+
+    <\equation*>
+      \<cal-B\>=<around*|{|\<varphi\><rsup|-1><around*|(|B|)>\|B\<in\>\<cal-B\>|}><text|
+      is a countable set of pre-compact [using the topology <math|\<cal-T\>>]
+      coordinate balls>
+    </equation*>
+
+    It remains to prove that <math|\<cal-B\>> is a basis for
+    <math|\<cal-T\><rsub|\|U>>. So let <math|V\<in\>\<cal-T\><rsub|\|U>> be a
+    open set then, as <math|\<varphi\>> is a homeomorphism hence open,
+    <math|\<varphi\><around*|(|V|)>\<in\><around*|(|\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>>|)><rsub|\|\<varphi\><around*|(|U|)>>>.
+    As <math|\<cal-A\>> is a basis for <math|><math|<around*|(|\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>>|)><rsub|\|\<varphi\><around*|(|U|)>>>
+    there exists a <math|<around*|{|B<rsub|i>|}><rsub|i\<in\>I>\<subseteq\>\<cal-B\>>
+    such that <math|\<varphi\><around*|(|V|)>=<big|cup><rsub|i\<in\>I>B<rsub|i>>.
+    Hence we have\ 
+
+    <\equation*>
+      V<below|=|<text|[theorem: <reference|function preimage of
+      image>]>>\<varphi\><rsup|-1><around*|(|\<varphi\><around*|(|V|)>|)>=\<varphi\><rsup|-1><around*|(|<big|cup><rsub|i\<in\>I>B<rsub|i>|)><below|=|<text|[theorem:
+      <reference|family image and preimage>]>><big|cup><rsub|i\<in\>I>\<varphi\><rsup|-1><around*|(|B<rsub|i>|)>
+    </equation*>
+
+    which as <math|<around*|{|\<varphi\><rsup|-1><around*|(|B<rsub|i>|)>|}><rsub|i\<in\>I>\<subseteq\>\<cal-B\>>
+    proves that\ 
+
+    <\equation*>
+      \<cal-B\><text| is a basis for >\<cal-T\><rsub|\|U>
+    </equation*>
+  </proof>
+
+  <\theorem>
+    <label|manifold countable basis of precompact sets>Let
+    <math|n\<in\>\<bbb-N\>> and <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>
+    a <math|n>-dimensional topological manifold then <math|\<cal-T\>> has a
+    countable basis <math|\<cal-B\>\<subseteq\>\<cal-T\>> of pre-compact
+    coordinate balls.
+
+    <\note>
+      As <math|\<cal-B\>> is countable there exist a bijection
+      <math|\<beta\>:\<bbb-N\>\<rightarrow\>\<cal-B\>> allowing us to define
+      a family\ 
+
+      <\equation*>
+        <around*|{|B<rsub|i>|}><rsub|i\<in\>\<bbb-N\>>\<subseteq\>\<cal-T\><text|
+        where >B<rsub|i>=\<beta\><around*|(|i|)>
+      </equation*>
+
+      Using this family we have then that\ 
+
+      <\equation*>
+        \<forall\>i\<in\>\<bbb-N\><text| >B<rsub|i>\<in\>\<cal-T\><text| and
+        >B<rsub|i><text| is pre-compact or
+        ><wide|B<rsub|i>|\<wide-bar\>><text| is compact>
+      </equation*>
+
+      Further for every <math|x\<in\>M> there exist a <math|W\<in\>\<cal-B\>>
+      such that <math|x\<in\>W\<subseteq\>M> [because <math|\<cal-B\>> is a
+      basis]. Hence there exist a <math|i\<in\>\<bbb-N\>> such that
+      <math|W=\<beta\><around*|(|i|)>=B<rsub|i>\<subseteq\><big|cup><rsub|i\<in\>\<bbb-N\>>B<rsub|i>\<subseteq\>M>
+      which proves that\ 
+
+      <\equation*>
+        M=<big|cup><rsub|i\<in\>\<bbb-N\>>B<rsub|i>
+      </equation*>
+    </note>
+  </theorem>
+
+  <\proof>
+    As <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> is a topological
+    manifold <math|\<cal-T\>> is a Hausdorff second countable topology and
+    there exist <math|\<forall\>x\<in\>M> a coordinate chart
+    <math|<around*|\<langle\>|\<varphi\><rsub|x>,U<rsub|x>|\<rangle\>>> with
+    <math|x\<in\>U<rsub|x>\<in\>\<cal-T\>>. Hence we have that\ 
+
+    <\equation*>
+      M=<big|cup><rsub|x\<in\>M>U<rsub|x>
+    </equation*>
+
+    As <math|\<cal-T\>> is second countable it follows from [theorem:
+    <reference|separation second countable and covering>] and the above that
+    there exist a countable <math|\<cal-C\>\<subseteq\>M> such that\ 
+
+    <\equation*>
+      M=<big|cup><rsub|x\<in\>\<cal-C\>>U<rsub|x>
+    </equation*>
+
+    By the previous lemma [lemma: <reference|lemma 23.13.2>] we have
+    <math|\<forall\>x\<in\>\<cal-C\>> a countable basis
+    <math|\<cal-B\><rsub|x>> [in the topology
+    <math|\<cal-T\><rsub|\|U<rsub|x>>>] of pre-compact [using the topology
+    <math|\<cal-T\>>] coordinate balls. Take\ 
+
+    <\equation*>
+      \<cal-B\>=<big|cup><rsub|x\<in\>\<cal-C\>>\<cal-B\><rsub|x>
+    </equation*>
+
+    Then using [theorem: <reference|countable union of a countable family of
+    countable sets is countable>] it follows that\ 
+
+    <\equation*>
+      \<cal-B\><text| is countable>
+    </equation*>
+
+    Further <math|\<forall\>B\<in\>\<cal-B\>> we have that
+    <math|\<exists\>x\<in\>\<cal-C\>> such that
+    <math|B\<in\>\<cal-B\><rsub|x>>. As <math|\<cal-B\><rsub|x>> is a basis
+    for <math|\<cal-T\><rsub|\|U<rsub|x>>> we have
+    <math|\<cal-B\><rsub|x>\<subseteq\>\<cal-T\><rsub|\|U<rsub|x>>> which, as
+    <math|\<cal-T\><rsub|\|U<rsub|x>>\<subseteq\>\<cal-T\>> [using [theorem:
+    <reference|topology subspace topology open subset>] and
+    <math|U<rsub|x>\<in\>\<cal-T\>>], proves that <math|B\<in\>\<cal-T\>>.
+    Hence we have\ 
+
+    <\equation*>
+      \<cal-B\>\<subseteq\>\<cal-T\>
+    </equation*>
+
+    Finally let <math|V\<in\>\<cal-T\>> be a open set then if <math|y\<in\>V>
+    there exist a <math|x\<in\>\<cal-C\>> such that <math|y\<in\>U<rsub|x>>.
+    As <math|y\<in\>V<big|cap>U<rsub|x>> a open set in the subspace topology
+    <math|\<cal-T\><rsub|\|U<rsub|x>>> and <math|\<cal-B\><rsub|x>> is a
+    basis for <math|\<cal-T\><rsub|\|U<rsub|x>>> there exist a
+    <math|B\<in\>\<cal-B\><rsub|x>\<subseteq\><big|cup><rsub|x\<in\>\<cal-C\>>\<cal-B\><rsub|x>>
+    such that <math|y\<in\>B\<subseteq\>V<big|cap>U<rsub|x>\<subseteq\>V>. To
+    summarize <math|\<forall\>V\<in\>\<cal-T\>>, <math|\<forall\>y\<in\>V>
+    there exist a <math|B\<in\>\<cal-B\>\<subseteq\>T> such that
+    <math|y\<in\>B\<subseteq\>V> which using [theorem: <reference|topology
+    basis alternative definition>] proves that\ 
+
+    <\equation*>
+      \<cal-B\><text| is a basis for >\<cal-T\>
+    </equation*>
+  </proof>
+
+  We use the above theorem to prove the connection properties of a
+  topological manifold.\ 
+
+  <\theorem>
+    <label|manifold connectivity properties>Let <math|n\<in\>\<bbb-N\>> and
+    <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> be a
+    <with|font-series|bold|non empty> <math|n>-dimensional topological
+    manifold then we have that
+
+    <\enumerate>
+      <item><math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> is locally
+      path connected [see definition: <reference|connected local path
+      connected>].
+
+      <item><math|M> is connected <math|\<Leftrightarrow\><text| >M> is
+      locally connected.
+
+      <item>The components of <math|M> are the same as its path components.
+      More specifically <math|\<forall\>x\<in\>X> we have that
+      <math|\<sim\><around*|[|x|]>=\<sim\><rsub|p><around*|[|x|]>>. See
+      [definitions: <reference|connected component>, <reference|connected
+      path connected component>].
+
+      <item>Every component of <math|M> is open.
+
+      <item>If <math|C> is a component of <math|M> then
+      <math|<around*|\<langle\>|C,\<cal-T\><rsub|\|C>|\<rangle\>>> is a
+      topological manifold.
+
+      <item>The collection <math|X/\<sim\>> of components of <math|X> is
+      countable.
+    </enumerate>
+  </theorem>
+
+  <\proof>
+    \ 
+
+    <\enumerate>
+      <item>Using [theorem: <reference|lemma 23.13.2>] there exist a basis
+      <math|\<cal-B\>\<subseteq\>\<cal-T\>> such that
+      <math|\<forall\>B\<in\>\<cal-B\>> <math|\<cal-B\>> is a coordinate
+      ball. Hence if <math|B\<in\>\<cal-B\>> we have by [definition:
+      <reference|manifold coordinate ball and cube>] that there exist a
+      <math|\<delta\>\<in\>\<bbb-R\><rsup|+>,x\<in\>\<bbb-R\><rsup|n>> and a
+      homeomorphism <math|\<varphi\>:B\<rightarrow\>B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|x,\<delta\>|)>>.
+      As <math|B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|x,y|)>>
+      is convex [see theorem: <reference|diff balls are convex>] it follows
+      from [theorem: <reference|connected convex set are path connected>]
+      that <math|B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|x,\<delta\>|)>>
+      is path connected. As <math|\<varphi\><rsup|-1>:B<rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>><around*|(|x,\<delta\>|)>\<rightarrow\>B>
+      is continuous it follows from [theorem: <reference|connected image of a
+      path connected set by a continuous function is path connected>] that
+      <math|B> is path connected. So we have proved that <math|\<cal-T\>> has
+      a basis of path connected sets which by [definition:
+      <reference|connected local path connected>] proves that\ 
+
+      <\equation*>
+        <around*|\<langle\>|M,\<cal-T\>|\<rangle\>><text| is locally path
+        connected>
+      </equation*>
+
+      <item>As <math|M> is non empty and by (1) locally path connected this
+      follows from [theorem: <reference|connected properties of locally
+      connected spaces>(4)].\ 
+
+      <item>As <math|M> is locally path connected this follows from [theorem:
+      <reference|connected properties of locally connected spaces>(2)].
+
+      <item>As <math|M> is locally path connected this follows from [theorem:
+      <reference|connected properties of locally connected spaces>(3)].
+
+      <item>If <math|C> is a component then by (4) <math|C> is open so that
+      by [example: <reference|manifold open set is a sub manifold>]
+      <math|<around*|\<langle\>|C,\<cal-T\><rsub|\|C>|\<rangle\>>> is a
+      topological manifold.\ 
+
+      <item>Using [definition: <reference|connected component>]
+
+      <\equation*>
+        M=<big|sqcup><rsub|C\<in\>M/\<sim\>>C<text| [union of pairwise
+        disjoint set]>
+      </equation*>
+
+      where <math|M/\<sim\>> is the set of components. As by (4)
+      <math|\<forall\>\<in\>C\<in\>M/\<sim\>> <math|C> is open and
+      <math|<around*|\<langle\>|M,\<b-cal-T\>|\<rangle\>>> is second
+      countable [see definition: <reference|manifold topological>] it follows
+      from [theorem: <reference|separation second countable and covering>]
+      that-there exist a countable <math|\<cal-A\>\<subseteq\>M/\<sim\>> such
+      that\ 
+
+      <\equation*>
+        M=<big|sqcup><rsub|B\<in\>\<cal-A\>>B<rsub|>
+      </equation*>
+
+      Let <math|C\<in\>M/\<sim\>> then by [definition: <reference|connected
+      component>] there exist a <math|x\<in\>M> such that
+      <math|C=\<sim\><around*|[|x|]>> from which it follows that
+      <math|x\<in\>C>. Assume that <math|C\<nin\>\<cal-A\>> then
+      <math|\<forall\>B\<in\>\<cal-A\>\<subseteq\>M/\<sim\>> we have that
+      <math|B\<neq\>C> which as <math|M/\<sim\>> is pairwise disjoint means
+      that <math|B<big|cap>C=\<varnothing\>> so that <math|x\<nin\>B>. Hence
+      <math|x\<nin\><big|cup><rsub|B\<in\>\<cal-A\>><rsub|>B=M> contradicting
+      <math|x\<in\>M>. So the assumption <math|C\<nin\>\<cal-A\>> is false
+      and we must have that <math|C\<in\>\<cal-A\>>. Hence we have
+      <math|M/\<sim\>\<subseteq\>\<cal-A\>\<subseteq\>M/\<sim\>> so that
+      <math|M/\<sim\>=\<cal-A\>> which as <math|\<cal-A\>> is countable
+      proves that\ 
+
+      <\equation*>
+        M/\<sim\><text| is countable>
+      </equation*>
+    </enumerate>
+  </proof>
+
+  <\theorem>
+    <label|manifold a topological manifold is locally compact>Every
+    topological manifold <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>
+    is locally compact [see definition: <reference|compact locally compact>]
+  </theorem>
+
+  <\proof>
+    As <math|\<cal-T\>> is Hausdorff and by [theorem: <reference|lemma
+    23.13.2>] <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> has
+    pre-compact base, it follows from [theorem: <reference|compact locally
+    compact (1)>] that <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> is
+    locally compact.
+  </proof>
+
+  Next we define the concept of a para-compact spaces.
+
+  <\definition>
+    <label|compact refinement><dueto|refinement>Let <math|\<cal-U\>> be a
+    collection of sets then a collection of sets <math|\<cal-V\>> is a
+    <with|font-series|bold|refinement> of <math|\<cal-U\>> if
+    <math|\<forall\>V\<in\>\<cal-V\>> there exist a <math|U\<in\>\<cal-U\>>
+    such that <math|V\<subseteq\>U>.
+  </definition>
+
+  <\definition>
+    <label|compact locally finite><dueto|locally finite>Let
+    <math|<around*|\<langle\>|X,\<cal-T\>|\<rangle\>>> be a topological space
+    then a collection <math|<rigid|\<cal-U\>\<subseteq\>\<cal-P\><around*|(|X|)>>>
+    of subsets of <math|X> is called <with|font-series|bold|locally finite>
+    if <math|\<forall\>x\<in\>X> there exist a <math|V\<in\>\<cal-T\>> with
+    <math|x\<in\>V> such that <math|<rigid|<around*|{|U\<in\>\<cal-U\>\|U<big|cap>V\<neq\>\<varnothing\>|}>>>
+    is finite.
+  </definition>
+
+  <\definition>
+    <label|compact paracompactness><dueto|Para-compact Spaces>A topological
+    space <math|<around*|\<langle\>|X,\<cal-T\>|\<rangle\>>> is para-compact
+    if <math|\<forall\>\<cal-U\>\<subseteq\>\<cal-T\>> with
+    <math|X=<big|cup><rsub|U\<in\>\<cal-U\>>U> there exist a locally finite
+    refinement <math|\<cal-V\>\<subseteq\>\<cal-T\>> of <math|\<cal-U\>> such
+    that <math|X=<big|cup><rsub|V\<in\>\<cal-V\>>V>. In other words every
+    open cover of <math|X> admits a open locally finite covering refinement.
+  </definition>
+
+  <\theorem>
+    <label|manifold topological manifold is paracompact><dueto|Topological
+    Manifolds are Para-compact>Let <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>
+    be a topological manifold, let <math|\<cal-U\>\<subseteq\>\<cal-T\>> be
+    such that <math|M=<big|cup><rsub|U\<in\>\<cal-U\>>U> and <math|\<cal-B\>>
+    a basis for <math|\<cal-T\>> then there exist a countable locally finite
+    open refinement <math|\<cal-V\>> of <math|\<cal-U\>> with
+    <math|\<cal-U\>\<subseteq\>\<cal-B\>>.\ 
+
+    <\note>
+      As by [example: <reference|topology basis topology is a basis>]
+      <math|\<cal-T\>> is a basis of itself it follows from the previous
+      definition [see definition: <reference|compact paracompactness>] that
+      <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> is para-compact.
+    </note>
+  </theorem>
+
+  <\proof>
+    As <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> is second
+    countable, Hausdorff and locally compact [see theorem:
+    <reference|manifold a topological manifold is locally compact>] it
+    follows from [theorem: <reference|compact a second countable locally
+    compact Hausdorff space has a exhausting>] that there exist a exhausting
+    of <math|X> by compact sets <math|<around*|{|C<rsub|i>|}><rsub|i\<in\>\<bbb-N\>>>.
+    So using the definition of exhausting [see definition: <reference|compact
+    exhausting by compact sets>] we have that\ 
+
+    <\equation>
+      <label|eq 23.22.3>M=<big|cup><rsub|i\<in\>\<bbb-N\>>C<rsub|i><text| and
+      >\<forall\>i\<in\>\<bbb-N\><text| >C<rsub|i><text| is compact and
+      >C<rsub|i>\<subseteq\><around*|(|C<rsub|i+1>|)><rsup|\<circ\>>
+    </equation>
+
+    As <math|\<forall\>i\<in\>\<bbb-N\>> <math|C<rsub|i>\<subseteq\><around*|(|C<rsub|i+1>|)><rsup|\<circ\>>\<subseteq\>C<rsub|i+1>>
+    it follows by [theorem: <reference|topology interior of a set and
+    inclusion>] <math|<around*|(|C<rsub|i>|)><rsup|\<circ\>>\<subseteq\><around*|(|C<rsub|i+1>|)><rsup|0>>.
+    Hence we have that\ 
+
+    <\equation>
+      <label|eq 23.23.4>\<forall\>i,j\<in\>\<bbb-N\><text| with
+      >i\<leqslant\>j<text| we have >C<rsub|i>\<subseteq\>C<rsub|j><text| and
+      ><around*|(|C<rsub|i>|)><rsup|\<circ\>>\<subseteq\><around*|(|C<rsub|j>|)><rsup|\<circ\>>
+    </equation>
+
+    Define now\ 
+
+    <\equation*>
+      <around*|{|V<rsub|i>|}><rsub|i\<in\>\<bbb-N\><rsub|0>><text| by
+      >V<rsub|i>=<choice|<tformat|<table|<row|<cell|C<rsub|1><text| if
+      >i=0>>|<row|<cell|C<rsub|i+1>\\<around*|(|C<rsub|i>|)><rsup|\<circ\>>>>>>>
+    </equation*>
+
+    Let <math|i\<in\>\<bbb-N\><rsub|0>> then we have either:\ 
+
+    <\description>
+      <item*|<math|i=0>>Then <math|V<rsub|i>=C<rsub|1>> a compact set.
+
+      <item*|<math|i\<in\>\<bbb-N\>>>Then as
+      <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> is Hausdorff and
+      <math|C<rsub|i>> is compact it follows from [theorem:
+      <reference|compact set is closed in a Hausdorff space>] that
+      <math|C<rsub|i>> is closed. As <math|<around*|(|C<rsub|i>|)><rsup|\<circ\>>>
+      is open it follows from [theorem: <reference|closed set properties>]
+      that <math|C<rsub|i+1>\\<around*|(|C<rsub|i>|)><rsup|\<circ\>>> is
+      closed, hence by [theorem: <reference|compact every closed subset of a
+      compact set is compact>] <math|V<rsub|i>=C<rsub|i+1>\\<around*|(|C<rsub|i>|)><rsup|\<circ\>>>
+      is compact.
+    </description>
+
+    Hence\ 
+
+    <\equation>
+      <label|eq 23.23.402>\<forall\>i\<in\>\<bbb-N\><rsub|0><text|
+      >V<rsub|i><text| is compact>
+    </equation>
+
+    Let <math|x\<in\>M> then, as <math|M=<big|cup><rsub|i\<in\>\<bbb-N\>>C<rsub|i>>,
+    there exist a <math|n\<in\>\<bbb-N\>> such that <math|x\<in\>C<rsub|n>>.
+    Hence <math|<rigid|<around*|{|i\<in\><around*|{|1,\<ldots\>,n|}>\|x\<in\>C<rsub|i>|}>\<neq\>\<varnothing\>>>
+    so that by [theorem: <reference|finite ordered sets have a maximum and
+    minimum>] <math|m=min<around*|(|<around*|{|i\<in\><around*|{|1,\<ldots\>,n|}>\|x\<in\>C<rsub|i>|}>|)>>
+    exist. For <math|m\<in\><around*|{|1,\<ldots\>,n|}>> we have either:\ 
+
+    <\description>
+      <item*|<math|m=1>>Then <math|x\<in\>C<rsub|1>=V<rsub|0>\<subseteq\><big|cup><rsub|i\<in\>\<bbb-N\><rsub|0>>V<rsub|i>>
+
+      <item*|<math|i\<in\><around*|{|2,\<ldots\>,n|}>>>Then
+      <math|x\<nin\>C<rsub|m-1>\<Rightarrow\>x\<nin\><around*|(|C<rsub|m-1>|)><rsup|\<circ\>>>
+      and <math|x\<in\>C<rsub|m>> so that
+
+      <\equation*>
+        x\<in\>C<rsub|m>\\<around*|(|C<rsub|m-1>|)><rsup|\<circ\>>=V<rsub|m-1>\<subseteq\><big|cup><rsub|i\<in\>\<bbb-N\><rsub|0>>V<rsub|i>
+      </equation*>
+    </description>
+
+    so in all cases we have <math|x\<in\><big|cup><rsub|i\<in\>\<bbb-N\><rsub|0>>V<rsub|i>>.
+    Hence, as <math|\<forall\>i\<in\>\<bbb-N\><rsub|0>>,
+    <math|V<rsub|i>\<subseteq\>M> it follows that
+
+    <\equation>
+      <label|eq 23.24.402>M=<big|cup><rsub|i\<in\>\<bbb-N\><rsub|0>>V<rsub|i>
+    </equation>
+
+    Define now\ 
+
+    <\equation*>
+      <around*|{|W<rsub|i>|}><rsub|i\<in\>\<bbb-N\><rsub|0>><text| by
+      >W<rsub|i>=<choice|<tformat|<table|<row|<cell|<around*|(|C<rsub|2>|)><rsup|\<circ\>><text|
+      if >i=0>>|<row|<cell|<around*|(|C<rsub|3>|)><rsup|\<circ\>><text| if
+      >i=1>>|<row|<cell|<around*|(|C<rsub|i+2>|)><rsup|\<circ\>>\\C<rsub|i-1><text|
+      if >i\<in\><around*|{|2,\<ldots\>,\<infty\>|}>>>>>>
+    </equation*>
+
+    Let <math|i\<in\>\<bbb-N\><rsub|0>> then we have either:\ 
+
+    <\description>
+      <item*|<math|i=0>>Then <math|W<rsub|i>=<around*|(|C<rsub|2>|)><rsup|\<circ\>>\<in\>\<cal-T\>>
+      and <math|V<rsub|i>=C<rsub|1><below|\<subseteq\>|<text|[eq:
+      <reference|eq 23.22.3>]>><around*|(|C<rsub|2>|)><rsup|\<circ\>>=W<rsub|i>.>
+
+      <item*|<math|i=1>>Then <math|W<rsub|i>=<around*|(|C<rsub|3>|)><rsup|\<circ\>>\<in\>T>
+      and <math|V<rsub|i>=V<rsub|1>=C<rsub|2>\\<around*|(|C<rsub|1>|)><rsup|\<circ\>>\<subseteq\>C<rsub|2><below|\<subseteq\>|<text|[eq:
+      <reference|eq 23.22.3>]>><around*|(|C<rsub|3>|)><rsup|\<circ\>>=W<rsub|i>>
+
+      <item*|<math|i\<in\><around*|{|2,\<ldots\>,\<infty\>|}>>>As
+      <math|\<cal-T\>> is Hausdorff and <math|C<rsub|i-1>> is compact it
+      follows from \ [theorem: <reference|compact set is closed in a
+      Hausdorff space>] that <math|C<rsub|i-1>> is closed so that by
+      [theorem: <reference|closed set properties>]
+      <math|W<rsub|i>=<around*|(|C<rsub|i+2>|)><rsup|\<circ\>>\\C<rsub|i-1>\<in\>\<cal-T\>>.
+      Further we have\ 
+
+      <\equation*>
+        V<rsub|i>=C<rsub|i+1>\\<around*|(|C<rsub|i>|)><rsup|\<circ\>><below|\<subseteq\>|<text|[eq:
+        <reference|eq 23.22.3>]>>C<rsub|i+1>\\C<rsub|i-1><below|\<subseteq\>|<text|[eq:
+        <reference|eq 23.22.3>]>><around*|(|C<rsub|i+2>|)><rsup|\<circ\>>\\C<rsub|i-1>=W<rsub|i>
+      </equation*>
+    </description>
+
+    To summarize the above we have\ 
+
+    <\equation>
+      <label|eq 23.25.3>\<forall\>i\<in\>\<bbb-N\><rsub|0><text|
+      >W<rsub|i>\<in\>\<cal-T\><text| and >V<rsub|i>\<subseteq\>W<rsub|i>
+    </equation>
+
+    Let <math|i,j\<in\>\<bbb-N\><rsub|0>> and consider the following two
+    special cases for <math|j\<in\>\<bbb-N\><rsub|0>>\ 
+
+    <\description>
+      <item*|<math|0\<leqslant\>j\<less\>i-2>>Now for <math|j> we have
+      either:
+
+      <\description>
+        <item*|<math|j=0>>Then <math|2\<less\>i\<Rightarrow\>2\<leqslant\>i-1>
+        so that <math|W<rsub|j>=W<rsub|0>=<around*|(|C<rsub|2>|)><rsup|\<circ\>>\<subseteq\>C<rsub|2><below|\<subseteq\>|<text|[eq:
+        <reference|eq 23.23.4>]>>C<rsub|i-1>> and
+        <math|<rigid|W<rsub|i>=<around*|(|C<rsub|i+2>|)><rsup|\<circ\>>\\C<rsub|i-1>>>
+        so that <math|W<rsub|j><big|cap>W<rsub|i>=\<varnothing\>>.
+
+        <item*|<math|j=1>>Then <math|3\<less\>i\<Rightarrow\>3\<leqslant\>i-1>
+        so that <math|W<rsub|j>=W<rsub|1>=<around*|(|C<rsub|3>|)><rsup|\<circ\>>\<subseteq\>C<rsub|3><below|\<subseteq\>|<text|[eq:
+        <reference|eq 23.23.4>]>>C<rsub|i-1>> and
+        <math|<rigid|W<rsub|i>=<around*|(|C<rsub|i+2>|)><rsup|\<circ\>>\\C<rsub|i-1>>>
+        so that <math|W<rsub|j><big|cap>W<rsub|i>=\<varnothing\>>.
+
+        <item*|<math|j\<in\><around*|{|2,\<ldots\>,\<infty\>|}>>>Then
+        <math|j\<less\>i-2\<Rightarrow\>j+2\<less\>i-1> so that
+
+        <\equation*>
+          W<rsub|j>=<around*|(|C<rsub|j+2>|)><rsup|\<circ\>>\\C<rsub|j-1>\<subseteq\><around*|(|C<rsub|j+2>|)><rsup|\<circ\>>\<subseteq\>C<rsub|j+2><below|\<subseteq\>|<text|[eq:
+          <reference|eq 23.23.4>]>>C<rsub|i-1>
+        </equation*>
+
+        and <math|W<rsub|i>=<around*|(|C<rsub|i+2>|)><rsup|\<circ\>>\\C<rsub|i-1>>
+        from which it follows that <math|W<rsub|j><big|cap>W<rsub|i>=\<varnothing\>>.
+      </description>
+
+      <item*|<math|i+2\<less\>j>>Then for <math|i> we have either:
+
+      <\description>
+        <item*|<math|i=0>>Then <math|2\<less\>j\<Rightarrow\>2\<leqslant\>j-1>
+        so that <math|W<rsub|i>=W<rsub|0>=<around*|(|C<rsub|2>|)><rsup|\<circ\>>\<subseteq\>C<rsub|2><below|\<subseteq\>|<text|[eq:
+        <reference|eq 23.23.4>]>>C<rsub|j-1>> and
+        <rigid|<math|W<rsub|j>=<around*|(|C<rsub|j+2>|)><rsup|\<circ\>>\\C<rsub|j-1>>>
+        so that <math|W<rsub|j><big|cap>W<rsub|i>=\<varnothing\>>.
+
+        <item*|<math|i=1>>Then <math|3\<less\>j\<Rightarrow\>3\<leqslant\>j-1>
+        so that <math|W<rsub|i>=W<rsub|1>=<around*|(|C<rsub|3>|)><rsup|\<circ\>>\<subseteq\>C<rsub|3><below|\<subseteq\>|<text|[eq:
+        <reference|eq 23.23.4>]>>C<rsub|j-1>> and
+        <math|<rigid|W<rsub|j>=<around*|(|C<rsub|j+2>|)><rsup|\<circ\>>\\C<rsub|j-1>>>
+        so that <math|W<rsub|j><big|cap>W<rsub|i>=\<varnothing\>>.
+
+        <item*|<math|i\<in\><around*|{|2,\<ldots\>\<infty\>|}>>>Then
+        <math|i\<less\>j-2\<Rightarrow\>i+2\<leqslant\>j-1> so that
+
+        <\equation*>
+          W<rsub|i>=<around*|(|C<rsub|i+2>|)><rsup|\<circ\>>\\C<rsub|i-1>\<subseteq\><around*|(|C<rsub|i+2>|)><rsup|\<circ\>>\<subseteq\>C<rsub|i+2><below|\<subseteq\>|<text|[eq:
+          <reference|eq 23.23.4>]>>C<rsub|j-1>
+        </equation*>
+
+        and <math|W<rsub|j>=<around*|(|C<rsub|j+2>|)><rsup|\<circ\>>\\C<rsub|j-1>>
+        so that <math|W<rsub|j><big|cap>W<rsub|i>=\<varnothing\>>.
+      </description>
+    </description>
+
+    Hence we have that\ 
+
+    <\equation>
+      <label|eq 23.27.4>\<forall\>i,j\<in\>\<bbb-N\><rsub|0><text| we have
+      >W<rsub|i><big|cap>W<rsub|j>=\<varnothing\><text| except maybe for
+      <math|j\<in\><around*|{|i-2,\<ldots\>,i+2|}>> a finite set>
+    </equation>
+
+    Let <math|i\<in\>\<bbb-N\><rsub|0>> and
+    <math|x\<in\>V<rsub|i><below|\<subseteq\>|<text|[eq: <reference|eq
+    23.25.3>]>>W<rsub|i>\<in\>\<cal-T\>> then, as by the hypothesis,
+    <math|M=<big|cup><rsub|U\<in\>\<cal-U\>>U> there exist a
+    <math|U<rsub|x>\<in\>\<cal-U\>\<subseteq\>\<cal-T\>> such that
+    <math|x\<in\>U<rsub|x>>, hence <math|x\<in\>U<rsub|x><big|cap>W<rsub|i>\<in\>\<cal-T\>>.
+    As <math|\<cal-B\>> is a basis for <math|\<cal-T\>> there exist a
+    <math|B<rsub|x,i>\<in\>\<cal-B\>> such that
+    <math|x\<in\>B<rsub|x,i>\<subseteq\>U<rsub|x><big|cap>W<rsub|i>>. Define
+
+    <\equation>
+      <label|eq 23.28.5>\<cal-B\><rsub|i>=<around*|{|B<rsub|x,i>\|x\<in\>V<rsub|i>|}>\<subseteq\>\<cal-B\><text|
+      where >x\<in\>B<rsub|x,i>\<subseteq\>U<rsub|x><big|cap>W<rsub|i>
+    </equation>
+
+    Let <math|x\<in\>V<rsub|i>> then as <math|x\<in\>B<rsub|x,i>\<in\>\<cal-B\><rsub|i>>
+    it follows that <math|V<rsub|i>\<subseteq\><big|cup><rsub|B\<in\>\<cal-B\><rsub|i>>B>
+    which as <math|V<rsub|i>> is compact [see eq: <reference|eq 23.23.402>]
+    means that there exist a finite <math|\<cal-V\><rsub|i>\<subseteq\>\<cal-B\><rsub|i>>
+    such that
+
+    <\equation>
+      <label|eq 23.26.3>V<rsub|i>\<subseteq\><big|cup><rsub|B\<in\>\<cal-V\><rsub|i>>B<text|
+      where >\<cal-V\><rsub|i>\<subseteq\>\<cal-B\><rsub|i>\<subseteq\>\<cal-B\>
+    </equation>
+
+    By [theorem: <reference|countable union of a countable family of
+    countable sets is countable>] it follows that\ 
+
+    <\equation>
+      <label|eq 23.27.3>\<cal-V\>=<big|cup><rsub|i\<in\>\<bbb-N\><rsub|0>>\<cal-V\><rsub|i><text|
+      is countable >and \<cal-V\>\<subseteq\>\<cal-B\>
+    </equation>
+
+    Let <math|x\<in\>M> then by [eq: <reference|eq 23.24.402>] there exist a
+    <math|i\<in\>\<bbb-N\><rsub|0>> such that <math|x\<in\>V<rsub|i>>, hence
+    by [eq: <reference|eq 23.26.3>] there exist a
+    <math|B\<in\>\<cal-V\><rsub|i>\<subseteq\><big|cup><rsub|i\<in\>\<bbb-N\><rsub|0>>\<cal-V\><rsub|i>=\<cal-V\>>
+    such that <math|x\<in\>B>. Hence <math|x\<in\><big|cup><rsub|B\<in\>\<cal-V\>>B<rsub|>
+    >which proves that <math|M\<subseteq\><big|cup><rsub|B\<in\>\<cal-V\>>B>.
+    As <math|\<cal-V\>\<subseteq\>\<cal-B\>\<subseteq\>\<cal-T\>\<subseteq\>\<cal-P\><around*|(|M|)>>
+    we have also <math|<big|cup><rsub|B\<in\>\<cal-V\>>B\<subseteq\>M>. So we
+    have\ 
+
+    <\equation>
+      <label|eq 23.28.3>M=<big|cup><rsub|B\<in\>\<cal-V\>>B
+    </equation>
+
+    Let <math|B\<in\>\<cal-V\>> then there exist a
+    <math|i\<in\>\<bbb-N\><rsub|0>> such that
+    <math|B\<in\>\<cal-V\><rsub|i>\<subseteq\>\<cal-B\><rsub|i>> hence there
+    exist by [eq: <reference|eq 23.28.5>] a <math|x\<in\>V<rsub|i>> such that
+
+    <\equation*>
+      B=B<rsub|x,i>\<subseteq\>U<rsub|x><big|cap>W<rsub|i>\<subseteq\>U<rsub|x>\<in\>\<cal-U\>
+    </equation*>
+
+    which by [definition: <reference|compact refinement>] proves that\ 
+
+    <\equation>
+      <label|eq 23.31.4>\<cal-V\><text| is a refinement of >\<cal-U\>
+    </equation>
+
+    Let <math|x\<in\>M> then by [eq: <reference|eq 23.28.3>] there exist a
+    <math|B\<in\>\<cal-V\>> such that <math|x\<in\>B>. As
+    <math|B\<in\>\<cal-V\>> there exist by [eq: <reference|eq 23.27.3>] a
+    <math|i\<in\>\<bbb-N\><rsub|0>> so that
+    <math|B\<in\>\<cal-V\><rsub|i>\<subseteq\>\<cal-B\><rsub|i>>. By [eq:
+    <reference|eq 23.28.5>] it follows then that
+    <math|x\<in\>B=B<rsub|x,i>\<subseteq\>U<rsub|x><big|cap>W<rsub|i>\<subseteq\>W<rsub|i>>.
+    Hence we have that\ 
+
+    <\equation*>
+      x\<in\>W<rsub|i>\<in\>\<cal-T\>
+    </equation*>
+
+    Let <math|B\<in\><around*|{|B\<in\>\<cal-V\>\|B<big|cap>W<rsub|i>\<neq\>\<varnothing\>|}>>
+    then by [eqs: <reference|eq 23.26.3>,<reference|eq 23.27.3>] there exist
+    a <math|j\<in\>\<bbb-N\><rsub|0>> such that
+    <math|B\<in\>\<cal-V\><rsub|j>\<subseteq\>\<cal-B\><rsub|j>>. Hence by
+    [eq: <reference|eq 23.28.5>] there exist a <math|y\<in\>V<rsub|j>> such
+    that <math|B=B<rsub|y,j>\<subseteq\>U<rsub|y><big|cap>W<rsub|j>\<subseteq\>W<rsub|j>>.
+    As <math|B<big|cap>W<rsub|i>\<neq\>\<varnothing\>> we have that
+    <math|W<rsub|i><big|cap>W<rsub|j>\<neq\>\<varnothing\>>. Using [eq:
+    <reference|eq 23.27.4>] it follows then that
+    <math|B\<in\><around*|{|B<rsub|j>\|j\<in\><around*|{|i-2,\<ldots\>,i+2|}>|}>>,
+    Hence <math|<around*|{|B\<in\>\<cal-V\>\|B<big|cap>W<rsub|i>\<neq\>\<varnothing\>|}>\<subseteq\><around*|{|B<rsub|j>\|j\<in\><around*|{|i-2,\<ldots\>,i+2|}>|}>>
+    which is finite so that
+
+    <\equation*>
+      <around*|{|B\<in\>\<cal-V\>\|B<big|cap>W<rsub|i>\<neq\>\<varnothing\>|}><text|
+      is finite>
+    </equation*>
+
+    Using [definition: <reference|compact locally finite>] and the fact that
+    <math|x\<in\>M> has been chosen arbitrary it follows that
+
+    <\equation>
+      <label|eq 23.33.5>\<cal-V\><text| is locally finite.>
+    </equation>
+
+    To summarize [eqs: <reference|eq 23.27.3>, <reference|eq 23.31.4> and
+    <reference|eq 23.33.5>] we have constructed a countable locally finite
+    refinement <math|\<cal-V\>> of <math|\<cal-U\>> where <math|\<cal-V\>>
+    covers <math|M> and <math|\<cal-V\>\<subseteq\>\<cal-B\>>.
+  </proof>
+
+  <section|Differentiable manifolds>
+
+  <subsection|Differentiable structure on a topological manifold>
+
+  As <math|<around*|\<langle\>|\<bbb-R\><rsup|n>,<around*|\<\|\|\>||\<\|\|\>><rsub|\<bbb-R\><rsup|n>>|\<rangle\>>>
+  and <math|<around*|\<langle\>|\<bbb-R\>,\<\|\|\>|\<rangle\>>> are normed
+  spaces we can have the concept of for functions of class
+  <math|C<rsup|\<infty\>>> between <math|\<bbb-R\><rsup|n>> and
+  <math|\<bbb-R\><rsup|m>> and between <math|\<bbb-R\><rsup|n>\<rightarrow\>\<bbb-R\>>.
+  We can use this fact to define functions of class <math|C<rsup|\<infty\>>>
+  between manifolds <math|M> and <math|N> or between a manifold <math|M> and
+  <math|\<bbb-R\>> as follows:
+
+  <\enumerate>
+    <item>If <math|f:M\<rightarrow\>\<bbb-R\>> is a function then
+    <math|\<forall\>x\<in\>M> there exist a chart
+    <math|<around*|(|U,\<varphi\>|)>> with <math|x\<in\>U> so that we can
+    consider the function\ 
+
+    <\equation*>
+      f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<subseteq\>\<bbb-R\><rsup|m>\<rightarrow\>\<bbb-R\>
+    </equation*>
+
+    If this function is of class <math|C<rsup|\<infty\>>> then we say that
+    <math|f> is of class <math|C<rsup|\<infty\>>>.
+
+    <item>If <math|f:M\<rightarrow\>N> is a function then
+    <math|\<forall\>p\<in\>M> there exist a chart
+    <math|<around*|(|U,\<varphi\>|)>> with <math|p\<in\>U> and a chart
+    <math|<around*|(|V,\<psi\>|)>> with <math|f<around*|(|p|)>\<in\>V> so
+    that we can consider the function\ 
+
+    <\equation*>
+      \<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<subseteq\>\<bbb-R\><rsup|m>\<rightarrow\>\<psi\><around*|(|Y|)>\<subseteq\>\<bbb-R\><rsup|n>
+    </equation*>
+
+    If this function is of class <math|C<rsup|\<infty\>>> then we say that
+    <math|f> is of class <math|C<rsup|\<infty\>>>.
+  </enumerate>
+
+  However such definition relies heavenly on the existence of charts
+  <math|<around*|(|U,\<varphi\>|)>> and <math|<around*|(|V,\<psi\>|)>>, for
+  other charts <math|<around*|(|U<rprime|'>,\<varphi\><rprime|'>|)>> with
+  <math|p\<in\>U<rprime|'>> and <math|<around*|(|V<rprime|'>,\<psi\><rprime|'>|)>>
+  with <math|f<around*|(|p|)>\<in\>V<rprime|'>> it could be that
+  <math|f\<circ\>\<varphi\><rsup|-1>> is not of class
+  <math|C<rsup|\<infty\>>> or <math|\<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>>
+  is not of class <math|C<rsup|\<infty\>>>. To solve this we need extra
+  conditions on the charts that we use for these definitions. This leads to
+  the concept of 'compatble' charts and smooth atlasses.
+
+  <\definition>
+    <label|manifold transition mapping><index|transition
+    mapping><index|coordiinate transformation>Let <math|n\<in\>\<bbb-N\>> and
+    <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> a <math|n>-dimensional
+    topological manifold and <math|<around*|(|U,\<varphi\>|)>>,
+    <math|<around*|(|V,\<psi\>|)>> two coordinate charts then
+
+    <\equation*>
+      \<psi\>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<psi\><around*|(|U<big|cap>V|)>
+    </equation*>
+
+    is called a <with|font-series|bold|transition mapping from
+    <math|\<varphi\><text| to <math|\<psi\>>>>> or a
+    <with|font-series|bold|coordinate transform between <math|\<varphi\>> and
+    <math|\<psi\>>.>
+
+    <\note>
+      As by [definition: <reference|manifold cooridinate chart>]
+      <math|\<varphi\>:U\<rightarrow\>\<bbb-R\><rsup|n>> and
+      <math|\<psi\>:V\<rightarrow\>\<bbb-R\><rsup|n>> are injective functions
+      [being homeomorphisms] it follows from [theorem: <reference|function
+      composition of function and inverse function>] that
+      <math|\<psi\>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<psi\><around*|(|U<big|cap>V|)>>
+      is a well defined bijection. <math|>
+    </note>
+
+    <\note>
+      <label|note 23.35>If <math|U<big|cap>V=\<varnothing\>> we have, as the
+      graph <math|\<psi\>\<circ\>\<varphi\><rsup|-1>\<subseteq\>\<varphi\><around*|(|U<big|cap>V|)>\<times\>\<psi\><around*|(|U<big|cap>V|)>=\<varnothing\>\<times\>\<varnothing\>=\<varnothing\>>,
+      \ that <math|\<psi\>\<circ\>\<varphi\><rsup|-1>=\<varnothing\>>. Hence
+      in this case
+
+      <\equation*>
+        \<psi\>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<psi\><around*|(|U<big|cap>V|)>
+      </equation*>
+
+      is the empty function\ 
+
+      <\equation*>
+        \<varnothing\>:\<varnothing\>\<rightarrow\>\<varnothing\>
+      </equation*>
+    </note>
+  </definition>
+
+  We show now that coordinate transforms are actually homeomorphisms.
+
+  <\theorem>
+    <label|manifold coordinate transforms are a homeomorphism>Let
+    <math|n\<in\>\<bbb-N\>> and <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>
+    a <math|n>-dimensional topological manifold and
+    <math|<around*|(|\<varphi\>,U|)>>, <math|<around*|(|\<psi\>,V|)>>
+    coordinate charts such that <math|U<big|cap>V\<neq\>\<varnothing\>> then
+    <math|\<psi\>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<psi\><around*|(|U<big|cap>V|)>>
+    is a homeomorphism.
+  </theorem>
+
+  <\proof>
+    As by [definition: <reference|manifold cooridinate chart>]
+    <math|\<varphi\>:U\<rightarrow\>\<varphi\><around*|(|U|)>> is a
+    homeomorphism it follows from [theorem: <reference|continuity inverse of
+    a homeomorphism>] that <math|\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>U>
+    is a homeomorphism. Using then [theorem: <reference|continuity
+    homeomorphism and restriction (1)>] it follows that\ 
+
+    <\equation*>
+      <around*|(|\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|U<big|cap>V|)>>:\<varphi\><around*|(|U<big|cap>V|)>\<rightarrow\><around*|(|\<varphi\><rsup|-1>|)><around*|(|\<varphi\><around*|(|U<big|cap>V|)>|)><below|=|<text|[theorem:
+      <reference|function inverse image preimage>]>>U<big|cap>V<text| is a
+      homeomorphism>
+    </equation*>
+
+    As <math|\<psi\>:V\<rightarrow\>\<psi\><around*|(|V|)>> is a
+    homeomorphism it follows from [theorem: <reference|continuity
+    homeomorphism and restriction (1)>] that\ 
+
+    <\equation*>
+      \<psi\><rsub|\|U<big|cap>V>:U<big|cap>V\<rightarrow\>\<psi\><around*|(|U<big|cap>V|)><text|
+      is a homeomorphism>
+    </equation*>
+
+    Using [theorem: <reference|continuity homeomorphism composition>] it
+    follows that\ 
+
+    <\equation*>
+      \<psi\><rsub|\|U<big|cap>V>\<circ\><around*|(|\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|U<big|cap>V|)>>:\<varphi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<psi\><around*|(|U<big|cap>V|)><text|
+      is a homeomorphism>
+    </equation*>
+
+    As further by [theorem: <reference|function composition of function and
+    inverse function>] <math|\<psi\>\<circ\>\<varphi\><rsup|-1>=\<psi\><rsub|\|U<big|cap>V>\<circ\><around*|(|\<varphi\><rsup|-1>|)><rsub|\<varphi\><around*|(|U<big|cap>V|)>>>
+    it follows that\ 
+
+    <\equation*>
+      \<psi\>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<psi\><around*|(|U<big|cap>V|)><text|
+      is a homeomorphism>
+    </equation*>
+  </proof>
+
+  <\definition>
+    <label|manifold compatible charts>Let <math|n\<in\>\<bbb-N\>>,
+    <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> a topological manifold
+    then two coordinate charts <math|<around*|(|U,\<varphi\>|)>> and
+    <math|<around*|(|V,\<psi\>|)>> are <with|font-series|bold|compatible> iff
+
+    <\equation*>
+      \<psi\>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<psi\><around*|(|U<big|cap>V|)><text|
+      is a diffeomorphism of class >C<rsup|\<infty\>><text| [see definition:
+      <reference|diff diffeomorphism>]>
+    </equation*>
+
+    <\note>
+      <label|note 23.38>If <math|U<big|cap>V=\<varnothing\>> then by [note :
+      <reference|note 23.35>] <math|\<psi\>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<psi\><around*|(|U<big|cap>V|)>>
+      is the empty function <math|\<varnothing\>:\<varnothing\>\<rightarrow\>\<varnothing\>>
+      so that by [example: <reference|diff empty function is a
+      diffeomorphism>] <math|\<psi\>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<psi\><around*|(|U<big|cap>V|)>>
+      is automatically a diffeomorphism of class <math|C<rsup|\<infty\>>>. In
+      other words if <math|U<big|cap>V=\<varnothing\>> then
+      <math|<around*|(|U,\<varphi\>|)>> and <math|<around*|(|V,\<psi\>|)>>
+      are automatically compatible.
+    </note>
+
+    <\note>
+      <label|note 23.31.6>As for <math|<around*|(|U,\<varphi\>|)>> we have
+      that <math|\<varphi\><around*|(|U<big|cap>U|)>=\<varphi\><around*|(|U|)>>
+      and <math|\<varphi\>\<circ\>\<varphi\><rsup|-1>=Id<rsub|\<varphi\><around*|(|U|)>>>
+      it follows from [example: <reference|diff diffeomorphism identity>]
+      that <math|\<varphi\>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<varphi\><around*|(|U|)>>
+      is a diffeomorphism of class <math|C<rsup|\<infty\>>. > Hence
+      <math|<around*|(|U,\<varphi\>|)>> is <math|C<rsup|m>> compatible with
+      <math|<around*|(|U,\<varphi\>|)>> proving that the relation
+      <with|font-series|bold|<math|<rprime|'>is> compatible'> is
+      <with|font-series|bold|reflexive>. Further using [theorem:
+      <reference|diff diffeomorphism inverse>] and [theorem:
+      <reference|function composition injectivity, surjectivity and
+      bijectivity>] it follows that
+
+      <\equation*>
+        \<psi\>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<psi\><around*|(|U<big|cap>V|)><text|
+        is a diffeomorphism of class >C<rsup|m>
+      </equation*>
+
+      <\equation*>
+        \<Updownarrow\>
+      </equation*>
+
+      <\equation*>
+        \<varphi\>\<circ\>\<psi\><rsup|-1>:\<psi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<varphi\><around*|(|U<big|cap>V|)><text|
+        is a diffeomorphism of class >C<rsup|m>
+      </equation*>
+
+      so that the relation <with|font-series|bold|<math|<rprime|'>is>
+      compatible'> is <with|font-series|bold|symmetric>. As for
+      <with|font-series|bold|transitiviy> assume that
+      <math|<around*|(|U,\<varphi\>|)>> is compatible with
+      <math|<around*|(|V,\<psi\>|)>> and <math|<around*|(|V,\<psi\>|)>> is
+      compatible with <math|<around*|(|W,\<gamma\>|)>> then
+      <math|\<psi\>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<psi\><around*|(|U<big|cap>V|)>>
+      and <math|\<gamma\>\<circ\>\<psi\><rsup|-1>:\<psi\><around*|(|V<big|cap>W|)>\<rightarrow\>\<gamma\><around*|(|V<big|cap>W|)>>
+      are diffeomorphisms of class <math|C<rsup|\<infty\>>>. From this we can
+      conclude that
+
+      <\equation*>
+        <around*|(|\<psi\>\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|U<big|cap>V<big|cap>W|)>>:\<varphi\><around*|(|U<big|cap>V<big|cap>W|)>\<rightarrow\>\<psi\><around*|(|U<big|cap>V<big|cap>W|)>
+      </equation*>
+
+      and
+
+      <\equation*>
+        <around*|(|\<gamma\>\<circ\>\<psi\><rsup|-1>|)><rsub|\|\<psi\><around*|(|U<big|cap>V<big|cap>W|)>>:\<psi\><around*|(|U<big|cap>V<big|cap>W|)>\<rightarrow\>\<gamma\><around*|(|U<big|cap>V<big|cap>W|)>
+      </equation*>
+
+      are diffeomorphisms of class <math|C<rsup|\<infty\>>>. Hence we deduce
+      that\ 
+
+      <\equation*>
+        <around*|(|\<gamma\>\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|U<big|cap>V<big|cap>W|)>>=<around*|(|\<gamma\>\<circ\>\<psi\><rsup|-1>|)><rsub|\|\<psi\><around*|(|U<big|cap>V<big|cap>W|)>>\<circ\><around*|(|\<psi\>\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|U<big|cap>V<big|cap>W|)>>
+      </equation*>
+
+      between <math|\<varphi\><around*|(|U<big|cap>V<big|cap>W|)>> and
+      <math|\<gamma\><around*|(|U<big|cap>V<big|cap>W|)>> is of class
+      <math|C<rsup|\<infty\>>>. Unfortunately this does not mean that\ 
+
+      <\equation*>
+        \<gamma\>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>W|)>\<rightarrow\>\<gamma\><around*|(|U<big|cap>W|)>
+      </equation*>
+
+      is a diffeomorphism of class <math|C<rsup|\<infty\>>> because in
+      general <math|\<varphi\><around*|(|U<big|cap>W|)>\<neq\>\<varphi\><around*|(|U<big|cap>V<big|cap>W|)>>
+      and <math|<rigid|\<gamma\><around*|(|U<big|cap>W|)>\<neq\>\<gamma\><around*|(|U<big|cap>V<big|cap>W|)>>>.
+      In other words the relation <with|font-series|bold|'is compatible'> is
+      not <with|font-series|bold|transitive> from which it follows that this
+      relation is not a equivalence relation. \ 
+    </note>
+  </definition>
+
+  The relation 'is compatible' is invariant under restriction as the
+  followiing theorem shows.
+
+  <\theorem>
+    <label|manifold compatibility and restriction>Let
+    <math|n\<in\>\<bbb-N\>>, <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>
+    a topological manifold, <math|<around*|(|U,\<varphi\>|)>>,
+    <math|<around*|(|V,\<psi\>|)>> two charts that are compatible and
+    <math|W\<in\>\<cal-T\>> with <math|W\<subseteq\>U> then
+    <math|<around*|(|W,\<varphi\><rsub|\|W>|)>> is a coordinate chart that is
+    compatible with <math|<around*|(|V,\<psi\>|)>>.
+  </theorem>
+
+  <\proof>
+    Using [theorem: <reference|manifold restriction of a chart is a chart>]
+    it follows that\ 
+
+    <\equation*>
+      <around*|(|W,\<varphi\><rsub|\|W>|)><text| is a coordinate chart on
+      <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>>
+    </equation*>
+
+    Given that <math|<around*|(|U,\<varphi\>|)>> and
+    <math|<around*|(|V,\<psi\>|)>> are compatible it follows that
+
+    <\equation>
+      <label|eq 23.42>\<psi\>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<psi\><around*|(|U<big|cap>V|)><text|
+      is a diffeomorphism of class >C<rsup|\<infty\>>
+    </equation>
+
+    As <math|<around*|(|W,\<varphi\><rsub|\|W>|)>> is a coordinate chart on
+    <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> and
+    <math|V\<in\>\<cal-T\>> it follows from [lemma: <reference|lemma
+    23.5.10>] that <math|<rigid|\<varphi\><rsub|\|W><around*|(|V<big|cap>W|)>\<in\>\<cal-T\><rsub|\<bbb-R\><rsup|n>>>>.
+    Further using [theorem: <reference|function restricted function
+    properties>(3)] we have, as <math|V<big|cap>W\<subseteq\>W> that
+    <math|<rigid|\<varphi\><rsub|\|W><around*|(|V<big|cap>W|)>=\<varphi\><around*|(|V<big|cap>W|)>>>.
+    Hence we have that
+
+    <\equation*>
+      <rigid|\<varphi\><around*|(|V<big|cap>W|)>=\<varphi\><rsub|\|W><around*|(|V<big|cap>W|)>>\<in\>\<cal-T\><rsub|\<bbb-R\><rsup|n>>
+    </equation*>
+
+    Using the above, [eq: <reference|eq 23.42>] and [theorem: <reference|diff
+    restriction of a diffeomorphism is a diffeomorphism>] it follows that\ 
+
+    <\equation>
+      <label|eq 23.43><around*|(|\<psi\>\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|V<big|cap>W|)>><text|
+      is a diffeomorphism of class >C<rsup|\<infty\>>
+    </equation>
+
+    Using the homeomorphisms
+
+    <\equation*>
+      \<psi\>:V\<rightarrow\>\<psi\><around*|(|V|)><text| and
+      >\<varphi\><rsub|\|W>:W\<rightarrow\>\<varphi\><rsub|\|W><around*|(|W|)>
+    </equation*>
+
+    [defined by the coordinate charts <math|<around*|(|W,\<varphi\><rsub|\|W>|)>>
+    and <math|<around*|(|V,\<psi\>|)>>] we have the coordinate transformation\ 
+
+    <\equation>
+      <label|eq 23.44>\<psi\>\<circ\><around*|(|\<varphi\><rsub|\|W>|)><rsup|-1>:\<varphi\><rsub|\|W><around*|(|V<big|cap>W|)>=\<varphi\><around*|(|V<big|cap>W|)>\<rightarrow\>\<psi\><around*|(|V<big|cap>W|)>
+    </equation>
+
+    Now <math|\<forall\>x\<in\>\<varphi\><around*|(|V<big|cap>W|)>> we have
+    that\ 
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|<around*|(|\<psi\>\<circ\><around*|(|\<varphi\><rsub|\|W>|)><rsup|-1>|)><around*|(|x|)>>|<cell|=>|<cell|\<psi\><around*|(|<around*|(|\<varphi\><rsub|\|W>|)><rsup|-1><around*|(|x|)>|)>>>|<row|<cell|>|<cell|<below|=|<text|[theorem:
+      <reference|function inverse and restriction>]>>>|<cell|\<psi\><around*|(|<around*|(|\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|W|)>><around*|(|x|)>|)>>>|<row|<cell|>|<cell|<below|=|x\<in\>\<varphi\><around*|(|U<big|cap>W|)>\<subseteq\>\<varphi\><around*|(|W|)>>>|<cell|\<psi\><around*|(|\<varphi\><rsup|-1><around*|(|x|)>|)>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|\<psi\>\<circ\>\<varphi\><rsup|-1>|)><around*|(|x|)>>>|<row|<cell|>|<cell|<below|=|x\<in\>\<varphi\><around*|(|V<big|cap>W|)>>>|<cell|<around*|(|\<psi\>\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\>V<big|cap>W><around*|(|x|)>>>>>
+    </eqnarray*>
+
+    which proves that\ 
+
+    <\equation*>
+      \<psi\>\<circ\><around*|(|\<varphi\><rsub|\|W>|)><rsup|-1>=<around*|(|\<psi\>\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|V<big|cap>W|)>>
+    </equation*>
+
+    Substituting the above in [eq: <reference|eq 23.43>] proves that\ 
+
+    <\equation*>
+      \<psi\>\<circ\><around*|(|\<varphi\><rsub|\|W>|)><rsup|-1><text| is a
+      diffeomorphism of class >C<rsup|\<infty\>>
+    </equation*>
+
+    from which it follows that <math|<around*|(|W,\<varphi\><rsub|\|W>|)>>
+    and <math|<around*|(|V,\<psi\>|)>> are compatible.
+  </proof>
+
+  Using the concept of compatible charts we can define smooth atlasses on a
+  topological manifold.\ 
+
+  <\definition>
+    <label|manifold smooth atlas><index|smooth
+    atlas><index|<math|\<Delta\><rsup|m><around*|[|M,\<cal-T\>|]>>>Let
+    <math|n\<in\>\<bbb-N\>>, <math|m\<in\>\<bbb-N\><rsub|0><big|cup><around*|{|\<infty\>|}>>,
+    <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> a <math|n>-dimensional
+    topological manifold then
+
+    <\equation*>
+      \<cal-A\>\<subseteq\>\<cal-T\>\<times\><around*|(|\<bbb-R\><rsup|n>|)><rsup|M>
+    </equation*>
+
+    is a <with|font-series|bold|smooth atlas on <math|\<cal-A\>>> iff\ 
+
+    <\enumerate>
+      <item><math|\<cal-A\>> is a atlas on
+      <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>.
+
+      <item><math|\<forall\><around*|(|U,\<varphi\>|)>,<around*|(|V,\<psi\>|)>\<in\>\<cal-A\>>
+      we have that <math|<around*|(|U,\<varphi\>|)>> is compatible with
+      <math|<around*|(|V,\<psi\>|)>>.
+    </enumerate>
+
+    Using [definitions: <reference|manifold atlas>, <reference|manifold
+    compatible charts>] the above definition is equivalent with
+
+    <\enumerate>
+      <item><math|\<forall\><around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>> is a
+      chart on <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>.
+
+      <item><math|M=<big|cup><rsub|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>>U>.
+
+      <item><math|><math|\<forall\><around*|(|U,\<varphi\>|)>,<around*|(|V,\<psi\>|)>\<in\>\<cal-A\>>
+      we have that <math|<around*|(|U,\<varphi\>|)>> is compatible with
+      <math|<around*|(|V,\<psi\>|)>>.
+    </enumerate>
+
+    The set of all smooth atlasses on <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>
+    is noted a <math|\<Delta\><around*|[|M,\<cal-T\>|]>> in other words\ 
+
+    <\equation*>
+      \<Delta\><rsup|><around*|[|M,\<cal-T\>|]>=<around*|{|\<cal-A\>\<subseteq\>\<cal-T\>\<times\><around*|(|\<bbb-R\><rsup|n>|)><rsup|M>\|\<cal-A\><text|
+      is a >smooth atlas|}>
+    </equation*>
+  </definition>
+
+  The following theorem shows a alternative definition of a smooth atlas.
+
+  <\theorem>
+    <label|manifold smooth atlas (1)>Let <math|n\<in\>\<bbb-N\>>,
+    <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> a <math|n>-dimensional
+    topological manifold and <math|\<cal-A\>\<subseteq\>\<cal-T\>\<times\><around*|(|\<bbb-R\><rsup|n>|)><rsup|M>>
+    then we have\ 
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|>|<cell|\<cal-A\><text| is a smooth
+      atlas>>|<cell|>>|<row|<cell|>|<cell|\<Updownarrow\>>|<cell|>>|<row|<cell|>|<cell|\<cal-A\><text|
+      is a atlas> on <around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>|<cell|>>|<row|<cell|>|<cell|<text|and>>|<cell|>>|<row|<cell|>|<cell|\<forall\><around*|(|U,\<varphi\>|)>,<around*|(|V,\<psi\>|)>\<in\>\<cal-A\><text|
+      we have that >\<psi\>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+      is of class >C<rsup|\<infty\>>>|<cell|>>>>
+    </eqnarray*>
+  </theorem>
+
+  <\proof>
+    \;
+
+    <\description>
+      <item*|<math|\<Rightarrow\>>>As <math|\<cal-A\>> is a smooth atlas it
+      follows from [definition: <reference|manifold smooth atlas>] that\ 
+
+      <\equation>
+        <label|eq 23.45.1>\<cal-A\><text| is a atlas on
+        ><around*|\<langle\>|M,\<cal-T\>|\<rangle\>>
+      </equation>
+
+      and <math|\<forall\><around*|(|U,\<varphi\>|)>,<around*|(|V,\<psi\>|)>>
+      we have that\ 
+
+      <\equation*>
+        \<psi\>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<psi\><around*|(|U<big|cap>V|)><text|
+        is a diffeomorphism of class >C<rsup|\<infty\>>
+      </equation*>
+
+      so that by [definition: <reference|diff diffeomorphism>]\ 
+
+      <\equation*>
+        \<psi\>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+        is of class >C<rsup|m>
+      </equation*>
+
+      <item*|<math|\<Leftarrow\>>>By the hypothesis we have that\ 
+
+      <\equation>
+        <label|eq 23.45>\<cal-A\><text| is a atlas on
+        <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>>
+      </equation>
+
+      Also by the hypothesis we have that
+      <math|\<forall\><around*|(|U,\<varphi\>|)>,<around*|(|V,\<psi\>|)>\<in\>\<cal-A\>>
+      [as also <math|<around*|(|V,\<psi\>|)>,<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>>]
+      that
+
+      <\equation>
+        <label|eq 23.46>\<psi\>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+        is of class >C<rsup|m>
+      </equation>
+
+      and
+
+      <\equation>
+        <label|eq 23.47>\<varphi\>\<circ\>\<psi\><rsup|-1>:\<psi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+        is of class >C<rsup|m>
+      </equation>
+
+      Further, using [theorem: <reference|function composition of function
+      and inverse function>], we have that\ 
+
+      <\equation>
+        <label|eq 23.48>\<psi\>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<psi\><around*|(|U<big|cap>V|)><text|
+        is a bijection>
+      </equation>
+
+      Let <math|x\<in\>\<psi\><around*|(|U<big|cap>V|)>> then
+
+      <\equation*>
+        <around*|(|<around*|(|\<psi\>\<circ\>\<varphi\><rsup|-1>|)>\<circ\><around*|(|\<varphi\>\<circ\>\<psi\><rsup|-1>|)>|)><around*|(|x|)>=\<psi\><around*|(|\<varphi\><rsup|-1><around*|(|\<varphi\><around*|(|\<psi\><rsup|-1><around*|(|x|)>|)>|)>|)>=\<psi\><around*|(|\<psi\><rsup|-1><around*|(|x|)>|)>=x=Id<rsub|\<psi\><around*|(|U<big|cap>V|)>><around*|(|x|)>
+      </equation*>
+
+      so that\ 
+
+      <\equation>
+        <label|eq 23.49><around*|(|\<psi\>\<circ\>\<varphi\><rsup|-1>|)>\<circ\><around*|(|\<varphi\>\<circ\>\<psi\><rsup|-1>|)>=Id<rsub|\<psi\><around*|(|U<big|cap>V|)>>
+      </equation>
+
+      Let <math|x\<in\>\<varphi\><around*|(|U<big|cap>V|)>> then\ 
+
+      <\equation*>
+        <around*|(|<around*|(|\<varphi\>\<circ\>\<psi\><rsup|-1>|)>\<circ\><around*|(|\<psi\>\<circ\>\<varphi\><rsup|-1>|)>|)><around*|(|x|)>=\<varphi\><around*|(|\<psi\><rsup|-1><around*|(|\<psi\><around*|(|\<varphi\><rsup|-1><around*|(|x|)>|)>|)>|)>=\<varphi\><around*|(|\<varphi\><rsup|-1><around*|(|x|)>|)>=x=Id<rsub|\<varphi\><around*|(|U<big|cap>V|)>><around*|(|x|)>
+      </equation*>
+
+      so that\ 
+
+      <\equation*>
+        <around*|(|\<varphi\>\<circ\>\<psi\><rsup|-1>|)>\<circ\><around*|(|\<psi\>\<circ\>\<varphi\><rsup|-1>|)>=Id<rsub|\<varphi\><around*|(|U<big|cap>V|)>>
+      </equation*>
+
+      Combining the above with [eq: <reference|eq 23.49>] proves that
+      <math|<around*|(|\<psi\>\<circ\>\<varphi\><rsup|-1>|)><rsup|-1>=\<varphi\>\<circ\>\<psi\><rsup|-1>>,
+      substituting this result in [eq: <reference|eq 23.47>] it follows that\ 
+
+      <\equation*>
+        <around*|(|\<psi\>\<circ\>\<varphi\><rsup|-1>|)><rsup|-1>:\<psi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+        is of class >C<rsup|\<infty\>>
+      </equation*>
+
+      From the above and [eqs: <reference|eq 23.48>, <reference|eq 23.46>] it
+      follows by [definition: <reference|diff diffeomorphism>] that\ 
+
+      <\equation>
+        <label|eq 23.50>\<psi\>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<psi\><around*|(|U<big|cap>V|)><text|
+        is a diffeomorphism of class >C<rsup|\<infty\>>
+      </equation>
+
+      To summarize we have
+
+      <\equation*>
+        \<forall\><around*|(|U,\<varphi\>|)>,<around*|(|V,\<psi\>|)>\<in\>\<cal-A\><text|<space|1em>>\<psi\>\<circ\>\<varphi\><rsup|-1><text|
+        is a diffeomorphism of class >C<rsup|\<infty\>>
+      </equation*>
+
+      hence we have <math|\<forall\><around*|(|U,\<varphi\>|)>,<around*|(|V,\<psi\>|)>\<in\>\<cal-A\>>
+      that <math|<around*|(|U,\<varphi\>|)>> is compatible with
+      <math|<around*|(|V,\<psi\>|)>>. Using this \ together with [eq:
+      <reference|eq 23.45.1>] proves that\ 
+
+      <\equation*>
+        \<cal-A\><text| is a smooth atlas on
+        ><around*|\<langle\>|M,\<cal-T\>|\<rangle\>>
+      </equation*>
+    </description>
+  </proof>
+
+  A smooth atlas defines the set of smooth functions defined on a manifold.
+  It is however possible that different atlasses defines the same set of
+  smooth functions. To avoid this complication we introduce the concept of
+  maximal atlasses which are atlasses that cannot extended further. First we
+  show how we can extend a smooth atlas with a chart.
+
+  <\definition>
+    <label|manifold chart that is compatible with a atlas>Let
+    <math|n\<in\>\<bbb-N\>>, <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>
+    a <math|n>-dimensional topological manifold, <math|\<cal-A\>> a smooth
+    atlas on <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> then a
+    coordinate chart <math|<around*|(|U,\<varphi\>|)>> on
+    <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> is compatible with
+    <math|\<cal-A\>> iff\ 
+
+    <\equation*>
+      \<forall\><around*|(|V,\<psi\>|)>\<in\>\<cal-A\><text|
+      ><around*|(|V,\<psi\>|)><text| is compatible with
+      ><around*|(|U,\<varphi\>|)>
+    </equation*>
+  </definition>
+
+  <\theorem>
+    <label|manifold extend a atlas by a chart>Let <math|n\<in\>\<bbb-N\>>,
+    <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> a <math|n>-dimensional
+    topological manifold, <math|\<cal-A\><rigid|\<in\>\<Delta\><around*|[|M,\<cal-T\>|]>>>
+    a smooth atlas on <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> and
+    <math|<around*|(|U,\<varphi\>|)>> a coordinate chart that is compatible
+    with <math|\<cal-A\>> then we have that
+
+    <\equation*>
+      \<cal-A\><big|cup><around*|{|<around*|(|U,\<varphi\>|)>|}><text| is a
+      smooth atlas on><text| ><around*|\<langle\>|M,\<cal-T\>|\<rangle\>>
+    </equation*>
+  </theorem>
+
+  <\proof>
+    Let <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\><big|cup><around*|{|<around*|(|U,\<varphi\>|)>|}>>
+    then we have either:\ 
+
+    <\description>
+      <item*|<math|<around*|(|V,\<psi\>|)>=<around*|(|U,\<varphi\>|)>>>As
+      <math|<around*|(|U,\<varphi\>|)>> is a coordinate chart on
+      <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>
+      <math|<around*|(|V,\<psi\>|)>> is a coordinate chart on
+      <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>
+
+      <item*|<math|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\>>>Then as
+      <math|\<cal-A\>> is a atlas <math|<around*|(|V,\<psi\>|)>> is a
+      coordinate chart on <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>
+    </description>
+
+    In other words\ 
+
+    <\equation>
+      <label|eq 23.52>\<forall\><around*|(|V,\<psi\>|)>\<in\>\<cal-A\><big|cup><around*|{|<around*|(|U,\<varphi\>|)>|}><text|
+      ><around*|(|V,\<psi\>|)><text| is a coordinate chart on
+      ><around*|\<langle\>|M,\<cal-T\>|\<rangle\>>
+    </equation>
+
+    As <math|\<cal-A\>> is a <math|C<rsup|m>> atlas we have that
+    <math|M=<big|cup><rsub|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\>>V\<subseteq\><big|cup><rsub|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\><big|cup><around*|{|<around*|(|U,\<varphi\>|)>|}>>V<below|\<subseteq\>|\<cal-T\>\<subseteq\>\<cal-P\><around*|(|M|)>>M>
+    so that\ 
+
+    <\equation>
+      <label|eq 23.53>M=<big|cup><rsub|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\><big|cup><around*|{|<around*|(|U,\<varphi\>|)>|}>>V
+    </equation>
+
+    Let <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\><big|cup><around*|{|<around*|(|U,\<varphi\>|)>|}>>,
+    <math|<around*|(|W,\<gamma\>|)>\<in\>\<cal-A\><big|cup><around*|{|<around*|(|U,\<varphi\>|)>|}>>
+    then we have either:
+
+    <\description>
+      <item*|<math|<around*|(|V,\<psi\>|)>=<around*|(|U,\<varphi\>|)>\<wedge\><around*|(|W,\<gamma\>|)>=<around*|(|U,\<varphi\>|)>>>Then
+      by reflectivity [see note: <reference|note 23.31.6>] it follows that
+      <math|<around*|(|V,\<psi\>|)>=<around*|(|U,\<varphi\>|)>> and
+      <math|<around*|(|W,\<gamma\>|)>=<around*|(|U,\<varphi\>|)>> are
+      compatible.\ 
+
+      <item*|<math|<around*|(|V,\<psi\>|)>\<neq\><around*|(|U,\<varphi\>|)>\<wedge\><around*|(|W,\<gamma\>|)>=<around*|(|U,\<varphi\>|)>>>Then
+      <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\>> so that by the hypotheses
+      <math|<rigid|<around*|(|W,\<gamma\>|)>=<around*|(|U,\<varphi\>|)>>> and
+      <math|<around*|(|V,\<psi\>|)>> are compatible so that by symmetry [see
+      note: <reference|note 23.31.6>] <math|<rigid|<around*|(|V,\<psi\>|)>>>
+      and <math|<around*|(|W,\<gamma\>|)>> are compatible.
+
+      <item*|<math|<around*|(|V,\<psi\>|)>=<around*|(|U,\<varphi\>|)>\<wedge\><around*|(|W,\<gamma\>|)>\<neq\><around*|(|U,\<varphi\>|)>>>Then
+      <math|<around*|(|W,\<gamma\>|)>\<in\>\<cal-A\>> so that by the
+      hypothesis <math|<rigid|<around*|(|V,\<psi\>|)>=<around*|(|U,\<varphi\>|)>>>
+      and <math|<around*|(|W,\<gamma\>|)>> are compatible.
+
+      <item*|<math|<around*|(|V,\<psi\>|)>\<neq\><around*|(|U,\<varphi\>|)>\<wedge\><around*|(|W,\<gamma\>|)>\<neq\><around*|(|U,\<varphi\>|)>>>Then
+      <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\>> and
+      <math|<around*|(|W,\<gamma\>|)>\<in\>\<cal-A\>> which, as
+      <math|\<cal-A\>> is a smooth atlas, proves that
+      <math|<around*|(|V,\<psi\>|)>> and <math|<around*|(|W,\<gamma\>|)>> are
+      compatible.
+    </description>
+
+    To summarize we have that
+
+    <\equation>
+      <label|eq 23.54>\<forall\><around*|(|V,\<psi\>|)>\<in\>U<big|cup><around*|{|<around*|(|U,\<varphi\>|)>|}><text|,
+      >\<forall\><around*|(|W,\<gamma\>|)>\<in\>U<big|cup><around*|{|<around*|(|U,\<varphi\>|)>|}><text|
+      ><around*|(|V,\<psi\>|)><text| and ><around*|(|W,\<gamma\>|)><text| are
+      >C<rsup|m><text| compatible>
+    </equation>
+
+    Using now [definitian: <reference|manifold smooth atlas>] together with
+    [eqs: <reference|eq 23.52>, <reference|eq 23.53> and <reference|eq
+    23.54>] proves that\ 
+
+    <\equation*>
+      \<cal-A\><big|cup><around*|{|<around*|(|U,f|)>|}><text| is a smooth
+      atlas on ><around*|\<langle\>|M,\<cal-T\>|\<rangle\>>
+    </equation*>
+  </proof>
+
+  We can now define a maximum atlas.
+
+  <\definition>
+    <label|manifold maximal atlas><index|maximal atlas><dueto|maximal
+    atlas>Let <math|n\<in\>\<bbb-N\>>, <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>
+    a <math|n>-dimensional topological manifold then a smooth atlas
+    <math|\<cal-A\>> on <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> is
+    <with|font-series|bold|maximal> if for every coordinate chart
+    <math|<around*|(|U,\<varphi\>|)>> on <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>
+    that is compatible with <math|\<cal-A\>> we have that
+    <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>>.\ 
+  </definition>
+
+  One benefit of maximal atlasses is that it contains all the sub coordinate
+  charts.\ 
+
+  <\theorem>
+    <label|manifold maximum atlas and sub charts>Let <math|n\<in\>\<bbb-N\>>,
+    <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> a <math|n>-dimensional
+    topological manifold, <math|\<cal-A\>> a maximal smooth atlas on
+    <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> and
+    <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>> then <math|\<forall\>W>
+    open in <math|M> with <math|W\<subseteq\>U> we have that
+    <math|<around*|(|W,\<varphi\><rsub|\|W>|)>\<in\>\<cal-A\>>.
+
+    <\note>
+      In particular if <math|V> is a open set in <math|M> then
+      <math|U<big|cap>V> is open and <math|U<big|cap>V\<subseteq\>U> so that
+      <math|<around*|(|V<big|cap>U,\<varphi\><rsub|\|V<big|cap>U>|)>\<in\>\<cal-A\>>
+    </note>
+  </theorem>
+
+  <\proof>
+    As <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>> we have
+    <math|\<forall\><around*|(|V,\<psi\>|)>\<in\>\<cal-A\>> that
+    <math|<around*|(|U,\<varphi\>|)>> is compatible with
+    <math|<around*|(|V,\<psi\>|)>>, or using [theorem: <reference|manifold
+    compatibility and restriction>] <math|<around*|(|W,\<varphi\><rsub|\|W>|)>>
+    is compatible with <math|<around*|(|V,\<psi\>|)>>. As <math|\<cal-A\>> is
+    maximal it follows then that <math|<around*|(|W,\<varphi\><rsub|\|W>|)>\<in\>\<cal-A\>>.
+  </proof>
+
+  Given a smooth atlas on a topological manifold we can create a unique
+  maximal atlas that contains this atlas. To do this we define a equivalence
+  relation between atlasess and show that a maximal atlas is a equivalence
+  class containing this smooth atlas.
+
+  <\definition>
+    <label|manifold compatible atlas>Let <math|n\<in\>\<bbb-N\>>,
+    <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> a <math|n>-dimensional
+    topological manifold then two smooth atlasses
+    <math|\<cal-A\>\<in\>\<Delta\><rsup|m><around*|[|M,\<cal-T\>|]>> and
+    <math|\<cal-B\>\<in\>\<Delta\><rsup|m><around*|[|M,\<cal-T\>|]>> on
+    <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> are
+    <with|font-series|bold|compatible >iff <math|\<cal-A\><big|cup>\<cal-B\>>
+    is a smooth atlas.\ 
+  </definition>
+
+  We have the following equivalent of compatible atlasses.
+
+  <\theorem>
+    <label|manifold compatible atlas (1)>Let <math|n\<in\>\<bbb-N\>>,
+    <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> a <math|n>-dimensional
+    topological manifold and <math|\<cal-A\>\<in\>\<Delta\><rsup|><around*|[|M,\<cal-T\>|]>>,
+    <math|\<cal-B\>\<in\>\<Delta\><around*|[|M,\<cal-T\>|]>> two smooth
+    atlasses on <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> then we
+    have:\ 
+
+    <\equation*>
+      \<cal-A\><text| and >\<cal-B\><text| are compatible>
+    </equation*>
+
+    <\equation*>
+      \<Updownarrow\>
+    </equation*>
+
+    <\equation*>
+      \<forall\><around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><text| and
+      >\<forall\><around*|(|V,\<psi\>|)>\<in\>\<cal-B\><text| we have that
+      <math|<around*|(|U,\<varphi\>|)><text| and
+      ><around*|(|V,\<psi\>|)><text| are compatible>>>
+    </equation*>
+  </theorem>
+
+  <\proof>
+    \ 
+
+    <\description>
+      <item*|<math|\<Rightarrow\>>>As <math|\<cal-A\>,\<cal-B\>> are
+      compatible <math|\<cal-A\><big|cup>\<cal-B\>> is a smooth atlas, hence
+      we have <math|<rigid|\<forall\><around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>\<subseteq\>\<cal-A\><big|cup>\<cal-B\>>>
+      and <math|\<forall\><around*|(|V,\<psi\>|)>\<in\>\<cal-B\>\<subseteq\>\<cal-A\><big|cup>\<cal-B\>>
+      that <math|<around*|(|U,\<varphi\>|)>> and
+      <math|<around*|(|V,\<psi\>|)>> are compatible.
+
+      <item*|<math|\<Leftarrow\>>>We have to prove that
+      <math|\<cal-A\><big|cup>\<cal-B\>> is a smooth atlas. Let
+      <math|m\<in\>M> then as <math|M=<big|cup><rsub|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>>U>
+      there exist a <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>\<subseteq\>\<cal-A\><big|cup>\<cal-B\>>
+      so that <math|m\<in\>U\<subseteq\><big|cup><rsub|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><big|cup>\<cal-B\>>U>
+      which proves that <rigid|<math|M\<subseteq\><big|cup><rsub|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><big|cup>\<cal-B\>>U<below|\<subseteq\>|U\<in\>\<cal-T\>\<subseteq\>\<cal-P\><around*|(|M|)>>M>>
+      so that
+
+      <\equation*>
+        M=<big|cup><rsub|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><big|cup>\<cal-B\>>U<below||>
+      </equation*>
+
+      If <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><big|cup>\<cal-B\>>
+      we have either <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>> so that
+      <math|<around*|(|U,\<varphi\>|)>> is a coordinate chart on
+      <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> or
+      <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-B\>> so that
+      <math|<around*|(|U,\<varphi\>|)>> is a coordinate chart on
+      <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>, in other words
+
+      <\equation*>
+        \<forall\><around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><big|cup>\<cal-B\><text|
+        <math|<around*|(|U,\<varphi\>|)>> is a coordinate chart on
+        ><around*|\<langle\>|M,\<cal-T\>|\<rangle\>>
+      </equation*>
+
+      Further if <math|<around*|(|U,\<varphi\>|)>>,
+      <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\><big|cup>\<cal-B\>> then we
+      have either:\ 
+
+      <\description>
+        <item*|<math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>\<wedge\><around*|(|V,\<psi\>|)>\<in\>\<cal-B\>>>Then
+        by the hypothesis <math|<around*|(|U,\<varphi\>|)>> and
+        <math|<around*|(|V,\<psi\>|)>> are compatible.
+
+        <item*|<math|<around*|(|U,\<varphi\>|)>\<nin\>\<cal-A\>\<wedge\><around*|(|V,\<psi\>|)>\<in\>\<cal-B\>>>Then
+        <math|<around*|(|U,\<varphi\>|)>,<around*|(|V,\<psi\>|)>\<in\>\<cal-B\>>
+        and we have, as <math|\<cal-B\>> is a atlas, \ that
+        <math|<around*|(|U,\<varphi\>|)>> and <math|<around*|(|V,\<psi\>|)>>
+        are compatible.
+
+        <item*|<math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>\<wedge\><around*|(|V,\<psi\>|)>\<nin\>\<cal-B\>>>Then
+        <math|<around*|(|U,\<varphi\>|)>,<around*|(|V,\<psi\>|)>\<in\>\<cal-A\>>
+        and we have, as <math|\<cal-A\>> is a atlas, \ that
+        <math|<around*|(|U,\<varphi\>|)>> and <math|<around*|(|V,\<psi\>|)>>
+        are <math|C<rsup|m>> compatible.
+      </description>
+
+      So
+
+      <\equation*>
+        \<forall\><around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><big|cup>\<cal-B\>,\<forall\><around*|(|V,\<psi\>|)>\<in\>\<cal-A\><big|cup>\<cal-B\><text|
+        we have that ><around*|(|U,\<varphi\>|)><text| and
+        ><around*|(|V,\<psi\>|)><text| are compatible.>
+      </equation*>
+
+      Hence if follows that\ 
+
+      <\equation*>
+        \<cal-A\><big|cup>\<cal-B\><text| is a smooth atlas>
+      </equation*>
+    </description>
+  </proof>
+
   \;
 </body>
 
 <\initial>
   <\collection>
     <associate|chapter-nr|22>
-    <associate|page-first|1927>
+    <associate|page-first|1931>
     <associate|par-first|0>
     <associate|section-nr|2>
     <associate|subsection-nr|0>
@@ -1300,6 +3074,14 @@
 <\references>
   <\collection>
     <associate|auto-1|<tuple|23|?>>
+    <associate|auto-10|<tuple|23.1.3|?>>
+    <associate|auto-11|<tuple|23.2|?>>
+    <associate|auto-12|<tuple|23.2.1|?>>
+    <associate|auto-13|<tuple|transition mapping|?>>
+    <associate|auto-14|<tuple|coordiinate transformation|?>>
+    <associate|auto-15|<tuple|smooth atlas|?>>
+    <associate|auto-16|<tuple|<with|mode|<quote|math>|\<Delta\><rsup|m><around*|[|M,\<cal-T\>|]>>|?>>
+    <associate|auto-17|<tuple|maximal atlas|?>>
     <associate|auto-2|<tuple|23.1|?>>
     <associate|auto-3|<tuple|23.1.1|?>>
     <associate|auto-4|<tuple|coordinate chart|?>>
@@ -1308,6 +3090,10 @@
     <associate|auto-7|<tuple|coordinate ball|?>>
     <associate|auto-8|<tuple|coordinate cube|?>>
     <associate|auto-9|<tuple|23.1.2|?>>
+    <associate|compact locally finite|<tuple|23.28|?>>
+    <associate|compact paracompactness|<tuple|23.29|?>>
+    <associate|compact refinement|<tuple|23.27|?>>
+    <associate|continuity homeomorphism and restriction (1)|<tuple|23.1|?>>
     <associate|eq 23.1.1|<tuple|23.8|?>>
     <associate|eq 23.1.1000|<tuple|23.1|?>>
     <associate|eq 23.1.3|<tuple|23.4|?>>
@@ -1316,14 +3102,43 @@
     <associate|eq 23.13.3|<tuple|23.24|?>>
     <associate|eq 23.14.3|<tuple|23.25|?>>
     <associate|eq 23.15.1000|<tuple|23.15|?>>
+    <associate|eq 23.15.2|<tuple|23.26|?>>
     <associate|eq 23.16.1000|<tuple|23.16|?>>
+    <associate|eq 23.16.2|<tuple|23.27|?>>
+    <associate|eq 23.17.2|<tuple|23.29|?>>
     <associate|eq 23.2.1|<tuple|23.10|?>>
     <associate|eq 23.2.1000|<tuple|23.2|?>>
     <associate|eq 23.2.3|<tuple|23.5|?>>
+    <associate|eq 23.21.6|<tuple|23.28|?>>
+    <associate|eq 23.22.3|<tuple|23.30|?>>
+    <associate|eq 23.23.4|<tuple|23.31|?>>
+    <associate|eq 23.23.402|<tuple|23.32|?>>
+    <associate|eq 23.24.402|<tuple|23.33|?>>
+    <associate|eq 23.25.3|<tuple|23.34|?>>
+    <associate|eq 23.26.3|<tuple|23.37|?>>
+    <associate|eq 23.27.3|<tuple|23.38|?>>
+    <associate|eq 23.27.4|<tuple|23.35|?>>
+    <associate|eq 23.28.3|<tuple|23.39|?>>
+    <associate|eq 23.28.5|<tuple|23.36|?>>
     <associate|eq 23.3.1|<tuple|23.11|?>>
     <associate|eq 23.3.3|<tuple|23.6|?>>
+    <associate|eq 23.31.4|<tuple|23.40|?>>
+    <associate|eq 23.33.5|<tuple|23.41|?>>
     <associate|eq 23.4.1|<tuple|23.12|?>>
+    <associate|eq 23.42|<tuple|23.42|?>>
+    <associate|eq 23.43|<tuple|23.43|?>>
+    <associate|eq 23.44|<tuple|23.44|?>>
+    <associate|eq 23.45|<tuple|23.46|?>>
+    <associate|eq 23.45.1|<tuple|23.45|?>>
+    <associate|eq 23.46|<tuple|23.47|?>>
+    <associate|eq 23.47|<tuple|23.48|?>>
+    <associate|eq 23.48|<tuple|23.49|?>>
+    <associate|eq 23.49|<tuple|23.50|?>>
     <associate|eq 23.5.1|<tuple|23.14|?>>
+    <associate|eq 23.50|<tuple|23.51|?>>
+    <associate|eq 23.52|<tuple|23.52|?>>
+    <associate|eq 23.53|<tuple|23.53|?>>
+    <associate|eq 23.54|<tuple|23.54|?>>
     <associate|eq 23.6.1|<tuple|23.18|?>>
     <associate|eq 23.6.3|<tuple|23.17|?>>
     <associate|eq 23.7.1|<tuple|23.21|?>>
@@ -1333,22 +3148,48 @@
     <associate|eq 23.8.2|<tuple|23.20|?>>
     <associate|eq 23.9.1|<tuple|23.23|?>>
     <associate|eq 23.9.1000|<tuple|23.9|?>>
-    <associate|lemma 23.13.8|<tuple|23.15|?>>
-    <associate|lemma 23.5.10|<tuple|23.3|?>>
-    <associate|manifold atlas|<tuple|23.7|?>>
-    <associate|manifold canonical example|<tuple|23.13|?>>
-    <associate|manifold coordinate ball and cube|<tuple|23.10|?>>
-    <associate|manifold coordinate domain|<tuple|23.9|?>>
-    <associate|manifold cooridinate chart|<tuple|23.2|?>>
-    <associate|manifold normed space|<tuple|23.17|?>>
-    <associate|manifold open set is a sub manifold|<tuple|23.14|?>>
+    <associate|lemma 23.10.2|<tuple|23.19|?>>
+    <associate|lemma 23.11.2|<tuple|23.20|?>>
+    <associate|lemma 23.13.2|<tuple|23.21|?>>
+    <associate|lemma 23.13.8|<tuple|23.16|?>>
+    <associate|lemma 23.5.10|<tuple|23.6|?>>
+    <associate|manifold a topological manifold is locally
+    compact|<tuple|23.26|?>>
+    <associate|manifold atlas|<tuple|23.8|?>>
+    <associate|manifold canonical example|<tuple|23.14|?>>
+    <associate|manifold chart that is compatible with a
+    atlas|<tuple|23.42|?>>
+    <associate|manifold compatibility and restriction|<tuple|23.39|?>>
+    <associate|manifold compatible atlas|<tuple|23.47|?>>
+    <associate|manifold compatible atlas (1)|<tuple|23.48|?>>
+    <associate|manifold compatible charts|<tuple|23.36|?>>
+    <associate|manifold connectivity properties|<tuple|23.25|?>>
+    <associate|manifold coordinate ball and cube|<tuple|23.11|?>>
+    <associate|manifold coordinate domain|<tuple|23.10|?>>
+    <associate|manifold coordinate transforms are a
+    homeomorphism|<tuple|23.35|?>>
+    <associate|manifold cooridinate chart|<tuple|23.5|?>>
+    <associate|manifold countable basis of precompact sets|<tuple|23.23|?>>
+    <associate|manifold extend a atlas by a chart|<tuple|23.43|?>>
+    <associate|manifold maximal atlas|<tuple|23.44|?>>
+    <associate|manifold maximum atlas and sub charts|<tuple|23.45|?>>
+    <associate|manifold normed space|<tuple|23.18|?>>
+    <associate|manifold open set is a sub manifold|<tuple|23.15|?>>
     <associate|manifold real numbers form a topological
-    manifold|<tuple|23.12|?>>
-    <associate|manifold sphere is a topological manifold|<tuple|23.16|?>>
-    <associate|manifold topological|<tuple|23.4|?>>
-    <associate|manifold topological (1)|<tuple|23.8|?>>
-    <associate|manifold trivial example|<tuple|23.11|?>>
-    <associate|msnifolf topology|<tuple|23.1|?>>
+    manifold|<tuple|23.13|?>>
+    <associate|manifold restriction of a chart is a chart|<tuple|23.7|?>>
+    <associate|manifold smooth atlas|<tuple|23.40|?>>
+    <associate|manifold smooth atlas (1)|<tuple|23.41|?>>
+    <associate|manifold sphere is a topological manifold|<tuple|23.17|?>>
+    <associate|manifold topological|<tuple|23.3|?>>
+    <associate|manifold topological (1)|<tuple|23.9|?>>
+    <associate|manifold topological manifold is paracompact|<tuple|23.30|?>>
+    <associate|manifold transition mapping|<tuple|23.32|?>>
+    <associate|manifold trivial example|<tuple|23.12|?>>
+    <associate|msnifolf topology|<tuple|23.2|?>>
+    <associate|note 23.31.6|<tuple|23.38|?>>
+    <associate|note 23.35|<tuple|23.34|?>>
+    <associate|note 23.38|<tuple|23.37|?>>
   </collection>
 </references>
 
@@ -1364,6 +3205,14 @@
       <tuple|<tuple|coordinate ball>|<pageref|auto-7>>
 
       <tuple|<tuple|coordinate cube>|<pageref|auto-8>>
+
+      <tuple|<tuple|transition mapping>|<pageref|auto-13>>
+
+      <tuple|<tuple|coordiinate transformation>|<pageref|auto-14>>
+
+      <tuple|<tuple|smooth atlas>|<pageref|auto-15>>
+
+      <tuple|<tuple|<with|mode|<quote|math>|\<Delta\><rsup|m><around*|[|M,\<cal-T\>|]>>>|<pageref|auto-16>>
     </associate>
     <\associate|toc>
       <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|23<space|2spc>Differentiable
@@ -1381,6 +3230,18 @@
       <with|par-left|<quote|1tab>|23.1.2<space|2spc>Examples of topological
       manifolds <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-9>>
+
+      <with|par-left|<quote|1tab>|23.1.3<space|2spc>Topological properties of
+      a Topological Manifold <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-10>>
+
+      23.2<space|2spc>Differentiable manifolds
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-11>
+
+      <with|par-left|<quote|1tab>|23.2.1<space|2spc>Differentiable structure
+      on a topological manifold <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-12>>
     </associate>
   </collection>
 </auxiliary>
