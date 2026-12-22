@@ -20894,15 +20894,15 @@
     <math|<rigid|f:U\<rightarrow\>Y>> a function then we say that\ 
 
     <\equation*>
-      f<text| has >D<rsub|<around*|[|i<rsub|1>\<ldots\>i+m|]>>f<text| has
-      partial differentials>
+      f<text| has >D<rsub|<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>>f<text|
+      has partial differentials>
     </equation*>
 
     iff \ 
 
     <\equation*>
-      f<text| has >D<rsub|<around*|[|i<rsub|1>\<ldots\>i+m|]>>f<text| has
-      partial differentials on >U
+      f<text| has >D<rsub|<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>>f<text|
+      has partial differentials on >U
     </equation*>
 
     <\note>
@@ -23531,8 +23531,6 @@
 
   We also need the following theorem.
 
-  TODO check the next two theorems
-
   <\theorem>
     <label|diff continuity of partial derivatives of lower order>Let
     <math|n\<in\>\<bbb-N\>\\<around*|{|1|}>>, <math|m\<in\>\<bbb-N\>>,
@@ -23562,7 +23560,7 @@
 
     <\equation*>
       \<frak-D\><rsub|<around*|[|i<rsub|1>,\<ldots\>,i<rsub|m>|]>,f>f=U<text|
-      and >D<rsub|<around*|[|i<rsub|1>,\<ldots\>,i<rsub|m>|]>>f:U\<rightarrow\>L<rsub|m><around*|(|X<rsub|i<rsub|1>>\<ldots\>X<rsub|i+m>;|)><text|
+      and >D<rsub|<around*|[|i<rsub|1>,\<ldots\>,i<rsub|m>|]>>f:U\<rightarrow\>L<rsub|m><around*|(|X<rsub|i<rsub|1>>\<ldots\>X<rsub|i<rsub|m>>;Y|)><text|
       is continuous>
     </equation*>
   </theorem>
@@ -23616,7 +23614,7 @@
     </equation*>
 
     Further as by the hypothesis <math|D<rsub|<around*|[|l,i<rsub|1>\<ldots\>i<rsub|m>|]>>f>
-    is continuous it follows from [eq: <reference|eq 16.419>] that\ 
+    is continuous it follows from [eq: <reference|eq 16.420>] that\ 
 
     <\equation*>
       D<rsub|l>g<text| is continuous >
@@ -23668,7 +23666,7 @@
     <math|\<forall\>i\<in\><around*|{|1,\<ldots\>,n|}><rsup|m>> we have that\ 
 
     <\equation*>
-      U=\<frak-D\><rsub|<around*|[|l<rsub|1>\<ldots\>i<rsub|m>|]>,f>
+      U=\<frak-D\><rsub|<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>,f>
     </equation*>
 
     and
@@ -23799,7 +23797,8 @@
       </equation>
 
       We can use now \ [lemma: <reference|lemma 16.316.320>] together with
-      [eqs: <reference|eq 16.426>, <reference|eq 16.428>] to get\ 
+      [eqs: <reference|eq 16.426>,<reference|eq 16.427> and \ <reference|eq
+      16.428>] to get\ 
 
       <\equation*>
         U=\<frak-D\><rsub|k,g<rsub|i<rsub|1>\<ldots\>i<rsub|m>>>=<around*|{|x\<in\>U\|g<rsub|l<rsub|1>\<ldots\>l<rsub|m>><text|
@@ -23822,15 +23821,13 @@
         g=<big|sum><rsub|i\<in\><around*|{|1,\<ldots\>,n|}><rsup|m>>g<rsub|i<rsub|1\<ldots\>>i<rsub|m>>
       </equation*>
 
-      that <math|\<forall\>l\<in\><around*|{|1,\<ldots\>,n|}>>
-      <math|\<forall\>x\<in\>U> the <math|l>-partial derivative
-      <math|D<rsub|x,l>g> exist and that\ 
+      that <math|\<forall\>l\<in\><around*|{|1,\<ldots\>,n|}>> that
 
-      <\equation>
-        <label|eq 16.429>D<rsub|l>g:U\<rightarrow\>L<around*|(|X<rsub|l>,L<rsub|m><around*|(|X,Y|)>|)><text|
+      <\equation*>
+        U=\<frak-D\><rsub|l,g><text| and >D<rsub|l>g:U\<rightarrow\>L<around*|(|X<rsub|l>,L<rsub|m><around*|(|X,Y|)>|)><text|
         defined by >D<rsub|l>g<around*|(|x|)>=D<rsub|x,l>g<text| is
         continuous>
-      </equation>
+      </equation*>
 
       \ Applying then [theorem: <reference|diff continuous partial
       differentials implies differentiability>] proves that\ 
@@ -23840,7 +23837,7 @@
       </equation>
 
       Let <math|x\<in\>U> then as <math|dom<around*|(|D<rsup|<around*|[|m|]>>f|)>=\<frak-D\><rsup|m><rsub|f><below|=|<text|[eq:
-      <reference|eq 16.424>]>>U> we have that\ 
+      <reference|eq 16.424>]>>U> we have that
 
       <\eqnarray*>
         <tformat|<table|<row|<cell|D<rsup|<around*|[|m|]>>f<around*|(|x|)>>|<cell|=>|<cell|D<rsup|<around*|[|m|]>><rsub|x>f>>|<row|<cell|>|<cell|<below|=|<text|[lemma:
@@ -23874,6 +23871,8 @@
         n+1\<in\>S
       </equation*>
     </description>
+
+    \;
   </proof>
 
   Combining the above and [theorem: <reference|diff higher order
@@ -34010,7 +34009,7 @@
     <associate|diff vector functions (1)|<tuple|16.112|?>>
     <associate|diff vector functions (2)|<tuple|16.114|?>>
     <associate|diff vector functions and linearity|<tuple|16.111|?>>
-    <associate|eq 14.411.143|<tuple|16.570|?>>
+    <associate|eq 14.411.143|<tuple|16.569|?>>
     <associate|eq 16.1.177|<tuple|16.20|?>>
     <associate|eq 16.1.2|<tuple|16.1|?>>
     <associate|eq 16.10.178|<tuple|16.29|?>>
@@ -34305,266 +34304,265 @@
     <associate|eq 16.3.2|<tuple|16.3|?>>
     <associate|eq 16.300.126|<tuple|16.399|?>>
     <associate|eq 16.300.127|<tuple|16.400|?>>
-    <associate|eq 16.300.142|<tuple|16.540|?>>
+    <associate|eq 16.300.142|<tuple|16.539|?>>
     <associate|eq 16.300.17|<tuple|16.359|?>>
     <associate|eq 16.301.127|<tuple|16.401|?>>
-    <associate|eq 16.301.144|<tuple|16.454|?>>
-    <associate|eq 16.301.144.1|<tuple|16.453|?>>
-    <associate|eq 16.302.144|<tuple|16.455|?>>
+    <associate|eq 16.301.144|<tuple|16.453|?>>
+    <associate|eq 16.301.144.1|<tuple|16.452|?>>
+    <associate|eq 16.302.144|<tuple|16.454|?>>
     <associate|eq 16.302.18|<tuple|16.360|?>>
-    <associate|eq 16.303.144|<tuple|16.456|?>>
+    <associate|eq 16.303.144|<tuple|16.455|?>>
     <associate|eq 16.303.18|<tuple|16.361|?>>
     <associate|eq 16.304.18|<tuple|16.362|?>>
-    <associate|eq 16.305.144|<tuple|16.457|?>>
+    <associate|eq 16.305.144|<tuple|16.456|?>>
     <associate|eq 16.305.302|<tuple|16.282|?>>
     <associate|eq 16.306.302|<tuple|16.283|?>>
     <associate|eq 16.307.18|<tuple|16.365|?>>
     <associate|eq 16.307.302|<tuple|16.285|?>>
-    <associate|eq 16.308.127|<tuple|16.459|?>>
-    <associate|eq 16.308.128|<tuple|16.458|?>>
+    <associate|eq 16.308.127|<tuple|16.458|?>>
+    <associate|eq 16.308.128|<tuple|16.457|?>>
     <associate|eq 16.308.18|<tuple|16.366|?>>
     <associate|eq 16.308.302|<tuple|16.286|?>>
-    <associate|eq 16.309.127|<tuple|16.460|?>>
+    <associate|eq 16.309.127|<tuple|16.459|?>>
     <associate|eq 16.309.302|<tuple|16.287|?>>
-    <associate|eq 16.310.127|<tuple|16.462|?>>
-    <associate|eq 16.310.128|<tuple|16.461|?>>
+    <associate|eq 16.310.127|<tuple|16.461|?>>
+    <associate|eq 16.310.128|<tuple|16.460|?>>
     <associate|eq 16.310.302|<tuple|16.288|?>>
-    <associate|eq 16.311.127|<tuple|16.463|?>>
+    <associate|eq 16.311.127|<tuple|16.462|?>>
     <associate|eq 16.311.302|<tuple|16.289|?>>
-    <associate|eq 16.312.127|<tuple|16.464|?>>
+    <associate|eq 16.312.127|<tuple|16.463|?>>
     <associate|eq 16.312.301|<tuple|16.290|?>>
     <associate|eq 16.313.302|<tuple|16.291|?>>
-    <associate|eq 16.314.128|<tuple|16.465|?>>
+    <associate|eq 16.314.128|<tuple|16.464|?>>
     <associate|eq 16.314.302|<tuple|16.292|?>>
-    <associate|eq 16.315.128|<tuple|16.466|?>>
+    <associate|eq 16.315.128|<tuple|16.465|?>>
     <associate|eq 16.315.302|<tuple|16.293|?>>
     <associate|eq 16.316.302|<tuple|16.295|?>>
     <associate|eq 16.316.303|<tuple|16.294|?>>
-    <associate|eq 16.317.128|<tuple|16.467|?>>
+    <associate|eq 16.317.128|<tuple|16.466|?>>
     <associate|eq 16.317.19|<tuple|16.375|?>>
     <associate|eq 16.317.302|<tuple|16.296|?>>
-    <associate|eq 16.318.128|<tuple|16.469|?>>
-    <associate|eq 16.318.129|<tuple|16.468|?>>
+    <associate|eq 16.318.128|<tuple|16.468|?>>
+    <associate|eq 16.318.129|<tuple|16.467|?>>
     <associate|eq 16.318.302|<tuple|16.297|?>>
-    <associate|eq 16.319.128|<tuple|16.470|?>>
-    <associate|eq 16.319.129|<tuple|16.469|?>>
-    <associate|eq 16.320.128|<tuple|16.471|?>>
-    <associate|eq 16.321.128|<tuple|16.472|?>>
-    <associate|eq 16.322.128|<tuple|16.473|?>>
-    <associate|eq 16.325.129|<tuple|16.475|?>>
-    <associate|eq 16.325.131|<tuple|16.474|?>>
-    <associate|eq 16.327.130|<tuple|16.476|?>>
-    <associate|eq 16.327.134|<tuple|16.477|?>>
-    <associate|eq 16.329.131|<tuple|16.478|?>>
-    <associate|eq 16.329.133|<tuple|16.479|?>>
+    <associate|eq 16.319.128|<tuple|16.469|?>>
+    <associate|eq 16.319.129|<tuple|16.468|?>>
+    <associate|eq 16.320.128|<tuple|16.470|?>>
+    <associate|eq 16.321.128|<tuple|16.471|?>>
+    <associate|eq 16.322.128|<tuple|16.472|?>>
+    <associate|eq 16.325.129|<tuple|16.474|?>>
+    <associate|eq 16.325.131|<tuple|16.473|?>>
+    <associate|eq 16.327.130|<tuple|16.475|?>>
+    <associate|eq 16.327.134|<tuple|16.476|?>>
+    <associate|eq 16.329.131|<tuple|16.477|?>>
+    <associate|eq 16.329.133|<tuple|16.478|?>>
     <associate|eq 16.33.181|<tuple|16.69|?>>
-    <associate|eq 16.330.130|<tuple|16.480|?>>
-    <associate|eq 16.330.131|<tuple|16.481|?>>
-    <associate|eq 16.331.131|<tuple|16.482|?>>
-    <associate|eq 16.334.133|<tuple|16.483|?>>
-    <associate|eq 16.335.133|<tuple|16.484|?>>
-    <associate|eq 16.336.133|<tuple|16.486|?>>
-    <associate|eq 16.336.134|<tuple|16.485|?>>
-    <associate|eq 16.337.133|<tuple|16.487|?>>
-    <associate|eq 16.338.133|<tuple|16.488|?>>
+    <associate|eq 16.330.130|<tuple|16.479|?>>
+    <associate|eq 16.330.131|<tuple|16.480|?>>
+    <associate|eq 16.331.131|<tuple|16.481|?>>
+    <associate|eq 16.334.133|<tuple|16.482|?>>
+    <associate|eq 16.335.133|<tuple|16.483|?>>
+    <associate|eq 16.336.133|<tuple|16.485|?>>
+    <associate|eq 16.336.134|<tuple|16.484|?>>
+    <associate|eq 16.337.133|<tuple|16.486|?>>
+    <associate|eq 16.338.133|<tuple|16.487|?>>
     <associate|eq 16.34.181|<tuple|16.70|?>>
-    <associate|eq 16.340.133|<tuple|16.490|?>>
-    <associate|eq 16.340.134|<tuple|16.489|?>>
-    <associate|eq 16.341.133|<tuple|16.491|?>>
-    <associate|eq 16.342.133|<tuple|16.492|?>>
-    <associate|eq 16.343.133|<tuple|16.493|?>>
-    <associate|eq 16.344.133|<tuple|16.494|?>>
-    <associate|eq 16.346.134|<tuple|16.498|?>>
-    <associate|eq 16.346.134.1|<tuple|16.495|?>>
+    <associate|eq 16.340.133|<tuple|16.489|?>>
+    <associate|eq 16.340.134|<tuple|16.488|?>>
+    <associate|eq 16.341.133|<tuple|16.490|?>>
+    <associate|eq 16.342.133|<tuple|16.491|?>>
+    <associate|eq 16.343.133|<tuple|16.492|?>>
+    <associate|eq 16.344.133|<tuple|16.493|?>>
+    <associate|eq 16.346.134|<tuple|16.497|?>>
+    <associate|eq 16.346.134.1|<tuple|16.494|?>>
     <associate|eq 16.346.18|<tuple|16.404|?>>
-    <associate|eq 16.347.134|<tuple|16.501|?>>
-    <associate|eq 16.347.135|<tuple|16.500|?>>
-    <associate|eq 16.347.136|<tuple|16.499|?>>
-    <associate|eq 16.348.134|<tuple|16.502|?>>
+    <associate|eq 16.347.134|<tuple|16.500|?>>
+    <associate|eq 16.347.135|<tuple|16.499|?>>
+    <associate|eq 16.347.136|<tuple|16.498|?>>
+    <associate|eq 16.348.134|<tuple|16.501|?>>
     <associate|eq 16.348.18|<tuple|16.406|?>>
-    <associate|eq 16.349.134|<tuple|16.503|?>>
+    <associate|eq 16.349.134|<tuple|16.502|?>>
     <associate|eq 16.349.18|<tuple|16.407|?>>
     <associate|eq 16.350.18|<tuple|16.408|?>>
-    <associate|eq 16.351.134|<tuple|16.506|?>>
+    <associate|eq 16.351.134|<tuple|16.505|?>>
     <associate|eq 16.352.18|<tuple|16.410|?>>
-    <associate|eq 16.354.136|<tuple|16.509|?>>
+    <associate|eq 16.354.136|<tuple|16.508|?>>
     <associate|eq 16.355.18|<tuple|16.413|?>>
-    <associate|eq 16.356.136|<tuple|16.510|?>>
+    <associate|eq 16.356.136|<tuple|16.509|?>>
     <associate|eq 16.356.18|<tuple|16.414|?>>
-    <associate|eq 16.357.137|<tuple|16.511|?>>
+    <associate|eq 16.357.137|<tuple|16.510|?>>
     <associate|eq 16.357.18|<tuple|16.415|?>>
-    <associate|eq 16.358.136|<tuple|16.512|?>>
+    <associate|eq 16.358.136|<tuple|16.511|?>>
     <associate|eq 16.358.18|<tuple|16.416|?>>
-    <associate|eq 16.359.136|<tuple|16.514|?>>
+    <associate|eq 16.359.136|<tuple|16.513|?>>
     <associate|eq 16.359.18|<tuple|16.417|?>>
     <associate|eq 16.36.182|<tuple|16.73|?>>
     <associate|eq 16.36.20|<tuple|16.39|?>>
-    <associate|eq 16.360.136|<tuple|16.515|?>>
+    <associate|eq 16.360.136|<tuple|16.514|?>>
     <associate|eq 16.360.18|<tuple|16.418|?>>
-    <associate|eq 16.361.136|<tuple|16.516|?>>
-    <associate|eq 16.362.136|<tuple|16.517|?>>
+    <associate|eq 16.361.136|<tuple|16.515|?>>
+    <associate|eq 16.362.136|<tuple|16.516|?>>
     <associate|eq 16.362.310|<tuple|16.369|?>>
-    <associate|eq 16.363.136|<tuple|16.518|?>>
+    <associate|eq 16.363.136|<tuple|16.517|?>>
     <associate|eq 16.363.310|<tuple|16.370|?>>
-    <associate|eq 16.364.136|<tuple|16.519|?>>
+    <associate|eq 16.364.136|<tuple|16.518|?>>
     <associate|eq 16.364.310|<tuple|16.371|?>>
     <associate|eq 16.365.310|<tuple|16.372|?>>
-    <associate|eq 16.366.137|<tuple|16.521|?>>
-    <associate|eq 16.366.138|<tuple|16.520|?>>
+    <associate|eq 16.366.137|<tuple|16.520|?>>
+    <associate|eq 16.366.138|<tuple|16.519|?>>
     <associate|eq 16.366.310|<tuple|16.373|?>>
-    <associate|eq 16.367.137|<tuple|16.522|?>>
+    <associate|eq 16.367.137|<tuple|16.521|?>>
     <associate|eq 16.367.310|<tuple|16.374|?>>
-    <associate|eq 16.368.137|<tuple|16.523|?>>
+    <associate|eq 16.368.137|<tuple|16.522|?>>
     <associate|eq 16.368.310|<tuple|16.376|?>>
-    <associate|eq 16.369.137|<tuple|16.524|?>>
+    <associate|eq 16.369.137|<tuple|16.523|?>>
     <associate|eq 16.369.310|<tuple|16.377|?>>
     <associate|eq 16.37.182|<tuple|16.74|?>>
-    <associate|eq 16.370.137|<tuple|16.525|?>>
-    <associate|eq 16.371.137|<tuple|16.526|?>>
-    <associate|eq 16.372.137|<tuple|16.529|?>>
+    <associate|eq 16.370.137|<tuple|16.524|?>>
+    <associate|eq 16.371.137|<tuple|16.525|?>>
+    <associate|eq 16.372.137|<tuple|16.528|?>>
     <associate|eq 16.372.310|<tuple|16.378|?>>
     <associate|eq 16.373.300|<tuple|16.381|?>>
     <associate|eq 16.373.310|<tuple|16.379|?>>
-    <associate|eq 16.374.138|<tuple|16.531|?>>
+    <associate|eq 16.374.138|<tuple|16.530|?>>
     <associate|eq 16.374.310|<tuple|16.380|?>>
-    <associate|eq 16.375\<point\>139|<tuple|16.533|?>>
-    <associate|eq 16.376.138|<tuple|16.534|?>>
-    <associate|eq 16.377.138|<tuple|16.535|?>>
-    <associate|eq 16.378.138|<tuple|16.536|?>>
-    <associate|eq 16.379.138|<tuple|16.537|?>>
+    <associate|eq 16.375\<point\>139|<tuple|16.532|?>>
+    <associate|eq 16.376.138|<tuple|16.533|?>>
+    <associate|eq 16.377.138|<tuple|16.534|?>>
+    <associate|eq 16.378.138|<tuple|16.535|?>>
+    <associate|eq 16.379.138|<tuple|16.536|?>>
     <associate|eq 16.38.182|<tuple|16.75|?>>
-    <associate|eq 16.380.138|<tuple|16.538|?>>
+    <associate|eq 16.380.138|<tuple|16.537|?>>
     <associate|eq 16.380.310|<tuple|16.386|?>>
-    <associate|eq 16.381.138|<tuple|16.539|?>>
-    <associate|eq 16.382.145|<tuple|16.543|?>>
-    <associate|eq 16.382.21|<tuple|16.431|?>>
-    <associate|eq 16.383.21|<tuple|16.432|?>>
-    <associate|eq 16.384.21|<tuple|16.433|?>>
-    <associate|eq 16.385.21|<tuple|16.434|?>>
-    <associate|eq 16.386.21|<tuple|16.435|?>>
-    <associate|eq 16.387.21|<tuple|16.436|?>>
-    <associate|eq 16.388.21|<tuple|16.437|?>>
-    <associate|eq 16.389.21|<tuple|16.438|?>>
+    <associate|eq 16.381.138|<tuple|16.538|?>>
+    <associate|eq 16.382.145|<tuple|16.542|?>>
+    <associate|eq 16.382.21|<tuple|16.430|?>>
+    <associate|eq 16.383.21|<tuple|16.431|?>>
+    <associate|eq 16.384.21|<tuple|16.432|?>>
+    <associate|eq 16.385.21|<tuple|16.433|?>>
+    <associate|eq 16.386.21|<tuple|16.434|?>>
+    <associate|eq 16.387.21|<tuple|16.435|?>>
+    <associate|eq 16.388.21|<tuple|16.436|?>>
+    <associate|eq 16.389.21|<tuple|16.437|?>>
     <associate|eq 16.389.320|<tuple|16.402|?>>
     <associate|eq 16.39.182|<tuple|16.76|?>>
-    <associate|eq 16.390.21|<tuple|16.439|?>>
+    <associate|eq 16.390.21|<tuple|16.438|?>>
     <associate|eq 16.390.320|<tuple|16.403|?>>
-    <associate|eq 16.391.142|<tuple|16.541|?>>
-    <associate|eq 16.391.21|<tuple|16.440|?>>
+    <associate|eq 16.391.142|<tuple|16.540|?>>
+    <associate|eq 16.391.21|<tuple|16.439|?>>
     <associate|eq 16.391.320|<tuple|16.405|?>>
-    <associate|eq 16.392.142|<tuple|16.542|?>>
-    <associate|eq 16.392.21|<tuple|16.441|?>>
+    <associate|eq 16.392.142|<tuple|16.541|?>>
+    <associate|eq 16.392.21|<tuple|16.440|?>>
     <associate|eq 16.392.320|<tuple|16.409|?>>
-    <associate|eq 16.393.142|<tuple|16.544|?>>
-    <associate|eq 16.393.21|<tuple|16.442|?>>
+    <associate|eq 16.393.142|<tuple|16.543|?>>
+    <associate|eq 16.393.21|<tuple|16.441|?>>
     <associate|eq 16.393.321|<tuple|16.411|?>>
-    <associate|eq 16.394.142|<tuple|16.545|?>>
-    <associate|eq 16.394.21|<tuple|16.443|?>>
+    <associate|eq 16.394.142|<tuple|16.544|?>>
+    <associate|eq 16.394.21|<tuple|16.442|?>>
     <associate|eq 16.394.321|<tuple|16.412|?>>
-    <associate|eq 16.395.142|<tuple|16.546|?>>
-    <associate|eq 16.395.21|<tuple|16.444|?>>
-    <associate|eq 16.396.142|<tuple|16.547|?>>
-    <associate|eq 16.396.21|<tuple|16.445|?>>
-    <associate|eq 16.397.142|<tuple|16.548|?>>
-    <associate|eq 16.397.21|<tuple|16.446|?>>
-    <associate|eq 16.398.142|<tuple|16.549|?>>
-    <associate|eq 16.398.21|<tuple|16.447|?>>
-    <associate|eq 16.399.142|<tuple|16.550|?>>
-    <associate|eq 16.399.21|<tuple|16.448|?>>
+    <associate|eq 16.395.142|<tuple|16.545|?>>
+    <associate|eq 16.395.21|<tuple|16.443|?>>
+    <associate|eq 16.396.142|<tuple|16.546|?>>
+    <associate|eq 16.396.21|<tuple|16.444|?>>
+    <associate|eq 16.397.142|<tuple|16.547|?>>
+    <associate|eq 16.397.21|<tuple|16.445|?>>
+    <associate|eq 16.398.142|<tuple|16.548|?>>
+    <associate|eq 16.398.21|<tuple|16.446|?>>
+    <associate|eq 16.399.142|<tuple|16.549|?>>
+    <associate|eq 16.399.21|<tuple|16.447|?>>
     <associate|eq 16.4.1|<tuple|16.4|?>>
     <associate|eq 16.4.177|<tuple|16.24|?>>
-    <associate|eq 16.400.142|<tuple|16.551|?>>
-    <associate|eq 16.400.21|<tuple|16.449|?>>
-    <associate|eq 16.401.142|<tuple|16.552|?>>
-    <associate|eq 16.401.21|<tuple|16.450|?>>
-    <associate|eq 16.402.142|<tuple|16.553|?>>
-    <associate|eq 16.402.143|<tuple|16.561|?>>
-    <associate|eq 16.402.21|<tuple|16.451|?>>
-    <associate|eq 16.403.142|<tuple|16.554|?>>
-    <associate|eq 16.403.143|<tuple|16.562|?>>
-    <associate|eq 16.403.21|<tuple|16.452|?>>
-    <associate|eq 16.404.142|<tuple|16.555|?>>
-    <associate|eq 16.404.143|<tuple|16.563|?>>
-    <associate|eq 16.405.142|<tuple|16.556|?>>
-    <associate|eq 16.405.143|<tuple|16.564|?>>
-    <associate|eq 16.406.142|<tuple|16.557|?>>
-    <associate|eq 16.406.143|<tuple|16.565|?>>
-    <associate|eq 16.407.142|<tuple|16.558|?>>
-    <associate|eq 16.407.143|<tuple|16.566|?>>
-    <associate|eq 16.408.142|<tuple|16.559|?>>
-    <associate|eq 16.408.143|<tuple|16.567|?>>
-    <associate|eq 16.409.142|<tuple|16.560|?>>
-    <associate|eq 16.409.143|<tuple|16.568|?>>
+    <associate|eq 16.400.142|<tuple|16.550|?>>
+    <associate|eq 16.400.21|<tuple|16.448|?>>
+    <associate|eq 16.401.142|<tuple|16.551|?>>
+    <associate|eq 16.401.21|<tuple|16.449|?>>
+    <associate|eq 16.402.142|<tuple|16.552|?>>
+    <associate|eq 16.402.143|<tuple|16.560|?>>
+    <associate|eq 16.402.21|<tuple|16.450|?>>
+    <associate|eq 16.403.142|<tuple|16.553|?>>
+    <associate|eq 16.403.143|<tuple|16.561|?>>
+    <associate|eq 16.403.21|<tuple|16.451|?>>
+    <associate|eq 16.404.142|<tuple|16.554|?>>
+    <associate|eq 16.404.143|<tuple|16.562|?>>
+    <associate|eq 16.405.142|<tuple|16.555|?>>
+    <associate|eq 16.405.143|<tuple|16.563|?>>
+    <associate|eq 16.406.142|<tuple|16.556|?>>
+    <associate|eq 16.406.143|<tuple|16.564|?>>
+    <associate|eq 16.407.142|<tuple|16.557|?>>
+    <associate|eq 16.407.143|<tuple|16.565|?>>
+    <associate|eq 16.408.142|<tuple|16.558|?>>
+    <associate|eq 16.408.143|<tuple|16.566|?>>
+    <associate|eq 16.409.142|<tuple|16.559|?>>
+    <associate|eq 16.409.143|<tuple|16.567|?>>
     <associate|eq 16.41.182|<tuple|16.78|?>>
-    <associate|eq 16.410.143|<tuple|16.569|?>>
-    <associate|eq 16.413.143|<tuple|16.573|?>>
-    <associate|eq 16.414.144|<tuple|16.574|?>>
-    <associate|eq 16.415.143|<tuple|16.577|?>>
-    <associate|eq 16.415.144|<tuple|16.575|?>>
-    <associate|eq 16.417.143|<tuple|16.580|?>>
-    <associate|eq 16.417.145|<tuple|16.579|?>>
-    <associate|eq 16.418.143|<tuple|16.581|?>>
+    <associate|eq 16.410.143|<tuple|16.568|?>>
+    <associate|eq 16.413.143|<tuple|16.572|?>>
+    <associate|eq 16.414.144|<tuple|16.573|?>>
+    <associate|eq 16.415.143|<tuple|16.576|?>>
+    <associate|eq 16.415.144|<tuple|16.574|?>>
+    <associate|eq 16.417.143|<tuple|16.579|?>>
+    <associate|eq 16.417.145|<tuple|16.578|?>>
+    <associate|eq 16.418.143|<tuple|16.580|?>>
     <associate|eq 16.419|<tuple|16.419|?>>
-    <associate|eq 16.419\<point\>143|<tuple|16.582|?>>
+    <associate|eq 16.419\<point\>143|<tuple|16.581|?>>
     <associate|eq 16.42.187|<tuple|16.81|?>>
     <associate|eq 16.420|<tuple|16.420|?>>
     <associate|eq 16.421|<tuple|16.421|?>>
     <associate|eq 16.422|<tuple|16.422|?>>
-    <associate|eq 16.422.143|<tuple|16.585|?>>
-    <associate|eq 16.422.143.1|<tuple|16.583|?>>
-    <associate|eq 16.422.145|<tuple|16.584|?>>
+    <associate|eq 16.422.143|<tuple|16.584|?>>
+    <associate|eq 16.422.143.1|<tuple|16.582|?>>
+    <associate|eq 16.422.145|<tuple|16.583|?>>
     <associate|eq 16.423|<tuple|16.423|?>>
-    <associate|eq 16.423.143|<tuple|16.586|?>>
+    <associate|eq 16.423.143|<tuple|16.585|?>>
     <associate|eq 16.424|<tuple|16.424|?>>
-    <associate|eq 16.424.143|<tuple|16.587|?>>
+    <associate|eq 16.424.143|<tuple|16.586|?>>
     <associate|eq 16.425|<tuple|16.425|?>>
     <associate|eq 16.426|<tuple|16.426|?>>
     <associate|eq 16.427|<tuple|16.427|?>>
-    <associate|eq 16.427.144|<tuple|16.588|?>>
+    <associate|eq 16.427.144|<tuple|16.587|?>>
     <associate|eq 16.428|<tuple|16.428|?>>
-    <associate|eq 16.428.144|<tuple|16.589|?>>
-    <associate|eq 16.429|<tuple|16.429|?>>
+    <associate|eq 16.428.144|<tuple|16.588|?>>
     <associate|eq 16.43.187|<tuple|16.82|?>>
     <associate|eq 16.43.21|<tuple|16.46|?>>
-    <associate|eq 16.430|<tuple|16.430|?>>
-    <associate|eq 16.430.144|<tuple|16.590|?>>
-    <associate|eq 16.430.144.1|<tuple|16.591|?>>
-    <associate|eq 16.431.144|<tuple|16.592|?>>
-    <associate|eq 16.432.144|<tuple|16.593|?>>
-    <associate|eq 16.433.144|<tuple|16.594|?>>
-    <associate|eq 16.434.144|<tuple|16.595|?>>
-    <associate|eq 16.435.144|<tuple|16.596|?>>
-    <associate|eq 16.436.144|<tuple|16.597|?>>
-    <associate|eq 16.438.145|<tuple|16.599|?>>
-    <associate|eq 16.439.145|<tuple|16.600|?>>
+    <associate|eq 16.430|<tuple|16.429|?>>
+    <associate|eq 16.430.144|<tuple|16.589|?>>
+    <associate|eq 16.430.144.1|<tuple|16.590|?>>
+    <associate|eq 16.431.144|<tuple|16.591|?>>
+    <associate|eq 16.432.144|<tuple|16.592|?>>
+    <associate|eq 16.433.144|<tuple|16.593|?>>
+    <associate|eq 16.434.144|<tuple|16.594|?>>
+    <associate|eq 16.435.144|<tuple|16.595|?>>
+    <associate|eq 16.436.144|<tuple|16.596|?>>
+    <associate|eq 16.438.145|<tuple|16.598|?>>
+    <associate|eq 16.439.145|<tuple|16.599|?>>
     <associate|eq 16.44.188|<tuple|16.83|?>>
     <associate|eq 16.44.21|<tuple|16.47|?>>
-    <associate|eq 16.440.145|<tuple|16.601|?>>
-    <associate|eq 16.442.145|<tuple|16.603|?>>
-    <associate|eq 16.443.145|<tuple|16.604|?>>
-    <associate|eq 16.444.145|<tuple|16.605|?>>
-    <associate|eq 16.445.145|<tuple|16.606|?>>
-    <associate|eq 16.446.145|<tuple|16.607|?>>
+    <associate|eq 16.440.145|<tuple|16.600|?>>
+    <associate|eq 16.442.145|<tuple|16.602|?>>
+    <associate|eq 16.443.145|<tuple|16.603|?>>
+    <associate|eq 16.444.145|<tuple|16.604|?>>
+    <associate|eq 16.445.145|<tuple|16.605|?>>
+    <associate|eq 16.446.145|<tuple|16.606|?>>
     <associate|eq 16.45.153|<tuple|16.80|?>>
     <associate|eq 16.45.188|<tuple|16.84|?>>
     <associate|eq 16.45.21|<tuple|16.48|?>>
-    <associate|eq 16.454.300|<tuple|16.504|?>>
-    <associate|eq 16.455.300|<tuple|16.505|?>>
-    <associate|eq 16.457.300|<tuple|16.507|?>>
+    <associate|eq 16.454.300|<tuple|16.503|?>>
+    <associate|eq 16.455.300|<tuple|16.504|?>>
+    <associate|eq 16.457.300|<tuple|16.506|?>>
     <associate|eq 16.46.188|<tuple|16.85|?>>
     <associate|eq 16.46.21|<tuple|16.49|?>>
-    <associate|eq 16.462.311|<tuple|16.508|?>>
-    <associate|eq 16.462\<point\>300|<tuple|16.513|?>>
-    <associate|eq 16.466\<point\>1|<tuple|16.496|?>>
-    <associate|eq 16.467.1|<tuple|16.497|?>>
+    <associate|eq 16.462.311|<tuple|16.507|?>>
+    <associate|eq 16.462\<point\>300|<tuple|16.512|?>>
+    <associate|eq 16.466\<point\>1|<tuple|16.495|?>>
+    <associate|eq 16.467.1|<tuple|16.496|?>>
     <associate|eq 16.47.188|<tuple|16.86|?>>
     <associate|eq 16.47.21|<tuple|16.50|?>>
-    <associate|eq 16.476.22|<tuple|16.527|?>>
-    <associate|eq 16.477.22|<tuple|16.528|?>>
-    <associate|eq 16.478.300|<tuple|16.532|?>>
+    <associate|eq 16.476.22|<tuple|16.526|?>>
+    <associate|eq 16.477.22|<tuple|16.527|?>>
+    <associate|eq 16.478.300|<tuple|16.531|?>>
     <associate|eq 16.48.188|<tuple|16.87|?>>
     <associate|eq 16.48.21|<tuple|16.51|?>>
-    <associate|eq 16.482.311|<tuple|16.530|?>>
+    <associate|eq 16.482.311|<tuple|16.529|?>>
     <associate|eq 16.49.189|<tuple|16.88|?>>
     <associate|eq 16.49.21|<tuple|16.52|?>>
     <associate|eq 16.5.1|<tuple|16.5|?>>
@@ -34573,91 +34571,91 @@
     <associate|eq 16.51.21|<tuple|16.54|?>>
     <associate|eq 16.51\<point\>189|<tuple|16.90|?>>
     <associate|eq 16.52.190|<tuple|16.119|?>>
-    <associate|eq 16.521.22|<tuple|16.572|?>>
-    <associate|eq 16.525.22|<tuple|16.576|?>>
-    <associate|eq 16.527.22|<tuple|16.578|?>>
-    <associate|eq 16.569.318|<tuple|16.628|?>>
-    <associate|eq 16.570.311|<tuple|16.643|?>>
-    <associate|eq 16.571.311|<tuple|16.644|?>>
-    <associate|eq 16.572.22|<tuple|16.608|?>>
-    <associate|eq 16.572.311|<tuple|16.645|?>>
-    <associate|eq 16.573.22|<tuple|16.609|?>>
-    <associate|eq 16.573.311|<tuple|16.646|?>>
-    <associate|eq 16.573.316|<tuple|16.634|?>>
-    <associate|eq 16.574.22|<tuple|16.610|?>>
-    <associate|eq 16.574.311|<tuple|16.647|?>>
-    <associate|eq 16.574.315|<tuple|16.620|?>>
-    <associate|eq 16.574.316|<tuple|16.635|?>>
-    <associate|eq 16.575.311|<tuple|16.648|?>>
-    <associate|eq 16.575.315|<tuple|16.621|?>>
-    <associate|eq 16.575.316|<tuple|16.636|?>>
-    <associate|eq 16.576.311|<tuple|16.649|?>>
-    <associate|eq 16.576.315|<tuple|16.622|?>>
-    <associate|eq 16.576.316|<tuple|16.637|?>>
-    <associate|eq 16.577.311|<tuple|16.650|?>>
-    <associate|eq 16.577.315|<tuple|16.623|?>>
-    <associate|eq 16.577.316|<tuple|16.638|?>>
-    <associate|eq 16.578.315|<tuple|16.624|?>>
-    <associate|eq 16.578.316|<tuple|16.640|?>>
-    <associate|eq 16.579.315|<tuple|16.625|?>>
-    <associate|eq 16.579.316|<tuple|16.641|?>>
-    <associate|eq 16.580.315|<tuple|16.626|?>>
-    <associate|eq 16.580.316|<tuple|16.642|?>>
-    <associate|eq 16.581.315|<tuple|16.627|?>>
-    <associate|eq 16.582.313|<tuple|16.678|?>>
-    <associate|eq 16.582.315|<tuple|16.629|?>>
-    <associate|eq 16.583.315|<tuple|16.630|?>>
-    <associate|eq 16.584.315.1|<tuple|16.631|?>>
-    <associate|eq 16.585.313|<tuple|16.685|?>>
-    <associate|eq 16.585.315|<tuple|16.632|?>>
-    <associate|eq 16.589.316|<tuple|16.651|?>>
-    <associate|eq 16.590.316|<tuple|16.652|?>>
-    <associate|eq 16.592.505|<tuple|16.611|?>>
-    <associate|eq 16.593.505|<tuple|16.612|?>>
-    <associate|eq 16.594.305|<tuple|16.613|?>>
-    <associate|eq 16.596.505|<tuple|16.614|?>>
-    <associate|eq 16.597.505|<tuple|16.615|?>>
-    <associate|eq 16.598.23|<tuple|16.633|?>>
-    <associate|eq 16.598.505|<tuple|16.616|?>>
-    <associate|eq 16.599.305|<tuple|16.617|?>>
+    <associate|eq 16.521.22|<tuple|16.571|?>>
+    <associate|eq 16.525.22|<tuple|16.575|?>>
+    <associate|eq 16.527.22|<tuple|16.577|?>>
+    <associate|eq 16.569.318|<tuple|16.627|?>>
+    <associate|eq 16.570.311|<tuple|16.642|?>>
+    <associate|eq 16.571.311|<tuple|16.643|?>>
+    <associate|eq 16.572.22|<tuple|16.607|?>>
+    <associate|eq 16.572.311|<tuple|16.644|?>>
+    <associate|eq 16.573.22|<tuple|16.608|?>>
+    <associate|eq 16.573.311|<tuple|16.645|?>>
+    <associate|eq 16.573.316|<tuple|16.633|?>>
+    <associate|eq 16.574.22|<tuple|16.609|?>>
+    <associate|eq 16.574.311|<tuple|16.646|?>>
+    <associate|eq 16.574.315|<tuple|16.619|?>>
+    <associate|eq 16.574.316|<tuple|16.634|?>>
+    <associate|eq 16.575.311|<tuple|16.647|?>>
+    <associate|eq 16.575.315|<tuple|16.620|?>>
+    <associate|eq 16.575.316|<tuple|16.635|?>>
+    <associate|eq 16.576.311|<tuple|16.648|?>>
+    <associate|eq 16.576.315|<tuple|16.621|?>>
+    <associate|eq 16.576.316|<tuple|16.636|?>>
+    <associate|eq 16.577.311|<tuple|16.649|?>>
+    <associate|eq 16.577.315|<tuple|16.622|?>>
+    <associate|eq 16.577.316|<tuple|16.637|?>>
+    <associate|eq 16.578.315|<tuple|16.623|?>>
+    <associate|eq 16.578.316|<tuple|16.639|?>>
+    <associate|eq 16.579.315|<tuple|16.624|?>>
+    <associate|eq 16.579.316|<tuple|16.640|?>>
+    <associate|eq 16.580.315|<tuple|16.625|?>>
+    <associate|eq 16.580.316|<tuple|16.641|?>>
+    <associate|eq 16.581.315|<tuple|16.626|?>>
+    <associate|eq 16.582.313|<tuple|16.677|?>>
+    <associate|eq 16.582.315|<tuple|16.628|?>>
+    <associate|eq 16.583.315|<tuple|16.629|?>>
+    <associate|eq 16.584.315.1|<tuple|16.630|?>>
+    <associate|eq 16.585.313|<tuple|16.684|?>>
+    <associate|eq 16.585.315|<tuple|16.631|?>>
+    <associate|eq 16.589.316|<tuple|16.650|?>>
+    <associate|eq 16.590.316|<tuple|16.651|?>>
+    <associate|eq 16.592.505|<tuple|16.610|?>>
+    <associate|eq 16.593.505|<tuple|16.611|?>>
+    <associate|eq 16.594.305|<tuple|16.612|?>>
+    <associate|eq 16.596.505|<tuple|16.613|?>>
+    <associate|eq 16.597.505|<tuple|16.614|?>>
+    <associate|eq 16.598.23|<tuple|16.632|?>>
+    <associate|eq 16.598.505|<tuple|16.615|?>>
+    <associate|eq 16.599.305|<tuple|16.616|?>>
     <associate|eq 16.6.301|<tuple|16.6|?>>
-    <associate|eq 16.600.505|<tuple|16.618|?>>
-    <associate|eq 16.602.317|<tuple|16.672|?>>
-    <associate|eq 16.603.317|<tuple|16.673|?>>
-    <associate|eq 16.604.23|<tuple|16.639|?>>
-    <associate|eq 16.604.317|<tuple|16.674|?>>
-    <associate|eq 16.605.307|<tuple|16.619|?>>
-    <associate|eq 16.605.317|<tuple|16.675|?>>
-    <associate|eq 16.606.317|<tuple|16.676|?>>
-    <associate|eq 16.614.318|<tuple|16.677|?>>
-    <associate|eq 16.618.23|<tuple|16.653|?>>
-    <associate|eq 16.619.23|<tuple|16.654|?>>
-    <associate|eq 16.620.23|<tuple|16.655|?>>
-    <associate|eq 16.621.16.621.23|<tuple|16.656|?>>
-    <associate|eq 16.622.23|<tuple|16.657|?>>
-    <associate|eq 16.623.23|<tuple|16.658|?>>
-    <associate|eq 16.624.23|<tuple|16.659|?>>
-    <associate|eq 16.625.23|<tuple|16.660|?>>
-    <associate|eq 16.626.23|<tuple|16.661|?>>
-    <associate|eq 16.627.23|<tuple|16.662|?>>
-    <associate|eq 16.628.23|<tuple|16.663|?>>
-    <associate|eq 16.629.23|<tuple|16.664|?>>
-    <associate|eq 16.630.23|<tuple|16.665|?>>
-    <associate|eq 16.631.23|<tuple|16.666|?>>
-    <associate|eq 16.632.23|<tuple|16.667|?>>
-    <associate|eq 16.633.23|<tuple|16.668|?>>
-    <associate|eq 16.634.23|<tuple|16.669|?>>
-    <associate|eq 16.635.23|<tuple|16.670|?>>
-    <associate|eq 16.636.23|<tuple|16.671|?>>
+    <associate|eq 16.600.505|<tuple|16.617|?>>
+    <associate|eq 16.602.317|<tuple|16.671|?>>
+    <associate|eq 16.603.317|<tuple|16.672|?>>
+    <associate|eq 16.604.23|<tuple|16.638|?>>
+    <associate|eq 16.604.317|<tuple|16.673|?>>
+    <associate|eq 16.605.307|<tuple|16.618|?>>
+    <associate|eq 16.605.317|<tuple|16.674|?>>
+    <associate|eq 16.606.317|<tuple|16.675|?>>
+    <associate|eq 16.614.318|<tuple|16.676|?>>
+    <associate|eq 16.618.23|<tuple|16.652|?>>
+    <associate|eq 16.619.23|<tuple|16.653|?>>
+    <associate|eq 16.620.23|<tuple|16.654|?>>
+    <associate|eq 16.621.16.621.23|<tuple|16.655|?>>
+    <associate|eq 16.622.23|<tuple|16.656|?>>
+    <associate|eq 16.623.23|<tuple|16.657|?>>
+    <associate|eq 16.624.23|<tuple|16.658|?>>
+    <associate|eq 16.625.23|<tuple|16.659|?>>
+    <associate|eq 16.626.23|<tuple|16.660|?>>
+    <associate|eq 16.627.23|<tuple|16.661|?>>
+    <associate|eq 16.628.23|<tuple|16.662|?>>
+    <associate|eq 16.629.23|<tuple|16.663|?>>
+    <associate|eq 16.630.23|<tuple|16.664|?>>
+    <associate|eq 16.631.23|<tuple|16.665|?>>
+    <associate|eq 16.632.23|<tuple|16.666|?>>
+    <associate|eq 16.633.23|<tuple|16.667|?>>
+    <associate|eq 16.634.23|<tuple|16.668|?>>
+    <associate|eq 16.635.23|<tuple|16.669|?>>
+    <associate|eq 16.636.23|<tuple|16.670|?>>
     <associate|eq 16.644.23|<tuple|16.117|?>>
     <associate|eq 16.645.23|<tuple|16.118|?>>
-    <associate|eq 16.646.23|<tuple|16.679|?>>
-    <associate|eq 16.647.23|<tuple|16.680|?>>
-    <associate|eq 16.648.23|<tuple|16.681|?>>
-    <associate|eq 16.649.23|<tuple|16.682|?>>
-    <associate|eq 16.650.23|<tuple|16.683|?>>
-    <associate|eq 16.651.23|<tuple|16.684|?>>
-    <associate|eq 16.653.23|<tuple|16.686|?>>
+    <associate|eq 16.646.23|<tuple|16.678|?>>
+    <associate|eq 16.647.23|<tuple|16.679|?>>
+    <associate|eq 16.648.23|<tuple|16.680|?>>
+    <associate|eq 16.649.23|<tuple|16.681|?>>
+    <associate|eq 16.650.23|<tuple|16.682|?>>
+    <associate|eq 16.651.23|<tuple|16.683|?>>
+    <associate|eq 16.653.23|<tuple|16.685|?>>
     <associate|eq 16.67.140|<tuple|16.120|?>>
     <associate|eq 16.7.178|<tuple|16.26|?>>
     <associate|eq 16.7.301|<tuple|16.7|?>>

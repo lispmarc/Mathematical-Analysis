@@ -3058,6 +3058,545 @@
     </description>
   </proof>
 
+  We prove now that the relation 'is compatible' is actually a equivalence
+  relation.
+
+  <\theorem>
+    <label|manifold equivalence relation between atlasses>Let
+    <math|n\<in\>\<bbb-N\>> and <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>
+    a <math|n>-dimensional topological manifold then
+    <math|<rigid|\<approx\>\<in\>\<Delta\><around*|[|M,\<cal-T\>|]>\<times\>\<Delta\><around*|[|M,\<cal-T\>|]>>>
+    defined by <math|\<cal-A\>\<approx\>\<cal-B\>> iff <math|\<cal-A\>> is
+    compatible with <math|\<cal-B\>> is a equivalence relation.
+  </theorem>
+
+  <\proof>
+    \ 
+
+    <\description>
+      <item*|reflectivity>Let <math|\<cal-A\>> be a smooth atlas, as
+      <math|\<cal-A\>=\<cal-A\><big|cup>\<cal-A\>>,
+      <math|\<cal-A\><big|cup>\<cal-A\>> is a smooth atlas which proves that
+      <math|\<cal-A\>\<approx\>\<cal-A\>>.
+
+      <item*|symmetry>If <math|\<cal-A\>\<approx\>\<cal-B\>> then
+      <math|\<cal-A\><big|cup>\<cal-B\>> is a smooth atlas, which as
+      <math|\<cal-A\><big|cup>\<cal-B\>=\<cal-B\><big|cup>\<cal-A\>>, proves
+      that <math|\<cal-B\><big|cup>\<cal-A\>> is a smooth atlas. Hence
+      <math|\<cal-B\>\<approx\>\<cal-A\>>.
+
+      <item*|transitivity>If <math|\<cal-A\>\<approx\>\<cal-B\>> and
+      <math|\<cal-B\>\<approx\>\<cal-C\>> then\ 
+
+      <\equation>
+        <label|eq 23.55>\<cal-A\><big|cup>\<cal-B\><text| is a smooth atlas
+        and >\<cal-B\><big|cup>\<cal-C\><text| is a smooth atlas>
+      </equation>
+
+      Then we have\ 
+
+      <\equation*>
+        M<below|=|\<cal-A\><text| is a smooth
+        atlas>><big|cup><rsub|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>>U\<subseteq\><big|cup><rsub|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><big|cup>\<cal-C\>>U<below|\<subseteq\>|\<cal-T\>\<subseteq\>\<cal-P\><around*|(|M|)>>M
+      </equation*>
+
+      so that\ 
+
+      <\equation>
+        <label|eq 23.56>M=<big|cup><rsub|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><big|cup>\<cal-C\>>U
+      </equation>
+
+      Further, if <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><big|cup>\<cal-C\>>
+      then either <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>> so that
+      <math|<around*|(|U,\<varphi\>|)>> is a coordinate chart on
+      <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> or
+      <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-C\>> so that
+      <math|<around*|(|U,\<varphi\>|)>> is a coordinate chart on
+      <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>. Hence we have that
+
+      <\equation>
+        <label|eq 23.57>\<forall\><around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><big|cup>\<cal-C\><text|
+        ><around*|(|U,\<varphi\>|)><text| is a coordinate chart on
+        ><around*|\<langle\>|M,\<cal-T\>|\<rangle\>>
+      </equation>
+
+      Let <math|<around*|(|U,\<varphi\>|)>,<around*|(|V,\<psi\>|)>\<in\>\<cal-A\><big|cup>\<cal-C\>>
+      then we have either:\ 
+
+      <\description>
+        <item*|<math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>\<wedge\><around*|(|V,\<psi\>|)>\<in\>\<cal-C\>>>We
+        want to use [theorem: <reference|diff diffeomorphism local
+        condition>] prove that
+
+        <\equation*>
+          \<varphi\>\<circ\>\<psi\><rsup|-1>:\<psi\><around*|(|V<big|cap>U|)>\<rightarrow\>\<varphi\><around*|(|V<big|cap>U|)><text|
+          is a diffeomorphism of class >C<rsup|\<infty\>>
+        </equation*>
+
+        Let <math|x\<in\>\<psi\><around*|(|V<big|cap>U|)>> then there exist a
+        <math|p\<in\>V<big|cap>U> such thst <math|x=\<psi\><around*|(|p|)>>.
+        As <math|\<cal-B\>> is a smooth atlas
+        <math|M=<big|cup><rsub|<around*|(|W,\<gamma\>|)>>W> from which it
+        follows that there exist a <math|<around*|(|W,\<gamma\>|)>\<in\>\<cal-B\>>
+        such that <math|p\<in\>W>. Hence\ 
+
+        <\equation>
+          <label|eq 23.58>p\<in\>V<big|cap>U<big|cap>W
+        </equation>
+
+        As <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>\<subseteq\>\<cal-A\><big|cup>\<cal-B\>>
+        and <math|<around*|(|W,\<gamma\>|)>\<in\>\<cal-B\>\<subseteq\>\<cal-A\><big|cup>\<cal-B\>>
+        and <math|\<cal-A\>\<approx\>\<cal-B\>> it follows from [theorem:
+        <reference|manifold compatible atlas (1)>] that\ 
+
+        <\equation>
+          <label|eq 23.59>\<varphi\>\<circ\>\<gamma\><rsup|-1>:\<gamma\><around*|(|U<big|cap>W|)>\<rightarrow\>\<varphi\><around*|(|U<big|cap>W|)><text|
+          is a diffeomorphism of class >C<rsup|\<infty\>>
+        </equation>
+
+        Likewise. as <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-C\>\<subseteq\>\<cal-B\><big|cup>\<cal-C\>>,
+        <math|<around*|(|W,\<gamma\>|)>\<in\>\<cal-B\>\<subseteq\>\<cal-B\><big|cup>\<cal-C\>>
+        and <math|\<cal-B\>\<approx\>\<cal-C\>> it follows from [theorem:
+        <reference|manifold compatible atlas (1)>] that\ 
+
+        <\equation>
+          <label|eq 23.60>\<gamma\>\<circ\>\<psi\><rsup|-1>:\<psi\><around*|(|W<big|cap>V|)>\<rightarrow\>\<gamma\><around*|(|W<big|cap>V|)><text|
+          is a diffeomorphism of class >C<rsup|\<infty\>>
+        </equation>
+
+        Take <math|Z=V<big|cap>U<big|cap>W > then\ 
+
+        <\equation>
+          <label|eq 23.61>x=\<psi\><around*|(|p|)><below|\<in\>|<text|[eq:
+          <reference|eq 23.58>]>>\<psi\><around*|(|Z|)>\<subseteq\>\<psi\><around*|(|W<big|cap>V|)><text|>
+        </equation>
+
+        Further as <math|U,V,W> are opem if follows that
+        <math|Z=V<big|cap>U<big|cap>W> is open so that by [lemma:
+        <reference|lemma 23.5.10>]
+
+        <\equation>
+          <label|eq 23.62>\<gamma\><around*|(|Z|)>\<in\>\<cal-T\><rsub|\<bbb-R\><rsup|n>><text|,
+          >\<psi\><around*|(|Z|)>\<in\>\<cal-T\><rsub|\<bbb-R\><rsup|n>><text|,
+          >\<varphi\><around*|(|X|)>\<in\>\<cal-T\><rsub|\<bbb-R\><rsup|n>>
+        </equation>
+
+        Using \ [theorems: <reference|partial function image preimage of
+        compositions>, <reference|function preimage of image>] it it follows
+        that
+
+        <\equation>
+          <label|eq 23.63><around*|(|\<varphi\>\<circ\>\<gamma\><rsup|-1>|)><around*|(|\<gamma\><around*|(|Z|)>|)>=\<varphi\><around*|(|<around*|(|\<gamma\><rsup|-1>|)><around*|(|\<gamma\><around*|(|Z|)>|)>|)>=\<varphi\><around*|(|Z|)>
+        </equation>
+
+        and
+
+        <\equation>
+          <label|eq 23.64><around*|(|\<gamma\>\<circ\>\<psi\><rsup|-1>|)><around*|(|\<psi\><around*|(|Z|)>|)>=\<gamma\><around*|(|<around*|(|\<psi\><rsup|-1>|)><around*|(|\<psi\><around*|(|Z|)>|)>|)>=\<gamma\><around*|(|Z|)>
+        </equation>
+
+        and\ 
+
+        <\equation>
+          <label|eq 23.65><around*|(|\<varphi\>\<circ\>\<psi\><rsup|-1>|)><around*|(|\<psi\><around*|(|Z|)>|)>=\<varphi\><around*|(|\<psi\><rsup|-1><around*|(|\<psi\><around*|(|Z|)>|)>|)>=\<varphi\><around*|(|Z|)>
+        </equation>
+
+        Using now [theorem: <reference|diff restriction of a diffeomorphism
+        is a diffeomorphism>] on [eqs: <reference|eq 23.59>, <reference|eq
+        23.60>, <reference|eq 23.62>, <reference|eq 23.63> and <reference|eq
+        23.64>]\ 
+
+        <\equation*>
+          <around*|(|\<varphi\>\<circ\>\<gamma\><rsup|-1>|)><rsub|\|\<gamma\><around*|(|Z|)>>:\<gamma\><around*|(|Z|)>\<rightarrow\>\<varphi\><around*|(|Z|)><text|
+          is a diffeomorphism of class >C<rsup|\<infty\>>
+        </equation*>
+
+        <\equation*>
+          <around*|(|\<gamma\>\<circ\>\<psi\><rsup|-1>|)><rsub|\|\<psi\><around*|(|Z|)>>:\<psi\><around*|(|Z|)>\<rightarrow\>\<gamma\><around*|(|Z|)><text|
+          is a diffeomorphism of class >C<rsup|\<infty\>>
+        </equation*>
+
+        Using the chain rule [see theorem: <reference|diff diffeomorphism
+        composition>] on the above it follows that\ 
+
+        <\equation>
+          <label|eq 23.66><around*|(|\<varphi\>\<circ\>\<gamma\><rsup|-1>|)><rsub|\|\<gamma\><around*|(|Z|)>>\<circ\><around*|(|\<gamma\>\<circ\>\<psi\><rsup|-1>|)><rsub|\|\<psi\><around*|(|Z|)>><text|
+          is a diffeomorphism of class >C<rsup|m>
+        </equation>
+
+        Further we have <math|\<forall\>y\<in\>\<psi\><around*|(|Z|)>> that
+
+        <\eqnarray*>
+          <tformat|<table|<row|<cell|<around*|(|<around*|(|\<varphi\>\<circ\>\<gamma\><rsup|-1>|)><rsub|\|\<gamma\><around*|(|Z|)>>\<circ\><around*|(|\<gamma\>\<circ\>\<psi\><rsup|-1>|)><rsub|\|\<psi\><around*|(|Z|)>>|)><around*|(|y|)>>|<cell|=>|<cell|<around*|(|\<varphi\>\<circ\>\<gamma\><rsup|-1>|)><rsub|\|\<gamma\><around*|(|Z|)>><around*|(|<around*|(|\<gamma\>\<circ\>\<psi\><rsup|-1>|)><rsub|\|\<psi\><around*|(|Z|)>><around*|(|y|)>|)>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|\<varphi\>\<circ\>\<gamma\><rsup|-1>|)><around*|(|<around*|(|\<gamma\>\<circ\>\<psi\><rsup|-1>|)><around*|(|y|)>|)>>>|<row|<cell|>|<cell|=>|<cell|\<varphi\><around*|(|\<gamma\><rsup|-1><around*|(|\<gamma\><around*|(|\<psi\><rsup|-1><around*|(|y|)>|)>|)>|)>>>|<row|<cell|>|<cell|=>|<cell|\<varphi\><around*|(|\<psi\><rsup|-1><around*|(|x|)>|)>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|\<varphi\>\<circ\>\<psi\><rsup|-1>|)><around*|(|y|)>>>|<row|<cell|>|<cell|<below|=|y\<in\>\<psi\><around*|(|Z|)>>>|<cell|<around*|(|\<varphi\>\<circ\>\<psi\><rsup|-1>|)><rsub|\|\<psi\><around*|(|Z|)>><around*|(|y|)>>>>>
+        </eqnarray*>
+
+        from which it follows that\ 
+
+        <\equation*>
+          <around*|(|\<varphi\>\<circ\>\<psi\><rsup|-1>|)><rsub|\|\<psi\><around*|(|Z|)>>=<around*|(|\<varphi\>\<circ\>\<gamma\><rsup|-1>|)><rsub|\|\<gamma\><around*|(|Z|)>>\<circ\><around*|(|\<gamma\>\<circ\>\<psi\><rsup|-1>|)><rsub|\|\<psi\><around*|(|Z|)>>
+        </equation*>
+
+        substituting the above in [eq: <reference|eq 23.66>] it follows that
+
+        <\equation>
+          <label|eq 23.67><around*|(|\<varphi\>\<circ\>\<psi\><rsup|-1>|)><rsub|\|\<psi\><around*|(|Z|)>>:\<psi\><around*|(|Z|)>\<rightarrow\>\<varphi\><around*|(|Z|)><text|
+          is a diffeomorphism of class >C<rsup|\<infty\>>
+        </equation>
+
+        Further we have by [eq: <reference|eq 23.61>, <reference|eq 23.62>,
+        <reference|eq 23.65>]\ 
+
+        <\equation>
+          <label|eq 23.68>x\<in\>\<psi\><around*|(|Z|)>\<subseteq\>\<psi\><around*|(|V<big|cap>U|)><text|
+          and ><around*|(|\<varphi\>\<circ\>\<psi\><rsup|-1>|)><around*|(|\<psi\><around*|(|Z|)>|)>\<in\>\<cal-T\><rsub|\<bbb-R\><rsup|n>>
+        </equation>
+
+        As <math|x\<in\>\<psi\><around*|(|V<big|cap>U|)>> is chosen arbitrary
+        it follows from [eqs: <reference|eq 23.67>, <reference|eq 23.68>]
+        that\ 
+
+        <\equation*>
+          \<varphi\>\<circ\>\<psi\><rsup|-1>:\<psi\><around*|(|V<big|cap>U|)>\<rightarrow\>\<varphi\><around*|(|V<big|cap>U|)><text|
+          is a diffeomorphism of class >C<rsup|\<infty\>>
+        </equation*>
+
+        which proves that <math|\<varphi\>> and <math|\<psi\>> are
+        comaptible.
+
+        <item*|<math|<around*|(|U,\<varphi\>|)>\<nin\>\<cal-A\>\<wedge\><around*|(|V,\<psi\>|)>\<in\>\<cal-C\>>>Then
+        <math|<around*|(|U,\<varphi\>|)>,<around*|(|V,\<psi\>|)>\<in\>\<cal-C\>>
+        so that <math|<around*|(|U,\<varphi\>|)>> and
+        <math|<around*|(|V,\<psi\>|)>> are compatible.
+
+        <item*|<math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>\<wedge\><around*|(|V,\<psi\>|)>\<nin\>\<cal-C\>>>Then
+        <math|<around*|(|U,\<varphi\>|)>,<around*|(|V,\<psi\>|)>\<in\>\<cal-A\>>
+        so that <math|<around*|(|U,\<varphi\>|)>> and
+        <math|<around*|(|V,\<psi\>|)>> are compatible.
+      </description>
+
+      So in all cases we have that <math|<around*|(|U,\<varphi\>|)>> and
+      <math|<around*|(|V,\<psi\>|)>> are compatible which proves that\ 
+
+      <\equation*>
+        \<forall\><around*|(|U,\<varphi\>|)>,<around*|(|V,\<psi\>|)>\<in\>\<cal-A\><big|cup>\<cal-C\><text|
+        ><around*|(|U,\<varphi\>|)><text| and ><around*|(|V,\<psi\>|)><text|
+        are compatible>
+      </equation*>
+
+      This together with [eqs: <reference|eq 23.56>, <reference|eq 23.57>]
+      proves that\ 
+
+      <\equation*>
+        \<cal-A\><big|cup>\<cal-C\><text| is a smooth atlas on
+        ><around*|\<langle\>|M,\<cal-T\>|\<rangle\>>
+      </equation*>
+
+      hence\ 
+
+      <\equation*>
+        \<cal-A\>\<approx\>\<cal-C\>
+      </equation*>
+    </description>
+  </proof>
+
+  <\definition>
+    <label|manifold differentiable structure based on a smooth atlas>Let
+    <math|n\<in\>\<bbb-N\>>, <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>
+    a <math|n>-dimensional topological manifold and
+    <math|\<cal-A\>\<in\>\<Delta\><around*|[|M,\<cal-T\>|]>> a smooth atlas
+    on <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> then a
+    <with|font-series|bold|smooth differentiable structure determined by
+    <math|\<cal-A\>>> noted as <math|<around*|\<langle\>|\<cal-A\>|\<rangle\>>>
+    is defined to be\ 
+
+    <\equation*>
+      <around*|\<langle\>|\<cal-A\>|\<rangle\>>=<big|cup><rsub|\<cal-B\>\<in\>\<approx\><around*|[|\<cal-A\>|]>>\<cal-B\>
+    </equation*>
+
+    where\ 
+
+    <\equation*>
+      \;
+    </equation*>
+
+    <\equation*>
+      \<approx\><around*|[|\<cal-A\>|]>\<in\>\<Delta\><rsup|m><around*|[|M,\<cal-T\>|]>/\<approx\>
+    </equation*>
+
+    is the equivalence class [see definitions: <reference|equivalence
+    relation class>,<reference|equivalence relation A/R>] defined by the
+    equivalence relation <math|\<approx\>> [see lemma: <reference|manifold
+    equivalence relation between atlasses>], in other words we have that
+
+    <\equation*>
+      \<approx\><around*|[|\<cal-A\>|]><below|=|def><around*|{|\<cal-B\>\<in\>\<Delta\><around*|[|M,\<cal-T\>|]>\|\<cal-A\>\<approx\>\<cal-B\>|}>=<around*|{|\<cal-B\>\<in\>\<Delta\><around*|[|M,\<cal-T\>|]>\|\<cal-A\><text|
+      is compatible with >\<cal-A\>|}>
+    </equation*>
+  </definition>
+
+  TODO
+
+  <\theorem>
+    <label|manifold existence of a maximal atlas>Let <math|n\<in\>\<bbb-N\>>,
+    <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> a <math|n>-dimensional
+    topological manifold and <math|\<cal-A\>\<in\>\<Delta\><around*|[|M,\<cal-T\>|]>>
+    a smooth atlas on <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> then
+    we have:
+
+    <\enumerate>
+      <item><math|<around*|\<langle\>|\<cal-A\>|\<rangle\>>> is a maximal
+      smooth atlas on <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> such
+      that <math|\<cal-A\>\<subseteq\><around*|\<langle\>|\<cal-A\>|\<rangle\>>>.
+
+      <item>If <math|\<cal-B\>> is a maximal smooth atlas on
+      <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> such that
+      <math|\<cal-A\>\<subseteq\>\<cal-B\>> then
+      <math|\<cal-B\>=<around*|\<langle\>|\<cal-A\>|\<rangle\>>>. In other
+      words <math|<around*|\<langle\>|\<cal-A\>|\<rangle\>>> is the unique
+      maximal smooth atlas that contains <math|\<cal-A\>>.
+
+      <item>If <math|\<cal-B\>\<in\>\<Delta\><around*|[|M,\<cal-T\>|]>> then\ 
+
+      <\eqnarray*>
+        <tformat|<table|<row|<cell|>|<cell|<around*|\<langle\>|\<cal-A\>|\<rangle\>>=<around*|\<langle\>|\<cal-B\>|\<rangle\>>>|<cell|>>|<row|<cell|>|<cell|\<Updownarrow\>>|<cell|>>|<row|<cell|>|<cell|\<cal-A\><big|cup>\<cal-B\><text|
+        is a smoooth><text| atlas on ><around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>|<cell|>>|<row|<cell|>|<cell|<below|\<Updownarrow\>|<text|[definition:
+        <reference|manifold compatible atlas>]>>>|<cell|>>|<row|<cell|>|<cell|\<cal-A\>\<approx\>\<cal-B\>>|<cell|>>>>
+      </eqnarray*>
+
+      <item>If <math|\<cal-B\>> is a smooth atlas on
+      <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> with
+      <math|\<cal-B\>\<subseteq\>\<cal-A\>> then
+      <math|<around*|\<langle\>|\<cal-A\>|\<rangle\>>=<around*|\<langle\>|\<cal-B\>|\<rangle\>>>.
+    </enumerate>
+  </theorem>
+
+  <\proof>
+    \ 
+
+    <\enumerate>
+      <item>Let <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><rsup|<around*|{|m|}>>=<big|cup><rsub|\<cal-B\>\<in\>\<approx\><rsub|m><around*|[|\<cal-A\>|]>>\<cal-B\>>
+      then there exist a <math|\<cal-B\>\<in\>\<approx\><rsub|m><around*|[|\<cal-A\>|]>>
+      such that <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-B\>>. As
+      <math|\<cal-B\>> is a <math|C<rsup|m>> atlas it follows that
+      <math|<around*|(|U,\<varphi\>|)>> is a coordinate chart on
+      <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>. Hence we have that
+
+      <\equation>
+        <label|eq 23.47.6>\<forall\><around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><rsup|<around*|{|m|}>><text|
+        ><around*|(|U,\<varphi\>|)><text| is a coordinate chart on
+        <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>>
+      </equation>
+
+      Further, as <math|\<cal-A\>\<in\>\<approx\><rsub|m><around*|[|A|]>>, it
+      follows that
+
+      <\equation>
+        <label|eq 23.48.7>\<cal-A\>\<subseteq\><big|cup><rsub|\<cal-B\>\<in\>\<approx\><rsub|m><around*|[|\<cal-A\>|]>>\<cal-B\>=\<cal-A\><rsup|<around*|{|m|}>>
+      </equation>
+
+      so that
+
+      <\equation*>
+        <big|cup><rsub|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>>U\<subseteq\><big|cup><rsub|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><rsup|<around*|{|m|}>>>U<below|\<subseteq\>|\<cal-T\>\<subseteq\>\<cal-P\><around*|(|M|)>>M
+      </equation*>
+
+      Given that <math|\<cal-A\>> is a <math|C<rsup|m>> atlas on
+      <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> it follows that
+      <math|M=<big|cup><rsub|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>>U>
+      which combined with the above proves that\ 
+
+      <\equation>
+        <label|eq 23.48.6>M=<big|cup><rsub|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><rsup|<around*|{|m|}>>>U
+      </equation>
+
+      Let <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><rsup|<around*|{|m|}>>>,
+      <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\><rsup|<around*|{|m|}>>=<big|cup><rsub|\<cal-B\>\<in\>\<approx\><rsub|m><around*|[|\<cal-A\>|]>>\<cal-B\>>
+      then there exist a <math|\<cal-B\>\<in\>\<approx\><rsub|m><around*|[|\<cal-A\>|]>>
+      and a <math|\<cal-R\>\<in\>\<approx\><rsub|m><around*|[|\<cal-A\>|]>>
+      such that <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-B\>> and
+      <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-R\>> which proves that\ 
+
+      <\equation>
+        <label|eq 23.49.6><around*|(|U,\<varphi\>|)>\<in\>\<cal-B\><big|cup>\<cal-R\><text|
+        and ><around*|(|V,\<psi\>|)>\<in\>\<cal-B\><big|cup>\<cal-R\>
+      </equation>
+
+      From <math|><math|\<cal-B\>\<in\>\<approx\><rsub|m><around*|[|\<cal-A\>|]>>
+      and <math|\<cal-R\>\<in\>\<approx\><rsub|m><around*|[|\<cal-A\>|]>> it
+      follows that <math|\<cal-B\>\<approx\><rsub|m>\<cal-A\>\<wedge\>\<cal-A\>\<approx\><rsub|m>\<cal-R\>>
+      so that <math|>by transitivity <math|\<cal-B\>\<approx\><rsub|m>\<cal-R\>>
+      which by [definition: <reference|manifold compatible atlas>] means that
+      <math|\<cal-B\><big|cup>\<cal-R\>> is a <math|C<rsup|m>> atlas on
+      <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>. Combining this fact
+      with [eq: <reference|eq 23.49.6>] proves that
+      <math|<around*|(|U,\<varphi\>|)>> and <math|<around*|(|V,\<psi\>|)>>
+      are <math|C<rsup|m>> compatible. To summarize we have proved that\ 
+
+      <\equation>
+        <label|eq 23.50.6>\<forall\><around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><rsup|<around*|{|m|}>><text|,
+        >\<forall\><around*|(|V,\<psi\>|)>\<in\>\<cal-A\><rsup|<around*|{|m|}>><text|
+        we have ><around*|(|U,\<varphi\>|)><text| and
+        ><around*|(|V,\<psi\>|)><text| are >C<rsup|m><text| compatible>
+      </equation>
+
+      From [eq: <reference|eq 23.48.7>, <reference|eq 23.47.6>, <reference|eq
+      23.48.6> and <reference|eq 23.50.6>] it follows that\ 
+
+      <\equation*>
+        \<cal-A\><rsup|<around*|{|m|}>><text| is a >C<rsup|m><text| atlas on
+        ><around*|\<langle\>|M,\<cal-T\>|\<rangle\>><text| and
+        >\<cal-A\>\<subseteq\>\<cal-A\><rsup|<around*|{|m|}>>
+      </equation*>
+
+      Next we have to prove that <math|\<cal-A\><rsup|<around*|{|m|}>>> is a
+      maximal atlas using [definition: <reference|manifold maximal atlas>].
+      Let <math|<around*|(|U,\<varphi\>|)>> be a coordinate chart such that
+      <math|\<forall\><around*|(|V,\<psi\>|)>\<in\>\<cal-A\><rsup|<around*|{|m|}>>>
+      we have that <math|<around*|(|U,\<varphi\>|)>> and
+      <math|<around*|(|V,\<psi\>|)>> are <math|C<rsup|m>> compatible. Then,
+      as <math|\<cal-A\>\<subseteq\>\<cal-A\><rsup|<around*|{|m|}>>>, we have
+      <math|\<forall\><around*|(|V,\<psi\>|)>\<in\>\<cal-A\>> that
+      <math|<around*|(|U,\<varphi\>|)>> and <math|<around*|(|V,\<psi\>|)>>
+      are <math|C<rsup|m>> compatible so that
+      <math|<around*|(|U,\<varphi\>|)>> is <math|C<rsup|m>> compatible with
+      <math|\<cal-A\>>. Using now [lemma: <reference|lemma 23.39.6>] it
+      follows that\ 
+
+      <\equation*>
+        \<cal-A\><big|cup><around*|{|<around*|(|U,\<varphi\>|)>|}><text| is a
+        >C<rsup|m><text| atlas on ><around*|\<langle\>|M,\<cal-T\>|\<rangle\>>
+      </equation*>
+
+      As <math|\<cal-A\><big|cup><around*|(|\<cal-A\><big|cup><around*|{|<around*|(|U,\<varphi\>|)>|}>|)>=\<cal-A\><big|cup><around*|{|<around*|(|U,\<varphi\>|)>|}>>
+      it follows from the above that <math|\<cal-A\>\<approx\><rsub|m><around*|(|\<cal-A\><big|cup><around*|{|<around*|(|U,\<varphi\>|)>|}>|)>>
+      so that <math|\<cal-A\><big|cup><around*|{|<around*|(|U,\<varphi\>|)>|}>\<in\>\<approx\><rsub|m><around*|[|\<cal-A\>|]>>
+      from which it follows that
+
+      <\equation*>
+        \<cal-A\><big|cup><around*|{|<around*|(|U,\<varphi\>|)>|}>\<subseteq\><big|cup><rsub|\<cal-R\>\<in\>\<approx\><rsub|m><around*|[|\<cal-A\>|]>>\<cal-R\>=\<cal-A\><rsup|<around*|{|m|}>>
+      </equation*>
+
+      so that <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><rsup|<around*|{|m|}>>>.
+      Hence by [definition: <reference|manifold maximal atlas>] it follows
+      that\ 
+
+      <\equation*>
+        \<cal-A\><rsup|<around*|{|m|}>><text| is a maximal >C<rsup|m><text|
+        atlas on ><around*|\<langle\>|M,\<cal-T\>|\<rangle\>>
+      </equation*>
+
+      \ <item>Assume that <math|\<cal-B\>> is another maximal
+      <math|C<rsup|m>> atlas on <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>
+      such that <math|\<cal-A\>\<subseteq\>\<cal-B\>>. Then
+      <math|<rigid|\<cal-A\><big|cup>\<cal-B\>=>\<cal-B\>> a <math|C<rsup|m>>
+      atlas on <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> so that
+      <math|\<cal-A\>\<approx\><rsub|m>\<cal-B\>> from which it follows that
+      <math|\<cal-B\>\<in\>\<approx\><rsub|m><around*|[|\<cal-A\>|]>>. Hence
+      <math|<rigid|\<cal-B\>\<subseteq\><big|cup><rsub|\<cal-R\>\<in\>\<approx\><rsub|m><around*|[|\<cal-A\>|]>>\<cal-R\>=\<cal-A\><rsup|<around*|{|m|}>>>>
+      which proves that\ 
+
+      <\equation>
+        <label|eq 23.52.7>\<cal-B\>\<subseteq\>\<cal-A\><rsup|<around*|{|m|}>>
+      </equation>
+
+      Let <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><rsup|<around*|{|m|}>>>
+      then, as by (1) <math|\<cal-A\><rsup|<around*|{|m|}>>> is a
+      <math|C<rsup|m>> atlas, we have <math|\<forall\><around*|(|V,\<psi\>|)>\<in\>\<cal-A\><rsup|<around*|{|m|}>>>
+      that <math|<around*|(|U,\<varphi\>|)>> is <math|C<rsup|m>> compatible
+      with <math|<around*|(|V,\<psi\>|)>>. As
+      <math|\<cal-B\>\<subseteq\>\<cal-A\><rsup|<around*|{|m|}>>> we have
+      also that <math|\<forall\><around*|(|V,\<psi\>|)>\<in\>\<cal-B\>>
+      <math|<around*|(|U,\<varphi\>|)>> is <math|C<rsup|m>> compatible with
+      <math|<around*|(|V,\<psi\>|)>> [as <math|\<cal-A\><rsup|<around*|{|m|}>>>
+      is a <math|C<rsup|m>> atlas], hence as <math|\<cal-B\>> is maximal it
+      follows that <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-B\>>. This
+      proves that <math|\<cal-A\><rsup|<around*|{|m|}>>\<subseteq\>\<cal-B\>>
+      which combined with [eq: <reference|eq 23.52.7>] proves that
+
+      <\equation*>
+        \<cal-B\>=\<cal-A\><rsup|<around*|{|m|}>>
+      </equation*>
+
+      <item> Let <math|\<cal-A\>,\<cal-B\>> be two <math|C<rsup|m>> atlases
+      on <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>
+
+      <\description>
+        <item*|<math|\<Rightarrow\>>>As <math|\<cal-A\>> and <math|\<cal-B\>>
+        are atlases, hence collections of coordinate charts, it follows that\ 
+
+        <\equation>
+          <label|eq 23.53.7>\<forall\><around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><big|cup>\<cal-B\><text|
+          \ ><around*|(|U,\<varphi\>|)><text| is a coordinate chart>
+        </equation>
+
+        Further we have, as <math|M=<big|cup><rsub|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>>U\<subseteq\><big|cup><rsub|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><big|cup>\<cal-B\>>U<below|\<subseteq\>|\<cal-T\>\<subseteq\>\<cal-P\><around*|(|M|)>>M>,
+        that\ 
+
+        <\equation>
+          <label|eq 23.54.7>M=<big|cup><rsub|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><big|cup>\<cal-B\>>U
+        </equation>
+
+        By (1) we have that <math|\<cal-A\>\<subseteq\>\<cal-A\><rsup|<around*|{|m|}>>>
+        and <math|\<cal-B\>\<subseteq\>\<cal-B\><rsup|<around*|{|m|}>>> which
+        as by the hypothesis <math|<rigid|\<cal-A\><rsup|<around*|{|m|}>>=\<cal-B\><rsup|<around*|{|m|}>>>>
+        proves that\ 
+
+        <\equation*>
+          \<cal-A\><big|cup>\<cal-B\>\<subseteq\>\<cal-B\><rsup|<around*|{|m|}>>
+        </equation*>
+
+        Let <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><big|cup>\<cal-B\>>
+        and <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\><big|cup>\<cal-B\>>
+        then it follows from the above that
+        <rigid|<math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-B\><rsup|<around*|{|m|}>>>>
+        and <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-B\><rsup|<around*|{|m|}>>>
+        which, as <math|\<cal-B\><rsup|<around*|{|m|}>>> is a
+        <math|C<rsup|m>> atlas, proves that
+        <math|<rigid|<around*|(|U,\<varphi\>|)>>> is <math|C<rsup|m>>
+        compatible to <math|<around*|(|V,\<psi\>|)>>. Hence\ 
+
+        <\equation*>
+          \<forall\><around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><big|cup>\<cal-B\><text|,
+          >\<forall\><around*|(|V,\<psi\>|)>\<in\>\<cal-A\><big|cup>\<cal-B\><text|
+          we have ><around*|(|U,\<varphi\>|)><text| is >C<rsup|m><text|
+          compatible with ><around*|(|V,\<psi\>|)>
+        </equation*>
+
+        Combining the above with [eqs: <reference|eq 23.53.7> and
+        <reference|eq 23.54.7>] proves that\ 
+
+        <\equation*>
+          \<cal-A\><big|cup>\<cal-B\><text| is a >C<rsup|m><text| atlas on
+          >\<cal-B\><rsup|<around*|{|m|}>>
+        </equation*>
+
+        <item*|<math|\<Leftarrow\>>>Assume that
+        <math|\<cal-A\><big|cup>\<cal-B\>> is a <math|C<rsup|m>> atlas on
+        <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> then by definition
+        <math|\<cal-A\>\<approx\><rsub|m>\<cal-B\>> so that by [theorem:
+        <reference|equivalence relation R[x]=R[y]>]
+        <math|\<approx\><rsub|m><around*|[|\<cal-A\>|]>=\<approx\><rsub|m><around*|[|\<cal-B\>|]>>.
+        Hence we have
+
+        <\equation*>
+          \<cal-A\><rsup|<around*|{|m|}>>=<big|cup><rsub|\<cal-R\>\<in\>\<approx\><rsub|m><around*|[|\<cal-A\>|]>>\<cal-R\>=<big|cup><rsub|\<cal-R\>\<in\>\<approx\><rsub|m><around*|[|\<cal-B\>|]>>\<cal-R\>=\<cal-B\><rsup|<around*|{|m|}>>
+        </equation*>
+      </description>
+
+      <item>Let <math|\<cal-B\>> be a <math|C<rsup|r>> atlas on
+      <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> with
+      <math|\<cal-B\>\<subseteq\>\<cal-A\>>. Then
+      <math|\<cal-A\><big|cup>\<cal-B\>=\<cal-A\>> so that
+      <math|\<cal-A\><big|cup>\<cal-B\>> is a <math|C<rsup|r>> atlas on
+      <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>. Using then
+      <math|<around*|(|3|)>> it follows that\ 
+
+      <\equation*>
+        \<cal-A\><rsup|<around*|{|r|}>>=\<cal-B\><rsup|<around*|{|r|}>>
+      </equation*>
+    </enumerate>
+  </proof>
+
   \;
 </body>
 
@@ -3132,15 +3671,37 @@
     <associate|eq 23.45.1|<tuple|23.45|?>>
     <associate|eq 23.46|<tuple|23.47|?>>
     <associate|eq 23.47|<tuple|23.48|?>>
+    <associate|eq 23.47.6|<tuple|23.69|?>>
     <associate|eq 23.48|<tuple|23.49|?>>
+    <associate|eq 23.48.6|<tuple|23.71|?>>
+    <associate|eq 23.48.7|<tuple|23.70|?>>
     <associate|eq 23.49|<tuple|23.50|?>>
+    <associate|eq 23.49.6|<tuple|23.72|?>>
     <associate|eq 23.5.1|<tuple|23.14|?>>
     <associate|eq 23.50|<tuple|23.51|?>>
+    <associate|eq 23.50.6|<tuple|23.73|?>>
     <associate|eq 23.52|<tuple|23.52|?>>
+    <associate|eq 23.52.7|<tuple|23.74|?>>
     <associate|eq 23.53|<tuple|23.53|?>>
+    <associate|eq 23.53.7|<tuple|23.75|?>>
     <associate|eq 23.54|<tuple|23.54|?>>
+    <associate|eq 23.54.7|<tuple|23.76|?>>
+    <associate|eq 23.55|<tuple|23.55|?>>
+    <associate|eq 23.56|<tuple|23.56|?>>
+    <associate|eq 23.57|<tuple|23.57|?>>
+    <associate|eq 23.58|<tuple|23.58|?>>
+    <associate|eq 23.59|<tuple|23.59|?>>
     <associate|eq 23.6.1|<tuple|23.18|?>>
     <associate|eq 23.6.3|<tuple|23.17|?>>
+    <associate|eq 23.60|<tuple|23.60|?>>
+    <associate|eq 23.61|<tuple|23.61|?>>
+    <associate|eq 23.62|<tuple|23.62|?>>
+    <associate|eq 23.63|<tuple|23.63|?>>
+    <associate|eq 23.64|<tuple|23.64|?>>
+    <associate|eq 23.65|<tuple|23.65|?>>
+    <associate|eq 23.66|<tuple|23.66|?>>
+    <associate|eq 23.67|<tuple|23.67|?>>
+    <associate|eq 23.68|<tuple|23.68|?>>
     <associate|eq 23.7.1|<tuple|23.21|?>>
     <associate|eq 23.7.1000|<tuple|23.7|?>>
     <associate|eq 23.7.2|<tuple|23.19|?>>
@@ -3170,6 +3731,11 @@
     homeomorphism|<tuple|23.35|?>>
     <associate|manifold cooridinate chart|<tuple|23.5|?>>
     <associate|manifold countable basis of precompact sets|<tuple|23.23|?>>
+    <associate|manifold differentiable structure based on a smooth
+    atlas|<tuple|23.50|?>>
+    <associate|manifold equivalence relation between
+    atlasses|<tuple|23.49|?>>
+    <associate|manifold existence of a maximal atlas|<tuple|23.51|?>>
     <associate|manifold extend a atlas by a chart|<tuple|23.43|?>>
     <associate|manifold maximal atlas|<tuple|23.44|?>>
     <associate|manifold maximum atlas and sub charts|<tuple|23.45|?>>
@@ -3213,6 +3779,8 @@
       <tuple|<tuple|smooth atlas>|<pageref|auto-15>>
 
       <tuple|<tuple|<with|mode|<quote|math>|\<Delta\><rsup|m><around*|[|M,\<cal-T\>|]>>>|<pageref|auto-16>>
+
+      <tuple|<tuple|maximal atlas>|<pageref|auto-17>>
     </associate>
     <\associate|toc>
       <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|23<space|2spc>Differentiable
