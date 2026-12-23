@@ -2263,7 +2263,7 @@
 
   <section|Differentiable manifolds>
 
-  <subsection|Differentiable structure on a topological manifold>
+  <subsection|Smooth atlasses on a topological manifold>
 
   As <math|<around*|\<langle\>|\<bbb-R\><rsup|n>,<around*|\<\|\|\>||\<\|\|\>><rsub|\<bbb-R\><rsup|n>>|\<rangle\>>>
   and <math|<around*|\<langle\>|\<bbb-R\>,\<\|\|\>|\<rangle\>>> are normed
@@ -2440,7 +2440,7 @@
       it follows from [example: <reference|diff diffeomorphism identity>]
       that <math|\<varphi\>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<varphi\><around*|(|U|)>>
       is a diffeomorphism of class <math|C<rsup|\<infty\>>. > Hence
-      <math|<around*|(|U,\<varphi\>|)>> is <math|C<rsup|m>> compatible with
+      <math|<around*|(|U,\<varphi\>|)>> is compatible with
       <math|<around*|(|U,\<varphi\>|)>> proving that the relation
       <with|font-series|bold|<math|<rprime|'>is> compatible'> is
       <with|font-series|bold|reflexive>. Further using [theorem:
@@ -2841,7 +2841,7 @@
       ><around*|\<langle\>|M,\<cal-T\>|\<rangle\>>
     </equation>
 
-    As <math|\<cal-A\>> is a <math|C<rsup|m>> atlas we have that
+    As <math|\<cal-A\>> is a smooth atlas we have that
     <math|M=<big|cup><rsub|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\>>V\<subseteq\><big|cup><rsub|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\><big|cup><around*|{|<around*|(|U,\<varphi\>|)>|}>>V<below|\<subseteq\>|\<cal-T\>\<subseteq\>\<cal-P\><around*|(|M|)>>M>
     so that\ 
 
@@ -2939,6 +2939,180 @@
     compatibility and restriction>] <math|<around*|(|W,\<varphi\><rsub|\|W>|)>>
     is compatible with <math|<around*|(|V,\<psi\>|)>>. As <math|\<cal-A\>> is
     maximal it follows then that <math|<around*|(|W,\<varphi\><rsub|\|W>|)>\<in\>\<cal-A\>>.
+  </proof>
+
+  TODO check the next theorem, corollary (last one must be rewritten using
+  new definitions
+
+  \;
+
+  Another benefit of a maximal atlas is that compatibility is preserver by
+  composition with a <math|C<rsup|\<infty\>>> diffeomorphism as is shown in
+  the next theorem.
+
+  <\theorem>
+    <label|manifold maximal atlas composition with a diffeomorphism>Let
+    <math|m\<in\>\<bbb-N\>>, <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>
+    a <math|n>-dimensional topological manifold, <math|\<cal-A\>> a maximal
+    smooth atlas on <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> and
+    <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>> then for every
+    diffeomorphism <math|f:\<bbb-R\><rsup|m>\<rightarrow\>\<bbb-R\><rsup|,>>
+    of class <math|C<rsup|\<infty\>>> we have that
+    <math|<around*|(|U,f\<circ\>\<varphi\>|)>\<in\>\<cal-A\>>.
+  </theorem>
+
+  <\proof>
+    As <math|f> is a diffeomorphism of class <math|C<rsup|\<infty\>>> it
+    follows from [theorem: <reference|diff diffeomorphism is a
+    homeomorphism>] that <math|f> is a homeomorphism, hence, using [theorem:
+    <reference|continuity homeomorphism and restriction>] it follows that
+    <math|f<rsub|\|\<varphi\><around*|(|U|)>>:U\<rightarrow\>f<around*|(|\<varphi\><around*|(|U|)>|)>>
+    is a homeomorphism. By [theorem: <reference|continuity homeomorphism
+    composition>] it follows that\ 
+
+    <\equation*>
+      f<rsub|\|\<varphi\><around*|(|U|)>>\<circ\>\<varphi\>:U\<rightarrow\><around*|(|f<rsub|\|\<varphi\><around*|(|U|)>>\<circ\>\<varphi\>|)><around*|(|U|)><text|
+      is a homeomorphism>
+    </equation*>
+
+    Further we have <math|\<forall\>x\<in\>U> that
+    <math|<around*|(|f\<circ\>\<varphi\>|)><around*|(|x|)>=f<around*|(|\<varphi\><around*|(|x|)>|)><below|=|\<varphi\><around*|(|x|)>\<in\>\<varphi\><around*|(|U|)>>f<rsub|\|\<varphi\><around*|(|U|)>><around*|(|\<varphi\><around*|(|x|)>|)>=<around*|(|f<rsub|\|\<varphi\><around*|(|U|)>>\<circ\>\<varphi\>|)><around*|(|x|)>>
+    so that <math|f\<circ\>\<varphi\>=f<rsub|\|\<varphi\><around*|(|U|)>>\<circ\>\<varphi\>>
+    hence
+
+    <\equation*>
+      f\<circ\>\<varphi\>:U\<rightarrow\><around*|(|f\<circ\>\<varphi\>|)><around*|(|U|)><text|
+      is a homeomorphism>
+    </equation*>
+
+    As <math|\<varphi\><around*|(|U|)>> is open and <math|f> is a open
+    function <math|f<around*|(|\<varphi\><around*|(|U|)>|)>> is open so that\ 
+
+    <\equation*>
+      <around*|(|f\<circ\>\<varphi\>|)><around*|(|U|)><text| is open>
+    </equation*>
+
+    The above proves that\ 
+
+    <\equation*>
+      <around*|(|U,f\<circ\>\<varphi\>|)><text| is a a chart on
+      ><around*|\<langle\>|M,\<cal-T\>|\<rangle\>>
+    </equation*>
+
+    Let <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\>> then as
+    <math|\<cal-A\>> is a smooth atlas and
+    <math|<around*|(|U.\<varphi\>|)>\<in\>\<cal-A\>> it follows that\ 
+
+    <\equation*>
+      \<varphi\>\<circ\>\<psi\><rsup|-1>:\<psi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<varphi\><around*|(|U<big|cap>V|)><text|
+      is a diffeomorphism of class >C<rsup|\<infty\>>
+    </equation*>
+
+    As <math|f:\<bbb-R\><rsup|n>\<rightarrow\>\<bbb-R\><rsup|n>>
+    is<space|1em>diffeomorphism of class <math|C<rsup|\<infty\>>> and
+    <math|\<varphi\><around*|(|U<big|cap>V|)>> is open it follows from
+    [theorem: <reference|diff restriction of a diffeomorphism is a
+    diffeomorphism>] that\ 
+
+    <\equation*>
+      f<rsub|\|\<varphi\><around*|(|U<big|cap>V|)>>:\<varphi\><around*|(|U<big|cap>V|)>\<rightarrow\>f<rsub|\|\<varphi\><around*|(|U<big|cap>V|)>><around*|(|\<varphi\><around*|(|U<big|cap>V|)>|)><text|
+      is a diffeomorphism of class >C<rsup|m>
+    </equation*>
+
+    Hence using the chain rule [theorem: <reference|diff diffeomorphism
+    composition>] it follows that\ 
+
+    <\equation>
+      <label|eq 23.55>f<rsub|\|\<varphi\><around*|(|U<big|cap>V|)>>\<circ\><around*|(|\<varphi\>\<circ\>\<psi\><rsup|-1>|)>:\<psi\><around*|(|U<big|cap>V|)>\<rightarrow\><around*|(|f<rsub|\|\<varphi\><around*|(|U<big|cap>V|)>>\<circ\><around*|(|\<varphi\>\<circ\>\<psi\><rsup|-1>|)>|)><around*|(|\<psi\><around*|(|U<big|cap>V|)>|)>
+    </equation>
+
+    is a diffeomorphisms of class <math|C<rsup|\<infty\>>>. Let
+    <math|x\<in\>\<psi\><around*|(|U<big|cap>V|)>> then\ 
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|<around*|(|<around*|(|f\<circ\>\<varphi\>|)>\<circ\>\<psi\><rsup|-1>|)><around*|(|x|)>>|<cell|=>|<cell|<around*|(|f\<circ\><around*|(|\<varphi\>\<circ\>\<psi\><rsup|-1>|)>|)><around*|(|x|)>>>|<row|<cell|>|<cell|=>|<cell|f<around*|(|<around*|(|\<varphi\>\<circ\>\<psi\><rsup|-1>|)><around*|(|x|)>|)>>>|<row|<cell|>|<cell|<below|=|<around*|(|\<varphi\>\<circ\>\<psi\><rsup|-1>|)><around*|(|x|)>\<in\>\<varphi\><around*|(|U<big|cap>V|)>>>|<cell|f<rsub|\|\<varphi\><around*|(|U<big|cap>V|)>><around*|(|<around*|(|\<varphi\>\<circ\>\<psi\><rsup|-1>|)><around*|(|x|)>|)>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|f<rsub|\|\<varphi\><around*|(|U<big|cap>V|)>>\<circ\><around*|(|\<varphi\>\<circ\>\<psi\><rsup|-1>|)>|)><around*|(|x|)>>>>>
+    </eqnarray*>
+
+    so that
+
+    <\equation>
+      <label|eq 23.56><around*|(|f\<circ\>\<varphi\>|)>\<circ\>\<psi\><rsup|-1>=f<rsub|\|\<varphi\><around*|(|U<big|cap>V|)>>\<circ\><around*|(|\<varphi\>\<circ\>\<psi\><rsup|-1>|)>
+    </equation>
+
+    Further
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|<around*|(|f<rsub|\|\<varphi\><around*|(|U<big|cap>V|)>>\<circ\><around*|(|\<varphi\>\<circ\>\<psi\><rsup|-1>|)>|)><around*|(|\<psi\><around*|(|U<big|cap>V|)>|)>>|<cell|<below|=|<text|[eq:
+      <reference|eq 23.53.24>]>>>|<cell|<around*|(|<around*|(|f\<circ\>\<varphi\>|)>\<circ\>\<psi\><rsup|-1>|)><around*|(|\<psi\><around*|(|U<big|cap>V|)>|)>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|f\<circ\>\<varphi\>|)><around*|(|\<psi\><rsup|-1><around*|(|\<psi\><around*|(|U<big|cap>V|)>|)>|)>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|f\<circ\>\<varphi\>|)><around*|(|U<big|cap>V|)>>>>>
+    </eqnarray*>
+
+    Substituting the above and [eq: <reference|eq 23.56>] in [eq:
+    <reference|eq 23.55>] proves that\ 
+
+    <\equation*>
+      <around*|(|f\<circ\>\<varphi\>|)>\<circ\>\<psi\><rsup|-1>:\<psi\><around*|(|U<big|cap>V|)>\<rightarrow\><around*|(|f\<circ\>\<varphi\>|)><around*|(|V<big|cap>V|)><text|
+      is a diffeomorphism of class >C<rsup|\<infty\>>
+    </equation*>
+
+    hence by definition\ 
+
+    <\equation*>
+      <around*|(|V,\<psi\>|)><text| and ><around*|(|U,f\<circ\>\<varphi\>|)><text|
+      are compatible>
+    </equation*>
+
+    As this is true for every <math|<around*|(|V,\<psi\>|)>> it follows that
+    <math|<around*|(|U,f\<circ\>\<varphi\>|)>> is compatible with
+    <math|\<cal-A\>>. As <math|\<cal-A\>> is a maximal smooth atlas it
+    follows that\ 
+
+    <\equation*>
+      <around*|(|U,f\<circ\>\<varphi\>|)>\<in\>\<cal-A\>
+    </equation*>
+  </proof>
+
+  Another benefit is that\ 
+
+  TODO
+
+  <\corollary>
+    <label|manifold chart centered at a point>Let <math|n\<in\>\<bbb-N\>>,
+    <math|m\<in\>\<bbb-N\><rsub|0><big|cup><around*|{|\<infty\>|}>>,
+    <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> a <math|n>-dimensional
+    topological manifold, <math|\<cal-A\>> a maximal <math|C<rsup|m>> atlas
+    on <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>. Let
+    <math|p\<in\>M> then there exist a chart
+    <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>> such that
+    <math|p\<in\>U> and <math|\<varphi\><around*|(|p|)>=0>. We call such a
+    chart a <with|font-series|bold|chart centered at <math|p>>.
+  </corollary>
+
+  <\proof>
+    As <math|p\<in\>M> and <math|\<cal-A\>> a atlas on
+    <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> there exist a
+    <math|<around*|(|U,\<psi\>|)>\<in\>\<cal-A\>> such that <math|p\<in\>U>.
+    Define\ 
+
+    <\equation*>
+      f:\<bbb-R\><rsup|n>\<rightarrow\>\<bbb-R\><rsup|n><text| by
+      >f<around*|(|x|)>=x-\<psi\><around*|(|p|)>
+    </equation*>
+
+    then by [theorem: <reference|diff f(x)=x-a is a diffeomorphism>] <math|f>
+    is a diffeomorphism of class <math|C<rsup|m>>. Hence using the previous
+    theorem [see theorem: <reference|manifold maximal atlas composition with
+    a diffeomorphism>] we have that <math|<around*|(|U,f\<circ\>\<psi\>|)>\<in\>\<cal-A\>>,
+    so if we take <math|\<varphi\>=f\<circ\>\<psi\>> then we have\ 
+
+    <\equation*>
+      <around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>
+    </equation*>
+
+    Further we have that
+
+    <\equation*>
+      \<varphi\><around*|(|p|)>=<around*|(|f\<circ\>\<psi\>|)><around*|(|p|)>=f<around*|(|\<psi\><around*|(|p|)>|)>=\<psi\><around*|(|p|)>-\<psi\><around*|(|p|)>=0
+    </equation*>
   </proof>
 
   Given a smooth atlas on a topological manifold we can create a unique
@@ -3039,7 +3213,7 @@
         <math|<around*|(|U,\<varphi\>|)>,<around*|(|V,\<psi\>|)>\<in\>\<cal-A\>>
         and we have, as <math|\<cal-A\>> is a atlas, \ that
         <math|<around*|(|U,\<varphi\>|)>> and <math|<around*|(|V,\<psi\>|)>>
-        are <math|C<rsup|m>> compatible.
+        are compatible.
       </description>
 
       So
@@ -3064,10 +3238,10 @@
   <\theorem>
     <label|manifold equivalence relation between atlasses>Let
     <math|n\<in\>\<bbb-N\>> and <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>
-    a <math|n>-dimensional topological manifold then
-    <math|<rigid|\<approx\>\<in\>\<Delta\><around*|[|M,\<cal-T\>|]>\<times\>\<Delta\><around*|[|M,\<cal-T\>|]>>>
+    a <math|n>-dimensional topological manifold then the re
+    <math|<rigid|\<approx\>\<in\>\<Delta\><around*|[|M,\<cal-T\>|]>\<times\>\<Delta\><around*|[|M,\<cal-T\>|]>>>,
     defined by <math|\<cal-A\>\<approx\>\<cal-B\>> iff <math|\<cal-A\>> is
-    compatible with <math|\<cal-B\>> is a equivalence relation.
+    compatible with <math|\<cal-B\>>, is a equivalence relation.
   </theorem>
 
   <\proof>
@@ -3125,8 +3299,8 @@
 
       <\description>
         <item*|<math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>\<wedge\><around*|(|V,\<psi\>|)>\<in\>\<cal-C\>>>We
-        want to use [theorem: <reference|diff diffeomorphism local
-        condition>] prove that
+        want now to use [theorem: <reference|diff diffeomorphism local
+        condition>] to prove that
 
         <\equation*>
           \<varphi\>\<circ\>\<psi\><rsup|-1>:\<psi\><around*|(|V<big|cap>U|)>\<rightarrow\>\<varphi\><around*|(|V<big|cap>U|)><text|
@@ -3135,17 +3309,18 @@
 
         Let <math|x\<in\>\<psi\><around*|(|V<big|cap>U|)>> then there exist a
         <math|p\<in\>V<big|cap>U> such thst <math|x=\<psi\><around*|(|p|)>>.
-        As <math|\<cal-B\>> is a smooth atlas
-        <math|M=<big|cup><rsub|<around*|(|W,\<gamma\>|)>>W> from which it
-        follows that there exist a <math|<around*|(|W,\<gamma\>|)>\<in\>\<cal-B\>>
-        such that <math|p\<in\>W>. Hence\ 
+        As <math|\<cal-B\>> is a smooth atlas we have
+        <math|M=<big|cup><rsub|<around*|(|W,\<gamma\>|)>\<in\>\<cal-B\>>W>,
+        from which it follows that there exist a
+        <math|<around*|(|W,\<gamma\>|)>\<in\>\<cal-B\>> such that
+        <math|p\<in\>W>. Hence\ 
 
         <\equation>
           <label|eq 23.58>p\<in\>V<big|cap>U<big|cap>W
         </equation>
 
-        As <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>\<subseteq\>\<cal-A\><big|cup>\<cal-B\>>
-        and <math|<around*|(|W,\<gamma\>|)>\<in\>\<cal-B\>\<subseteq\>\<cal-A\><big|cup>\<cal-B\>>
+        As <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>\<subseteq\>\<cal-A\><big|cup>\<cal-B\>>,
+        <math|<around*|(|W,\<gamma\>|)>\<in\>\<cal-B\>\<subseteq\>\<cal-A\><big|cup>\<cal-B\>>
         and <math|\<cal-A\>\<approx\>\<cal-B\>> it follows from [theorem:
         <reference|manifold compatible atlas (1)>] that\ 
 
@@ -3168,17 +3343,17 @@
 
         <\equation>
           <label|eq 23.61>x=\<psi\><around*|(|p|)><below|\<in\>|<text|[eq:
-          <reference|eq 23.58>]>>\<psi\><around*|(|Z|)>\<subseteq\>\<psi\><around*|(|W<big|cap>V|)><text|>
+          <reference|eq 23.58>]>>\<psi\><around*|(|Z|)>\<subseteq\>\<psi\><around*|(|V<big|cap>U|)><text|>
         </equation>
 
-        Further as <math|U,V,W> are opem if follows that
+        Further as <math|U,V,W> are open if follows that
         <math|Z=V<big|cap>U<big|cap>W> is open so that by [lemma:
         <reference|lemma 23.5.10>]
 
         <\equation>
           <label|eq 23.62>\<gamma\><around*|(|Z|)>\<in\>\<cal-T\><rsub|\<bbb-R\><rsup|n>><text|,
           >\<psi\><around*|(|Z|)>\<in\>\<cal-T\><rsub|\<bbb-R\><rsup|n>><text|,
-          >\<varphi\><around*|(|X|)>\<in\>\<cal-T\><rsub|\<bbb-R\><rsup|n>>
+          >\<varphi\><around*|(|Z|)>\<in\>\<cal-T\><rsub|\<bbb-R\><rsup|n>>
         </equation>
 
         Using \ [theorems: <reference|partial function image preimage of
@@ -3334,7 +3509,9 @@
     </equation*>
   </definition>
 
-  TODO
+  The following theorem shows how given a smooth atlas on a topological
+  manifold we can find a unique maximal smooth atlas containg the given
+  smooth atlas.
 
   <\theorem>
     <label|manifold existence of a maximal atlas>Let <math|n\<in\>\<bbb-N\>>,
@@ -3374,46 +3551,45 @@
     \ 
 
     <\enumerate>
-      <item>Let <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><rsup|<around*|{|m|}>>=<big|cup><rsub|\<cal-B\>\<in\>\<approx\><rsub|m><around*|[|\<cal-A\>|]>>\<cal-B\>>
-      then there exist a <math|\<cal-B\>\<in\>\<approx\><rsub|m><around*|[|\<cal-A\>|]>>
+      <item>Let <math|<around*|(|U,\<varphi\>|)>\<in\><around*|\<langle\>|\<cal-A\><rsup|>|\<rangle\>>=<big|cup><rsub|\<cal-B\>\<in\>\<approx\><around*|[|\<cal-A\>|]>>\<cal-B\>>
+      then there exist a <math|\<cal-B\>\<in\>\<approx\><around*|[|\<cal-A\>|]>>
       such that <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-B\>>. As
-      <math|\<cal-B\>> is a <math|C<rsup|m>> atlas it follows that
+      <math|\<cal-B\>> is a smooth atlas it follows that
       <math|<around*|(|U,\<varphi\>|)>> is a coordinate chart on
       <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>. Hence we have that
 
       <\equation>
-        <label|eq 23.47.6>\<forall\><around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><rsup|<around*|{|m|}>><text|
+        <label|eq 23.47.6>\<forall\><around*|(|U,\<varphi\>|)>\<in\><around*|\<langle\>|\<cal-A\>|\<rangle\>><text|
         ><around*|(|U,\<varphi\>|)><text| is a coordinate chart on
         <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>>
       </equation>
 
-      Further, as <math|\<cal-A\>\<in\>\<approx\><rsub|m><around*|[|A|]>>, it
-      follows that
+      Further, as <math|\<cal-A\>\<in\>\<approx\><around*|[|A|]>> [see
+      theorem: <reference|equivalence relation R[x]=R[y]>], it follows that
 
       <\equation>
-        <label|eq 23.48.7>\<cal-A\>\<subseteq\><big|cup><rsub|\<cal-B\>\<in\>\<approx\><rsub|m><around*|[|\<cal-A\>|]>>\<cal-B\>=\<cal-A\><rsup|<around*|{|m|}>>
+        <label|eq 23.48.7>\<cal-A\>\<subseteq\><big|cup><rsub|\<cal-B\>\<in\>\<approx\><around*|[|\<cal-A\>|]>>\<cal-B\>=<around*|\<langle\>|\<cal-A\>|\<rangle\>>
       </equation>
 
       so that
 
       <\equation*>
-        <big|cup><rsub|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>>U\<subseteq\><big|cup><rsub|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><rsup|<around*|{|m|}>>>U<below|\<subseteq\>|\<cal-T\>\<subseteq\>\<cal-P\><around*|(|M|)>>M
+        <big|cup><rsub|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>>U\<subseteq\><big|cup><rsub|<around*|(|U,\<varphi\>|)>\<in\><around*|\<langle\>|\<cal-A\>|\<rangle\>>>U<below|\<subseteq\>|\<cal-T\>\<subseteq\>\<cal-P\><around*|(|M|)>>M
       </equation*>
 
-      Given that <math|\<cal-A\>> is a <math|C<rsup|m>> atlas on
+      Given that <math|\<cal-A\>> is a smooth atlas on
       <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> it follows that
       <math|M=<big|cup><rsub|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>>U>
       which combined with the above proves that\ 
 
       <\equation>
-        <label|eq 23.48.6>M=<big|cup><rsub|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><rsup|<around*|{|m|}>>>U
+        <label|eq 23.48.6>M=<big|cup><rsub|<around*|(|U,\<varphi\>|)>\<in\><around*|\<langle\>|\<cal-A\>|\<rangle\>>>U
       </equation>
 
-      Let <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><rsup|<around*|{|m|}>>>,
-      <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\><rsup|<around*|{|m|}>>=<big|cup><rsub|\<cal-B\>\<in\>\<approx\><rsub|m><around*|[|\<cal-A\>|]>>\<cal-B\>>
-      then there exist a <math|\<cal-B\>\<in\>\<approx\><rsub|m><around*|[|\<cal-A\>|]>>
-      and a <math|\<cal-R\>\<in\>\<approx\><rsub|m><around*|[|\<cal-A\>|]>>
-      such that <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-B\>> and
+      Let <math|<around*|(|U,\<varphi\>|)>>,<math|<around*|(|V,\<psi\>|)>\<in\><around*|\<langle\>|\<cal-A\>|\<rangle\>>=<big|cup><rsub|\<cal-B\>\<in\>\<approx\><around*|[|\<cal-A\>|]>>\<cal-B\>>
+      then there exist a <math|\<cal-B\>\<in\>\<approx\><around*|[|\<cal-A\>|]>>
+      and a <math|\<cal-R\>\<in\>\<approx\><around*|[|\<cal-A\>|]>> such that
+      <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-B\>> and
       <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-R\>> which proves that\ 
 
       <\equation>
@@ -3421,104 +3597,103 @@
         and ><around*|(|V,\<psi\>|)>\<in\>\<cal-B\><big|cup>\<cal-R\>
       </equation>
 
-      From <math|><math|\<cal-B\>\<in\>\<approx\><rsub|m><around*|[|\<cal-A\>|]>>
-      and <math|\<cal-R\>\<in\>\<approx\><rsub|m><around*|[|\<cal-A\>|]>> it
-      follows that <math|\<cal-B\>\<approx\><rsub|m>\<cal-A\>\<wedge\>\<cal-A\>\<approx\><rsub|m>\<cal-R\>>
-      so that <math|>by transitivity <math|\<cal-B\>\<approx\><rsub|m>\<cal-R\>>
+      From <math|><math|\<cal-B\>\<in\>\<approx\><around*|[|\<cal-A\>|]>> and
+      <math|\<cal-R\>\<in\>\<approx\><around*|[|\<cal-A\>|]>> it follows that
+      <math|\<cal-B\>\<approx\>\<cal-A\>\<wedge\>\<cal-A\>\<approx\>\<cal-R\>>
+      so that <math|>by transitivity <math|\<cal-B\>\<approx\>\<cal-R\>>
       which by [definition: <reference|manifold compatible atlas>] means that
-      <math|\<cal-B\><big|cup>\<cal-R\>> is a <math|C<rsup|m>> atlas on
+      <math|\<cal-B\><big|cup>\<cal-R\>> is a smooth atlas on
       <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>. Combining this fact
       with [eq: <reference|eq 23.49.6>] proves that
       <math|<around*|(|U,\<varphi\>|)>> and <math|<around*|(|V,\<psi\>|)>>
-      are <math|C<rsup|m>> compatible. To summarize we have proved that\ 
+      are compatible. To summarize we have proved that\ 
 
       <\equation>
-        <label|eq 23.50.6>\<forall\><around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><rsup|<around*|{|m|}>><text|,
-        >\<forall\><around*|(|V,\<psi\>|)>\<in\>\<cal-A\><rsup|<around*|{|m|}>><text|
+        <label|eq 23.50.6>\<forall\><around*|(|U,\<varphi\>|)>\<in\><around*|\<langle\>|\<cal-A\>|\<rangle\>><text|,
+        >\<forall\><around*|(|V,\<psi\>|)>\<in\><around*|\<langle\>|\<cal-A\>|\<rangle\>><rsup|><text|
         we have ><around*|(|U,\<varphi\>|)><text| and
-        ><around*|(|V,\<psi\>|)><text| are >C<rsup|m><text| compatible>
+        ><around*|(|V,\<psi\>|)><text| are compatible>
       </equation>
 
       From [eq: <reference|eq 23.48.7>, <reference|eq 23.47.6>, <reference|eq
       23.48.6> and <reference|eq 23.50.6>] it follows that\ 
 
-      <\equation*>
-        \<cal-A\><rsup|<around*|{|m|}>><text| is a >C<rsup|m><text| atlas on
-        ><around*|\<langle\>|M,\<cal-T\>|\<rangle\>><text| and
-        >\<cal-A\>\<subseteq\>\<cal-A\><rsup|<around*|{|m|}>>
-      </equation*>
+      <\equation>
+        <label|eq 23.74><around*|\<langle\>|\<cal-A\>|\<rangle\>><text| is a
+        smooth ><text|atlas on ><around*|\<langle\>|M,\<cal-T\>|\<rangle\>><text|
+        and >\<cal-A\>\<subseteq\><around*|\<langle\>|\<cal-A\>|\<rangle\>>
+      </equation>
 
-      Next we have to prove that <math|\<cal-A\><rsup|<around*|{|m|}>>> is a
-      maximal atlas using [definition: <reference|manifold maximal atlas>].
+      Next we prove that <math|<around*|\<langle\>|\<cal-A\>|\<rangle\>>> is
+      a maximal atlas using [definition: <reference|manifold maximal atlas>].
       Let <math|<around*|(|U,\<varphi\>|)>> be a coordinate chart such that
-      <math|\<forall\><around*|(|V,\<psi\>|)>\<in\>\<cal-A\><rsup|<around*|{|m|}>>>
+      <math|\<forall\><around*|(|V,\<psi\>|)>\<in\><around*|\<langle\>|\<cal-A\>|\<rangle\>>>
       we have that <math|<around*|(|U,\<varphi\>|)>> and
-      <math|<around*|(|V,\<psi\>|)>> are <math|C<rsup|m>> compatible. Then,
-      as <math|\<cal-A\>\<subseteq\>\<cal-A\><rsup|<around*|{|m|}>>>, we have
+      <math|<around*|(|V,\<psi\>|)>> are compatible. Then, as
+      <math|\<cal-A\>\<subseteq\><around*|\<langle\>|\<cal-A\>|\<rangle\>>>
+      [see eq: <reference|eq 23.74>], we have
       <math|\<forall\><around*|(|V,\<psi\>|)>\<in\>\<cal-A\>> that
       <math|<around*|(|U,\<varphi\>|)>> and <math|<around*|(|V,\<psi\>|)>>
-      are <math|C<rsup|m>> compatible so that
-      <math|<around*|(|U,\<varphi\>|)>> is <math|C<rsup|m>> compatible with
-      <math|\<cal-A\>>. Using now [lemma: <reference|lemma 23.39.6>] it
-      follows that\ 
+      are compatible so that <math|<around*|(|U,\<varphi\>|)>> is compatible
+      with <math|\<cal-A\>>. Using now [theorem: <reference|manifold extend a
+      atlas by a chart>] it follows that\ 
 
       <\equation*>
         \<cal-A\><big|cup><around*|{|<around*|(|U,\<varphi\>|)>|}><text| is a
-        >C<rsup|m><text| atlas on ><around*|\<langle\>|M,\<cal-T\>|\<rangle\>>
+        smooth atlas on ><around*|\<langle\>|M,\<cal-T\>|\<rangle\>>
       </equation*>
 
       As <math|\<cal-A\><big|cup><around*|(|\<cal-A\><big|cup><around*|{|<around*|(|U,\<varphi\>|)>|}>|)>=\<cal-A\><big|cup><around*|{|<around*|(|U,\<varphi\>|)>|}>>
-      it follows from the above that <math|\<cal-A\>\<approx\><rsub|m><around*|(|\<cal-A\><big|cup><around*|{|<around*|(|U,\<varphi\>|)>|}>|)>>
-      so that <math|\<cal-A\><big|cup><around*|{|<around*|(|U,\<varphi\>|)>|}>\<in\>\<approx\><rsub|m><around*|[|\<cal-A\>|]>>
+      it follows from the above that <math|\<cal-A\>\<approx\><around*|(|\<cal-A\><big|cup><around*|{|<around*|(|U,\<varphi\>|)>|}>|)>>
+      so that <math|\<cal-A\><big|cup><around*|{|<around*|(|U,\<varphi\>|)>|}>\<in\>\<approx\><around*|[|\<cal-A\>|]>>
       from which it follows that
 
       <\equation*>
-        \<cal-A\><big|cup><around*|{|<around*|(|U,\<varphi\>|)>|}>\<subseteq\><big|cup><rsub|\<cal-R\>\<in\>\<approx\><rsub|m><around*|[|\<cal-A\>|]>>\<cal-R\>=\<cal-A\><rsup|<around*|{|m|}>>
+        \<cal-A\><big|cup><around*|{|<around*|(|U,\<varphi\>|)>|}>\<subseteq\><big|cup><rsub|\<cal-R\>\<in\>\<approx\><around*|[|\<cal-A\>|]>>\<cal-R\>=<around*|\<langle\>|\<cal-A\>|\<rangle\>>
       </equation*>
 
-      so that <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><rsup|<around*|{|m|}>>>.
+      so that <math|<around*|(|U,\<varphi\>|)>\<in\><around*|\<langle\>|\<cal-A\><rsup|>|\<rangle\>>>.
       Hence by [definition: <reference|manifold maximal atlas>] it follows
       that\ 
 
       <\equation*>
-        \<cal-A\><rsup|<around*|{|m|}>><text| is a maximal >C<rsup|m><text|
-        atlas on ><around*|\<langle\>|M,\<cal-T\>|\<rangle\>>
+        \<cal-A\><rsup|<around*|{|m|}>><text| is a maximal smooth atlas on
+        ><around*|\<langle\>|M,\<cal-T\>|\<rangle\>>
       </equation*>
 
-      \ <item>Assume that <math|\<cal-B\>> is another maximal
-      <math|C<rsup|m>> atlas on <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>
-      such that <math|\<cal-A\>\<subseteq\>\<cal-B\>>. Then
-      <math|<rigid|\<cal-A\><big|cup>\<cal-B\>=>\<cal-B\>> a <math|C<rsup|m>>
-      atlas on <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> so that
-      <math|\<cal-A\>\<approx\><rsub|m>\<cal-B\>> from which it follows that
-      <math|\<cal-B\>\<in\>\<approx\><rsub|m><around*|[|\<cal-A\>|]>>. Hence
-      <math|<rigid|\<cal-B\>\<subseteq\><big|cup><rsub|\<cal-R\>\<in\>\<approx\><rsub|m><around*|[|\<cal-A\>|]>>\<cal-R\>=\<cal-A\><rsup|<around*|{|m|}>>>>
+      \ <item>Assume that <math|\<cal-B\>> is another maximal smooth atlas on
+      <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> such that
+      <math|\<cal-A\>\<subseteq\>\<cal-B\>>. Then
+      <math|<rigid|\<cal-A\><big|cup>\<cal-B\>=>\<cal-B\>> a smooth atlas on
+      <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> so that
+      <math|\<cal-A\>\<approx\>\<cal-B\>> from which it follows that
+      <math|\<cal-B\>\<in\>\<approx\><around*|[|\<cal-A\>|]>>. Hence
+      <math|<rigid|\<cal-B\>\<subseteq\><big|cup><rsub|\<cal-R\>\<in\>\<approx\><around*|[|\<cal-A\>|]>>\<cal-R\>=<around*|\<langle\>|\<cal-A\>|\<rangle\>>>>
       which proves that\ 
 
       <\equation>
-        <label|eq 23.52.7>\<cal-B\>\<subseteq\>\<cal-A\><rsup|<around*|{|m|}>>
+        <label|eq 23.52.7>\<cal-B\>\<subseteq\><around*|\<langle\>|\<cal-A\>|\<rangle\>>
       </equation>
 
-      Let <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><rsup|<around*|{|m|}>>>
-      then, as by (1) <math|\<cal-A\><rsup|<around*|{|m|}>>> is a
-      <math|C<rsup|m>> atlas, we have <math|\<forall\><around*|(|V,\<psi\>|)>\<in\>\<cal-A\><rsup|<around*|{|m|}>>>
-      that <math|<around*|(|U,\<varphi\>|)>> is <math|C<rsup|m>> compatible
-      with <math|<around*|(|V,\<psi\>|)>>. As
-      <math|\<cal-B\>\<subseteq\>\<cal-A\><rsup|<around*|{|m|}>>> we have
-      also that <math|\<forall\><around*|(|V,\<psi\>|)>\<in\>\<cal-B\>>
-      <math|<around*|(|U,\<varphi\>|)>> is <math|C<rsup|m>> compatible with
-      <math|<around*|(|V,\<psi\>|)>> [as <math|\<cal-A\><rsup|<around*|{|m|}>>>
-      is a <math|C<rsup|m>> atlas], hence as <math|\<cal-B\>> is maximal it
-      follows that <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-B\>>. This
-      proves that <math|\<cal-A\><rsup|<around*|{|m|}>>\<subseteq\>\<cal-B\>>
+      Let <math|<around*|(|U,\<varphi\>|)>\<in\><around*|\<langle\>|\<cal-A\>|\<rangle\>>>
+      then, as by (1) <math|<around*|\<langle\>|\<cal-A\>|\<rangle\>>> is a
+      smooth atlas, we have <math|\<forall\><around*|(|V,\<psi\>|)>\<in\><around*|\<langle\>|\<cal-A\>|\<rangle\>>>
+      that <math|<around*|(|U,\<varphi\>|)>> is compatible with
+      <math|<around*|(|V,\<psi\>|)>>. As <math|\<cal-B\>\<subseteq\><around*|\<langle\>|\<cal-A\>|\<rangle\>>>
+      we have also that <math|\<forall\><around*|(|V,\<psi\>|)>\<in\>\<cal-B\>>
+      <math|<around*|(|U,\<varphi\>|)>> is compatible with
+      <math|<around*|(|V,\<psi\>|)>> [as <math|<around*|\<langle\>|\<cal-A\>|\<rangle\>>>
+      is a smooth atlas], hence as <math|\<cal-B\>> is maximal it follows
+      that <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-B\>>. This proves that
+      <math|<around*|\<langle\>|\<cal-A\>|\<rangle\>>\<subseteq\>\<cal-B\>>
       which combined with [eq: <reference|eq 23.52.7>] proves that
 
       <\equation*>
-        \<cal-B\>=\<cal-A\><rsup|<around*|{|m|}>>
+        \<cal-B\>=<around*|\<langle\>|\<cal-A\>|\<rangle\>>
       </equation*>
 
-      <item> Let <math|\<cal-A\>,\<cal-B\>> be two <math|C<rsup|m>> atlases
-      on <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>
+      <item> Let <math|\<cal-A\>,\<cal-B\>> be two smooth atlasses on
+      <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>
 
       <\description>
         <item*|<math|\<Rightarrow\>>>As <math|\<cal-A\>> and <math|\<cal-B\>>
@@ -3536,66 +3711,817 @@
           <label|eq 23.54.7>M=<big|cup><rsub|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><big|cup>\<cal-B\>>U
         </equation>
 
-        By (1) we have that <math|\<cal-A\>\<subseteq\>\<cal-A\><rsup|<around*|{|m|}>>>
-        and <math|\<cal-B\>\<subseteq\>\<cal-B\><rsup|<around*|{|m|}>>> which
-        as by the hypothesis <math|<rigid|\<cal-A\><rsup|<around*|{|m|}>>=\<cal-B\><rsup|<around*|{|m|}>>>>
+        By (1) we have that <math|\<cal-A\>\<subseteq\><around*|\<langle\>|\<cal-A\>|\<rangle\>>>
+        and <math|\<cal-B\>\<subseteq\><around*|\<langle\>|\<cal-B\>|\<rangle\>><rsup|>>
+        which as by the hypothesis <math|<rigid|\<cal-A\><rsup|<around*|{|m|}>>=\<cal-B\><rsup|<around*|{|m|}>>>>
         proves that\ 
 
         <\equation*>
-          \<cal-A\><big|cup>\<cal-B\>\<subseteq\>\<cal-B\><rsup|<around*|{|m|}>>
+          \<cal-A\><big|cup>\<cal-B\>\<subseteq\><around*|\<langle\>|\<cal-B\>|\<rangle\>>
         </equation*>
 
         Let <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><big|cup>\<cal-B\>>
         and <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\><big|cup>\<cal-B\>>
         then it follows from the above that
-        <rigid|<math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-B\><rsup|<around*|{|m|}>>>>
-        and <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-B\><rsup|<around*|{|m|}>>>
-        which, as <math|\<cal-B\><rsup|<around*|{|m|}>>> is a
-        <math|C<rsup|m>> atlas, proves that
-        <math|<rigid|<around*|(|U,\<varphi\>|)>>> is <math|C<rsup|m>>
-        compatible to <math|<around*|(|V,\<psi\>|)>>. Hence\ 
+        <rigid|<math|<around*|(|U,\<varphi\>|)>\<in\><around*|\<langle\>|\<cal-B\>|\<rangle\>>>>
+        and <math|<around*|(|V,\<psi\>|)>\<in\><around*|\<langle\>|\<cal-B\>|\<rangle\>>>
+        which, as <math|<around*|\<langle\>|\<cal-B\>|\<rangle\>>> is a
+        smooth atlas [using (1)], proves that
+        <math|<rigid|<around*|(|U,\<varphi\>|)>>> is \ compatible to
+        <math|<around*|(|V,\<psi\>|)>>. Hence\ 
 
         <\equation*>
           \<forall\><around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><big|cup>\<cal-B\><text|,
           >\<forall\><around*|(|V,\<psi\>|)>\<in\>\<cal-A\><big|cup>\<cal-B\><text|
-          we have ><around*|(|U,\<varphi\>|)><text| is >C<rsup|m><text|
-          compatible with ><around*|(|V,\<psi\>|)>
+          we have ><around*|(|U,\<varphi\>|)><text| is compatible with
+          ><around*|(|V,\<psi\>|)>
         </equation*>
 
         Combining the above with [eqs: <reference|eq 23.53.7> and
         <reference|eq 23.54.7>] proves that\ 
 
         <\equation*>
-          \<cal-A\><big|cup>\<cal-B\><text| is a >C<rsup|m><text| atlas on
-          >\<cal-B\><rsup|<around*|{|m|}>>
+          \<cal-A\><big|cup>\<cal-B\><text| is a smooth atlas on
+          ><around*|\<langle\>|M.\<cal-T\>|\<rangle\>>
         </equation*>
 
         <item*|<math|\<Leftarrow\>>>Assume that
-        <math|\<cal-A\><big|cup>\<cal-B\>> is a <math|C<rsup|m>> atlas on
+        <math|\<cal-A\><big|cup>\<cal-B\>> is a smooth atlas on
         <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> then by definition
-        <math|\<cal-A\>\<approx\><rsub|m>\<cal-B\>> so that by [theorem:
+        <math|\<cal-A\>\<approx\>\<cal-B\>> so that by [theorem:
         <reference|equivalence relation R[x]=R[y]>]
-        <math|\<approx\><rsub|m><around*|[|\<cal-A\>|]>=\<approx\><rsub|m><around*|[|\<cal-B\>|]>>.
+        <math|\<approx\><around*|[|\<cal-A\>|]>=\<approx\><around*|[|\<cal-B\>|]>>.
         Hence we have
 
         <\equation*>
-          \<cal-A\><rsup|<around*|{|m|}>>=<big|cup><rsub|\<cal-R\>\<in\>\<approx\><rsub|m><around*|[|\<cal-A\>|]>>\<cal-R\>=<big|cup><rsub|\<cal-R\>\<in\>\<approx\><rsub|m><around*|[|\<cal-B\>|]>>\<cal-R\>=\<cal-B\><rsup|<around*|{|m|}>>
+          <around*|\<langle\>|\<cal-A\>|\<rangle\>>=<big|cup><rsub|\<cal-R\>\<in\>\<approx\><around*|[|\<cal-A\>|]>>\<cal-R\>=<big|cup><rsub|\<cal-R\>\<in\>\<approx\><around*|[|\<cal-B\>|]>>\<cal-R\>=<around*|\<langle\>|\<cal-B\>|\<rangle\>>
         </equation*>
       </description>
 
-      <item>Let <math|\<cal-B\>> be a <math|C<rsup|r>> atlas on
+      <item>Let <math|\<cal-B\>> be a smooth atlas on
       <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> with
       <math|\<cal-B\>\<subseteq\>\<cal-A\>>. Then
       <math|\<cal-A\><big|cup>\<cal-B\>=\<cal-A\>> so that
-      <math|\<cal-A\><big|cup>\<cal-B\>> is a <math|C<rsup|r>> atlas on
+      <math|\<cal-A\><big|cup>\<cal-B\>> is a smooth atlas on
       <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>. Using then
       <math|<around*|(|3|)>> it follows that\ 
 
       <\equation*>
-        \<cal-A\><rsup|<around*|{|r|}>>=\<cal-B\><rsup|<around*|{|r|}>>
+        <around*|\<langle\>|\<cal-A\><rsup|>|\<rangle\>>=<around*|\<langle\>|\<cal-B\>|\<rangle\>>
       </equation*>
     </enumerate>
   </proof>
+
+  We are now ready to define differentiable manifolds.
+
+  <\definition>
+    <label|manifold differentiable manifold><index|differentiable
+    manifold><index|<math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>><dueto|Differentiable
+    Manifold>Let <math|m\<in\>\<bbb-N\>> then
+    <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
+    is a <with|font-series|bold|<math|m>-dimensional differentiable manifold>
+    iff\ 
+
+    <\enumerate>
+      <item><math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> is a
+      <math|n>-dimensional topological space.
+
+      <item><math|\<cal-A\>> is a maximal atlas on
+      <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>\ 
+    </enumerate>
+
+    <\note>
+      If we want to construct a differentiable manifold we start usually with
+      a <math|n>-dimensional topological manifold
+      <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>, construct a smooth
+      atlas <math|\<cal-A\>> based on the coordinate charts of the
+      topological manifold and use [theorem: <reference|manifold existence of
+      a maximal atlas> (1)] to define the <math|n>-dimensional differentiable
+      manifold
+
+      <\equation*>
+        \<cal-M\><rsup|n><around*|\<langle\>|M,\<cal-T\>,<around*|\<langle\>|\<cal-A\>|\<rangle\>>|\<rangle\>>
+      </equation*>
+    </note>
+  </definition>
+
+  <subsection|Examples of differentiable manifolds>
+
+  <\example>
+    <label|manifold singleton chart>Let <math|n\<in\>\<bbb-N\>> and
+    <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> a <math|n>-dimensional
+    topological manifold with a singleton atlas
+    <math|<rigid|\<cal-A\>=<around*|{|<around*|(|U,\<varphi\>|)>|}>>> then
+    <math|<around*|{|<around*|(|U,\<varphi\>|)>|}>> is a smooth atlas on
+    <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> making
+    \ <math|\<cal-M\><rsup|n><around*|\<langle\>|M,\<cal-T\>,<around*|\<langle\>|<around*|{|<around*|(|U,\<varphi\>|)>|}>|\<rangle\>>|\<rangle\>>>
+    a <math|n>-dimensional differentiable manifold.
+
+    <\note>
+      If <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> is a second
+      countable Hausdorff topological space such that there exist a
+      homeomorphism <math|\<varphi\>:M\<rightarrow\>U> where
+      <math|U\<in\>\<cal-T\><rsub|\<bbb-R\><rsup|n>>> then by [example:
+      <reference|manifold trivial example>]
+      <math|<around*|{|<around*|(|M,\<varphi\>|)>|}>> is a smooth atlas on
+      <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> so that
+      <math|\<cal-M\><rsup|n><around*|\<langle\>|M,\<cal-T\>,<around*|\<langle\>|<around*|{|<around*|(|U,\<varphi\>|)>|}>|\<rangle\>>|\<rangle\>>>
+      is a <math|n>-dimensional topological manifold.\ 
+    </note>
+  </example>
+
+  <\proof>
+    Take <math|<around*|(|V,\<psi\>|)>,<around*|(|W,\<gamma\>|)>\<in\>\<cal-A\>>
+    then <math|V=W=U> and <math|\<psi\>=\<gamma\>=\<varphi\>> so that the
+    function <math|<rigid|\<gamma\>\<circ\>\<psi\><rsup|-1>:\<psi\><around*|(|V<big|cap>W|)>\<rightarrow\>\<gamma\><around*|(|V<big|cap>W|)>>>
+    is equal to <math|\<varphi\>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<varphi\><around*|(|U|)>>
+    or, as <math|\<varphi\>\<circ\>\<varphi\><rsup|-1>=Id<rsub|\<varphi\><around*|(|U|)>>>,
+    is equal to the function <math|Id<rsub|\<varphi\><around*|(|U|)>>:\<varphi\><around*|(|U|)>\<rightarrow\>\<varphi\><around*|(|U|)>>.
+    As <math|\<varphi\><around*|(|U|)>> is open [because
+    <math|<around*|{|<around*|(|U,\<varphi\>|)>|}>> is a atlas on
+    <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>] it follows from
+    [example: <reference|diff diffeomorphism identity>] that
+    <math|Id<rsub|\<varphi\><around*|(|U|)>>> is a diffeomorphism of class
+    <math|C<rsup|\<infty\>>>, which proves that
+    <math|<around*|{|<around*|(|U,\<varphi\>|)>|}>> is a smooth atlas on
+    <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>. Using [theorem:
+    <reference|manifold existence of a maximal atlas>] it follows that
+    <math|<around*|\<langle\>|<around*|{|<around*|(|U,\<varphi\>|)>|}>|\<rangle\>>>
+    is a maximal atlas, so that\ 
+
+    <\equation*>
+      \<cal-M\><rsup|n><around*|\<langle\>|M,\<cal-T\>,<around*|\<langle\>|<around*|{|<around*|(|U,\<varphi\>|)>|}>|\<rangle\>>|\<rangle\>><text|
+      is a \ n-dimensional >C<rsup|m><text| differentiable manifold>
+    </equation*>
+  </proof>
+
+  <\example>
+    <label|manifold normed space differentiable>Let <math|n\<in\>\<bbb-N\>>,
+    <math|<around*|\<langle\>|X,<around*|\<\|\|\>||\<\|\|\>>|\<rangle\>>> be
+    a <math|n>-dimensional vector space, <math|E=<around*|{|e<rsub|1>,\<ldots\>,e<rsub|n>|}>>
+    a basis on <math|X> then
+
+    <\enumerate>
+      <item><math|<around*|\<langle\>|X,\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>>>|\<rangle\>>>
+      is a topological manifold with a singleton atlas
+      <math|\<cal-A\>=<around*|{|*<around*|(|X,\<psi\>|)>|}>> where
+      <math|\<psi\>:X\<rightarrow\>\<bbb-R\><rsup|n>> is defined by
+      <math|\<varphi\><around*|(|x|)>=<big|sum><rsub|i\<in\><around*|{|1,\<ldots\>,n|}>>x<rsub|i>\<cdot\>e<rsub|i>>.
+
+      <item><math|<around*|{|<around*|(|X,\<psi\>|)>|}>> is a smooth atlas on
+      <math|<around*|\<langle\>|X,\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>>>|\<rangle\>>>
+      making\ 
+
+      <\equation*>
+        \<cal-M\><rsup|n><around*|\<langle\>|X,\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>>>,<around*|\<langle\>|<around*|{|<around*|(|Z,\<psi\>|)>|}>|\<rangle\>>|\<rangle\>><text|
+        a <math|n>-dimensional >C<rsup|\<infty\>><text| manifold>
+      </equation*>
+    </enumerate>
+  </example>
+
+  <\proof>
+    \ 
+
+    <\enumerate>
+      <item>This follows of [example: <reference|manifold normed space>]
+
+      <item>This follows of [example: <reference|manifold singleton chart>]
+    </enumerate>
+  </proof>
+
+  <\example>
+    <label|manifold real numbers are a differentiable
+    manifold><math|\<cal-M\><rsup|1><around*|\<langle\>|\<bbb-R\>,\<cal-T\><rsub|<around*|\|||\|>>,<around*|\<langle\>|<around*|{|<around*|(|\<bbb-R\>,\<varphi\>|)>|}>|\<rangle\>>|)>>
+    is a <math|1>-dimensional differentiable manifold where\ 
+
+    <\equation*>
+      \<varphi\>:\<bbb-R\>\<rightarrow\>\<bbb-R\><rsup|1><text| by
+      >\<varphi\><around*|(|x|)>=<around*|(|x|)><text| [here
+      ><around*|(|x|)><text| is a tuple of one element where
+      ><around*|(|x|)><rsub|1>=x<text|]>
+    </equation*>
+  </example>
+
+  <\proof>
+    This follows from [examples: <reference|manifold real numbers form a
+    topological manifold> and <reference|manifold singleton chart>].\ 
+  </proof>
+
+  Every open subset of a <math|n>-dimensional differentiable manifold is a
+  <math|n>-dimensional differentiable manifold.
+
+  <\example>
+    <label|manifold open subset of a differentiable manifold>Let
+    <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
+    be a <math|n>-dimensional differentiable manifold and
+    <math|U\<in\>\<cal-T\>> a open set in <math|M> then
+    <math|\<cal-A\><rsub|\|U>=<around*|{|<around*|(|U<big|cap>V,\<psi\><rsub|\|U<big|cap>V>|)>\|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\>|}>>
+    is a smooth atlas making <math|\<cal-M\><rsup|m><around*|\<langle\>|U,\<cal-T\><rsub|\|U>,<around*|\<langle\>|\<cal-A\><rsub|\|U>|\<rangle\>>|\<rangle\>>>
+    a <math|n>-dimensional differentiable manifold. Further we have that
+    <math|\<cal-A\><rsub|\|U><below|\<subseteq\>|<text|[theorem:
+    <reference|manifold existence of a maximal
+    atlas>]>><around*|\<langle\>|\<cal-A\><rsub|\|U>|\<rangle\>>\<subseteq\>\<cal-A\>>.
+  </example>
+
+  <\proof>
+    Using [example: <reference|manifold open set is a sub manifold>] it
+    follows that\ 
+
+    <\equation*>
+      <around*|\<langle\>|U,\<cal-T\><rsub|\|U>|\<rangle\>> is a
+      n<text|-dimensional topological manifold >
+    </equation*>
+
+    and\ 
+
+    <\equation*>
+      \<cal-A\><rsub|\|U><text| is a atlas on
+      ><around*|\<langle\>|U,\<cal-T\><rsub|\|U>|\<rangle\>>
+    </equation*>
+
+    So we only have to prove that <math|\<cal-A\><rsub|\|U>> is a smooth
+    atlas. Let <math|<around*|\<langle\>|V,\<psi\>|\<rangle\>>,<around*|\<langle\>|W,\<gamma\>|\<rangle\>>\<in\>\<cal-A\><rsub|\|U>>
+    then there exists <math|<around*|\<langle\>|V<rprime|'>,\<psi\><rprime|'>|\<rangle\>>,<around*|\<langle\>|W<rprime|'>,\<gamma\><rprime|'>|\<rangle\>>\<in\>\<cal-A\>>
+    such that\ 
+
+    <\equation*>
+      V=U<big|cap>V<rprime|'><text|, >W=U<big|cap>W<rprime|'><text|,
+      >\<psi\>=*<around*|(|\<psi\><rprime|'>|)><rsub|\|U<big|cap>V<rprime|'>>=<around*|(|\<psi\><rprime|'>|)><rsub|\|V><text|
+      and >\<gamma\>=<around*|(|\<gamma\><rprime|'>|)><rsub|\|U<big|cap>W<rprime|'>>=<around*|(|\<gamma\><rprime|'>|)><rsub|\|W>
+    </equation*>
+
+    Hence <math|V<big|cap>W=U<big|cap>V<rprime|'><big|cap>W<rprime|'>\<subseteq\>V<rprime|'><big|cap>W<rprime|'>>
+    or\ 
+
+    <\equation>
+      <label|eq 23.63.12>V<big|cap>W\<subseteq\>V<rprime|'><big|cap>W<rprime|'>\<subseteq\>V<rprime|'>,W<rprime|'>
+    </equation>
+
+    As <math|\<cal-A\>> is a smooth atlas on <math|M> it follows that\ 
+
+    <\equation*>
+      \<gamma\><rprime|'>\<circ\><around*|(|\<psi\><rprime|'>|)><rsup|-1>:\<psi\><rprime|'><around*|(|V<rprime|'><big|cap>W<rprime|'>|)>\<rightarrow\>\<gamma\><rprime|'><around*|(|V<rprime|'><big|cap>W<rprime|'>|)><text|
+      is a >C<rsup|\<infty\>><text| diffeomorphism>
+    </equation*>
+
+    As <math|\<cal-A\><rsub|\|U>> is a atlas it follows that
+    <math|W\<in\>\<cal-T\><rsub|\|U>> so that
+    <math|V<big|cap>W\<in\><around*|(|\<cal-T\><rsub|\|U>|)><rsub|\|V>>. As
+    further <math|\<psi\>:V\<rightarrow\>\<psi\><around*|(|V|)>> is a
+    homeomorphism [because <math|\<cal-A\><rsub|\|U>> is a atlas on
+    <math|<around*|\<langle\>|U,\<cal-T\><rsub|\|U>|\<rangle\>>>] it follows
+    that
+
+    <\equation*>
+      \<psi\><around*|(|V<big|cap>W|)>\<in\><around*|(|\<cal-T\><rsub|\<bbb-R\><rsup|n>>|)><rsub|\|\<psi\><around*|(|V|)>><below|\<subseteq\>|\<psi\><around*|(|V|)>\<in\>\<cal-T\><rsub|\<bbb-R\><rsup|n>>\<wedge\><text|[theorem:
+      <reference|topology subspace topology open
+      subset>]>>\<cal-T\><rsub|\<bbb-R\><rsup|n>>.
+    </equation*>
+
+    In other words\ 
+
+    <\equation*>
+      \<psi\><around*|(|V<big|cap>W|)><text| is open in
+      >\<cal-T\><rsub|\<bbb-R\><rsup|n>>
+    </equation*>
+
+    Hence using [theorem: <reference|diff restriction of a diffeomorphism is
+    a diffeomorphism>] it follows that\ 
+
+    <\equation>
+      <label|eq 23.61.10><around*|(|\<gamma\><rprime|'>\<circ\><around*|(|\<psi\><rprime|'>|)><rsup|-1>|)><rsub|\|\<psi\><around*|(|V<big|cap>W|)>>:\<psi\><around*|(|V<big|cap>W|)>\<rightarrow\><around*|(|\<gamma\><rprime|'>\<circ\><around*|(|\<psi\><rprime|'>|)><rsup|-1>|)><around*|(|\<psi\><around*|(|V<big|cap>W|)>|)><text|
+      is a >C<rsup|\<infty\>><text| diffeomorphism>
+    </equation>
+
+    Further\ 
+
+    <\equation>
+      <label|eq 23.62.10>\<psi\><around*|(|V<big|cap>W|)>=<around*|(|\<psi\><rprime|'>|)><rsub|\|V><around*|(|V<big|cap>W|)><below|=|<text|[theorem:
+      <reference|function restricted function
+      properties>]>>\<psi\><rprime|'><around*|(|V<big|cap>W|)>
+    </equation>
+
+    <\equation>
+      <label|eq 23.63.10>\<gamma\><around*|(|V<big|cap>W|)>=<around*|(|\<gamma\><rprime|'>|)><rsub|\|W><around*|(|V<big|cap>W|)><below|=|<text|[theorem:
+      <reference|function restricted function
+      properties>]>>\<gamma\><rprime|'><around*|(|V<big|cap>W|)>
+    </equation>
+
+    Further we have\ 
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|<around*|(|\<gamma\><rprime|'>\<circ\><around*|(|\<psi\><rprime|'>|)><rsup|-1>|)><rsub|\|\<psi\><around*|(|V<big|cap>W|)>>>|<cell|<below|=|<text|[eq:
+      <reference|eq 23.62.10>]>>>|<cell|<around*|(|\<gamma\><rprime|'>\<circ\><around*|(|\<psi\><rprime|'>|)><rsup|-1>|)><rsub|\|\<psi\><rprime|'><around*|(|V<big|cap>W|)>>>>|<row|<cell|>|<cell|<below|=|<text|[theorem:
+      <reference|function composition and
+      restriction>]>>>|<cell|\<gamma\><rprime|'><rsub|\|<around*|(|\<psi\><rprime|'>|)><rsup|-1><around*|(|\<psi\><rprime|'><around*|(|V<big|cap>W|)>|)>>\<circ\><around*|(|<around*|(|\<psi\><rprime|'>|)><rsup|-1>|)><rsub|\|\<psi\><rprime|'><around*|(|V<big|cap>W|)>>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|\<gamma\><rprime|'>|)><rsub|\|V<big|cap>W>\<circ\><around*|(|<around*|(|\<psi\><rprime|'>|)><rsup|-1>|)><rsub|\|\<psi\><rprime|'><around*|(|V<big|cap>W|)>>>>|<row|<cell|>|<cell|<below|=|<text|[theorem:
+      <reference|function inverse function and
+      bijection>]>>>|<cell|<around*|(|\<gamma\><rprime|'>|)><rsub|\|V<big|cap>W>\<circ\><around*|(|<around*|(|\<psi\><rprime|'>|)><rsub|\|V<big|cap>W>|)><rsup|-1>>>|<row|<cell|>|<cell|<below|=|<text|[theorem:
+      <reference|function restricted function
+      properties>]>>>|<cell|<around*|(|<around*|(|\<gamma\><rprime|'>|)><rsub|\|V>|)><rsub|\|V<big|cap>W>\<circ\><around*|(|<around*|(|<around*|(|\<psi\><rprime|'>|)><rsub|\|V>|)><rsub|\|V<big|cap>W>|)><rsup|-1>>>|<row|<cell|>|<cell|=>|<cell|\<gamma\><rsub|\|V<big|cap>W>\<circ\><around*|(|\<psi\><rsub|\|V<big|cap>W>|)><rsup|-1>>>|<row|<cell|>|<cell|<below|=|<text|[theorem:
+      <reference|function composition of function and inverse
+      function>]>>>|<cell|\<gamma\>\<circ\>\<psi\><rsup|-1>>>>>
+    </eqnarray*>
+
+    which proves that\ 
+
+    <\equation>
+      <label|eq 23.64.10><around*|(|\<gamma\><rprime|'>\<circ\><around*|(|\<psi\><rprime|'>|)><rsup|-1>|)><rsub|\|\<psi\><around*|(|V<big|cap>W|)>>=\<gamma\>\<circ\>\<psi\><rsup|-1>
+    </equation>
+
+    Also
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|<around*|(|\<gamma\><rprime|'>\<circ\><around*|(|\<psi\><rprime|'>|)><rsup|-1>|)><around*|(|\<psi\><around*|(|V<big|cap>W|)>|)>>|<cell|<below|=|<text|[eq:
+      <reference|eq 23.62.10>]>>>|<cell|<around*|(|\<gamma\><rprime|'>\<circ\><around*|(|\<psi\><rprime|'>|)><rsup|-1>|)><around*|(|\<psi\><rprime|'><around*|(|V<big|cap>W|)>|)>>>|<row|<cell|>|<cell|=>|<cell|\<gamma\><rprime|'><around*|(|<around*|(|\<psi\><rprime|'>|)><rsup|-1><around*|(|\<psi\><rprime|'><around*|(|V<big|cap>W|)>|)>|)>>>|<row|<cell|>|<cell|=>|<cell|\<gamma\><rprime|'><around*|(|V<big|cap>W|)>>>|<row|<cell|>|<cell|<below|=|<text|[eq:
+      <reference|eq 23.63.10>]>>>|<cell|\<gamma\><around*|(|V<big|cap>W|)>>>>>
+    </eqnarray*>
+
+    proving that\ 
+
+    <\equation>
+      <label|eq 23.65\<point\>10><around*|(|\<gamma\><rprime|'>\<circ\><around*|(|\<psi\><rprime|'>|)><rsup|-1>|)><around*|(|\<psi\><around*|(|V<big|cap>W|)>|)>=\<gamma\><around*|(|V<big|cap>W|)>
+    </equation>
+
+    Substituting [eqs: <reference|eq 23.64.10>, <reference|eq
+    23.65\<point\>10>] in [eq: <reference|eq 23.61.10>] it follows that\ 
+
+    <\equation*>
+      \<gamma\>\<circ\>\<psi\><rsup|-1>:\<psi\><around*|(|V<big|cap>W|)>\<rightarrow\>\<gamma\><around*|(|V<big|cap>W|)><text|
+      is diffeomorphisms of class >C<rsup|\<infty\>>
+    </equation*>
+
+    so that\ 
+
+    <\equation*>
+      <around*|(|V,\<psi\>|)><text| is compatible with
+      ><around*|(|W,\<gamma\>|)>
+    </equation*>
+
+    As this is true for every <math|<around*|(|V,\<psi\>|)>,<around*|(|W,\<gamma\>|)>\<in\>\<cal-A\><rsub|\|U>>
+    it follows that\ 
+
+    <\equation*>
+      \<cal-A\><rsub|\|U><text| is a smooth atlas on
+      ><text|<math|<around*|\<langle\>|U,\<cal-T\><rsub|\|U>|)>>>
+    </equation*>
+
+    Using [theorem: <reference|manifold existence of a maximal atlas>] it
+    follows that <math|<around*|\<langle\>|\<cal-A\><rsub|\|U>|\<rangle\>>>
+    is a maximal atlas so that\ 
+
+    <\equation*>
+      \<cal-M\><rsup|m><around*|\<langle\>|U,\<cal-T\><rsub|\|U>,<around*|\<langle\>|\<cal-A\><rsub|\|U>|\<rangle\>>|\<rangle\>><text|
+      is a \ n-dimensional differentiable manifold>
+    </equation*>
+
+    \;
+
+    Next we prove that <math|<around*|\<langle\>|\<cal-A\><rsub|\|U>|\<rangle\>>\<subseteq\>\<cal-A\>>.\ 
+
+    \;
+
+    Fix <math|<around*|(|W,\<gamma\>|)>\<in\><around*|\<langle\>|\<cal-A\><rsub|\|U>|\<rangle\>>>
+    then <math|>for every <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\>> we
+    have that <math|<around*|(|U<big|cap>V,\<psi\><rsub|\|U<big|cap>V>|)>\<in\>\<cal-A\><rsub|\|U>>
+    so that <math|<around*|(|W,\<gamma\>|)>> and
+    \ <math|<around*|(|U<big|cap>V,\<psi\><rsub|\|U<big|cap>V>|)>> are
+    compatible. Hence we have that\ 
+
+    <\equation>
+      <label|eq 23.78.29><around*|(|\<psi\><rsub|\|U<big|cap>V>|)>\<circ\>\<gamma\><rsup|-1>:\<gamma\><around*|(|W<big|cap><around*|(|U<big|cap>V|)>|)>\<rightarrow\>\<psi\><rsub|\|U<big|cap>V><around*|(|W<big|cap><around*|(|U<big|cap>V|)>|)><text|
+      is a >C<rsup|\<infty\>><text| diffeomorphism>
+    </equation>
+
+    As <math|W\<subseteq\>U> we have that\ 
+
+    <\equation>
+      <label|eq 23.79.29>W<big|cap><around*|(|V<big|cap>U|)>=W<big|cap>V
+    </equation>
+
+    Further <math|\<psi\><rsub|\|U<big|cap>V><around*|(|W<big|cap><around*|(|U<big|cap>V|)>|)>=\<psi\><rsub|\|U<big|cap>V><around*|(|W<big|cap>V|)><below|=|W<big|cap>V\<subseteq\>U<big|cap>V\<wedge\><text|[theorem:
+    <reference|function restricted function
+    properties>]>>\<psi\><around*|(|W<big|cap>V|)>> or\ 
+
+    <\equation>
+      <label|eq 23.80.29>\<psi\><rsub|\|U<big|cap>V><around*|(|W<big|cap><around*|(|U<big|cap>V|)>|)>=\<psi\><around*|(|W<big|cap>V|)>
+    </equation>
+
+    Also <math|\<forall\>x\<in\>\<gamma\><around*|(|W<big|cap><around*|(|U<big|cap>V|)>|)>\<Rightarrow\>\<gamma\><rsup|-1><around*|(|x|)>\<in\>W<big|cap><around*|(|U<big|cap>V|)>\<subseteq\>U<big|cap>V>
+    we have that
+
+    <\equation*>
+      <around*|(|\<psi\><rsub|\|U<big|cap>V>\<circ\>\<gamma\><rsup|-1>|)><around*|(|x|)>=\<psi\><rsub|\|U<big|cap>V><around*|(|\<gamma\><rsup|-1><around*|(|x|)>|)>=\<psi\><around*|(|\<gamma\><rsup|-1><around*|(|x|)>|)>=<around*|(|\<psi\>\<circ\>\<gamma\><rsup|-1>|)><around*|(|x|)>
+    </equation*>
+
+    proving that\ 
+
+    <\equation>
+      <label|eq 23.81.29>\<psi\><rsub|\|U<big|cap>V>\<circ\>\<gamma\><rsup|-1>=\<psi\>\<circ\>\<gamma\><rsup|-1>
+    </equation>
+
+    Substituting [eqs: <reference|eq 23.79.29>, <reference|eq 23.80.29>,
+    <reference|eq 23.81.29>] in [eq: <reference|eq 23.78.29>] results in\ 
+
+    <\equation*>
+      \<psi\>\<circ\>\<gamma\><rsup|-1>:\<gamma\><around*|(|W<big|cap>V|)>\<rightarrow\>\<psi\><around*|(|W<big|cap>V|)><text|
+      is >C<rsup|\<infty\>><text| diffeomorphism>
+    </equation*>
+
+    proving that\ 
+
+    <\equation*>
+      <around*|(|W,\<gamma\>|)><text| and ><around*|(|V,\<psi\>|)><text| are
+      compatible>
+    </equation*>
+
+    As this is true for every <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\>>
+    it follows from the maximality of <math|\<cal-A\>> that
+    <math|<around*|(|W,\<gamma\>|)>\<in\>\<cal-A\>>. Hence we have proved
+    that\ 
+
+    <\equation*>
+      <around*|\<langle\>|\<cal-A\><rsub|\|U>|\<rangle\>>\<subseteq\>\<cal-A\>
+    </equation*>
+  </proof>
+
+  <\example>
+    <label|manifold sphere is a differentiable manifold>Let
+    <math|n\<in\>\<bbb-N\>> then for the topological manifold [see example:
+    <reference|manifold sphere is a topological manifold>]
+    <math|<around*|\<langle\>|S<rsup|n>,<around*|(|\<cal-T\><rsub|\<bbb-R\><rsup|n>>|)><rsub|\|S<rsup|n>>|\<rangle\>>>
+    where\ 
+
+    <\equation*>
+      S<rsup|n>=<around*|{|x\<in\>\<bbb-R\><rsup|n+1>\|<sqrt|<big|sum><rsub|i=1><rsup|n+1>x<rsup|2><rsub|i>>=<around*|\<\|\|\>|x|\<\|\|\>><rsub|e>=1|}><text|
+      is the unit sphere>
+    </equation*>
+
+    we have that\ 
+
+    <\equation*>
+      <around*|{|<around*|(|U<rsub|i>,\<beta\><rsub|i>|)><rsub|>\|i\<in\><around*|{|1,\<ldots\>,2\<cdot\>n+2|}>|}><text|
+      is a smooth atlas on ><around*|\<langle\>|S<rsup|n>,<around*|(|\<cal-T\><rsub|\<bbb-R\><rsup|n>>|)><rsub|\|S<rsub|n>>|\<rangle\>>
+    </equation*>
+
+    making
+
+    <\equation*>
+      \<cal-M\><rsup|n><around*|\<langle\>|S<rsup|n>,<around*|\<langle\>|<around*|(|\<cal-T\><rsub|\<bbb-R\><rsup|n>>|)><rsub|\|S<rsup|n>>|\<rangle\>>|\<rangle\>><text|
+      a >n<text|-dimensional differentiable manifold>
+    </equation*>
+
+    where\ 
+
+    <\equation*>
+      U<rsub|i>=<choice|<tformat|<table|<row|<cell|S<rsup|n><big|cap>V<rsup|+><rsub|i><text|
+      if >i\<in\><around*|{|1,\<ldots\>,n+1|}><rsup|>>>|<row|<cell|S<rsup|n><big|cap>V<rsup|-><rsub|i-<around*|(|n+1|)>><text|
+      if >i\<in\><around*|{|n+2,\<ldots\>,2\<cdot\>n+2|}>>>>>><below|\<in\>|<text|[eq:
+      <reference|eq 23.4.1>]>><around*|(|\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|n+1>>|)><rsub|\|S<rsub|n>>
+    </equation*>
+
+    and
+
+    <\equation*>
+      \<beta\><rsub|i>=<choice|<tformat|<table|<row|<cell|\<psi\><rsup|+><rsub|i><text|
+      if >i\<in\><around*|{|1,\<ldots\>,n+1|}>>>|<row|<cell|\<psi\><rsup|-><rsub|i-<around*|(|n+1|)>><text|
+      if ><around*|{|i\<in\>n+2,\<ldots\>,2\<cdot\>n+1|}>>>>>>
+    </equation*>
+
+    and \ <math|\<forall\>i\<in\><around*|{|1,\<ldots\>,n+1|}>>\ 
+
+    <\equation*>
+      V<rsub|i><rsup|+>=<around*|{|x\<in\>\<bbb-R\><rsup|n+1>\|0\<less\>x<rsub|i>|}><text|
+      and >V<rsup|-><rsub|i>=<around*|{|x\<in\>\<bbb-R\><rsup|n+1>\|x<rsub|i>\<less\>0|}>
+    </equation*>
+
+    <\equation*>
+      \<psi\><rsup|+><rsub|i>:S<rsup|n><big|cap>V<rsup|+><rsub|i>\<rightarrow\><around*|{|x\<in\>\<bbb-R\><rsup|n>\|<big|sum><rsub|j\<in\><around*|{|1,\<ldots\>,n|}>>x<rsub|j><rsup|2>\<less\>1|}><text|
+      where ><around*|(|\<psi\><rsup|+><rsub|i><around*|(|x|)>|)><rsub|j><below|=|def><choice|<tformat|<table|<row|<cell|x<rsub|j><text|
+      if >j\<in\><around*|{|1,\<ldots\>,i-1|}>>>|<row|<cell|x<rsub|j+1><text|
+      if >j\<in\><around*|{|i,\<ldots\>,n|}>>>>>>
+    </equation*>
+
+    <\equation*>
+      \<psi\><rsup|-><rsub|i>:S<rsup|n><big|cap>V<rsup|-><rsub|i>\<rightarrow\><around*|{|x\<in\>\<bbb-R\><rsup|n>\|<big|sum><rsub|j\<in\><around*|{|1,\<ldots\>,n|}>>x<rsub|j><rsup|2>\<less\>1|}><text|
+      where ><around*|(|\<psi\><rsup|-><rsub|i><around*|(|x|)>|)><rsub|j><below|=|def><choice|<tformat|<table|<row|<cell|x<rsub|j><text|
+      if >j\<in\><around*|{|1,\<ldots\>,i-1|}>>>|<row|<cell|x<rsub|j+1><text|
+      if >j\<in\><around*|{|i,\<ldots\>,n|}>>>>>>
+    </equation*>
+
+    with inverses defined by\ 
+
+    <\equation*>
+      <around*|(|\<psi\><rsup|+><rsub|i>|)><rsup|-1>:<around*|{|x\<in\>\<bbb-R\><rsup|n>\|<big|sum><rsub|j\<in\><around*|{|1,\<ldots\>,n|}>>x<rsub|j><rsup|2>\<less\>1|}>\<rightarrow\>S<rsup|n><big|cap>V<rsup|+><rsub|i><text|
+      \ ><around*|(|<around*|(|\<psi\><rsup|+><rsub|i>|)><rsup|-1><around*|(|x|)>|)><rsub|j>=<choice|<tformat|<table|<row|<cell|x<rsub|j><text|
+      if >j\<in\><around*|{|1,\<ldots\>,i-1|}>>>|<row|<cell|<sqrt|1-<big|sum><rsub|k=1><rsup|n>x<rsup|2><rsub|k>><text|
+      if >j=i>>|<row|<cell|x<rsub|j-1><text| if
+      >j\<in\><around*|{|i+1,\<ldots\>,n+1|}>>>>>>
+    </equation*>
+
+    <\equation*>
+      <around*|(|\<psi\><rsup|-><rsub|i>|)><rsup|-1>:<around*|{|x\<in\>\<bbb-R\><rsup|n>\|<big|sum><rsub|j\<in\><around*|{|1,\<ldots\>,n|}>>x<rsub|j><rsup|2>\<less\>1|}>\<rightarrow\>S<rsup|n><big|cap>V<rsup|-><rsub|i><text|
+      ><around*|(|<around*|(|\<psi\><rsup|+><rsub|i>|)><rsup|-1><around*|(|x|)>|)><rsub|j>=<choice|<tformat|<table|<row|<cell|x<rsub|j><text|
+      if >j\<in\><around*|{|1,\<ldots\>,i-1|}>>>|<row|<cell|-<sqrt|1-<big|sum><rsub|k=1><rsup|n>x<rsup|2><rsub|k>><text|
+      if >j=i>>|<row|<cell|x<rsub|j-1><text| if
+      >j\<in\><around*|{|i+1,\<ldots\>,n+1|}>>>>>>
+    </equation*>
+  </example>
+
+  <\proof>
+    Let <math|k,l\<in\><around*|{|1,\<ldots\>,n+1|}>>. For simplicity we will
+    just the notation <math|\<psi\><rsup|\<pm\>><rsub|k>> and
+    <math|\<psi\><rsub|l><rsup|\<pm\>>> to represent the combinations
+    <math|\<psi\><rsup|+><rsub|k>,\<psi\><rsup|+><rsub|l>> /
+    <math|\<psi\><rsup|-><rsub|k>,\<psi\><rsub|l><rsup|+>> /
+    <math|\<psi\><rsup|+><rsub|k>,\<psi\><rsup|-><rsub|l>> /
+    <math|\<psi\><rsub|k><rsup|->,\<psi\><rsup|-><rsub|l>>\ 
+
+    <\description>
+      <item*|<math|j\<in\><around*|{|1,\<ldots\>,l-1|}>>>Then we have\ 
+
+      <\eqnarray*>
+        <tformat|<table|<row|<cell|<around*|(|\<pi\><rsub|j>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|l>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|k>|)><rsup|-1>|)>|)><around*|(|x|)>>|<cell|=>|<cell|<around*|(|\<psi\><rsup|\<pm\>><rsub|l><around*|(|<around*|(|\<psi\><rsup|\<pm\>><rsub|k>|)><rsup|-1><around*|(|x|)>|)>|)><rsub|j>>>|<row|<cell|>|<cell|=>|<cell|<choice|<tformat|<table|<row|<cell|<around*|(|<around*|(|\<psi\><rsup|\<pm\><rsub|k>>|)><rsup|-1><around*|(|x|)>|)><rsub|j><text|
+        if >j\<in\><around*|{|1,\<ldots\>,l-1|}>>>|<row|<cell|<around*|(|\<psi\><rsup|\<pm\><rsub|k>>|)><rsup|-1><around*|(|x|)><rsub|j+1><text|
+        if >j\<in\><around*|{|l,\<ldots\>,n|}>>>>>>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|<around*|(|\<psi\><rsup|\<pm\><rsub|k>>|)><rsup|-1><around*|(|x|)>|)><rsub|j>>>>>
+      </eqnarray*>
+
+      For <math|j> we have to consider the following cases
+
+      <\description>
+        <item*|<math|j\<in\><around*|{|1,\<ldots\>,k-1|}>>>The we have\ 
+
+        <\eqnarray*>
+          <tformat|<table|<row|<cell|<around*|(|\<pi\><rsub|j>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|l>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|k>|)><rsup|-1>|)>|)><around*|(|x|)>>|<cell|=>|<cell|<around*|(|<around*|(|\<psi\><rsup|\<pm\><rsub|k>>|)><rsup|-1><around*|(|x|)>|)><rsub|j>>>|<row|<cell|>|<cell|=>|<cell|<choice|<tformat|<table|<row|<cell|x<rsub|j><text|
+          if >j\<in\><around*|{|1,\<ldots\>,k-1|}>>>|<row|<cell|\<pm\><sqrt|1-<big|sum><rsub|k=1><rsup|n>x<rsup|2><rsub|k>><text|
+          if >j=k>>|<row|<cell|x<rsub|j-1><text| if
+          >j\<in\><around*|{|k+1,\<ldots\>,n+1|}>>>>>>>>|<row|<cell|>|<cell|=>|<cell|x<rsub|j>>>|<row|<cell|>|<cell|=>|<cell|\<pi\><rsub|j><around*|(|x|)>>>>>
+        </eqnarray*>
+
+        which proves that <math|><math|\<pi\><rsub|j>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|l>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|k>|)><rsup|-1>|)>=\<pi\><rsub|j>>
+        so that by [example: <reference|diff projection functon is infinite
+        times differentiable>]\ 
+
+        <\equation*>
+          \<pi\><rsub|j>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|l>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|k>|)><rsup|-1>|)><text|
+          is of class >C<rsup|\<infty\>>
+        </equation*>
+
+        <item*|<math|j=k>>The we have\ 
+
+        <\eqnarray*>
+          <tformat|<table|<row|<cell|<around*|(|\<pi\><rsub|j>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|l>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|k>|)><rsup|-1>|)>|)><around*|(|x|)>>|<cell|=>|<cell|<around*|(|<around*|(|\<psi\><rsup|\<pm\><rsub|k>>|)><rsup|-1><around*|(|x|)>|)><rsub|j>>>|<row|<cell|>|<cell|=>|<cell|<choice|<tformat|<table|<row|<cell|x<rsub|j><text|
+          if >j\<in\><around*|{|1,\<ldots\>,k-1|}>>>|<row|<cell|\<pm\><sqrt|1-<big|sum><rsub|k=1><rsup|n>x<rsup|2><rsub|k>><text|
+          if >j=k>>|<row|<cell|x<rsub|j-1><text| if
+          >j\<in\><around*|{|k+1,\<ldots\>,n+1|}>>>>>>>>|<row|<cell|>|<cell|=>|<cell|\<pm\><sqrt|1-<big|sum><rsub|k=1><rsup|n>x<rsup|2><rsub|l>>>>|<row|<cell|>|<cell|=>|<cell|\<pm\><around*|(|<sqrt|C<rsub|1>-<big|sum><rsub|k=1><rsup|n><around*|(|\<cdot\>|)><rsup|2><rsub|k>>|)><around*|(|x|)>>>>>
+        </eqnarray*>
+
+        which proves that <math|\<pi\><rsub|j>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|l>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|k>|)><rsup|-1>|)>=\<pm\><around*|(|<sqrt|C<rsub|1>-<big|sum><rsub|k=1><rsup|n><around*|(|\<cdot\>|)><rsup|2><rsub|k>>|)>>
+        so that by [lemma: <reference|lemma 23.13.8>]\ 
+
+        <\equation*>
+          \<pi\><rsub|j>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|l>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|k>|)><rsup|-1>|)><text|
+          is of class >C<rsup|\<infty\>>
+        </equation*>
+
+        <item*|<math|j\<in\><around*|{|k+1,\<ldots\>,n+1|}>>>The we have\ 
+
+        <\eqnarray*>
+          <tformat|<table|<row|<cell|<around*|(|\<pi\><rsub|j>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|l>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|k>|)><rsup|-1>|)>|)><around*|(|x|)>>|<cell|=>|<cell|<around*|(|<around*|(|\<psi\><rsup|\<pm\><rsub|k>>|)><rsup|-1><around*|(|x|)>|)><rsub|j>>>|<row|<cell|>|<cell|=>|<cell|<choice|<tformat|<table|<row|<cell|x<rsub|j><text|
+          if >j\<in\><around*|{|1,\<ldots\>,k-1|}>>>|<row|<cell|\<pm\><sqrt|1-<big|sum><rsub|k=1><rsup|n>x<rsup|2><rsub|k>><text|
+          if >j=k>>|<row|<cell|x<rsub|j-1><text| if
+          >j\<in\><around*|{|k+1,\<ldots\>,n+1|}>>>>>>>>|<row|<cell|>|<cell|=>|<cell|x<rsub|j-1>>>|<row|<cell|>|<cell|=>|<cell|\<pi\><rsub|j-1><around*|(|x|)>>>>>
+        </eqnarray*>
+
+        which proves that <math|><math|\<pi\><rsub|j>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|l>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|k>|)><rsup|-1>|)>=\<pi\><rsub|j-1>>
+        so that by [example: <reference|diff projection functon is infinite
+        times differentiable>]\ 
+
+        <\equation*>
+          \<pi\><rsub|j>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|l>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|k>|)><rsup|-1>|)><text|
+          is of class >C<rsup|\<infty\>>
+        </equation*>
+      </description>
+
+      <item*|<math|j\<in\><around*|{|l,\<ldots\>,n|}>>>Then we have\ 
+
+      <\eqnarray*>
+        <tformat|<table|<row|<cell|<around*|(|\<pi\><rsub|j>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|l>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|k>|)><rsup|-1>|)>|)><around*|(|x|)>>|<cell|=>|<cell|<around*|(|\<psi\><rsup|\<pm\>><rsub|l><around*|(|<around*|(|\<psi\><rsup|\<pm\>><rsub|k>|)><rsup|-1><around*|(|x|)>|)>|)><rsub|j>>>|<row|<cell|>|<cell|=>|<cell|<choice|<tformat|<table|<row|<cell|<around*|(|<around*|(|\<psi\><rsup|\<pm\><rsub|k>>|)><rsup|-1><around*|(|x|)>|)><rsub|j><text|
+        if >j\<in\><around*|{|1,\<ldots\>,l-1|}>>>|<row|<cell|<around*|(|\<psi\><rsup|\<pm\><rsub|k>>|)><rsup|-1><around*|(|x|)><rsub|j+1><text|
+        if >j\<in\><around*|{|l,\<ldots\>,n|}>>>>>>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|<around*|(|\<psi\><rsup|\<pm\><rsub|k>>|)><rsup|-1><around*|(|x|)>|)><rsub|j+1>>>>>
+      </eqnarray*>
+
+      For <math|j> we have to consider the following cases
+
+      <\description>
+        <item*|<math|j+1\<in\><around*|{|1,\<ldots\>,k-1|}>>>The we have\ 
+
+        <\eqnarray*>
+          <tformat|<table|<row|<cell|<around*|(|\<pi\><rsub|j>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|l>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|k>|)><rsup|-1>|)>|)><around*|(|x|)>>|<cell|=>|<cell|<around*|(|<around*|(|\<psi\><rsup|\<pm\><rsub|k>>|)><rsup|-1><around*|(|x|)>|)><rsub|j+1>>>|<row|<cell|>|<cell|=>|<cell|<choice|<tformat|<table|<row|<cell|x<rsub|j+1><text|
+          if >j+1\<in\><around*|{|1,\<ldots\>,k-1|}>>>|<row|<cell|\<pm\><sqrt|1-<big|sum><rsub|k=1><rsup|n>x<rsup|2><rsub|k>><text|
+          if >j+1=k>>|<row|<cell|x<rsub|J><text| if
+          >j+1\<in\><around*|{|k+1,\<ldots\>,n+1|}>>>>>>>>|<row|<cell|>|<cell|=>|<cell|x<rsub|j+1>>>|<row|<cell|>|<cell|=>|<cell|\<pi\><rsub|j+1><around*|(|x|)>>>>>
+        </eqnarray*>
+
+        which proves that <math|><math|\<pi\><rsub|j>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|l>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|k>|)><rsup|-1>|)>=\<pi\><rsub|j+1>>
+        so that by [example: <reference|diff projection functon is infinite
+        times differentiable>]\ 
+
+        <\equation*>
+          \<pi\><rsub|j>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|l>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|k>|)><rsup|-1>|)><text|
+          is of class >C<rsup|\<infty\>>
+        </equation*>
+
+        <item*|<math|j+1=k>>The we have\ 
+
+        <\eqnarray*>
+          <tformat|<table|<row|<cell|<around*|(|\<pi\><rsub|j>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|l>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|k>|)><rsup|-1>|)>|)><around*|(|x|)>>|<cell|=>|<cell|<around*|(|<around*|(|\<psi\><rsup|\<pm\><rsub|k>>|)><rsup|-1><around*|(|x|)>|)><rsub|j+1>>>|<row|<cell|>|<cell|=>|<cell|<choice|<tformat|<table|<row|<cell|x<rsub|j+1><text|
+          if >j+1\<in\><around*|{|1,\<ldots\>,k-1|}>>>|<row|<cell|\<pm\><sqrt|1-<big|sum><rsub|k=1><rsup|n>x<rsup|2><rsub|k>><text|
+          if >j+1=k>>|<row|<cell|x<rsub|j><text| if
+          >j+1\<in\><around*|{|k+1,\<ldots\>,n+1|}>>>>>>>>|<row|<cell|>|<cell|=>|<cell|\<pm\><sqrt|1-<big|sum><rsub|k=1><rsup|n>x<rsup|2><rsub|l>>>>|<row|<cell|>|<cell|=>|<cell|\<pm\><around*|(|<sqrt|C<rsub|1>-<big|sum><rsub|k=1><rsup|n><around*|(|\<cdot\>|)><rsup|2><rsub|k>>|)><around*|(|x|)>>>>>
+        </eqnarray*>
+
+        which proves that <math|\<pi\><rsub|j>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|l>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|k>|)><rsup|-1>|)>=\<pm\><around*|(|<sqrt|C<rsub|1>-<big|sum><rsub|k=1><rsup|n><around*|(|\<cdot\>|)><rsup|2><rsub|k>>|)>>
+        so that by [lemma: <reference|lemma 23.13.8>]\ 
+
+        <\equation*>
+          \<pi\><rsub|j>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|l>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|k>|)><rsup|-1>|)><text|
+          is of class >C<rsup|\<infty\>>
+        </equation*>
+
+        <item*|<math|j\<in\><around*|{|k+1,\<ldots\>,n+1|}>>>The we have\ 
+
+        <\eqnarray*>
+          <tformat|<table|<row|<cell|<around*|(|\<pi\><rsub|j>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|l>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|k>|)><rsup|-1>|)>|)><around*|(|x|)>>|<cell|=>|<cell|<around*|(|<around*|(|\<psi\><rsup|\<pm\><rsub|k>>|)><rsup|-1><around*|(|x|)>|)><rsub|j+1>>>|<row|<cell|>|<cell|=>|<cell|<choice|<tformat|<table|<row|<cell|x<rsub|j+1><text|
+          if >j+1\<in\><around*|{|1,\<ldots\>,k-1|}>>>|<row|<cell|\<pm\><sqrt|1-<big|sum><rsub|k=1><rsup|n>x<rsup|2><rsub|k>><text|
+          if >j+1=k>>|<row|<cell|x<rsub|j><text| if
+          >j+1\<in\><around*|{|k+1,\<ldots\>,n+1|}>>>>>>>>|<row|<cell|>|<cell|=>|<cell|x<rsub|J>>>|<row|<cell|>|<cell|=>|<cell|\<pi\><rsub|j><around*|(|x|)>>>>>
+        </eqnarray*>
+
+        which proves that <math|><math|\<pi\><rsub|j>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|l>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|k>|)><rsup|-1>|)>=\<pi\><rsub|j>>
+        so that by [example: <reference|diff projection functon is infinite
+        times differentiable>]\ 
+
+        <\equation*>
+          \<pi\><rsub|j>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|l>\<circ\><around*|(|\<psi\><rsup|\<pm\>><rsub|k>|)><rsup|-1>|)><text|
+          is of class >C<rsup|\<infty\>>
+        </equation*>
+      </description>
+    </description>
+
+    From the above we conclude that <math|\<forall\>k,l\<in\><around*|{|1,\<ldots\>,n+1|}>>
+    and <math|\<forall\>j\<in\><around*|{|1,\<ldots\>,n|}>> that\ 
+
+    <\equation*>
+      \<pi\><rsub|j>\<circ\><around*|(|\<psi\><rsup|+><rsub|l>\<circ\>\<psi\><rsup|+><rsub|k>|)>,\<pi\><rsub|j>\<circ\><around*|(|\<psi\><rsup|-><rsub|l>\<circ\>\<psi\><rsup|+><rsub|k>|)>,\<pi\><rsub|j>\<circ\><around*|(|\<psi\><rsup|+><rsub|l>\<circ\>\<psi\><rsup|-><rsub|k>|)>,\<pi\><rsub|j>\<circ\><around*|(|\<psi\><rsup|-><rsub|l>\<circ\>\<psi\><rsup|-><rsub|k>|)><text|
+      are of class >C<rsup|\<infty\>>
+    </equation*>
+
+    Using then [theorem: <reference|diff higher order differentiation
+    classes>] it follows that\ 
+
+    <\equation>
+      <label|eq 23.76.17>\<forall\>k.l\<in\><around*|{|1,\<ldots\>,n+1|}><text|
+      >\<psi\><rsup|+><rsub|l>\<circ\><around*|(|\<psi\><rsup|+><rsub|k>|)><rsup|-1>,\<psi\><rsup|-><rsub|l>\<circ\><around*|(|\<psi\><rsup|+><rsub|k>|)><rsup|-1>,\<psi\><rsup|+><rsub|l>\<circ\><around*|(|\<psi\><rsup|-><rsub|k>|)><rsup|-1>,\<psi\><rsup|-><rsub|l>\<circ\><around*|(|\<psi\><rsup|-><rsub|k>|)><rsup|-1><text|
+      are of class >C<rsup|\<infty\>>
+    </equation>
+
+    Let <math|k,l\<in\><around*|{|1,\<ldots\>,2\<cdot\>n+2|}>> then we have
+    either\ 
+
+    <\description>
+      <item*|<math|k,l\<in\><around*|{|1,\<ldots\>,n+1|}>>>Then
+      <math|\<beta\><rsub|k>\<circ\><around*|(|\<beta\><rsub|l>|)><rsup|-1>=\<psi\><rsup|+><rsub|k>\<circ\><around*|(|\<psi\><rsup|+><rsub|l>|)><rsup|-1>>
+      is of class <math|C<rsup|\<infty\>>>.
+
+      <item*|<math|k\<in\><around*|{|n+2,\<ldots\>,2\<cdot\>n+2|}>\<wedge\>l\<in\><around*|{|1,\<ldots\>,n+1|}>>>Then
+      <math|\<beta\><rsub|k>\<circ\><around*|(|\<beta\><rsub|l>|)><rsup|-1>=\<psi\><rsup|-><rsub|k-<around*|(|n+1|)>>\<circ\><around*|(|\<psi\><rsup|+><rsub|l>|)><rsup|-1>>
+      is of class <math|C<rsup|\<infty\>>>.
+
+      <item*|<math|k\<in\><around*|{|1,\<ldots\>,n+1|}>\<wedge\>l\<in\><around*|{|n+2,\<ldots\>,2\<cdot\>n+2|}>>><math|\<beta\><rsub|k>\<circ\><around*|(|\<beta\><rsub|l>|)><rsup|-1>=\<psi\><rsup|+><rsub|k>\<circ\><around*|(|\<psi\><rsup|-><rsub|l-<around*|(|n+1|)>>|)><rsup|-1>>
+      is of class <math|C<rsup|\<infty\>>>.
+
+      <item*|<math|k\<in\><around*|{|n+2,\<ldots\>,2\<cdot\>n+2|}>\<wedge\>l\<in\><around*|{|n+2,\<ldots\>,2\<cdot\>n+2|}>>><math|\<beta\><rsub|k>\<circ\><around*|(|\<beta\><rsub|l>|)><rsup|-1>=\<psi\><rsup|-><rsub|k-<around*|(|n+1|)>>\<circ\><around*|(|\<psi\><rsup|-><rsub|l-<around*|(|n+1|)>>|)><rsup|-1>>
+      is of class <math|C<rsup|\<infty\>>>.
+    </description>
+
+    Hence we have that <math|\<forall\><around*|(|U,\<varphi\>|)>,<around*|(|V,\<psi\>|)>\<in\><around*|{|<around*|(|U<rsub|i>,\<beta\><rsub|i>|)><rsub|>\|i\<in\><around*|{|1,\<ldots\>,2\<cdot\>n+2|}>|}>>
+    that <math|\<varphi\>\<circ\>\<psi\><rsup|-1>> is of class
+    <math|C<rsup|\<infty\>>>, so by [theorem: <reference|manifold smooth
+    atlas (1)>] it follows that\ 
+
+    <\equation*>
+      <around*|{|<around*|(|U<rsub|i>,\<beta\><rsub|i>|)><rsub|>\|i\<in\><around*|{|1,\<ldots\>,2\<cdot\>n+2|}>|}><text|
+      is a smooth atlas on ><around*|\<langle\>|S<rsup|n>,<around*|(|\<cal-T\><rsub|\<bbb-R\><rsup|n>>|)><rsub|\|S<rsub|n>>|\<rangle\>>
+    </equation*>
+  </proof>
+
+  <\example>
+    <label|manifold a finite dimensional vector space is a differentiable
+    manifold>Let <math|<around*|\<langle\>|V,+,\<cdot\>|\<rangle\>>> be a
+    finite dimensional vector space with <math|dim<around*|(|V|)>=n\<in\>\<bbb-N\>>.
+    Let <math|<rigid|E=<around*|{|e<rsub|1>,\<ldots\>,e<rsub|n>|}>>> be a
+    basis on <math|V> then by [example: <reference|inner euclidean norm on
+    finite dimensional spaces (real)>]\ 
+
+    <\equation*>
+      <around*|\<\|\|\>||\<\|\|\>><rsub|e>:V\<rightarrow\>\<bbb-R\><text|
+      defined by ><around*|\<\|\|\>|x|\<\|\|\>><rsub|e>=<sqrt|<big|sum><rsub|i=1><rsup|n>x<rsup|2><rsub|i>><text|
+      where >x=<big|sum><rsub|i=1><rsup|n>x<rsub|i>\<cdot\>e<rsub|i>
+    </equation*>
+
+    is a norm on <math|V>. Define
+
+    <\equation*>
+      \<varphi\>:\<bbb-R\><rsup|n>\<rightarrow\>V<text| where
+      >\<varphi\><around*|(|x|)>=<big|sum><rsub|i=1><rsup|n>x<rsub|i>\<cdot\>e<rsub|i><text|>
+    </equation*>
+
+    then <math|<around*|{|<around*|(|V,\<varphi\><rsup|-1>|)>|}>> is a smooth
+    atlas on <math|<around*|\<langle\>|V,\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>>|\<rangle\>>>
+    making <math|\<cal-M\><around*|\<langle\>|V,\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>>,<around*|\<langle\>|<around*|{|<around*|(|V,\<varphi\><rsup|-1>|)>|}>|\<rangle\>>|\<rangle\>>>
+    a <math|n>-dimensional differentiable manifold.
+
+    <\note>
+      Using [corollary: <reference|normed norm on finite dimensional spaces
+      are equivalent>] all norms on <math|V> are equivalent, hence if
+      <math|<around*|\<\|\|\>||\<\|\|\>>> is a norm on <math|V> then
+      <math|\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>>>=\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>>>.
+    </note>
+  </example>
+
+  <\proof>
+    First we have by [theorem: <reference|separation metric spaces are
+    Hausdorff>] that\ 
+
+    <\equation*>
+      <around*|\<langle\>|V,\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>>|\<rangle\>><text|
+      is Hausdorff>
+    </equation*>
+
+    Second using [theorem: <reference|continuity homeomorphism between K^n
+    and finite dimensional space>]\ 
+
+    <\equation*>
+      \<varphi\>:\<bbb-R\><rsup|n>\<rightarrow\>V<text| is a homeomorphism>
+    </equation*>
+
+    so that by [example: <reference|separation R^n is second countable>] and
+    [theorem: <reference|continuity homeomorphisms preserves topological
+    properties>]\ 
+
+    <\equation*>
+      <around|\<langle\>|V,\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>>|\<rangle\>><text|
+      is second countable>
+    </equation*>
+
+    As <math|\<varphi\>> is a homeomorphism it follows that\ 
+
+    <\equation*>
+      \<varphi\><rsup|-1>:V\<rightarrow\>\<bbb-R\><rsup|n><text| is a
+      homeomorphism>
+    </equation*>
+
+    from which it follows that <math|<around*|(|V,\<varphi\><rsup|-1>|)>> is
+    a chart on <math|<around*|\<langle\>|V,\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>>|\<rangle\>>>
+    so that, as <math|V=<big|cup><rsub|<around*|(|U,\<psi\>|)>\<in\><around*|{|<around*|(|V,\<varphi\><rsup|-1>|)>|}>>U>,
+
+    <\equation*>
+      <around*|{|<around*|(|V,\<varphi\><rsup|-1>|)>|}><text| is a atlas on
+      ><around*|\<langle\>|V,\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>><rsub|e>>|\<rangle\>>
+    </equation*>
+
+    Finally using [example: <reference|manifold singleton chart>] it follows
+    that\ 
+
+    <\equation*>
+      <around*|{|<around*|(|V,\<varphi\><rsup|-1>|)>|}><text| is a
+      >C<rsup|\<infty\>><text| atlas on ><around*|\<langle\>|V,\<cal-T\><rsub|<around*|\<\|\|\>||\<\|\|\>>>|\<rangle\>>
+    </equation*>
+  </proof>
+
+  <subsection|Smooth real functions and smooth mappings>
+
+  We are now ready to define the concept of smooth real functions.
+
+  \;
+
+  \;
+
+  \;
+
+  \;
+
+  \;
+
+  \;
+
+  \;
+
+  \;
+
+  \;
+
+  \;
 
   \;
 </body>
@@ -3621,7 +4547,11 @@
     <associate|auto-15|<tuple|smooth atlas|?>>
     <associate|auto-16|<tuple|<with|mode|<quote|math>|\<Delta\><rsup|m><around*|[|M,\<cal-T\>|]>>|?>>
     <associate|auto-17|<tuple|maximal atlas|?>>
+    <associate|auto-18|<tuple|differentiable manifold|?>>
+    <associate|auto-19|<tuple|<with|mode|<quote|math>|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>|?>>
     <associate|auto-2|<tuple|23.1|?>>
+    <associate|auto-20|<tuple|23.2.2|?>>
+    <associate|auto-21|<tuple|23.2.3|?>>
     <associate|auto-3|<tuple|23.1.1|?>>
     <associate|auto-4|<tuple|coordinate chart|?>>
     <associate|auto-5|<tuple|atlas|?>>
@@ -3671,42 +4601,54 @@
     <associate|eq 23.45.1|<tuple|23.45|?>>
     <associate|eq 23.46|<tuple|23.47|?>>
     <associate|eq 23.47|<tuple|23.48|?>>
-    <associate|eq 23.47.6|<tuple|23.69|?>>
+    <associate|eq 23.47.6|<tuple|23.71|?>>
     <associate|eq 23.48|<tuple|23.49|?>>
-    <associate|eq 23.48.6|<tuple|23.71|?>>
-    <associate|eq 23.48.7|<tuple|23.70|?>>
+    <associate|eq 23.48.6|<tuple|23.73|?>>
+    <associate|eq 23.48.7|<tuple|23.72|?>>
     <associate|eq 23.49|<tuple|23.50|?>>
-    <associate|eq 23.49.6|<tuple|23.72|?>>
+    <associate|eq 23.49.6|<tuple|23.74|?>>
     <associate|eq 23.5.1|<tuple|23.14|?>>
     <associate|eq 23.50|<tuple|23.51|?>>
-    <associate|eq 23.50.6|<tuple|23.73|?>>
+    <associate|eq 23.50.6|<tuple|23.75|?>>
     <associate|eq 23.52|<tuple|23.52|?>>
-    <associate|eq 23.52.7|<tuple|23.74|?>>
+    <associate|eq 23.52.7|<tuple|23.77|?>>
     <associate|eq 23.53|<tuple|23.53|?>>
-    <associate|eq 23.53.7|<tuple|23.75|?>>
+    <associate|eq 23.53.7|<tuple|23.78|?>>
     <associate|eq 23.54|<tuple|23.54|?>>
-    <associate|eq 23.54.7|<tuple|23.76|?>>
-    <associate|eq 23.55|<tuple|23.55|?>>
-    <associate|eq 23.56|<tuple|23.56|?>>
-    <associate|eq 23.57|<tuple|23.57|?>>
-    <associate|eq 23.58|<tuple|23.58|?>>
-    <associate|eq 23.59|<tuple|23.59|?>>
+    <associate|eq 23.54.7|<tuple|23.79|?>>
+    <associate|eq 23.55|<tuple|23.57|?>>
+    <associate|eq 23.56|<tuple|23.58|?>>
+    <associate|eq 23.57|<tuple|23.59|?>>
+    <associate|eq 23.58|<tuple|23.60|?>>
+    <associate|eq 23.59|<tuple|23.61|?>>
     <associate|eq 23.6.1|<tuple|23.18|?>>
     <associate|eq 23.6.3|<tuple|23.17|?>>
-    <associate|eq 23.60|<tuple|23.60|?>>
-    <associate|eq 23.61|<tuple|23.61|?>>
-    <associate|eq 23.62|<tuple|23.62|?>>
-    <associate|eq 23.63|<tuple|23.63|?>>
-    <associate|eq 23.64|<tuple|23.64|?>>
-    <associate|eq 23.65|<tuple|23.65|?>>
-    <associate|eq 23.66|<tuple|23.66|?>>
-    <associate|eq 23.67|<tuple|23.67|?>>
-    <associate|eq 23.68|<tuple|23.68|?>>
+    <associate|eq 23.60|<tuple|23.62|?>>
+    <associate|eq 23.61|<tuple|23.63|?>>
+    <associate|eq 23.61.10|<tuple|23.81|?>>
+    <associate|eq 23.62|<tuple|23.64|?>>
+    <associate|eq 23.62.10|<tuple|23.82|?>>
+    <associate|eq 23.63|<tuple|23.65|?>>
+    <associate|eq 23.63.10|<tuple|23.83|?>>
+    <associate|eq 23.63.12|<tuple|23.80|?>>
+    <associate|eq 23.64|<tuple|23.66|?>>
+    <associate|eq 23.64.10|<tuple|23.84|?>>
+    <associate|eq 23.65|<tuple|23.67|?>>
+    <associate|eq 23.65\<point\>10|<tuple|23.85|?>>
+    <associate|eq 23.66|<tuple|23.68|?>>
+    <associate|eq 23.67|<tuple|23.69|?>>
+    <associate|eq 23.68|<tuple|23.70|?>>
     <associate|eq 23.7.1|<tuple|23.21|?>>
     <associate|eq 23.7.1000|<tuple|23.7|?>>
     <associate|eq 23.7.2|<tuple|23.19|?>>
+    <associate|eq 23.74|<tuple|23.76|?>>
+    <associate|eq 23.76.17|<tuple|23.90|?>>
+    <associate|eq 23.78.29|<tuple|23.86|?>>
+    <associate|eq 23.79.29|<tuple|23.87|?>>
     <associate|eq 23.8.1|<tuple|23.22|?>>
     <associate|eq 23.8.2|<tuple|23.20|?>>
+    <associate|eq 23.80.29|<tuple|23.88|?>>
+    <associate|eq 23.81.29|<tuple|23.89|?>>
     <associate|eq 23.9.1|<tuple|23.23|?>>
     <associate|eq 23.9.1000|<tuple|23.9|?>>
     <associate|lemma 23.10.2|<tuple|23.19|?>>
@@ -3714,15 +4656,18 @@
     <associate|lemma 23.13.2|<tuple|23.21|?>>
     <associate|lemma 23.13.8|<tuple|23.16|?>>
     <associate|lemma 23.5.10|<tuple|23.6|?>>
+    <associate|manifold a finite dimensional vector space is a differentiable
+    manifold|<tuple|23.62|?>>
     <associate|manifold a topological manifold is locally
     compact|<tuple|23.26|?>>
     <associate|manifold atlas|<tuple|23.8|?>>
     <associate|manifold canonical example|<tuple|23.14|?>>
+    <associate|manifold chart centered at a point|<tuple|23.48|?>>
     <associate|manifold chart that is compatible with a
     atlas|<tuple|23.42|?>>
     <associate|manifold compatibility and restriction|<tuple|23.39|?>>
-    <associate|manifold compatible atlas|<tuple|23.47|?>>
-    <associate|manifold compatible atlas (1)|<tuple|23.48|?>>
+    <associate|manifold compatible atlas|<tuple|23.49|?>>
+    <associate|manifold compatible atlas (1)|<tuple|23.50|?>>
     <associate|manifold compatible charts|<tuple|23.36|?>>
     <associate|manifold connectivity properties|<tuple|23.25|?>>
     <associate|manifold coordinate ball and cube|<tuple|23.11|?>>
@@ -3731,21 +4676,31 @@
     homeomorphism|<tuple|23.35|?>>
     <associate|manifold cooridinate chart|<tuple|23.5|?>>
     <associate|manifold countable basis of precompact sets|<tuple|23.23|?>>
+    <associate|manifold differentiable manifold|<tuple|23.54|?>>
     <associate|manifold differentiable structure based on a smooth
-    atlas|<tuple|23.50|?>>
+    atlas|<tuple|23.52|?>>
     <associate|manifold equivalence relation between
-    atlasses|<tuple|23.49|?>>
-    <associate|manifold existence of a maximal atlas|<tuple|23.51|?>>
+    atlasses|<tuple|23.51|?>>
+    <associate|manifold existence of a maximal atlas|<tuple|23.53|?>>
     <associate|manifold extend a atlas by a chart|<tuple|23.43|?>>
     <associate|manifold maximal atlas|<tuple|23.44|?>>
+    <associate|manifold maximal atlas composition with a
+    diffeomorphism|<tuple|23.47|?>>
     <associate|manifold maximum atlas and sub charts|<tuple|23.45|?>>
     <associate|manifold normed space|<tuple|23.18|?>>
+    <associate|manifold normed space differentiable|<tuple|23.58|?>>
     <associate|manifold open set is a sub manifold|<tuple|23.15|?>>
+    <associate|manifold open subset of a differentiable
+    manifold|<tuple|23.60|?>>
+    <associate|manifold real numbers are a differentiable
+    manifold|<tuple|23.59|?>>
     <associate|manifold real numbers form a topological
     manifold|<tuple|23.13|?>>
     <associate|manifold restriction of a chart is a chart|<tuple|23.7|?>>
+    <associate|manifold singleton chart|<tuple|23.56|?>>
     <associate|manifold smooth atlas|<tuple|23.40|?>>
     <associate|manifold smooth atlas (1)|<tuple|23.41|?>>
+    <associate|manifold sphere is a differentiable manifold|<tuple|23.61|?>>
     <associate|manifold sphere is a topological manifold|<tuple|23.17|?>>
     <associate|manifold topological|<tuple|23.3|?>>
     <associate|manifold topological (1)|<tuple|23.9|?>>
