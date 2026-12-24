@@ -3016,14 +3016,14 @@
 
     <\equation*>
       f<rsub|\|\<varphi\><around*|(|U<big|cap>V|)>>:\<varphi\><around*|(|U<big|cap>V|)>\<rightarrow\>f<rsub|\|\<varphi\><around*|(|U<big|cap>V|)>><around*|(|\<varphi\><around*|(|U<big|cap>V|)>|)><text|
-      is a diffeomorphism of class >C<rsup|m>
+      is a diffeomorphism of class >C<rsup|\<infty\>>
     </equation*>
 
     Hence using the chain rule [theorem: <reference|diff diffeomorphism
     composition>] it follows that\ 
 
     <\equation>
-      <label|eq 23.55>f<rsub|\|\<varphi\><around*|(|U<big|cap>V|)>>\<circ\><around*|(|\<varphi\>\<circ\>\<psi\><rsup|-1>|)>:\<psi\><around*|(|U<big|cap>V|)>\<rightarrow\><around*|(|f<rsub|\|\<varphi\><around*|(|U<big|cap>V|)>>\<circ\><around*|(|\<varphi\>\<circ\>\<psi\><rsup|-1>|)>|)><around*|(|\<psi\><around*|(|U<big|cap>V|)>|)>
+      <label|eq 23.55.1>f<rsub|\|\<varphi\><around*|(|U<big|cap>V|)>>\<circ\><around*|(|\<varphi\>\<circ\>\<psi\><rsup|-1>|)>:\<psi\><around*|(|U<big|cap>V|)>\<rightarrow\><around*|(|f<rsub|\|\<varphi\><around*|(|U<big|cap>V|)>>\<circ\><around*|(|\<varphi\>\<circ\>\<psi\><rsup|-1>|)>|)><around*|(|\<psi\><around*|(|U<big|cap>V|)>|)>
     </equation>
 
     is a diffeomorphisms of class <math|C<rsup|\<infty\>>>. Let
@@ -3036,18 +3036,18 @@
     so that
 
     <\equation>
-      <label|eq 23.56><around*|(|f\<circ\>\<varphi\>|)>\<circ\>\<psi\><rsup|-1>=f<rsub|\|\<varphi\><around*|(|U<big|cap>V|)>>\<circ\><around*|(|\<varphi\>\<circ\>\<psi\><rsup|-1>|)>
+      <label|eq 23.56.1><around*|(|f\<circ\>\<varphi\>|)>\<circ\>\<psi\><rsup|-1>=f<rsub|\|\<varphi\><around*|(|U<big|cap>V|)>>\<circ\><around*|(|\<varphi\>\<circ\>\<psi\><rsup|-1>|)>
     </equation>
 
     Further
 
     <\eqnarray*>
       <tformat|<table|<row|<cell|<around*|(|f<rsub|\|\<varphi\><around*|(|U<big|cap>V|)>>\<circ\><around*|(|\<varphi\>\<circ\>\<psi\><rsup|-1>|)>|)><around*|(|\<psi\><around*|(|U<big|cap>V|)>|)>>|<cell|<below|=|<text|[eq:
-      <reference|eq 23.53.24>]>>>|<cell|<around*|(|<around*|(|f\<circ\>\<varphi\>|)>\<circ\>\<psi\><rsup|-1>|)><around*|(|\<psi\><around*|(|U<big|cap>V|)>|)>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|f\<circ\>\<varphi\>|)><around*|(|\<psi\><rsup|-1><around*|(|\<psi\><around*|(|U<big|cap>V|)>|)>|)>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|f\<circ\>\<varphi\>|)><around*|(|U<big|cap>V|)>>>>>
+      <reference|eq 23.56.1>]>>>|<cell|<around*|(|<around*|(|f\<circ\>\<varphi\>|)>\<circ\>\<psi\><rsup|-1>|)><around*|(|\<psi\><around*|(|U<big|cap>V|)>|)>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|f\<circ\>\<varphi\>|)><around*|(|\<psi\><rsup|-1><around*|(|\<psi\><around*|(|U<big|cap>V|)>|)>|)>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|f\<circ\>\<varphi\>|)><around*|(|U<big|cap>V|)>>>>>
     </eqnarray*>
 
-    Substituting the above and [eq: <reference|eq 23.56>] in [eq:
-    <reference|eq 23.55>] proves that\ 
+    Substituting the above and [eq: <reference|eq 23.56.1>] in [eq:
+    <reference|eq 23.55.1>] proves that\ 
 
     <\equation*>
       <around*|(|f\<circ\>\<varphi\>|)>\<circ\>\<psi\><rsup|-1>:\<psi\><around*|(|U<big|cap>V|)>\<rightarrow\><around*|(|f\<circ\>\<varphi\>|)><around*|(|V<big|cap>V|)><text|
@@ -3071,10 +3071,6 @@
     </equation*>
   </proof>
 
-  Another benefit is that\ 
-
-  TODO
-
   <\corollary>
     <label|manifold chart centered at a point>Let <math|n\<in\>\<bbb-N\>>,
     <math|m\<in\>\<bbb-N\><rsub|0><big|cup><around*|{|\<infty\>|}>>,
@@ -3083,8 +3079,10 @@
     on <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>. Let
     <math|p\<in\>M> then there exist a chart
     <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>> such that
-    <math|p\<in\>U> and <math|\<varphi\><around*|(|p|)>=0>. We call such a
-    chart a <with|font-series|bold|chart centered at <math|p>>.
+    <math|p\<in\>U> and <math|\<varphi\><around*|(|p|)>=0>. In other words
+    <math|\<forall\>p\<in\>M> there exist a chart
+    <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>> that is centered at
+    <math|p> [see definition: <reference|manifold cooridinate chart>].
   </corollary>
 
   <\proof>
@@ -4499,13 +4497,129 @@
     </equation*>
   </proof>
 
-  <subsection|Smooth real functions and smooth mappings>
+  <subsection|Smooth realvalued functions and smooth mappings>
 
-  We are now ready to define the concept of smooth real functions.
+  We are now ready to define the concept of smooth functions.
 
-  \;
+  <\definition>
+    <label|manifold smooth function>Let <math|m\<in\>\<bbb-N\>>,
+    <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
+    a <math|m>-dimensional differentiable manifold then\ 
 
-  \;
+    <\equation*>
+      f:M\<rightarrow\>\<bbb-R\>
+    </equation*>
+
+    is a <with|font-series|bold|smooth function> iff\ 
+
+    <\equation*>
+      \<forall\>p\<in\>M<text| >\<exists\><around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><text|
+      with >p\<in\>U<text| such that >f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
+      is of class >C<rsup|\<infty\>>
+    </equation*>
+  </definition>
+
+  The benefit of using smooth atlasses is that smootness of a function is
+  independent of the choice of coordinate chart.\ 
+
+  <\theorem>
+    <label|manifold smooth function (1)>Let <math|m\<in\>\<bbb-N\>>,
+    <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
+    a <math|m>-dimensional differentiable manifold and
+    <math|<rigid|f:M\<rightarrow\>\<bbb-R\>>> a function then we have\ 
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|>|<cell|f<text| is a smooth
+      function>>|<cell|>>|<row|<cell|>|<cell|\<Updownarrow\>>|<cell|>>|<row|<cell|>|<cell|\<forall\><around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><text|
+      we have that >f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
+      is of class >C<rsup|\<infty\>>>|<cell|>>>>
+    </eqnarray*>
+  </theorem>
+
+  <\proof>
+    \ TODO add refereneces and finish
+
+    <\description>
+      <item*|<math|\<Rightarrow\>>>Let <math|<around*|\<langle\>|U,\<varphi\>|\<rangle\>>\<in\>\<cal-A\>>
+      and consider the function\ 
+
+      <\equation*>
+        f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\>
+      </equation*>
+
+      Let <math|x\<in\>\<varphi\><around*|(|U|)>> then as <math|\<varphi\>>
+      is a homeomorphism hence bijective there exist a <math|p\<in\>U> such
+      that <math|x=\<varphi\><around*|(|p|)>>. As <math|f> is a smooth
+      function there exist a <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\>>
+      with <math|p\<in\>V> such that\ 
+
+      <\equation*>
+        f\<circ\>\<psi\><rsup|-1>:\<psi\><around*|(|V|)>\<rightarrow\>\<bbb-R\><text|
+        is of class >C<rsup|\<infty\>>
+      </equation*>
+
+      As <math|p\<in\>U> and <math|p\<in\>V> we have that
+      <math|p\<in\>U<big|cap>V> so that\ 
+
+      <\equation*>
+        x=\<varphi\><around*|(|p|)>\<in\>\<varphi\><around*|(|U<big|cap>V|)>
+      </equation*>
+
+      Using \ [lemma: <reference|lemma 23.5.10>] we have also that\ 
+
+      <\equation*>
+        \<psi\><around*|(|U<big|cap>V|)>\<in\>\<cal-T\><rsub|\<bbb-R\><rsup|m>><text|
+        and >\<varphi\><around*|(|U<big|cap>V|)>\<in\>\<cal-T\><rsub|\<bbb-R\><rsup|n>>
+      </equation*>
+
+      As <math|<around*|(|U,\<varphi\>|)>,<around*|(|V,\<psi\>|)>\<in\>\<cal-A\>>
+      and <math|\<cal-A\>> is a smooth atlas it follows that
+      <math|<around*|(|U,\<varphi\>|)>> is compatible with
+      <math|<around*|(|V,\<psi\>|)>> it follows that
+      <math|\<psi\>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<psi\><around*|(|U<big|cap>V|)>>
+      is a diffeomorphism of class <math|C<rsup|\<infty\>>> so that\ 
+
+      <\equation*>
+        \<psi\>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<bbb-R\><rsup|m><text|
+        is of class >C<rsup|\<infty\>><text| with
+        ><around*|(|\<psi\>\<circ\>\<varphi\><rsup|-1>|)><around*|(|\<varphi\><around*|(|U<big|cap>V|)>|)>=\<psi\><around*|(|U<big|cap>V|)>\<subseteq\>\<psi\><around*|(|V|)>
+      </equation*>
+
+      We can now use the chain rule [see theorem: <reference|diff chain rule
+      higher order class>] to prove that\ 
+
+      <\equation*>
+        <around*|(|f\<circ\>\<psi\><rsup|-1>|)>\<circ\><around*|(|\<psi\>\<circ\>\<varphi\><rsup|-1>|)>:\<varphi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<bbb-R\><text|
+        is of class >C<rsup|\<infty\>>
+      </equation*>
+
+      As <math|\<forall\>y\<in\>\<varphi\><around*|(|U<big|cap>V|)>> we have\ 
+
+      <\eqnarray*>
+        <tformat|<table|<row|<cell|<around*|(|<around*|(|f\<circ\>\<psi\><rsup|-1>|)>\<circ\><around*|(|\<psi\>\<circ\>\<varphi\><rsup|-1>|)>|)><around*|(|y|)>>|<cell|=>|<cell|f<around*|(|\<psi\><rsup|-1><around*|(|\<psi\><around*|(|\<varphi\><rsup|-1><around*|(|y|)>|)>|)>|)>>>|<row|<cell|>|<cell|=>|<cell|f<around*|(|\<varphi\><rsup|-1><around*|(|y|)>|)>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|f\<circ\>\<varphi\><rsup|-1>|)><around*|(|y|)>>>|<row|<cell|>|<cell|<below|=|y\<in\>\<varphi\><around*|(|U<big|cap>V|)>>>|<cell|<around*|(|f\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|U<big|cap>V|)>><around*|(|y|)>>>>>
+      </eqnarray*>
+
+      which proves that\ 
+
+      <\equation*>
+        <around*|(|f\<circ\>\<psi\><rsup|-1>|)>\<circ\><around*|(|\<psi\>\<circ\>\<varphi\><rsup|-1>|)>=<around*|(|f\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|U<big|cap>V|)>>
+      </equation*>
+
+      as <math|<around*|(|f\<circ\>\<psi\><rsup|-1>|)>\<circ\><around*|(|\<psi\>\<circ\>\<varphi\><rsup|-1>|)>>
+      is of class <math|C<rsup|\<infty\>>> it follows that\ 
+
+      <\equation*>
+        <around*|(|f\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|U<big|cap>V|)>>:\<varphi\>*<around*|(|U<big|cap>V|)>\<rightarrow\>\<bbb-R\><text|
+        is of class <math|C<rsup|\<infty\>>>>
+      </equation*>
+
+      \ 
+
+      <item*|<math|\<Leftarrow\>>>
+    </description>
+
+    \;
+  </proof>
 
   \;
 
@@ -4617,7 +4731,9 @@
     <associate|eq 23.54|<tuple|23.54|?>>
     <associate|eq 23.54.7|<tuple|23.79|?>>
     <associate|eq 23.55|<tuple|23.57|?>>
+    <associate|eq 23.55.1|<tuple|23.55|?>>
     <associate|eq 23.56|<tuple|23.58|?>>
+    <associate|eq 23.56.1|<tuple|23.56|?>>
     <associate|eq 23.57|<tuple|23.59|?>>
     <associate|eq 23.58|<tuple|23.60|?>>
     <associate|eq 23.59|<tuple|23.61|?>>
@@ -4700,6 +4816,8 @@
     <associate|manifold singleton chart|<tuple|23.56|?>>
     <associate|manifold smooth atlas|<tuple|23.40|?>>
     <associate|manifold smooth atlas (1)|<tuple|23.41|?>>
+    <associate|manifold smooth function|<tuple|23.64|?>>
+    <associate|manifold smooth function (1)|<tuple|23.65|?>>
     <associate|manifold sphere is a differentiable manifold|<tuple|23.61|?>>
     <associate|manifold sphere is a topological manifold|<tuple|23.17|?>>
     <associate|manifold topological|<tuple|23.3|?>>
@@ -4736,6 +4854,10 @@
       <tuple|<tuple|<with|mode|<quote|math>|\<Delta\><rsup|m><around*|[|M,\<cal-T\>|]>>>|<pageref|auto-16>>
 
       <tuple|<tuple|maximal atlas>|<pageref|auto-17>>
+
+      <tuple|<tuple|differentiable manifold>|<pageref|auto-18>>
+
+      <tuple|<tuple|<with|mode|<quote|math>|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>>|<pageref|auto-19>>
     </associate>
     <\associate|toc>
       <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|23<space|2spc>Differentiable
@@ -4762,9 +4884,17 @@
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-11>
 
-      <with|par-left|<quote|1tab>|23.2.1<space|2spc>Differentiable structure
-      on a topological manifold <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <with|par-left|<quote|1tab>|23.2.1<space|2spc>Smooth atlasses on a
+      topological manifold <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-12>>
+
+      <with|par-left|<quote|1tab>|23.2.2<space|2spc>Examples of
+      differentiable manifolds <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-20>>
+
+      <with|par-left|<quote|1tab>|23.2.3<space|2spc>Smooth real functions and
+      smooth mappings <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-21>>
     </associate>
   </collection>
 </auxiliary>
