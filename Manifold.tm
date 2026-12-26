@@ -4497,20 +4497,21 @@
     </equation*>
   </proof>
 
-  <subsection|Smooth realvalued functions and smooth mappings>
+  <subsection|Smooth realvalued functions>
 
   We are now ready to define the concept of smooth functions.
 
   <\definition>
-    <label|manifold smooth function>Let <math|m\<in\>\<bbb-N\>>,
-    <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
-    a <math|m>-dimensional differentiable manifold then\ 
+    <label|manifold smooth function using a atlas>Let
+    <math|m\<in\>\<bbb-N\>>, <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>
+    a <math|m>-dimensional topological manifold and <math|\<cal-A\>> a smooth
+    atlas on <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> then\ 
 
     <\equation*>
       f:M\<rightarrow\>\<bbb-R\>
     </equation*>
 
-    is a <with|font-series|bold|smooth function> iff\ 
+    is a <with|font-series|bold|smooth function using <math|\<cal-A\>>> iff\ 
 
     <\equation*>
       \<forall\>p\<in\>M<text| >\<exists\><around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><text|
@@ -4520,108 +4521,765 @@
   </definition>
 
   The benefit of using smooth atlasses is that smootness of a function is
-  independent of the choice of coordinate chart.\ 
+  independent of the choice of coordinate chart. First we need a little
+  lemma.
 
-  <\theorem>
-    <label|manifold smooth function (1)>Let <math|m\<in\>\<bbb-N\>>,
-    <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
-    a <math|m>-dimensional differentiable manifold and
-    <math|<rigid|f:M\<rightarrow\>\<bbb-R\>>> a function then we have\ 
+  <\lemma>
+    <label|lemma 23.65>Let <math|m\<in\>\<bbb-N\>>,
+    <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> a <math|m>-dimensional
+    topological manifld, <math|\<cal-A\>> a smooth atlas on
+    <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> and
+    <math|f:M\<rightarrow\>\<bbb-R\>> a smooth function using
+    <math|\<cal-A\>> then for every coordinate chart
+    <math|<around*|(|U,\<varphi\>|)>> on <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>
+    that is compatible with <math|\<cal-A\>> we have that\ 
+
+    <\equation*>
+      f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
+      is of class >C<rsup|\<infty\>>
+    </equation*>
+  </lemma>
+
+  <\proof>
+    Let <math|<around*|(|U,\<varphi\>|)>> be a coordinate chart that is
+    compatible with <math|\<cal-A\>> and consider the function
+
+    <\equation*>
+      f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\>
+    </equation*>
+
+    Let <math|x\<in\>\<varphi\><around*|(|U|)>> then as
+    <math|\<varphi\>:U\<rightarrow\>\<varphi\><around*|(|U|)>> is a
+    homeomorphism hence bijective there exist a <math|p\<in\>M> such that
+    <math|x=\<varphi\><around*|(|p|)>>. As <math|f> is smooth using
+    <math|\<cal-A\>> there exist a <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\>>
+    with <math|p\<in\>V> such that\ 
+
+    <\equation>
+      <label|eq 23.91.1>f\<circ\>\<psi\><rsup|-1>:\<psi\><around*|(|V|)>\<rightarrow\>\<bbb-R\><text|
+      is of class >C<rsup|\<infty\>>
+    </equation>
+
+    As <math|p\<in\>U> and <math|p\<in\>V> it follows that
+    <math|p\<in\>U<big|cap>V> so that\ 
+
+    <\equation>
+      <label|eq 23.92>x=\<varphi\><around*|(|p|)>\<in\>\<varphi\><around*|(|U<big|cap>V|)>
+    </equation>
+
+    Using \ [theorem: <reference|diff higher order class condition>] we hsve
+    that\ 
+
+    <\equation>
+      <label|eq 23.93>\<varphi\><around*|(|U<big|cap>V|)>\<in\>\<cal-T\><rsub|\<bbb-R\><rsup|m>><text|
+      and >\<psi\><around*|(|U<big|cap>V|)>\<in\>\<cal-T\><rsub|\<bbb-R\><rsup|m>>
+    </equation>
+
+    \ 
+
+    As <math|<around*|(|U,\<varphi\>|)>> is compatible with <math|\<cal-A\>>
+    and <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\>>
+    <math|<around*|(|U,\<varphi\>|)>> is compatible with
+    <math|<around*|(|V,\<psi\>|)>> so that\ 
+
+    <\equation*>
+      \<psi\>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<psi\><around*|(|U<big|cap>V|)><text|
+      is a diffeomorphism of class >C<rsup|\<infty\>>
+    </equation*>
+
+    hence we have that\ 
+
+    <\equation*>
+      \<psi\>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<bbb-R\><rsup|m><text|
+      is of class >C<rsup|\<infty\>>
+    </equation*>
+
+    and\ 
+
+    <\equation*>
+      <around*|(|\<psi\>\<circ\>\<varphi\><rsup|-1>|)><around*|(|\<varphi\><around*|(|U<big|cap>V|)>|)>=\<psi\><around*|(|\<varphi\><rsup|-1><around*|(|\<varphi\><around*|(|U<big|cap>V|)>|)>|)>=\<psi\><around*|(|U<big|cap>V|)>\<subseteq\>\<psi\><around*|(|V|)>
+    </equation*>
+
+    Using the chain rule [see \ theorem: <reference|diff chain rule higher
+    order class>] on the above and [eq: <reference|eq 23.91.1>] proves that\ 
+
+    <\equation>
+      <label|eq 23.94><around*|(|f\<circ\>\<psi\><rsup|-1>|)>\<circ\><around*|(|\<psi\>\<circ\>\<varphi\><rsup|-1>|)>:\<varphi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<bbb-R\><text|
+      is of class >C<rsup|\<infty\>><rsup|>
+    </equation>
+
+    Let <math|y\<in\>\<varphi\><around*|(|U<big|cap>V|)>> then we have\ 
 
     <\eqnarray*>
-      <tformat|<table|<row|<cell|>|<cell|f<text| is a smooth
-      function>>|<cell|>>|<row|<cell|>|<cell|\<Updownarrow\>>|<cell|>>|<row|<cell|>|<cell|\<forall\><around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><text|
+      <tformat|<table|<row|<cell|<around*|(|<around*|(|f\<circ\>\<psi\><rsup|-1>|)>\<circ\><around*|(|\<psi\>\<circ\>\<varphi\><rsup|-1>|)>|)><around*|(|y|)>>|<cell|=>|<cell|f<around*|(|\<varphi\><rsup|-1><around*|(|\<psi\><around*|(|\<varphi\><rsup|-1><around*|(|y|)>|)>|)>|)>>>|<row|<cell|>|<cell|=>|<cell|f<around*|(|\<varphi\><rsup|-1><around*|(|y|)>|)>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|f\<circ\>\<varphi\><rsup|-1>|)><around*|(|y|)>>>|<row|<cell|>|<cell|<below|=|y\<in\>\<varphi\><around*|(|U<big|cap>V|)>>>|<cell|<around*|(|f\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|U<big|cap>V|)>><around*|(|y|)>>>>>
+    </eqnarray*>
+
+    which proves that\ 
+
+    <\equation*>
+      <around*|(|f\<circ\>\<psi\><rsup|-1>|)>\<circ\><around*|(|\<psi\>\<circ\>\<varphi\><rsup|-1>|)>=<around*|(|f\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|U<big|cap>V|)>>
+    </equation*>
+
+    Substituting this in [eq: <reference|eq 23.94>] proves that\ 
+
+    <\equation>
+      <label|eq 23.95><around*|(|f\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|U<big|cap>V|)>>:\<varphi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<bbb-R\><text|
+      is of class >C<rsup|\<infty\>>
+    </equation>
+
+    To summarize [eqs: <reference|eq 23.92>, <reference|eq 23.93> and
+    <reference|eq 23.95>] we have for arbitrary
+    <math|x\<in\>\<varphi\><around*|(|U|)>> a
+    <math|\<varphi\><around*|(|U<big|cap>V|)>\<in\>\<cal-T\><rsub|\<bbb-R\><rsup|m>>>
+    with <math|x\<in\>\<varphi\><around*|(|U<big|cap>V|)>\<in\>\<varphi\><around*|(|U|)>>
+    such that <math|<around*|(|f\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|U<big|cap>V|)>>:\<varphi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<bbb-R\>>
+    is of class <math|C<rsup|\<infty\>>>. Hence we can use [theorem:
+    <reference|diff higher order class condition>] to prove that\ 
+
+    <\equation*>
+      f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
+      is of class >C<rsup|\<infty\>>
+    </equation*>
+  </proof>
+
+  <\theorem>
+    <label|manifold smooth function using a atlas (1)>Let
+    <math|m\<in\>\<bbb-N\>>, <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>
+    a <math|m>-dimensional topological manifld, <math|\<cal-A\>> a smooth
+    atlas on <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>> and
+    <math|f:M\<rightarrow\>\<bbb-R\>>\ 
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|>|<cell|f<text| is a smooth function> using
+      \<cal-A\>>|<cell|>>|<row|<cell|>|<cell|\<Updownarrow\>>|<cell|>>|<row|<cell|>|<cell|\<forall\><around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><text|
       we have that >f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
       is of class >C<rsup|\<infty\>>>|<cell|>>>>
     </eqnarray*>
   </theorem>
 
   <\proof>
-    \ TODO add refereneces and finish
+    \ 
 
     <\description>
-      <item*|<math|\<Rightarrow\>>>Let <math|<around*|\<langle\>|U,\<varphi\>|\<rangle\>>\<in\>\<cal-A\>>
-      and consider the function\ 
+      <item*|<math|\<Rightarrow\>>>If <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>>
+      then, as <math|\<cal-A\>> is a smooth atlas, we have using
+      [definitions: <reference|manifold smooth atlas> and <reference|manifold
+      chart that is compatible with a atlas>]
+      <math|<around*|(|U,\<varphi\>|)>> is compatible with <math|\<cal-A\>>.
+      As <math|f> is smooth using <math|\<cal-A\>> it follows from [lemma:
+      <reference|lemma 23.65>] it follows that\ 
 
       <\equation*>
-        f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\>
-      </equation*>
-
-      Let <math|x\<in\>\<varphi\><around*|(|U|)>> then as <math|\<varphi\>>
-      is a homeomorphism hence bijective there exist a <math|p\<in\>U> such
-      that <math|x=\<varphi\><around*|(|p|)>>. As <math|f> is a smooth
-      function there exist a <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\>>
-      with <math|p\<in\>V> such that\ 
-
-      <\equation*>
-        f\<circ\>\<psi\><rsup|-1>:\<psi\><around*|(|V|)>\<rightarrow\>\<bbb-R\><text|
+        f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
         is of class >C<rsup|\<infty\>>
       </equation*>
 
-      As <math|p\<in\>U> and <math|p\<in\>V> we have that
-      <math|p\<in\>U<big|cap>V> so that\ 
+      <item*|<math|\<Leftarrow\>>>Let <math|p\<in\>M> then as
+      <math|M=<big|cup><rsub|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>>U> it
+      follow that there exist a <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>>
+      such that <math|p\<in\>M>. By the hypotheses we have that\ 
 
       <\equation*>
-        x=\<varphi\><around*|(|p|)>\<in\>\<varphi\><around*|(|U<big|cap>V|)>
+        f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
+        is of of class >C<rsup|\<infty\>>
       </equation*>
 
-      Using \ [lemma: <reference|lemma 23.5.10>] we have also that\ 
+      so that by [definition: <reference|manifold smooth function using a
+      atlas>]\ 
 
       <\equation*>
-        \<psi\><around*|(|U<big|cap>V|)>\<in\>\<cal-T\><rsub|\<bbb-R\><rsup|m>><text|
-        and >\<varphi\><around*|(|U<big|cap>V|)>\<in\>\<cal-T\><rsub|\<bbb-R\><rsup|n>>
+        f:M\<rightarrow\>\<bbb-R\><text| is a smooth function>
       </equation*>
-
-      As <math|<around*|(|U,\<varphi\>|)>,<around*|(|V,\<psi\>|)>\<in\>\<cal-A\>>
-      and <math|\<cal-A\>> is a smooth atlas it follows that
-      <math|<around*|(|U,\<varphi\>|)>> is compatible with
-      <math|<around*|(|V,\<psi\>|)>> it follows that
-      <math|\<psi\>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<psi\><around*|(|U<big|cap>V|)>>
-      is a diffeomorphism of class <math|C<rsup|\<infty\>>> so that\ 
-
-      <\equation*>
-        \<psi\>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<bbb-R\><rsup|m><text|
-        is of class >C<rsup|\<infty\>><text| with
-        ><around*|(|\<psi\>\<circ\>\<varphi\><rsup|-1>|)><around*|(|\<varphi\><around*|(|U<big|cap>V|)>|)>=\<psi\><around*|(|U<big|cap>V|)>\<subseteq\>\<psi\><around*|(|V|)>
-      </equation*>
-
-      We can now use the chain rule [see theorem: <reference|diff chain rule
-      higher order class>] to prove that\ 
-
-      <\equation*>
-        <around*|(|f\<circ\>\<psi\><rsup|-1>|)>\<circ\><around*|(|\<psi\>\<circ\>\<varphi\><rsup|-1>|)>:\<varphi\><around*|(|U<big|cap>V|)>\<rightarrow\>\<bbb-R\><text|
-        is of class >C<rsup|\<infty\>>
-      </equation*>
-
-      As <math|\<forall\>y\<in\>\<varphi\><around*|(|U<big|cap>V|)>> we have\ 
-
-      <\eqnarray*>
-        <tformat|<table|<row|<cell|<around*|(|<around*|(|f\<circ\>\<psi\><rsup|-1>|)>\<circ\><around*|(|\<psi\>\<circ\>\<varphi\><rsup|-1>|)>|)><around*|(|y|)>>|<cell|=>|<cell|f<around*|(|\<psi\><rsup|-1><around*|(|\<psi\><around*|(|\<varphi\><rsup|-1><around*|(|y|)>|)>|)>|)>>>|<row|<cell|>|<cell|=>|<cell|f<around*|(|\<varphi\><rsup|-1><around*|(|y|)>|)>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|f\<circ\>\<varphi\><rsup|-1>|)><around*|(|y|)>>>|<row|<cell|>|<cell|<below|=|y\<in\>\<varphi\><around*|(|U<big|cap>V|)>>>|<cell|<around*|(|f\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|U<big|cap>V|)>><around*|(|y|)>>>>>
-      </eqnarray*>
-
-      which proves that\ 
-
-      <\equation*>
-        <around*|(|f\<circ\>\<psi\><rsup|-1>|)>\<circ\><around*|(|\<psi\>\<circ\>\<varphi\><rsup|-1>|)>=<around*|(|f\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|U<big|cap>V|)>>
-      </equation*>
-
-      as <math|<around*|(|f\<circ\>\<psi\><rsup|-1>|)>\<circ\><around*|(|\<psi\>\<circ\>\<varphi\><rsup|-1>|)>>
-      is of class <math|C<rsup|\<infty\>>> it follows that\ 
-
-      <\equation*>
-        <around*|(|f\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|U<big|cap>V|)>>:\<varphi\>*<around*|(|U<big|cap>V|)>\<rightarrow\>\<bbb-R\><text|
-        is of class <math|C<rsup|\<infty\>>>>
-      </equation*>
-
-      \ 
-
-      <item*|<math|\<Leftarrow\>>>
     </description>
-
-    \;
   </proof>
 
-  \;
+  We are now ready to define smooth functions on s manifold.
+
+  <\definition>
+    <label|manifold smooth function>Let <math|m\<in\>\<bbb-N\>> and
+    <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
+    a <math|m>-dimensional differentiable manifold then
+    <math|f:M\<rightarrow\>\<bbb-R\>> is a <with|font-series|bold|smooth
+    function on <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
+    >iff <math|f> is a <with|font-series|bold|smooth function using
+    <math|\<cal-A\>>>.
+
+    <\note>
+      Using [definition: <reference|manifold smooth function using a atlas>]
+      and [theorem: <reference|manifold smooth function using a atlas (1)>]
+      we have following equivalences:
+
+      <\eqnarray*>
+        <tformat|<table|<row|<cell|>|<cell|f<text| is a smooth function on
+        >\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>|<cell|>>|<row|<cell|>|<cell|\<Updownarrow\>>|<cell|>>|<row|<cell|>|<cell|\<forall\>p\<in\>M<text|
+        >\<exists\><around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><text| with
+        >p\<in\>M<text| such that >f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
+        is of class >C<rsup|\<infty\>>>|<cell|>>|<row|<cell|>|<cell|\<Updownarrow\>>|<cell|>>|<row|<cell|>|<cell|\<forall\><around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><text|
+        we have >f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
+        is of class >C<rsup|\<infty\>>>|<cell|>>>>
+      </eqnarray*>
+    </note>
+  </definition>
+
+  For most differemtiable manifolds we start with a smooth atlas and
+  construct a maximal atlas from it to be used in the definition \ The
+  following shows that it's enough to check smootness using the original
+  atlas to prove smootness.
+
+  <\theorem>
+    <label|manifold smooth function using a maximal atlas>Let
+    <math|m\<in\>\<bbb-N\>>, <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>
+    a <math|m>-dimensional atlas, <math|\<cal-A\>> a smooth atlas on
+    <math|<around*|\<langle\>|M,\<cal-T\>|\<rangle\>>>,
+    <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,<around*|\<langle\>|\<cal-A\>|\<rangle\>>|\<rangle\>>>
+    and <math|f:M\<rightarrow\>\<bbb-R\>> a function then we have
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|>|<cell|f<text| is a smooth function on
+      >\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,<around*|\<langle\>|\<cal-A\>|\<rangle\>>|\<rangle\>>>|<cell|>>|<row|<cell|>|<cell|\<Updownarrow\>>|<cell|>>|<row|<cell|>|<cell|f<text|
+      is a smooth function using >\<cal-A\>>|<cell|>>>>
+    </eqnarray*>
+  </theorem>
+
+  <\proof>
+    \ 
+
+    <\description>
+      <item*|<math|\<Rightarrow\>>>As <math|f> is a smooth function on
+      <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,<around*|\<langle\>|\<cal-A\>|\<rangle\>>|\<rangle\>>>
+      we have by [definition: <reference|manifold smooth function>] we have
+      that\ 
+
+      <\equation*>
+        \<forall\><around*|(|U,\<varphi\>|)>\<in\><around*|\<langle\>|\<cal-A\>|\<rangle\>><text|
+        that >f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
+        is of class >C<rsup|\<infty\>>
+      </equation*>
+
+      Given that <math|\<cal-A\>\<subseteq\><around*|\<langle\>|\<cal-A\>|\<rangle\>>>
+      [see theorem: <reference|manifold existence of a maximal atlas>] it
+      follows that\ 
+
+      <\equation*>
+        \<forall\><around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><text| that
+        >f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
+        is of class >C<rsup|\<infty\>>
+      </equation*>
+
+      so that by [theorem: <reference|manifold smooth function using a atlas
+      (1)>]\ 
+
+      <\equation*>
+        f:M\<rightarrow\>\<bbb-R\><text| is a smooth function using
+        >\<cal-A\>
+      </equation*>
+
+      <item*|<math|\<Leftarrow\>>>Let <math|<around*|(|U,\<varphi\>|)>\<in\><around*|\<langle\>|\<cal-A\>|\<rangle\>>>
+      then, as <math|\<cal-A\>\<subseteq\><around*|\<langle\>|\<cal-A\>|\<rangle\>>>
+      and <math|<around*|\<langle\>|\<cal-A\>|\<rangle\>>> is a smooth atlas,
+      we have <math|\<forall\><around*|(|V,\<psi\>|)>\<in\>\<cal-A\>> that
+      <math|<around*|(|U,\<varphi\>|)>> is compatibke with
+      <math|<around*|(|V,\<psi\>|)>> so that
+      <math|<around*|(|U,\<varphi\>|)>> is compatible with <math|\<cal-A\>>.
+      As <math|f> is smooth using <math|\<cal-A\>> we have by [lemma:
+      <reference|lemma 23.65>] that\ 
+
+      <\equation*>
+        f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
+        is of class >C<rsup|\<infty\>>
+      </equation*>
+
+      As the above is true for every <math|<around*|(|U,\<varphi\>|)>\<in\><around*|\<langle\>|\<cal-A\>|\<rangle\>>>
+      we have by [theorem: <reference|manifold smooth function using a atlas
+      (1)>] that\ 
+
+      <\equation*>
+        f:M\<rightarrow\>\<bbb-R\><text| is smooth using
+        ><around*|\<langle\>|\<cal-A\>|\<rangle\>>
+      </equation*>
+
+      Hence we have using [definition: <reference|manifold smooth function>]
+      that\ 
+
+      <\equation*>
+        f:M\<rightarrow\>\<bbb-R\><text| is a smooth function on
+        >\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,<around*|\<langle\>|\<cal-A\>|\<rangle\>>|\<rangle\>>
+      </equation*>
+    </description>
+  </proof>
+
+  We show now that smootness is a local property.
+
+  <\theorem>
+    <label|manifold smootness is local>Let <math|m\<in\>\<bbb-N\>>,
+    <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
+    a <math|m>-dimensional differentiable manifold and
+    <rigid|<math|f:M\<rightarrow\>\<bbb-R\>>> a function such that
+    <math|\<forall\>p\<in\>M> there exist a <math|U> with <math|p\<in\>U>
+    such that <math|>
+
+    <\equation*>
+      f<rsub|\|U>:U\<rightarrow\>\<bbb-R\><text| is a smooth function on
+      >\<cal-M\><rsup|m><around*|\<langle\>|U,\<cal-T\><rsub|\|U>,<around*|\<langle\>|\<cal-A\><rsub|\|U>|\<rangle\>>|\<rangle\>><text|
+      [see example: <reference|manifold open subset of a differentiable
+      manifold>]>
+    </equation*>
+
+    then\ 
+
+    <\equation*>
+      f:M\<rightarrow\>\<bbb-R\><text| is a smooth function on
+      >\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>
+    </equation*>
+  </theorem>
+
+  <\proof>
+    Let <math|p\<in\>M> then by the hypothesis there exist a
+    <math|U\<in\>\<cal-T\>> with <math|p\<in\>U> such that
+    <math|f<rsub|\|U>:U\<rightarrow\>\<bbb-R\>> is a smooth function on
+    <math|\<cal-M\><rsup|m><around*|\<langle\>|U,\<cal-T\><rsub|\|U>,<around*|\<langle\>|\<cal-A\><rsub|\|U>|\<rangle\>>|\<rangle\>>>.
+    Hence there exist a <math|<around*|(|W,\<gamma\>|)>\<in\><around*|\<langle\>|\<cal-A\><rsub|\|U>|\<rangle\>>>
+    with <math|p\<in\>W> such that\ 
+
+    <\equation>
+      <label|eq 23.96>f<rsub|\|U>\<circ\>\<gamma\><rsup|-1>:\<gamma\><around*|(|W|)>\<rightarrow\>\<bbb-R\><text|
+      is of class >C<rsup|\<infty\>>
+    </equation>
+
+    As <math|<around*|(|W,\<gamma\>|)>\<in\><around*|\<langle\>|\<cal-A\><rsub|\|U>|\<rangle\>>>
+    a atlas on <math|U> we have
+
+    <\equation*>
+      W\<subseteq\>U
+    </equation*>
+
+    Let <math|x\<in\>\<gamma\><around*|(|W|)>> then we have that
+    <math|\<gamma\><rsup|-1><around*|(|x|)>\<in\><around*|(|\<gamma\><rsup|-1>|)><around*|(|\<gamma\><around*|(|W|)>|)><below|=|<text|[theorem:
+    <reference|function inverse image preimage>]>>W\<subseteq\>U> so that
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|<around*|(|f<rsub|U>\<circ\>\<gamma\><rsup|-1>|)><around*|(|x|)>>|<cell|=>|<cell|f<rsub|\|U><around*|(|\<gamma\><rsup|-1><around*|(|x|)>|)>>>|<row|<cell|>|<cell|<below|=|\<gamma\><rsup|-1><around*|(|x|)>\<in\>U>>|<cell|f<around*|(|\<gamma\><rsup|-1><around*|(|x|)>|)>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|f\<circ\>\<gamma\><rsup|-1>|)><around*|(|x|)>>>>>
+    </eqnarray*>
+
+    which proves that\ 
+
+    <\equation*>
+      f<rsub|\|U>\<circ\>\<gamma\><rsup|-1>=f\<circ\>\<gamma\><rsup|-1>
+    </equation*>
+
+    Substituting the above in [eq: <reference|eq 23.96>] proves that\ 
+
+    <\equation*>
+      f\<circ\>\<gamma\><rsup|-1>:\<gamma\><around*|(|W|)>\<rightarrow\>\<bbb-R\><text|
+      is of class >C<rsup|\<infty\>>
+    </equation*>
+
+    Further by [example: <reference|manifold open subset of a differentiable
+    manifold>] we have that <math|<around*|\<langle\>|\<cal-A\><rsub|\|U>|\<rangle\>>\<subseteq\>\<cal-A\>>
+    so that we have\ 
+
+    <\equation*>
+      p\<in\>W\<in\>\<cal-A\>
+    </equation*>
+
+    As this is true for every <math|p\<in\>M> it follows that from
+    [definition: <reference|manifold smooth function>] that\ 
+
+    <\equation*>
+      f:M\<rightarrow\>\<bbb-R\><text| is a smooth function on
+      >\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>
+    </equation*>
+  </proof>
+
+  <\theorem>
+    <label|manifold smootness is local (1)>Let <math|m\<in\>\<bbb-N\>>,
+    <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
+    a <math|m>-dimensional differentiable manifold and
+    <math|f:M\<rightarrow\>\<bbb-R\>> a smooth function on
+    <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
+    then <math|\<forall\>U\<in\>\<cal-T\>> we have that
+    <math|f<rsub|\|U>:U\<rightarrow\>\<bbb-R\>> is a smooth function on
+    <math|\<cal-M\><rsup|m><around*|\<langle\>|U,\<cal-T\><rsub|\|U>,<around*|\<langle\>|\<cal-A\><rsub|\|U>|\<rangle\>>|\<rangle\>>>
+  </theorem>
+
+  <\proof>
+    Fix <math|U\<in\>\<cal-T\>> and let <math|p\<in\>U>. As <math|f> is a
+    smooth function on <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
+    and <math|U\<subseteq\>M\<Rightarrow\>p\<in\>U> there exist a
+    <math|<around*|(|W,\<varphi\>|)>\<in\>\<cal-A\>> with <math|p\<in\>W>
+    such that\ 
+
+    <\equation*>
+      f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|W|)>\<rightarrow\>\<bbb-R\><text|
+      is of class >C<rsup|\<infty\>>
+    </equation*>
+
+    By [lemma: <reference|lemma 23.5.10>]
+    <math|\<varphi\><around*|(|U<big|cap>W|)>> is open in
+    <math|\<bbb-R\><rsup|m>>, hence it follows from [theorem: <reference|diff
+    class C^n sub-sets>] that\ 
+
+    <\equation>
+      <label|eq 23.97><around*|(|f\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|U<big|cap>W|)>>:\<varphi\><around*|(|U<big|cap>W|)>\<rightarrow\>\<bbb-R\><text|
+      is of class >C<rsup|\<infty\>>
+    </equation>
+
+    Now\ 
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|<around*|(|f\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|U<big|cap>W|)>>>|<cell|<below|=|[theorem:
+      <reference|function composition and
+      restriction>]\<wedge\>\<varphi\><rsup|-1><around*|(|\<varphi\><around*|(|U<big|cap>W|)>|)>\<subseteq\>U>>|<cell|f<rsub|\|U>\<circ\><around*|(|\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|U<big|cap>W|)>>>>|<row|<cell|>|<cell|<below|=|<text|[theorem:
+      <reference|function inverse and restriction>]>>>|<cell|f<rsub|\|U>\<circ\><around*|(|\<varphi\><rsub|\|U<big|cap>W>|)><rsup|-1>>>>>
+    </eqnarray*>
+
+    and\ 
+
+    <\equation*>
+      \<psi\><rsub|\|U<big|cap>V><around*|(|U<big|cap>V|)><below|=|<text|[theorem:
+      <reference|function restricted function
+      properties>]>>\<psi\><around*|(|W<big|cap>V|)>
+    </equation*>
+
+    Substituting the above in [eq: <reference|eq 23.97>] gives \ 
+
+    <\equation*>
+      f<rsub|\|U>\<circ\><around*|(|\<varphi\><rsub|\|U<big|cap>W>|)><rsup|-1>:\<varphi\><rsub|\|U<big|cap>W><around*|(|U<big|cap>W|)>\<rightarrow\>\<bbb-R\><text|
+      is of class >C<rsup|\<infty\>>
+    </equation*>
+
+    Further\ 
+
+    <\equation*>
+      <around*|(|U<big|cap>W,\<varphi\><rsub|\|U<big|cap>W>|)>\<in\>\<cal-A\><rsub|\|U><below|\<subseteq\>|<text|[theorem:
+      <reference|manifold existence of a maximal
+      atlas>]>><around*|\<langle\>|\<cal-A\><rsub|\|U>|\<rangle\>><text|>
+    </equation*>
+
+    and as <math|p\<in\>U> and <math|p\<in\>W> we have\ 
+
+    <\equation*>
+      p\<in\>U<big|cap>W
+    </equation*>
+
+    As this is true for every <math|p\<in\>U> it follows from [definition:
+    <reference|manifold smooth function>] that\ 
+
+    <\equation*>
+      f<rsub|\|U>:U\<rightarrow\>\<bbb-R\><text| is a smooth function on
+      >\<cal-M\><rsup|m><around*|\<langle\>|U,\<cal-T\><rsub|\|U>,|\<rangle\>>
+    </equation*>
+  </proof>
+
+  Smooth functions on a differentiable manifold share some of functions of
+  class <math|C<rsup|\<infty\>>> on a normed space.
+
+  <\theorem>
+    <label|manifold smooth functions properties>Let <math|m\<in\>\<bbb-N\>>,
+    <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<b-T\>,\<cal-A\>|\<rangle\>>>
+    a <math|m>-dimensional differentiable manifold then we have:
+
+    <\enumerate>
+      <item>If <math|f:M\<rightarrow\>\<bbb-R\>> and
+      <math|g:M\<rightarrow\>\<bbb-R\>> are smooth functions on
+      <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
+      then\ 
+
+      <\equation*>
+        f+g:M\<rightarrow\>\<bbb-R\><text| defined by
+        ><around*|(|f+g|)><around*|(|p|)>=f<around*|(|p|)>+g<around*|(|p|)>
+      </equation*>
+
+      is a smooth functions on <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>.
+
+      <item>If <math|k\<in\>\<bbb-N\><text| and
+      ><around*|{|f<rsub|i>|}><rsub|i\<in\><around*|{|1,\<ldots\>,k|}>>\<subseteq\>\<bbb-R\><rsup|M>>
+      such that <math|\<forall\>i\<in\><around*|{|1,\<ldots\>,k|}>>
+      <math|f<rsub|i>:M\<rightarrow\>\<bbb-R\>> is a smooth function on
+      <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
+      then\ 
+
+      <\equation*>
+        <big|sum><rsub|i=1><rsup|k>f<rsub|i>:M\<rightarrow\>\<bbb-R\><text|
+        defined by ><around*|(|<big|sum><rsub|i=1><rsup|k>f<rsub|i>|)><around*|(|q|)>=<big|sum><rsub|i=1><rsup|k>f<rsub|i><around*|(|q|)>
+      </equation*>
+
+      is a smooth function on <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>.
+
+      <item>If <math|\<alpha\>\<in\>\<bbb-R\>> and
+      <math|f:M\<rightarrow\>\<bbb-R\>> is smooth function on
+      <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<b-T\>,\<cal-A\>|\<rangle\>>>
+      then\ 
+
+      <\equation*>
+        \<alpha\>\<cdot\>f:M\<rightarrow\>\<bbb-R\><text| defined by
+        ><around*|(|\<alpha\>\<cdot\>f|)><around*|(|p|)>=\<alpha\>\<cdot\>f<around*|(|p|)>
+      </equation*>
+
+      is a smooth function on <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<b-T\>,\<cal-A\>|\<rangle\>>>.
+
+      <item>If <math|f:M\<rightarrow\>\<bbb-R\>> and
+      <math|g:M\<rightarrow\>\<bbb-R\>> are smooth functions on
+      <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
+      then\ 
+
+      <\equation*>
+        f\<cdot\>g:M\<rightarrow\>\<bbb-R\><text| defined by
+        ><around*|(|f\<cdot\>g|)><around*|(|p|)>=f<around*|(|p|)>\<cdot\>g<around*|(|p|)>
+      </equation*>
+
+      is a smooth function on <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>.
+
+      <item><math|If:M\<rightarrow\>\<bbb-R\>> and
+      <math|g:M\<rightarrow\>\<bbb-R\>> are smooth functions on
+      <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
+      and <math|g<around*|(|M|)>\<subseteq\>\<bbb-R\>\\<around*|{|0|}>> then
+
+      <\equation*>
+        <frac|f|g>:M\<rightarrow\>\<bbb-R\><text| defined by
+        ><frac|f|g><around*|(|p|)>=<frac|f<around*|(|p|)>|g<around*|(|p|)>>
+      </equation*>
+
+      is a smooth function on <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>.
+    </enumerate>
+  </theorem>
+
+  <\proof>
+    \ TODO correct this a proof\ 
+
+    <\enumerate>
+      <item>Let <math|p\<in\>M> then, as <math|f> is a smooth function on
+      <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
+      there exists by [definition: <reference|manifold smooth function>] a
+      <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>> with <math|p\<in\>U>
+      such that\ 
+
+      <\equation*>
+        f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
+        is of class >C<rsup|\<infty\>>
+      </equation*>
+
+      As <math|g> is a smooth function on
+      <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
+      it follows from [definition: <reference|manifold smooth function>] that\ 
+
+      <\equation*>
+        g\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
+        is of class >C<rsup|\<infty\>>
+      </equation*>
+
+      Using the properties of functions of class <math|C<rsup|\<infty\>>>
+      [see theorem: <reference|diff higher order differential is linear>]
+      proves then that
+
+      <\equation>
+        <label|eq 23.83.29>f\<circ\>\<varphi\><rsup|-1>+g\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
+        is of class >C<rsup|\<infty\>>
+      </equation>
+
+      Now <math|\<forall\>x\<in\>\<varphi\><around*|(|U|)>> we have
+
+      <\eqnarray*>
+        <tformat|<table|<row|<cell|<around*|(|f\<circ\>\<varphi\><rsup|-1>+g\<circ\>\<varphi\><rsup|-1>|)><around*|(|x|)>>|<cell|=>|<cell|<around*|(|f\<circ\>\<varphi\><rsup|-1>|)><around*|(|x|)>+<around*|(|g\<circ\>\<varphi\><rsup|-1>|)><around*|(|x|)>>>|<row|<cell|>|<cell|=>|<cell|f<around*|(|\<varphi\><rsup|-1><around*|(|x|)>|)>+<around*|(|g<around*|(|\<varphi\><rsup|-1><around*|(|x|)>|)>|)>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|f+g|)><around*|(|\<varphi\><rsup|-1><around*|(|x|)>|)>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|<around*|(|f+g|)>\<circ\>\<varphi\><rsup|-1>|)><around*|(|x|)>>>>>
+      </eqnarray*>
+
+      which proves that <math|f\<circ\>\<varphi\><rsup|-1>+g\<circ\>\<varphi\>=<around*|(|f+g|)>\<circ\>\<varphi\><rsup|-1>>.
+      Substituting this in [eq: <reference|eq 23.83.29>] proves that\ 
+
+      <\equation*>
+        <around*|(|f+g|)>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
+        is of class >C<rsup|\<infty\>>
+      </equation*>
+
+      As this is true for every <math|p\<in\>M> it follows from [definition:
+      <reference|manifold smooth function>] that\ 
+
+      <\equation*>
+        f+g:M\<rightarrow\>\<bbb-R\><text| is a smooth function on
+        >\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>
+      </equation*>
+
+      <item>This is easily proved by mathematical induction. So let\ 
+
+      <\equation*>
+        S=<around*|{|k\<in\>\<bbb-N\>\|<text|If
+        ><around*|{|f<rsub|i>|}><rsub|i\<in\><around*|{|1,\<ldots\>,k|}>><text|
+        is such that >\<forall\>i\<in\><around*|{|1,\<ldots\>,k|}><text|
+        >f<rsub|i>:M\<rightarrow\>\<bbb-R\><text| is a smooth function on
+        >\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>><text|
+        then <math|<big|sum><rsub|i=1><rsup|k>f<rsub|i>> is a smooth function
+        on >\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>|}>
+        </equation*>
+
+      then we have that:
+
+      <\description>
+        <item*|<math|1\<in\>S>>Let <math|<around*|{|f<rsub|i>|}><rsub|i\<in\><around*|{|1|}>>>
+        be such that <math|f<rsub|1>:M\<rightarrow\>\<bbb-R\>> is a smooth
+        function on <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
+        then, as <math|<big|sum><rsub|i=1><rsup|1>f<rsub|i>=f<rsub|1>>, it
+        follows that <math|<big|sum><rsub|i=1><rsup|k>f<rsub|i>:M\<rightarrow\>\<bbb-R\>>
+        is a smooth function on <math|<rigid|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>>
+        which proves that <math|1\<in\>S>.
+
+        <item*|<math|k\<in\>S\<Rightarrow\>k+1\<in\>S>>Let
+        <math|<around*|{|f<rsub|i>|}><rsub|i\<in\><around*|{|1,\<ldots\>,k+1|}>>>
+        be such that <math|\<forall\>i\<in\><around*|{|1,\<ldots\>,k+1|}>>
+        <math|f<rsub|i>:M\<rightarrow\>\<bbb-R\>> is a smooth function on
+        <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>.
+        As <math|k\<in\>S> <math|<big|sum><rsub|i=1><rsup|k>f<rsub|i>> is a
+        smooth function on <math|<rigid|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>>
+        so that by (1) <math|f<rsub|k+1>+<big|sum><rsub|i=1><rsup|k>f<rsub|i>>
+        is a smooth function on <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>.
+        As <math|<big|sum><rsub|i=1><rsup|k+1>f<rsub|i>=f<rsub|k+1>+<big|sum><rsub|i=1><rsup|k>f<rsub|i>>
+        it follows that <math|<big|sum><rsub|i=1><rsup|k+1>f<rsub|i>> is a
+        smooth function on <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
+        which proves that <math|k+1\<in\>S>.
+      </description>
+
+      <item>Let <math|p\<in\>M>. As <math|f:M\<rightarrow\>\<bbb-R\>> is of
+      class it follows from [definition: <reference|manifold smooth
+      function>] that there exist a <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>>
+      with <math|p\<in\>U> such that\ 
+
+      <\equation*>
+        f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
+        is of class >C<rsup|\<infty\>>
+      </equation*>
+
+      Using [theorem: <reference|diff higher order differential is linear>]
+      it follows that\ 
+
+      <\equation*>
+        \<alpha\>\<cdot\><around*|(|f\<circ\>\<varphi\><rsup|-1>|)>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
+        is of class >C<rsup|\<infty\>>
+      </equation*>
+
+      Now <math|\<forall\>x\<in\>\<varphi\><around*|(|U|)>>
+
+      <\equation*>
+        <around*|(|\<alpha\>\<cdot\><around*|(|f\<circ\>\<varphi\><rsup|-1>|)>|)><around*|(|x|)>=\<alpha\>\<cdot\><around*|(|f\<circ\>\<varphi\><rsup|-1>|)><around*|(|x|)>=\<alpha\>\<cdot\>f<around*|(|\<varphi\><rsup|-1><around*|(|x|)>|)>=<around*|(|\<alpha\>\<cdot\>f|)><around*|(|\<varphi\><rsup|-1><around*|(|x|)>|)>=<around*|(|<around*|(|\<alpha\>\<cdot\>f|)>\<circ\>\<varphi\><rsup|-1>|)><around*|(|x|)>
+      </equation*>
+
+      from which it follows that <math|\<alpha\>\<cdot\><around*|(|f\<circ\>\<varphi\><rsup|-1>|)>=<around*|(|\<alpha\>\<cdot\>f|)>\<circ\>\<varphi\><rsup|-1>>.
+      Hence we must conclude that
+
+      <\equation*>
+        <around*|(|\<alpha\>\<cdot\>f|)>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
+        is of class >C<rsup|\<infty\>>
+      </equation*>
+
+      As this is true for every <math|p\<in\>M> it follows from [definition:
+      <reference|manifold smooth function>] that\ 
+
+      <\equation*>
+        \<alpha\>\<cdot\>f:M\<rightarrow\>\<bbb-R\><text| is a smooth
+        function on >\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>
+      </equation*>
+
+      <item>TODO Let <math|p\<in\>M> then, as <math|f> is of class
+      <math|C<rsup|q>>, there exists by [definition: <reference|manifold
+      differentiability real function>] a
+      <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>> with <math|p\<in\>U>
+      such that\ 
+
+      <\equation*>
+        f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
+        is of class >C<rsup|q>
+      </equation*>
+
+      As <math|g> is of class <math|C<rsup|q>> it follows from [theorem:
+      <reference|manifold differentiability real function (1)>] that\ 
+
+      <\equation*>
+        g\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
+        is of class >C<rsup|q>
+      </equation*>
+
+      Using [theorem: <reference|diff higher order differential of a product
+      (1)>] it follows then that\ 
+
+      <\equation>
+        <label|eq 23.84.29><around*|(|f\<circ\>\<varphi\><rsup|-1>|)>\<cdot\><around*|(|g\<circ\>\<varphi\><rsup|-1>|)>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
+        is of class >C<rsup|q>
+      </equation>
+
+      Now we have <math|\<forall\>x\<in\>\<varphi\><around*|(|U|)>> that\ 
+
+      <\eqnarray*>
+        <tformat|<table|<row|<cell|<around*|(|<around*|(|f\<circ\>\<varphi\><rsup|-1>|)>\<cdot\><around*|(|g\<circ\>\<varphi\><rsup|-1>|)>|)><around*|(|x|)>>|<cell|=>|<cell|<around*|(|<around*|(|f\<circ\>\<varphi\><rsup|-1>|)><around*|(|x|)>|)>\<cdot\><around*|(|<around*|(|g\<circ\>\<varphi\><rsup|-1>|)><around*|(|x|)>|)>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|f<around*|(|\<varphi\><rsup|-1><around*|(|x|)>|)>|)>\<cdot\><around*|(|g<around*|(|\<varphi\><rsup|-1><around*|(|x|)>|)>|)>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|f\<cdot\>g|)><around*|(|\<varphi\><rsup|-1><around*|(|x|)>|)>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|<around*|(|f\<cdot\>g|)>\<circ\>\<varphi\><rsup|-1>|)><around*|(|x|)>>>>>
+      </eqnarray*>
+
+      which proves that <math|<around*|(|f\<circ\>\<varphi\><rsup|-1>|)>\<cdot\><around*|(|g\<circ\>\<varphi\><rsup|-1>|)>=<around*|(|f\<cdot\>g|)>\<circ\>\<varphi\><rsup|-1>>.
+      Substituting this result in [eq: <reference|eq 23.84.29>] produces\ 
+
+      <\equation*>
+        <around*|(|f\<cdot\>g|)>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
+        is of class >C<rsup|q>
+      </equation*>
+
+      As this is valid for every <math|p\<in\>M> it follows from [definition:
+      <reference|manifold differentiability real function>] that\ 
+
+      <\equation*>
+        f\<cdot\>g:M\<rightarrow\>\<bbb-R\><text| is of class >C<rsup|q>
+      </equation*>
+
+      <item>Let <math|p\<in\>M> then, as <math|f> is of class
+      <math|C<rsup|q>>, there exists by [definition: <reference|manifold
+      differentiability real function>] a
+      <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>> with <math|p\<in\>U>
+      such that\ 
+
+      <\equation*>
+        f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
+        is of class >C<rsup|q>
+      </equation*>
+
+      As <math|g> is of class <math|C<rsup|q>> it follows from [theorem:
+      <reference|manifold differentiability real function (1)>] that\ 
+
+      <\equation*>
+        g\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
+        is of class >C<rsup|q>
+      </equation*>
+
+      Further we have
+
+      <\equation*>
+        <around*|(|g\<circ\>\<varphi\><rsup|-1>|)><around*|(|\<varphi\><around*|(|U|)>|)>=g<around*|(|\<varphi\><rsup|-1><around*|(|\<varphi\><around*|(|U|)>|)>|)>\<subseteq\>\<bbb-R\>\\<around*|{|0|}>
+      </equation*>
+
+      Using [theorem: <reference|diff higher order differential of quotient>]
+      it follows then that\ 
+
+      <\equation>
+        <label|eq 23.85.29><frac|f\<circ\>\<varphi\><rsup|-1>|g\<circ\>\<varphi\><rsup|-1>>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
+        is of class >C<rsup|q>
+      </equation>
+
+      Now we have <math|\<forall\>x\<in\>\<varphi\><around*|(|U|)>> that\ 
+
+      <\eqnarray*>
+        <tformat|<table|<row|<cell|<frac|f\<circ\>\<varphi\><rsup|-1>|g\<circ\>\<varphi\><rsup|-1>><around*|(|x|)>>|<cell|=>|<cell|<frac|<around*|(|f\<circ\>\<varphi\><rsup|-1>|)><around*|(|x|)>|<around*|(|g\<circ\>\<varphi\><rsup|-1>|)><around*|(|x|)>>>>|<row|<cell|>|<cell|=>|<cell|<frac|f<around*|(|\<varphi\><rsup|-1><around*|(|x|)>|)>|g<around*|(|\<varphi\><rsup|-1><around*|(|x|)>|)>>>>|<row|<cell|>|<cell|=>|<cell|<frac|f|g><around*|(|\<varphi\><rsup|-1><around*|(|x|)>|)>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|<frac|f|g>\<circ\>\<varphi\><rsup|-1>|)><around*|(|x|)>>>>>
+      </eqnarray*>
+
+      which proves that <math|<frac|f\<circ\>\<varphi\><rsup|-1>|g\<circ\>\<varphi\><rsup|-1>>=<frac|f|g>\<circ\>\<varphi\><rsup|-1>>.
+      Substituting this result in [eq: <reference|eq 23.85.29>] gives\ 
+
+      <\equation*>
+        <frac|f|g>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
+        is of class >C<rsup|q>
+      </equation*>
+
+      As this is valid for every <math|p\<in\>M> it follows from [definition:
+      <reference|manifold differentiability real function>] that\ 
+
+      <\equation*>
+        <frac|f|g>:M\<rightarrow\>\<bbb-R\><text| is of class >C<rsup|q>
+      </equation*>
+    </enumerate>
+  </proof>
 
   \;
 
@@ -4765,13 +5423,24 @@
     <associate|eq 23.8.2|<tuple|23.20|?>>
     <associate|eq 23.80.29|<tuple|23.88|?>>
     <associate|eq 23.81.29|<tuple|23.89|?>>
+    <associate|eq 23.83.29|<tuple|23.98|?>>
+    <associate|eq 23.84.29|<tuple|23.99|?>>
+    <associate|eq 23.85.29|<tuple|23.100|?>>
     <associate|eq 23.9.1|<tuple|23.23|?>>
     <associate|eq 23.9.1000|<tuple|23.9|?>>
+    <associate|eq 23.91.1|<tuple|23.91|?>>
+    <associate|eq 23.92|<tuple|23.92|?>>
+    <associate|eq 23.93|<tuple|23.93|?>>
+    <associate|eq 23.94|<tuple|23.94|?>>
+    <associate|eq 23.95|<tuple|23.95|?>>
+    <associate|eq 23.96|<tuple|23.96|?>>
+    <associate|eq 23.97|<tuple|23.97|?>>
     <associate|lemma 23.10.2|<tuple|23.19|?>>
     <associate|lemma 23.11.2|<tuple|23.20|?>>
     <associate|lemma 23.13.2|<tuple|23.21|?>>
     <associate|lemma 23.13.8|<tuple|23.16|?>>
     <associate|lemma 23.5.10|<tuple|23.6|?>>
+    <associate|lemma 23.65|<tuple|23.65|?>>
     <associate|manifold a finite dimensional vector space is a differentiable
     manifold|<tuple|23.62|?>>
     <associate|manifold a topological manifold is locally
@@ -4816,8 +5485,14 @@
     <associate|manifold singleton chart|<tuple|23.56|?>>
     <associate|manifold smooth atlas|<tuple|23.40|?>>
     <associate|manifold smooth atlas (1)|<tuple|23.41|?>>
-    <associate|manifold smooth function|<tuple|23.64|?>>
-    <associate|manifold smooth function (1)|<tuple|23.65|?>>
+    <associate|manifold smooth function|<tuple|23.67|?>>
+    <associate|manifold smooth function using a atlas|<tuple|23.64|?>>
+    <associate|manifold smooth function using a atlas (1)|<tuple|23.66|?>>
+    <associate|manifold smooth function using a maximal
+    atlas|<tuple|23.69|?>>
+    <associate|manifold smooth functions properties|<tuple|23.72|?>>
+    <associate|manifold smootness is local|<tuple|23.70|?>>
+    <associate|manifold smootness is local (1)|<tuple|23.71|?>>
     <associate|manifold sphere is a differentiable manifold|<tuple|23.61|?>>
     <associate|manifold sphere is a topological manifold|<tuple|23.17|?>>
     <associate|manifold topological|<tuple|23.3|?>>
@@ -4892,8 +5567,8 @@
       differentiable manifolds <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-20>>
 
-      <with|par-left|<quote|1tab>|23.2.3<space|2spc>Smooth real functions and
-      smooth mappings <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <with|par-left|<quote|1tab>|23.2.3<space|2spc>Smooth realvalued
+      functions <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-21>>
     </associate>
   </collection>
