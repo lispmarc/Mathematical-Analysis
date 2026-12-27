@@ -2941,11 +2941,6 @@
     maximal it follows then that <math|<around*|(|W,\<varphi\><rsub|\|W>|)>\<in\>\<cal-A\>>.
   </proof>
 
-  TODO check the next theorem, corollary (last one must be rewritten using
-  new definitions
-
-  \;
-
   Another benefit of a maximal atlas is that compatibility is preserver by
   composition with a <math|C<rsup|\<infty\>>> diffeomorphism as is shown in
   the next theorem.
@@ -4497,7 +4492,7 @@
     </equation*>
   </proof>
 
-  <subsection|Smooth realvalued functions>
+  <subsection|Smooth functions>
 
   We are now ready to define the concept of smooth functions.
 
@@ -4518,6 +4513,14 @@
       with >p\<in\>U<text| such that >f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
       is of class >C<rsup|\<infty\>>
     </equation*>
+
+    <\note>
+      Here we see the reason why for a chart
+      <math|<around*|(|U,\<varphi\>|)>> we require that
+      <math|\<varphi\><around*|(|U|)>> is a open set in
+      <math|\<bbb-R\><rsup|m>> as this is a required by the definition of
+      functions of class <math|C<rsup|\<infty\>>>.
+    </note>
   </definition>
 
   The benefit of using smooth atlasses is that smootness of a function is
@@ -4976,7 +4979,7 @@
 
   <\theorem>
     <label|manifold smooth functions properties>Let <math|m\<in\>\<bbb-N\>>,
-    <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<b-T\>,\<cal-A\>|\<rangle\>>>
+    <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
     a <math|m>-dimensional differentiable manifold then we have:
 
     <\enumerate>
@@ -5045,11 +5048,11 @@
   </theorem>
 
   <\proof>
-    \ TODO correct this a proof\ 
+    \ \ 
 
     <\enumerate>
       <item>Let <math|p\<in\>M> then, as <math|f> is a smooth function on
-      <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
+      <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>,
       there exists by [definition: <reference|manifold smooth function>] a
       <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>> with <math|p\<in\>U>
       such that\ 
@@ -5083,7 +5086,7 @@
         <tformat|<table|<row|<cell|<around*|(|f\<circ\>\<varphi\><rsup|-1>+g\<circ\>\<varphi\><rsup|-1>|)><around*|(|x|)>>|<cell|=>|<cell|<around*|(|f\<circ\>\<varphi\><rsup|-1>|)><around*|(|x|)>+<around*|(|g\<circ\>\<varphi\><rsup|-1>|)><around*|(|x|)>>>|<row|<cell|>|<cell|=>|<cell|f<around*|(|\<varphi\><rsup|-1><around*|(|x|)>|)>+<around*|(|g<around*|(|\<varphi\><rsup|-1><around*|(|x|)>|)>|)>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|f+g|)><around*|(|\<varphi\><rsup|-1><around*|(|x|)>|)>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|<around*|(|f+g|)>\<circ\>\<varphi\><rsup|-1>|)><around*|(|x|)>>>>>
       </eqnarray*>
 
-      which proves that <math|f\<circ\>\<varphi\><rsup|-1>+g\<circ\>\<varphi\>=<around*|(|f+g|)>\<circ\>\<varphi\><rsup|-1>>.
+      which proves that <math|f\<circ\>\<varphi\><rsup|-1>+g\<circ\>\<varphi\><rsup|-1>=<around*|(|f+g|)>\<circ\>\<varphi\><rsup|-1>>.
       Substituting this in [eq: <reference|eq 23.83.29>] proves that\ 
 
       <\equation*>
@@ -5109,14 +5112,14 @@
         >\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>><text|
         then <math|<big|sum><rsub|i=1><rsup|k>f<rsub|i>> is a smooth function
         on >\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>|}>
-        </equation*>
+      </equation*>
 
       then we have that:
 
       <\description>
         <item*|<math|1\<in\>S>>Let <math|<around*|{|f<rsub|i>|}><rsub|i\<in\><around*|{|1|}>>>
         be such that <math|f<rsub|1>:M\<rightarrow\>\<bbb-R\>> is a smooth
-        function on <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
+        function on <math|<rigid|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>>
         then, as <math|<big|sum><rsub|i=1><rsup|1>f<rsub|i>=f<rsub|1>>, it
         follows that <math|<big|sum><rsub|i=1><rsup|k>f<rsub|i>:M\<rightarrow\>\<bbb-R\>>
         is a smooth function on <math|<rigid|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>>
@@ -5130,7 +5133,7 @@
         As <math|k\<in\>S> <math|<big|sum><rsub|i=1><rsup|k>f<rsub|i>> is a
         smooth function on <math|<rigid|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>>
         so that by (1) <math|f<rsub|k+1>+<big|sum><rsub|i=1><rsup|k>f<rsub|i>>
-        is a smooth function on <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>.
+        is a smooth function on <math|<rigid|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>>.
         As <math|<big|sum><rsub|i=1><rsup|k+1>f<rsub|i>=f<rsub|k+1>+<big|sum><rsub|i=1><rsup|k>f<rsub|i>>
         it follows that <math|<big|sum><rsub|i=1><rsup|k+1>f<rsub|i>> is a
         smooth function on <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
@@ -5177,23 +5180,24 @@
         function on >\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>
       </equation*>
 
-      <item>TODO Let <math|p\<in\>M> then, as <math|f> is of class
-      <math|C<rsup|q>>, there exists by [definition: <reference|manifold
-      differentiability real function>] a
+      <item>Let <math|p\<in\>M> then, as <math|f> <text| is a smooth function
+      on >\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>,
+      there exists by [definition: <reference|manifold smooth function>] a
       <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>> with <math|p\<in\>U>
       such that\ 
 
       <\equation*>
         f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
-        is of class >C<rsup|q>
+        is of class >C<rsup|\<infty\>>
       </equation*>
 
-      As <math|g> is of class <math|C<rsup|q>> it follows from [theorem:
-      <reference|manifold differentiability real function (1)>] that\ 
+      As <math|g><math|<text| is a smooth function on
+      >\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
+      it follows from [definition: <reference|manifold smooth function>] that\ 
 
       <\equation*>
         g\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
-        is of class >C<rsup|q>
+        is of class >C<rsup|\<infty\>>
       </equation*>
 
       Using [theorem: <reference|diff higher order differential of a product
@@ -5201,7 +5205,7 @@
 
       <\equation>
         <label|eq 23.84.29><around*|(|f\<circ\>\<varphi\><rsup|-1>|)>\<cdot\><around*|(|g\<circ\>\<varphi\><rsup|-1>|)>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
-        is of class >C<rsup|q>
+        is of class >C<rsup|\<infty\>>
       </equation>
 
       Now we have <math|\<forall\>x\<in\>\<varphi\><around*|(|U|)>> that\ 
@@ -5215,19 +5219,20 @@
 
       <\equation*>
         <around*|(|f\<cdot\>g|)>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
-        is of class >C<rsup|q>
+        is of class >C<rsup|\<infty\>>
       </equation*>
 
       As this is valid for every <math|p\<in\>M> it follows from [definition:
-      <reference|manifold differentiability real function>] that\ 
+      <reference|manifold smooth function>] that\ 
 
       <\equation*>
-        f\<cdot\>g:M\<rightarrow\>\<bbb-R\><text| is of class >C<rsup|q>
+        f\<cdot\>g:M\<rightarrow\>\<bbb-R\><text| is of class
+        >C<rsup|\<circ\>>
       </equation*>
 
-      <item>Let <math|p\<in\>M> then, as <math|f> is of class
-      <math|C<rsup|q>>, there exists by [definition: <reference|manifold
-      differentiability real function>] a
+      <item>Let <math|p\<in\>M> then, as <math|f><math|<text| is a smooth
+      function on >\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>,
+      there exists by [definition: <reference|manifold smooth function>] a
       <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\>> with <math|p\<in\>U>
       such that\ 
 
@@ -5236,18 +5241,19 @@
         is of class >C<rsup|q>
       </equation*>
 
-      As <math|g> is of class <math|C<rsup|q>> it follows from [theorem:
-      <reference|manifold differentiability real function (1)>] that\ 
+      As <math|g><math|<text| is a smooth function on
+      >\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>
+      it follows from [definition: <reference|manifold smooth function>] that\ 
 
       <\equation*>
         g\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
-        is of class >C<rsup|q>
+        is of class >C<rsup|\<infty\>>
       </equation*>
 
       Further we have
 
       <\equation*>
-        <around*|(|g\<circ\>\<varphi\><rsup|-1>|)><around*|(|\<varphi\><around*|(|U|)>|)>=g<around*|(|\<varphi\><rsup|-1><around*|(|\<varphi\><around*|(|U|)>|)>|)>\<subseteq\>\<bbb-R\>\\<around*|{|0|}>
+        <around*|(|g\<circ\>\<varphi\><rsup|-1>|)><around*|(|\<varphi\><around*|(|U|)>|)>=g<around*|(|\<varphi\><rsup|-1><around*|(|\<varphi\><around*|(|U|)>|)>|)>=g<around*|(|U|)>\<subseteq\>g<around*|(|M|)>\<subseteq\>\<bbb-R\>\\<around*|{|0|}>
       </equation*>
 
       Using [theorem: <reference|diff higher order differential of quotient>]
@@ -5255,7 +5261,7 @@
 
       <\equation>
         <label|eq 23.85.29><frac|f\<circ\>\<varphi\><rsup|-1>|g\<circ\>\<varphi\><rsup|-1>>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
-        is of class >C<rsup|q>
+        is of class >C<rsup|\<infty\>>
       </equation>
 
       Now we have <math|\<forall\>x\<in\>\<varphi\><around*|(|U|)>> that\ 
@@ -5269,17 +5275,886 @@
 
       <\equation*>
         <frac|f|g>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><text|
-        is of class >C<rsup|q>
+        is of class >C<rsup|\<infty\>>
       </equation*>
 
       As this is valid for every <math|p\<in\>M> it follows from [definition:
-      <reference|manifold differentiability real function>] that\ 
+      <reference|manifold smooth function>] that\ 
 
       <\equation*>
-        <frac|f|g>:M\<rightarrow\>\<bbb-R\><text| is of class >C<rsup|q>
+        <frac|f|g>:M\<rightarrow\>\<bbb-R\><text| is of class
+        >C<rsup|\<infty\>>
       </equation*>
     </enumerate>
   </proof>
+
+  <subsection|Smooth mappings between differentiable manifolds>
+
+  We extend now the definition of smooth functions
+  <math|f:M\<rightarrow\>\<bbb-R\>> on a manifold to smooth mappings
+  <math|f:M\<rightarrow\>N> between two mappings.
+
+  <\definition>
+    <label|manifold smooth mapping>Let <math|n,m\<in\>\<bbb-N\>>,
+    <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>
+    a <math|m>-dimensional differentiable manifold,
+    <math|\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>
+    a <math|n>-dimensional differentiable manifold then a mapping
+    <math|f:M\<rightarrow\>N> is a smooth mapping between
+    <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>
+    and <math|\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>
+    iff\ 
+
+    <\equation*>
+      \<forall\>p\<in\>M<text| >\<exists\><around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><rsub|M><text|
+      with >p\<in\>U<infix-and>\<exists\><around*|(|V,\<psi\>|)>\<in\>\<cal-T\><rsub|N><text|
+      with >f<around*|(|p|)>\<in\>V<text| and >f<around*|(|U|)>\<subseteq\>V
+    </equation*>
+
+    such that\ 
+
+    <\equation*>
+      \<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+      is of class >C<rsup|\<infty\>>
+    </equation*>
+
+    <\note>
+      As <math|<around*|(|\<varphi\><rsup|-1>|)><around*|(|\<varphi\><around*|(|U|)>|)><below|=|<text|[theorem:
+      <reference|function inverse image preimage>]>>U\<subseteq\>M> it
+      follows from [theorem: <reference|function composition of functions is
+      a fucntion (1)>] that <math|<rigid|f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>N>>
+      is a well defined function. Further as
+
+      <\equation*>
+        <around*|(|f\<circ\>\<varphi\><rsup|-1>|)><around*|(|\<varphi\><around*|(|U|)>|)>=f<around*|(|<around*|(|\<varphi\><rsup|-1>|)><around*|(|\<varphi\><around*|(|U|)>|)>|)><below|=|<text|[theorem:
+        <reference|function inverse image
+        preimage>]>>f<around*|(|U|)>\<subseteq\>V
+      </equation*>
+
+      it follows from [theorem: <reference|function composition of functions
+      is a fucntion (1)>] that <math|\<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>=\<psi\>\<circ\><around*|(|f\<circ\>\<varphi\><rsup|-1>|)>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><rsup|n>>
+      is a well defined function.
+
+      <\note>
+        Here we see the reason why for a chart
+        <math|<around*|(|U,\<varphi\>|)>> we require that
+        <math|\<varphi\><around*|(|U|)>> is a open set in
+        <math|\<bbb-R\><rsup|m>> as this is a required by the definition of
+        functions of class <math|C<rsup|\<infty\>>>.
+      </note>
+
+      <\convention>
+        Up to now in this book function and mappings are synonyms. From here
+        on we use the conventions that is used in most books about
+        differentiable manifolds. The term <with|font-series|bold|smooth
+        function> is reserved for functions <math|f:M\<rightarrow\>\<bbb-R\>>
+        that are smooth functions on <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>
+        and <with|font-series|bold|smooth mapping> is reserverd for mappings
+        <math|f:M\<rightarrow\>N> which are a smooth mapping between
+        <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>
+        and <math|\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>.
+      </convention>
+    </note>
+  </definition>
+
+  Every smooth mapping is automatically a continuous mapping.
+
+  <\theorem>
+    <label|manifold smooth mappings are continuous>Let
+    <math|n,m\<in\>\<bbb-N\>>, <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>
+    a <math|m>-dimensional differentiable manifold,
+    <math|\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>
+    a <math|n>-dimensional differentiable manifold then if\ 
+
+    <\equation*>
+      f:M\<rightarrow\>N<text| is a smooth mapping between
+      >\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>><text|
+      and >\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>
+    </equation*>
+
+    then\ 
+
+    <\equation*>
+      f:M\<rightarrow\>N<text| is continuous>
+    </equation*>
+  </theorem>
+
+  <\proof>
+    Let <math|p\<in\>M> then there exists a
+    <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><rsub|M>> with
+    <math|p\<in\>U> and a <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\><rsub|N>>
+    with <math|f<around*|(|p|)>\<in\>V> and
+    <math|f<around*|(|U|)>\<subseteq\>V> such that\ 
+
+    <\equation*>
+      \<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+      is of class >C<rsup|\<infty\>>
+    </equation*>
+
+    hence by [theorem: <reference|diff C^n and C^m>]
+    <math|\<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>> is of class
+    <math|C<rsup|0>> or\ 
+
+    <\equation*>
+      \<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+      is continuous>
+    </equation*>
+
+    As <math|\<varphi\>:U\<rightarrow\>\<varphi\><around*|(|U|)>> and
+    <math|\<psi\>:\<psi\><around*|(|V|)>\<rightarrow\>\<psi\><around*|(|V|)>>
+    are homeomorphism it follows that <math|\<varphi\>:U\<rightarrow\>\<varphi\><around*|(|U|)>>
+    is continuous and <math|\<psi\><rsup|-1>:\<psi\><around*|(|V|)>\<rightarrow\>V>
+    is continuous. Further\ 
+
+    <\equation*>
+      <around*|(|\<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>|)><around*|(|\<varphi\><around*|(|U|)>|)>=\<psi\><around*|(|f<around*|(|\<varphi\><around*|(|<around*|(|\<varphi\><rsup|-1>|)><around*|(|U|)>|)>|)>|)><below|=|<text|[theorem:
+      <reference|function inverse image preimage>]>>\<psi\><around*|(|f<around*|(|U|)>|)>\<subseteq\>\<psi\><around*|(|V|)>
+    </equation*>
+
+    so that by [theorem: <reference|continuity composition>]\ 
+
+    <\equation*>
+      \<psi\><rsup|-1>\<circ\><around*|(|\<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>|)>\<circ\>\<varphi\>:U\<rightarrow\>V<text|
+      is continuous>
+    </equation*>
+
+    As <math|\<forall\>q\<in\>U> we have that\ 
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|<around*|(|\<psi\><rsup|-1>\<circ\><around*|(|\<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>|)>\<circ\>\<varphi\>|)><around*|(|q|)>>|<cell|=>|<cell|\<psi\><rsup|-1><around*|(|\<psi\><around*|(|f<around*|(|\<varphi\><rsup|-1><around*|(|\<varphi\><around*|(|q|)>|)>|)>|)>|)>>>|<row|<cell|>|<cell|=>|<cell|\<psi\><rsup|-1><around*|(|\<psi\><around*|(|f<around*|(|q|)>|)>|)>>>|<row|<cell|>|<cell|=>|<cell|f<around*|(|q|)>>>|<row|<cell|>|<cell|<below|=|x\<in\>U>>|<cell|f<rsub|\|U><around*|(|q|)>>>>>
+    </eqnarray*>
+
+    it follows that <math|f<rsub|\|U>=\<psi\><rsup|-1>\<circ\><around*|(|\<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>|)>\<circ\>\<varphi\>>
+    so that <math|f<rsub|\|U>:U\<rightarrow\>V<text| is continuous.>> As
+    <math|p\<in\>U> it follows that <math|f<rsub|\|U>> is continuous at
+    <math|p>. Hence, as <math|U> is open, it follows from [theorem:
+    <reference|continuity and subspace topology (3)>] that <math|f> is
+    continuous at <math|p>. As this is true for every <math|p\<in\>M> it
+    follows that\ 
+
+    <\equation*>
+      f:M\<rightarrow\>N<text| is continuous>
+    </equation*>
+  </proof>
+
+  We can now proof the following equivalent definition of smooth mappings
+  between manifolds.
+
+  <\theorem>
+    <label|manifold smooth mappings equivalences>Let
+    <math|n,m\<in\>\<bbb-N\>>, <math|\<cal-M\><rsup|m><around*|\<langle\>|<rsup|>M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>
+    a <math|m>-dimensional differentiable manifold,
+    <math|<rigid|\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|)>>>
+    a <math|n>-dimensional differentiable manifold and
+    <math|f:M\<rightarrow\>N> a mapping then we have the following
+    equivalences:\ 
+
+    <\enumerate>
+      <item><math|f:M\<rightarrow\>N> is a smooth mapping between
+      <math|\<cal-M\><rsup|m><around*|\<langle\>|<rsup|>M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>
+      and <math|\<cal-M\><rsup|n><around*|\<langle\>|<rsup|>N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>.
+
+      <item><math|f> is continuous and <math|\<forall\><around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><rsub|M>>,
+      <math|\<forall\><around*|(|V,\<psi\>|)>\<in\>\<cal-A\><rsub|N>> with
+      <math|f<around*|(|U|)>\<subseteq\>V> we have that
+
+      <\equation*>
+        \<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+        is of class >C<rsup|\<infty\>>
+      </equation*>
+
+      <item><math|f> is continuous and there exist a smooth atlas
+      <math|\<cal-B\><rsub|M>\<subseteq\>\<cal-A\><rsub|M>> on
+      <math|<around*|\<langle\>|M,\<cal-T\><rsub|M>|\<rangle\>>> and a smooth
+      atlas <math|\<cal-B\><rsub|N>\<subseteq\>\<cal-A\><rsub|N>> such that
+      <math|\<forall\><around*|(|U,\<varphi\>|)>\<in\>\<cal-B\><rsub|M>>,
+      <math|\<forall\><around*|(|V,\<psi\>|)>\<in\>\<cal-B\><rsub|N>> with
+      <math|f<around*|(|U|)>\<subseteq\>V> we have that
+
+      <\equation*>
+        \<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+        is of class >C<rsup|r>
+      </equation*>
+    </enumerate>
+
+    <\note>
+      As <math|<around*|(|\<varphi\><rsup|-1>|)><around*|(|\<varphi\><around*|(|U|)>|)><below|=|<text|[theorem:
+      <reference|function inverse image preimage>]>>U\<subseteq\>M>
+      <math|f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|Y|)>\<rightarrow\>N>
+      is a valid function [see theorem: <reference|function composition of
+      functions is a fucntion (1)>]. Further
+      <math|<around*|(|f\<circ\>\<varphi\><rsup|-1>|)><around*|(|\<varphi\><around*|(|U|)>|)>=f<around*|(|<around*|(|\<varphi\><rsup|-1>|)><around*|(|\<varphi\><around*|(|U|)>|)>|)><below|=|<text|[theorem:
+      <reference|function inverse image preimage>]>>f<around*|(|U|)>\<subseteq\>V>
+      so that \ <rigid|<math|\<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><rsup|n>>>
+      is a well defined function.
+    </note>
+  </theorem>
+
+  <\proof>
+    \ 
+
+    <\description>
+      <item*|<math|1\<Rightarrow\>2>>Let <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><rsub|M>>,
+      <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\><rsub|N>> with
+      <math|f<around*|(|U|)>\<subseteq\>V> and consider the function
+
+      <\equation*>
+        \<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><rsup|n>
+      </equation*>
+
+      Let <math|x\<in\>\<varphi\><around*|(|U|)>> then there exist a
+      <math|p\<in\>U> such that <math|x=\<varphi\><around*|(|p|)>>. As
+      <math|f:M\<rightarrow\>N> is a smooth mapping there exist a
+      <math|<around*|(|U<rprime|'>,\<varphi\><rprime|'>|)>\<in\>\<cal-A\><rsub|M>>
+      with <math|p\<in\>U<rprime|'>> and a
+      <math|<around*|(|V<rprime|'>,\<psi\><rprime|'>|)>\<in\>\<cal-A\><rsub|N>>
+      with <math|f<around*|(|p|)>\<in\>V<rprime|'>> and
+      <math|f<around*|(|U<rprime|'>|)>\<subseteq\>V<rprime|'>> such that\ 
+
+      <\equation>
+        <label|eq 23.69.14>\<psi\><rprime|'>\<circ\>f\<circ\><around*|(|\<varphi\><rprime|'>|)><rsup|-1>:\<varphi\><rprime|'><around*|(|U<rprime|'>|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+        is of class >C<rsup|\<infty\>>
+      </equation>
+
+      Take <math|W=U<big|cap>U<rprime|'>> and <math|X=V<rprime|'><big|cap>V>
+      then we have <math|p\<in\>U<big|cap>U<rprime|'>=W>,
+      <math|f<around*|(|W|)>\<subseteq\>f<around*|(|U|)>\<subseteq\>V> and
+      <math|f<around*|(|W|)>\<subseteq\>f<around*|(|U<rprime|'>|)>\<subseteq\>V<rprime|'>>
+      so that\ 
+
+      <\equation>
+        <label|eq 23.70.14>p\<in\>W<text|,
+        >f<around*|(|p|)>\<in\>f<around*|(|W|)><text|,
+        >f<around*|(|W|)>\<subseteq\>X<text| and, as
+        >x=\<varphi\><around*|(|p|)><text|, >x\<in\>\<varphi\><around*|(|W|)>
+      </equation>
+
+      Further, as <math|U,U<rprime|'>\<in\>\<cal-T\><rsub|M>\<Rightarrow\>W=U<big|cap>U<rprime|'>\<in\>\<cal-T\><rsub|M>>,
+      it follows from [lemma: <reference|lemma 23.5.10>] that
+
+      <\equation>
+        <label|eq 23.71.14>\<varphi\><rprime|'><around*|(|W|)>\<in\>\<cal-T\><rsub|\<bbb-R\><rsup|m>>
+      </equation>
+
+      From [corollary: <reference|diff class C^n sub-sets>] together with
+      [eq: <reference|eq 23.69.14>] it follows that
+
+      <\equation>
+        <label|eq 23.72.14><around*|(|\<psi\><rprime|'>\<circ\>f\<circ\><around*|(|\<varphi\><rprime|'>|)><rsup|-1>|)><rsub|\|\<varphi\><rprime|'><around*|(|W|)>>:\<varphi\><rprime|'><around*|(|W|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+        is of class >C<rsup|\<infty\>>
+      </equation>
+
+      As <math|<around*|(|U,\<varphi\>|)>,<around*|(|U<rprime|'>,\<varphi\><rprime|'>|)>\<in\>\<cal-A\><rsub|M>>
+      a smooth atlas on <math|<around*|\<langle\>|M,\<cal-T\><rsub|M>|\<rangle\>>>
+      it follows that <math|<around*|(|U,\<varphi\>|)>> is compatible with
+      <math|<around*|(|U<rprime|'>,\<varphi\><rprime|'>|)>> so that
+
+      <\equation*>
+        \<varphi\><rprime|'>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>U<rprime|'>|)>=\<varphi\><around*|(|W|)>\<rightarrow\>\<varphi\><rprime|'><around*|(|W|)><text|
+        is a diffeomorphism of class >C<rsup|\<infty\>>
+      </equation*>
+
+      so that\ 
+
+      <\equation>
+        <label|eq 23.73.14>\<varphi\><rprime|'>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>U<rprime|'>|)>=\<varphi\><around*|(|W|)>\<rightarrow\>\<varphi\><rprime|'><around*|(|W|)><text|
+        is of class >C<rsup|\<infty\>>
+      </equation>
+
+      Using the chain rule [see theorem: <reference|diff chain rule higher
+      order class>] on [eqs: <reference|eq 23.72.14>, <reference|eq
+      23.73.14>] it follows that\ 
+
+      <\equation>
+        <label|eq 23.74.14><around*|(|\<psi\><rprime|'>\<circ\>f\<circ\><around*|(|\<varphi\><rprime|'>|)><rsup|-1>|)><rsub|\|\<varphi\><rprime|'><around*|(|W|)>>\<circ\><around*|(|\<varphi\><rprime|'>\<circ\>\<varphi\><rsup|-1>|)>:\<varphi\><around*|(|W|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+        is of class >C<rsup|\<infty\>>
+      </equation>
+
+      Given that <math|<around*|(|V,\<psi\>|)>>,
+      <math|<around*|(|V<rprime|'>,\<psi\><rprime|'>|)>\<in\>\<cal-A\><rsub|N>>
+      a smooth atlas on <math|<around*|\<langle\>|N,\<cal-T\><rsub|N>|\<rangle\>>>
+      it follows that <math|<around*|(|V,\<psi\>|)>> is compatible with
+      <math|<around*|(|V<rprime|'>,\<psi\><rprime|'>|)>>. Hence we have that\ 
+
+      <\equation*>
+        \<psi\>\<circ\><around*|(|\<psi\><rprime|'>|)><rsup|-1>:\<psi\><rprime|'><around*|(|V<big|cap>V<rprime|'>|)>=\<psi\><rprime|'><around*|(|X|)>\<rightarrow\>\<psi\><around*|(|V<big|cap>V<rprime|'>|)>=\<psi\><around*|(|X|)><text|
+        is a diffeomorphism of class >C<rsup|\<infty\>>
+      </equation*>
+
+      hence\ 
+
+      <\equation>
+        <label|eq 23.75.14>\<psi\>\<circ\><around*|(|\<psi\><rprime|'>|)><rsup|-1>:\<psi\><rprime|'><around*|(|X|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+        is of class >C<rsup|\<infty\>>
+      </equation>
+
+      Now\ 
+
+      <\eqnarray*>
+        <tformat|<table|<row|<cell|<around*|(|<around*|(|\<psi\><rprime|'>\<circ\>f\<circ\><around*|(|\<varphi\><rprime|'>|)><rsup|-1>|)><rsub|\|\<varphi\><rprime|'><around*|(|W|)>>\<circ\><around*|(|\<varphi\><rprime|'>\<circ\>\<varphi\><rsup|-1>|)>|)><around*|(|\<varphi\><around*|(|W|)>|)>>|<cell|=>|<cell|>>|<row|<cell|<around*|(|\<psi\><rprime|'>\<circ\>f\<circ\><around*|(|\<varphi\><rprime|'>|)><rsup|-1>|)><rsub|\|\<varphi\><rprime|'><around*|(|W|)>><around*|(|<around*|(|\<varphi\><rprime|'>\<circ\>\<varphi\><rsup|-1>|)><around*|(|\<varphi\><around*|(|W|)>|)>|)>>|<cell|=>|<cell|>>|<row|<cell|<around*|(|\<psi\><rprime|'>\<circ\>f\<circ\><around*|(|\<varphi\><rprime|'>|)><rsup|-1>|)><rsub|\|\<varphi\><rprime|'><around*|(|W|)>><around*|(|\<varphi\><rprime|'><around*|(|<around*|(|\<varphi\><rsup|-1>|)><around*|(|\<varphi\><around*|(|W|)>|)>|)>|)>>|<cell|<below|=|<text|[theorem:
+        <reference|function inverse image
+        preimage>]>>>|<cell|>>|<row|<cell|<around*|(|\<psi\><rprime|'>\<circ\>f\<circ\><around*|(|\<varphi\><rprime|'>|)><rsup|-1>|)><rsub|\|\<varphi\><rprime|'><around*|(|W|)>><around*|(|\<varphi\><rprime|'><around*|(|W|)>|)>>|<cell|<below|=|<text|[theorem:
+        <reference|function restricted function
+        properties>]>>>|<cell|>>|<row|<cell|<around*|(|\<psi\><rprime|'>\<circ\>f\<circ\><around*|(|\<varphi\><rprime|'>|)><rsup|-1>|)><around*|(|\<varphi\><rprime|'><around*|(|W|)>|)>>|<cell|=>|<cell|>>|<row|<cell|\<psi\><rprime|'><around*|(|f<around*|(|<around*|(|\<varphi\><rprime|'>|)><rsup|-1><around*|(|\<varphi\><rprime|'><around*|(|W|)>|)>|)>|)>>|<cell|<below|=|<text|[theorem:
+        <reference|function inverse image
+        preimage>]>>>|<cell|>>|<row|<cell|\<psi\><rprime|'><around*|(|f<around*|(|W|)>|)>>|<cell|<below|\<subseteq\>|<text|[eq:
+        <reference|eq 23.70.14>]>>>|<cell|>>|<row|<cell|\<psi\><rprime|'><around*|(|X|)>>|<cell|>|<cell|>>>>
+      </eqnarray*>
+
+      which proves that
+
+      <\equation*>
+        <around*|(|<around*|(|\<psi\><rprime|'>\<circ\>f\<circ\><around*|(|\<varphi\><rprime|'>|)><rsup|-1>|)><rsub|\|\<varphi\><rprime|'><around*|(|W|)>>\<circ\><around*|(|\<varphi\><rprime|'>\<circ\>\<varphi\><rsup|-1>|)>|)><around*|(|\<varphi\><around*|(|W|)>|)>\<subseteq\>\<psi\><rprime|'><around*|(|X|)>
+      </equation*>
+
+      Using the above together with [eqs: <reference|eq 23.74.14>,
+      <reference|eq 23.75.14>] allows us to use the chain rule [see theorem:
+      <reference|diff chain rule higher order class>] to prove that\ 
+
+      <\equation>
+        <label|eq 23.76.14><around*|(|\<psi\>\<circ\><around*|(|\<psi\><rprime|'>|)><rsup|-1>|)>\<circ\><around*|(|<around*|(|\<psi\><rprime|'>\<circ\>f\<circ\><around*|(|\<varphi\><rprime|'>|)><rsup|-1>|)><rsub|\|\<varphi\><rprime|'><around*|(|W|)>>\<circ\><around*|(|\<varphi\><rprime|'>\<circ\>\<varphi\><rsup|-1>|)>|)>:\<varphi\><around*|(|W|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+        is of class >C<rsup|\<infty\>>
+      </equation>
+
+      Let <math|y\<in\>\<varphi\><around*|(|W|)>> then we have\ 
+
+      <\eqnarray*>
+        <tformat|<table|<row|<cell|<around*|(|<around*|(|\<psi\>\<circ\><around*|(|\<psi\><rprime|'>|)><rsup|-1>|)>\<circ\><around*|(|<around*|(|\<psi\><rprime|'>\<circ\>f\<circ\><around*|(|\<varphi\><rprime|'>|)><rsup|-1>|)><rsub|\|\<varphi\><rprime|'><around*|(|W|)>>\<circ\><around*|(|\<varphi\><rprime|'>\<circ\>\<varphi\><rsup|-1>|)>|)>|)><around*|(|y|)>>|<cell|=>|<cell|>>|<row|<cell|<around*|(|\<psi\>\<circ\><around*|(|\<psi\><rprime|'>|)><rsup|-1>|)><around*|(|<around*|(|\<psi\><rprime|'>\<circ\>f\<circ\><around*|(|\<varphi\><rprime|'>|)><rsup|-1>|)><rsub|\|\<varphi\><rprime|'><around*|(|W|)>><around*|(|<around*|(|\<varphi\><rprime|'>\<circ\>\<varphi\><rsup|-1>|)><around*|(|y|)>|)>|)>>|<cell|=>|<cell|>>|<row|<cell|<around*|(|\<psi\>\<circ\><around*|(|\<psi\><rprime|'>|)><rsup|-1>|)><around*|(|<around*|(|\<psi\><rprime|'>\<circ\>f\<circ\><around*|(|\<varphi\><rprime|'>|)><rsup|-1>|)><rsub|><around*|(|<around*|(|\<varphi\><rprime|'>\<circ\>\<varphi\><rsup|-1>|)><around*|(|y|)>|)>|)>>|<cell|=>|<cell|>>|<row|<cell|<around*|(|\<psi\>\<circ\><around*|(|\<psi\><rprime|'>|)><rsup|-1>|)><around*|(|<around*|(|\<psi\><rprime|'>\<circ\>f\<circ\><around*|(|\<varphi\><rprime|'>|)><rsup|-1>|)><rsub|><around*|(|\<varphi\><rprime|'><around*|(|\<varphi\><rsup|-1><around*|(|y|)>|)>|)>|)>>|<cell|=>|<cell|>>|<row|<cell|<around*|(|\<psi\>\<circ\><around*|(|\<psi\><rprime|'>|)><rsup|-1>|)><around*|(|\<psi\><rprime|'><around*|(|f<around*|(|<around*|(|\<varphi\><rprime|'>|)><rsup|-1><around*|(|\<varphi\><rprime|'><around*|(|\<varphi\><rsup|-1><around*|(|y|)>|)>|)>|)>|)>|)>>|<cell|=>|<cell|>>|<row|<cell|<around*|(|\<psi\>\<circ\><around*|(|\<psi\><rprime|'>|)><rsup|-1>|)><around*|(|\<psi\><rprime|'><around*|(|f<around*|(|\<varphi\><rsup|-1><around*|(|y|)>|)>|)>|)>>|<cell|=>|<cell|>>|<row|<cell|\<psi\><around*|(|<around*|(|\<psi\><rprime|'>|)><rsup|-1><around*|(|\<psi\><rprime|'><around*|(|f<around*|(|\<varphi\><rsup|-1><around*|(|y|)>|)>|)>|)>|)>>|<cell|=>|<cell|>>|<row|<cell|\<psi\><around*|(|f<around*|(|\<varphi\><rsup|-1><around*|(|y|)>|)>|)>>|<cell|=>|<cell|>>|<row|<cell|<around*|(|\<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>|)><around*|(|y|)>>|<cell|<below|=|y\<in\>\<varphi\><around*|(|W|)>>>|<cell|>>|<row|<cell|<around*|(|\<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|W|)>>>|<cell|>|<cell|>>>>
+      </eqnarray*>
+
+      which proves that
+
+      <\equation*>
+        <around*|(|\<psi\>\<circ\><around*|(|\<psi\><rprime|'>|)><rsup|-1>|)>\<circ\><around*|(|<around*|(|\<psi\><rprime|'>\<circ\>f\<circ\><around*|(|\<varphi\><rprime|'>|)><rsup|-1>|)><rsub|\|\<varphi\><rprime|'><around*|(|W|)>>\<circ\><around*|(|\<varphi\><rprime|'>\<circ\>\<varphi\><rsup|-1>|)>|)>=<around*|(|\<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|W|)>>
+      </equation*>
+
+      hence using [eq: <reference|eq 23.76.14>] it follows that\ 
+
+      <\equation>
+        <label|eq 23.77.14><around*|(|\<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|W|)>>:\<varphi\><around*|(|W|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+        is of class >C<rsup|\<infty\>>
+      </equation>
+
+      To summarize [eqs: <reference|eq 23.71.14>, <reference|eq 23.77.14>] we
+      found for every <math|x\<in\>\<varphi\><around*|(|U|)>> a open set
+      <math|\<varphi\><around*|(|W|)>\<subseteq\>\<varphi\><around*|(|U|)>>
+      such that\ 
+
+      <\equation*>
+        <around*|(|\<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|W|)>>:\<varphi\><around*|(|W|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+        is of class >C<rsup|\<infty\>>
+      </equation*>
+
+      Hence using [theorem: <reference|diff higher order class condition>] it
+      follows that\ 
+
+      <\equation*>
+        \<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+        is of class >C<rsup|\<infty\>>
+      </equation*>
+
+      As this is true <math|\<forall\><around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><rsub|M>,\<forall\><around*|(|V,\<psi\>|)>\<in\>\<cal-A\><rsub|N>>
+      with <math|f<around*|(|U|)>\<subseteq\>V> and <math|f> is continuous by
+      [theorem: <reference|manifold smooth mappings are continuous>] (2)
+      follows.
+
+      <item*|<math|2\<Rightarrow\>3>>Take
+      <math|\<cal-B\><rsub|M>=\<cal-A\><rsub|M>> and
+      <math|\<cal-B\><rsub|N>=\<cal-A\><rsub|N>> then (3) follows from (2)
+
+      <item*|<math|3\<Rightarrow\>1>>Assume that there exist a smooth atlas
+      <math|\<cal-B\><rsub|M>> on <math|<around*|\<langle\>|M,\<cal-T\><rsub|M>|\<rangle\>>>
+      and a smooth atlas <math|\<cal-B\><rsub|N>> on
+      <math|<around*|\<langle\>|N,\<cal-T\><rsub|N>|\<rangle\>>> with
+      <math|\<cal-B\><rsub|M>\<subseteq\>\<cal-A\><rsub|M>> and
+      <math|\<cal-B\><rsub|N>\<subseteq\>\<cal-A\><rsub|N>> such that
+
+      <\equation>
+        <label|eq 23.78.14>\<forall\>*<around*|(|U,\<varphi\>|)>\<in\>\<cal-B\><rsub|M>,\<forall\><around*|(|V,\<psi\>|)>\<in\>\<cal-B\><rsub|N><text|
+        with >f<around*|(|U|)>\<subseteq\>V<text|
+        >\<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+        is of class >C<rsup|\<infty\>>
+      </equation>
+
+      Let <math|p\<in\>M> then as <math|\<cal-B\><rsub|M>> is a smooth atlas
+      there exist a <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-B\><rsub|M>\<subseteq\>\<cal-A\><rsub|M>>
+      such that <math|p\<in\>U>, likewise, as <math|f<around*|(|p|)>\<in\>N>,
+      there exist a <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-B\><rsub|N>\<subseteq\>\<cal-A\><rsub|N>>
+      with <math|f<around*|(|p|)>\<in\>V>. As <math|f> is continuous
+      <math|f<rsup|-1><around*|(|V|)>\<in\>\<cal-T\><rsub|M>> so that
+      <math|U<big|cap>f<rsup|-1><around*|(|V|)>\<in\>\<cal-T\><rsub|M>>.
+      Using [theorem: <reference|manifold maximum atlas and sub charts>] it
+      follows
+
+      <\equation*>
+        <around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>,\<varphi\><rsub|\|U<big|cap>f<rsup|-1><around*|(|V|)>>|)>\<in\>\<cal-A\><rsub|M>.
+      </equation*>
+
+      Take <math|<rigid|<around*|(|W,\<gamma\>|)>=<around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>,\<varphi\><rsub|\|U<big|cap>f<rsup|-1><around*|(|V|)>>|)>>>
+      then <math|<around*|(|W,\<gamma\>|)>\<in\>\<cal-A\><rsub|M>>,
+      <math|p\<in\>W> [as <math|p\<in\>U>,
+      <math|f<around*|(|p|)>\<in\>V\<Rightarrow\><rigid|p\<in\>f<rsup|-1><around*|(|V|)>>>]
+      and <math|f<around*|(|W|)>=f<around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>\<subseteq\>f<around*|(|f<rsup|-1><around*|(|V|)>|)>\<subseteq\>V>.
+      Hence using [eq: <reference|eq 23.78.14>]\ 
+
+      <\equation*>
+        \<psi\>\<circ\>f\<circ\>\<gamma\><rsup|-1>:\<gamma\><around*|(|W|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+        is of class >C<rsup|\<infty\>>
+      </equation*>
+
+      As this is true for every <math|p\<in\>M> we have by definition that\ 
+
+      <\equation*>
+        f<text| is a >C<rsup|r><text| mapping>
+      </equation*>
+    </description>
+  </proof>
+
+  TODO
+
+  <\theorem>
+    <label|manifold smooth mappings equivalences (1)>Let
+    <math|n,m\<in\>\<bbb-N\>>, <math|\<cal-M\><rsup|m><around*|\<langle\>|<rsup|>M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>
+    a <math|m>-dimensional differentiable manifold,
+    <math|<rigid|\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|)>>>
+    a <math|n>-dimensional differentiable manifold and
+    <math|f:M\<rightarrow\>N> a mapping then we have that the following are
+    equivalent:\ 
+
+    <\enumerate>
+      <item><math|f:M\<rightarrow\>N> is a smooth mapping between
+      \ <math|\<cal-M\><rsup|m><around*|\<langle\>|<rsup|>M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>
+      and \ <math|\<cal-M\><rsup|m><around*|\<langle\>|<rsup|>N,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>.
+
+      <item><math|\<forall\>p\<in\>M> <math|\<exists\><around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><rsub|M>>
+      with <math|p\<in\>U>, <math|\<exists\><around*|(|V,\<psi\>|)>\<in\>\<cal-A\><rsub|N>>
+      with <math|f<around*|(|p|)>\<in\>V> such that
+      <math|U<big|cap>f<rsup|-1><around*|(|V|)>> is open in <math|M> and
+      <math|\<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>\<rightarrow\>\<bbb-R\><rsup|n>>
+      is of class <math|C<rsup|\<infty\>>>.
+
+      <item><math|f> is continuous and <math|\<forall\><around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><rsub|M>>
+      and <math|\<forall\><around*|(|V,\<psi\>|)>\<in\>\<cal-A\><rsub|N>> we
+      have that
+
+      <\equation*>
+        \<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+        is of class >C<rsup|\<infty\>>
+      </equation*>
+
+      <item><math|f> is continuous and there exist a smooth atlas
+      <math|\<cal-B\><rsub|M>\<subseteq\>\<cal-A\><rsub|M>> on
+      <math|<around*|\<langle\>|M,\<cal-T\><rsub|M>|\<rangle\>>>and a smooth
+      atlas <math|B<rsub|N>\<subseteq\>\<cal-A\><rsub|N>> on
+      <math|<around*|\<langle\>|N,\<cal-T\><rsub|N>|\<rangle\>>> such that
+      <math|\<forall\><around*|(|U,\<varphi\>|)>\<in\>\<cal-B\><rsub|M>> and
+      <math|\<forall\><around*|(|V,\<psi\>|)>\<in\>\<cal-B\><rsub|N>> we have
+      that
+
+      <\equation*>
+        \<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+        is of class >C<rsup|\<infty\>>
+      </equation*>
+    </enumerate>
+
+    <\note>
+      As <math|<around*|(|\<varphi\><rsup|-1>|)><around*|(|\<varphi\><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>|)><below|=|<text|[theorem:
+      <reference|function inverse image preimage>]>>U<big|cap>f<rsup|-1><around*|(|V|)>\<subseteq\>M>
+      it follows from [theorem: <reference|function composition of functions
+      is a fucntion (1)>] that <math|f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>\<rightarrow\>N>
+      is a well defined function. Further as
+
+      <\equation*>
+        <around*|(|f\<circ\>\<varphi\><rsup|-1>|)><around*|(|\<varphi\><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>|)>=f<around*|(|<around*|(|\<varphi\><rsup|-1>|)><around*|(|<around*|\<nobracket\>|\<varphi\><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|\<nobracket\>>|)>|)>|)>=f<around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>\<subseteq\>f<around*|(|f<rsup|-1><around*|(|V|)>|)>\<subseteq\>V
+      </equation*>
+
+      it follows from [theorem: <reference|function composition of functions
+      is a fucntion (1)>] that <math|><math|\<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>=\<psi\>\<circ\><around*|(|f\<circ\>\<varphi\><rsup|-1>|)>:\<varphi\><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>\<rightarrow\>\<bbb-R\><rsup|n>>
+      is a well defined function. Further the concept of class
+      <math|C<rsup|\<infty\>>> in (2) and (3) is feasible because
+      <math|U<big|cap>f<rsup|-1>> is open in <math|M> [assumed in (2) and
+      true for (3,4) because <math|f> is continuous].
+    </note>
+  </theorem>
+
+  <\proof>
+    \ 
+
+    <\description>
+      <item*|<math|1\<Rightarrow\>2>>Let <math|p\<in\>M> then as <math|f> is
+      a <math|C<rsup|r>> mapping there exist a
+      <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><rsub|M>> with
+      <math|p\<in\>M> and a <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\><rsub|N>>
+      with <math|f<around*|(|p|)>\<in\>V> and
+      <math|f<around*|(|U|)>\<subseteq\>V> such that
+
+      <\equation>
+        <label|eq 23.66.10>\<psi\>\<circ\>f<rsup|>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+        is of class >C<rsup|r>
+      </equation>
+
+      By [theorem: <reference|manifold C^m mappings are continuous>] <math|f>
+      is a continuous mapping so that, as <math|V\<in\>\<cal-T\><rsub|N>>
+      [because <math|<around*|(|V,\<psi\>|)>> is a chart], it follows that
+      <math|f<rsup|-1><around*|(|V|)>\<in\>\<cal-T\><rsub|M>>. Hence, as
+      <math|U\<in\>\<cal-T\><rsub|M>>. it follows that
+      \ <math|U<big|cap>f<rsup|-1><around*|(|V|)><text|>> is open in
+      <math|M>. So using [lemma: <reference|lemma 23.5.10>] it follows that
+      <math|\<varphi\><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>> is a
+      open set in <math|\<bbb-R\><rsup|m>>. Hence using [corollary:
+      <reference|diff class C^n sub-sets>], it follows that\ 
+
+      <\equation>
+        <label|eq 23.71.12><around*|(|\<psi\>\<circ\>f<rsup|>\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>>:\<varphi\><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+        is of class >C<rsup|r>
+      </equation>
+
+      As <math|<around*|(|\<varphi\><rsup|-1>|)><around*|(|\<varphi\><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>|)><below|=|<text|[theorem:
+      <reference|function inverse image preimage>]>>U<big|cap>f<rsup|-1><around*|(|V|)>\<subseteq\>M>
+      it follows from [theorem: <reference|function composition of functions
+      is a fucntion (1)>] that <math|<rigid|f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>\<rightarrow\>N>>
+      is a well defined function. Further as
+
+      <\eqnarray*>
+        <tformat|<table|<row|<cell|<around*|(|f\<circ\>\<varphi\><rsup|-1>|)><around*|(|\<varphi\><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>|)>>|<cell|<below|=|<text|[theorem:
+        <reference|function inverse image
+        preimage>]>>>|<cell|f<around*|(|<around*|(|\<varphi\><rsup|-1>|)><around*|(|\<varphi\><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>|)>|)>>>|<row|<cell|>|<cell|=>|<cell|f<around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>>>|<row|<cell|>|<cell|\<subseteq\>>|<cell|f<around*|(|f<rsup|-1><around*|(|V|)>|)>>>|<row|<cell|>|<cell|\<subseteq\>>|<cell|V>>>>
+      </eqnarray*>
+
+      it follows from [theorem: <reference|function composition of functions
+      is a fucntion (1)>] again that <math|>
+
+      <\equation*>
+        \<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>=\<psi\>\<circ\><around*|(|f\<circ\>\<varphi\><rsup|-1>|)>:\<varphi\><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>\<rightarrow\>\<bbb-R\><rsup|n>
+      </equation*>
+
+      is a well defined function. Hence, using [theorem: <reference|function
+      restriction and domain>] it follows that
+
+      <\equation*>
+        <around*|(|\<psi\>\<circ\>f<rsup|>\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>>=\<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>
+      </equation*>
+
+      so that by [eq: <reference|eq 23.71.12>]
+
+      <\equation*>
+        <around*|(|\<psi\>\<circ\>f<rsup|>\<circ\>\<varphi\><rsup|-1>|)>:\<varphi\><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+        is of class >C<rsup|r>
+      </equation*>
+
+      <item*|<math|2\<Rightarrow\>1>>Assume that <math|\<forall\>p\<in\>M>
+      there exist a <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><rsub|M>>
+      with <math|p\<in\>U> and a <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\><rsub|N>>
+      with <math|f<around*|(|p|)>\<in\>V> such that
+      <math|U<big|cap>f<rsup|-1><around*|(|V|)>> is open in <math|M> and\ 
+
+      <\equation>
+        <label|eq 23.69.10>\<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+        is of class >C<rsup|r>
+      </equation>
+
+      As <math|f<around*|(|p|)>\<in\>V> <math|p\<in\>f<rsup|-1><around*|(|V|)>>
+      so that\ 
+
+      <\equation>
+        <label|eq 23.70.10>p\<in\>U<big|cap>f<rsup|-1><around*|(|V|)>\<wedge\>f<around*|(|p|)>\<in\>V
+      </equation>
+
+      Further we have that <math|f<around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>\<subseteq\>f<around*|(|f<rsup|-1><around*|(|V|)>|)>\<subseteq\>V>
+      so that\ 
+
+      <\equation>
+        <label|eq 23.71.10>f<around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>\<subseteq\>V
+      </equation>
+
+      As <math|<around*|(|U,f|)>\<in\>\<cal-A\><rsub|M>> [a maximum
+      <math|C<rsup|r>> atlas] and <math|U<big|cap>f<rsup|-1><around*|(|V|)>>
+      is open it follows from [theorem: <reference|manifold maximum atlas and
+      sub charts>] that
+
+      <\equation>
+        <label|eq 23.72.10><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>,\<varphi\><rsub|\|U<big|cap>f<rsup|-1><around*|(|V|)>>|)>\<in\>\<cal-A\><rsub|M>
+      </equation>
+
+      As <math|<around*|(|\<varphi\><rsub|\|U<big|cap>f<rsup|-1><around*|(|V|)>>|)><rsup|-1><around*|(|\<varphi\><rsub|\|U<big|cap>f<rsup|-1><around*|(|V|)>><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>|)>=U<big|cap>f<rsup|-1><around*|(|V|)>\<subseteq\>M>
+      it follows from [theorem: <reference|function composition of functions
+      is a fucntion (1)>] that <math|f\<circ\><around*|(|\<varphi\><rsub|\|U<big|cap>f<rsup|-1><around*|(|V|)>>|)><rsup|-1>:\<varphi\><rsub|\|U<big|cap>f<rsup|-1><around*|(|V|)>><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>\<rightarrow\>N>
+      is a well defined function. Further as\ 
+
+      <\eqnarray*>
+        <tformat|<table|<row|<cell|f\<circ\><around*|(|\<varphi\><rsub|\|U<big|cap>f<rsup|-1><around*|(|V|)>>|)><rsup|-1><around*|(|\<varphi\><rsub|\|U<big|cap>f<rsup|-1><around*|(|V|)>><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>|)>>|<cell|=>|<cell|>>|<row|<cell|f<around*|(|<around*|(|\<varphi\><rsub|\|U<big|cap>f<rsup|-1><around*|(|V|)>>|)><rsup|-1><around*|(|\<varphi\><rsub|\|U<big|cap>f<rsup|-1><around*|(|V|)>><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>|)>|)>>|<cell|=>|<cell|>>|<row|<cell|f<around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>>|<cell|\<subseteq\>>|<cell|>>|<row|<cell|f<around*|(|f<rsup|-1><around*|(|V|)>|)>>|<cell|\<subseteq\>>|<cell|>>|<row|<cell|V>|<cell|>|<cell|>>>>
+      </eqnarray*>
+
+      it follows from [theorem: <reference|function composition of functions
+      is a fucntion (1)>] that\ 
+
+      <\equation*>
+        \<psi\>\<circ\>f\<circ\><around*|(|\<varphi\><rsub|\|U<big|cap>f<rsup|-1><around*|(|V|)>>|)><rsup|-1>:\<varphi\><rsub|\|U<big|cap>f<rsup|-1><around*|(|V|)>><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)><below|=|<text|[theorem:
+        <reference|function restricted function
+        properties>]>>\<varphi\><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>\<rightarrow\>\<bbb-R\><rsup|n>
+      </equation*>
+
+      is a well defined function. Further
+      <math|\<forall\>x\<in\>\<varphi\><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>>
+      we have\ 
+
+      <\eqnarray*>
+        <tformat|<table|<row|<cell|<around*|(|\<psi\>\<circ\>f\<circ\><around*|(|\<varphi\><rsub|\|U<big|cap>f<rsup|-1><around*|(|V|)>>|)><rsup|-1>|)><around*|(|x|)>>|<cell|=>|<cell|\<psi\><around*|(|f<around*|(|<around*|(|\<varphi\><rsub|\|U<big|cap>f<rsup|-1><around*|(|V|)>>|)><rsup|-1><around*|(|x|)>|)>|)>>>|<row|<cell|>|<cell|<below|=|<text|[theorem:
+        <reference|function inverse and restriction>]>>>|<cell|\<psi\><around*|(|f<around*|(|<around*|(|\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>><around*|(|x|)>|)>|)>>>|<row|<cell|>|<cell|=>|<cell|\<psi\><around*|(|f<around*|(|\<varphi\><rsup|-1><around*|(|x|)>|)>|)>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|\<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>|)><around*|(|x|)>>>>>
+      </eqnarray*>
+
+      which proves that <math|\<psi\>\<circ\>f\<circ\><around*|(|\<varphi\><rsub|\|U<big|cap>f<rsup|-1><around*|(|V|)>>|)><rsup|-1>=\<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>>.
+      So using [eq: <reference|eq 23.69.10>] it follows that
+
+      <\equation>
+        <label|eq 23.73.10>\<psi\>\<circ\>f\<circ\><around*|(|\<varphi\><rsub|\|U<big|cap>f<rsup|-1><around*|(|V|)>>|)><rsup|-1>:\<varphi\><rsub|><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+        is of class >C<rsup|r>
+      </equation>
+
+      \ 
+
+      Let <math|W=U<big|cap>f<rsup|-1><around*|(|V|)>> and
+      <math|\<gamma\>=\<varphi\><rsub|\|U<big|cap>f<rsup|-1><around*|(|V|)>>>
+      then we have by [eqs: <reference|eq 23.70.10>, <reference|eq 23.71.10>
+      and <reference|eq 23.73.10>] that we found
+      <math|<rigid|<around*|(|W,\<gamma\>|)>\<in\>\<cal-A\><rsub|M>>,<around*|(|V,\<psi\>|)>\<in\>\<cal-A\><rsub|N>>
+      such that\ 
+
+      <\equation*>
+        <text|>p\<in\>W\<wedge\>f<around*|(|p|)>\<in\>V\<wedge\>f<around*|(|W|)>\<subseteq\>V\<wedge\>\<psi\>\<circ\>f\<circ\>\<gamma\><rsup|-1>:\<gamma\><around*|(|W|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+        is of class >C<rsup|r>
+      </equation*>
+
+      which proves that <math|f> is a <math|C<rsup|r>> mapping.
+
+      <item*|<math|2\<Rightarrow\>3>>By <math|<around*|(|2\<Rightarrow\>1|)>>
+      we have that <math|f> is a <math|C<rsup|r>> mapping so that by
+      [theorem: <reference|manifold C^m mappings are continuous>]\ 
+
+      <\equation>
+        <label|eq 23.74.10>f<text| is continuous>
+      </equation>
+
+      Take <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><rsub|M>>,
+      <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\><rsub|N>> and consider the
+      function
+
+      <\equation*>
+        \<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>\<rightarrow\>\<bbb-R\><rsup|n>
+      </equation*>
+
+      Let <math|x\<in\>\<varphi\><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>>
+      then there exist a <math|p\<in\>U<big|cap>f<rsup|-1><around*|(|V|)>\<subseteq\>f<rsup|-1><around*|(|V|)>>
+      such that <math|x=\<varphi\><around*|(|p|)>> so that
+
+      <\equation>
+        <label|eq 23.75.10>x=\<varphi\><around*|(|p|)>\<wedge\>p\<in\>U<big|cap>f<rsup|-1><around*|(|V|)>\<wedge\>f<around*|(|p|)>\<in\>V
+      </equation>
+
+      Using (2) there exist a <math|<around*|(|U<rprime|'>,\<varphi\><rprime|'>|)>\<in\>\<cal-A\><rsub|M>>
+      and a <math|<around*|(|V<rprime|'>,\<psi\><rprime|'>|)>\<in\>\<cal-A\><rsub|N>>
+      such that
+
+      <\equation>
+        <label|eq 23.76.10>p\<in\>U<rprime|'>\<wedge\>f<around*|(|p|)>\<in\>V<rprime|'>\<wedge\>U<rprime|'><big|cap>f<rsup|-1><around*|(|V<rprime|'>|)>\<in\>\<cal-T\><rsub|M>
+      </equation>
+
+      and\ 
+
+      <\equation>
+        <label|eq 23.77.10>\<psi\><rprime|'>\<circ\>f\<circ\><around*|(|\<varphi\><rprime|'>|)><rsup|-1>:\<varphi\><rprime|'><around*|(|U<rprime|'><big|cap>f<rsup|-1><around*|(|V<rprime|'>|)>|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+        is of class >C<rsup|r>
+      </equation>
+
+      As by [eq: <reference|eq 23.75.10>, <reference|eq 23.76.10>]
+      <math|p\<in\>U> , <math|p\<in\>U<rprime|'>>,
+      <math|f<around*|(|p|)>\<in\>V>, <math|f<around*|(|p|)>\<in\>V<rprime|'>>
+      we have <math|p\<in\>U<big|cap>U<rprime|'>\<wedge\>f<around*|(|p|)>\<in\>V<big|cap>V<rprime|'>>
+      from which it follows that <math|p\<in\>U<big|cap>U<rprime|'><big|cap>f<rsup|-1><around*|(|V<big|cap>V<rprime|'>|)>>
+      so that\ 
+
+      <\equation>
+        <label|eq 23.78.10>x=\<varphi\><around*|(|p|)>\<in\>\<varphi\><around*|(|U<big|cap>U<rprime|'><big|cap>f<rsup|-1><around*|(|V<big|cap>V<rprime|'>|)>|)>
+      </equation>
+
+      As <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><rsub|M>>,
+      <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\><rsub|N>> we have, as
+      <math|*<around*|(|U<rprime|'>,\<varphi\><rprime|'>|)>\<in\>\<cal-A\><rsub|M>>,
+      <math|<around*|(|V<rprime|'>,\<psi\><rprime|'>|)>\<in\>\<cal-A\><rsub|N>>,
+      that <math|<around*|(|U,\<varphi\>|)>> is <math|C<rsup|r>> compatible
+      with <math|<around*|(|U<rprime|'>,\<varphi\><rprime|'>|)>> and
+      <math|<around*|(|V,\<psi\>|)>> is <math|C<rsup|r>> compatible with
+      <math|<around*|(|V<rprime|'>,\<psi\><rprime|'>|)>> so that, as
+      <math|p\<in\>U<big|cap>U<rprime|'>\<Rightarrow\>U<big|cap>U<rprime|'>\<neq\>\<varnothing\>\<wedge\>f<around*|(|p|)>\<in\>V<big|cap>V<rprime|'>\<Rightarrow\>V<big|cap>V<rprime|'>=\<varnothing\>>,
+      we have\ 
+
+      <\equation*>
+        \<varphi\><rprime|'>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>U<rprime|'>|)>\<rightarrow\>\<varphi\><rprime|'><around*|(|U<big|cap>U<rprime|'>|)><text|
+        is a >C<rsup|r><text| diffeomorphism>
+      </equation*>
+
+      <\equation*>
+        \<psi\>\<circ\><around*|(|\<psi\><rprime|'>|)><rsup|-1>:\<psi\><rprime|'><around*|(|V<big|cap>V<rprime|'>|)>\<rightarrow\>\<psi\><around*|(|V<big|cap>V<rprime|'>|)><text|
+        is a >C<rsup|r><text| diffeomorphism>
+      </equation*>
+
+      so that \ 
+
+      <\equation>
+        <label|eq 23.79.10>\<varphi\><rprime|'>\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>U<rprime|'>|)>\<rightarrow\>\<bbb-R\><rsup|m><text|
+        is of class >C<rsup|r><text|>
+      </equation>
+
+      <\equation>
+        <label|eq 23.80.10>\<psi\>\<circ\><around*|(|\<psi\><rprime|'>|)><rsup|-1>:\<psi\><rprime|'><around*|(|V<big|cap>V<rprime|'>|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+        is of class >C<rsup|r><text|>
+      </equation>
+
+      As <math|V,V<rprime|'>\<in\>\<cal-T\><rsub|N>> and <math|f> is
+      continuous <math|f<rsup|-1><around*|(|V<big|cap>V<rprime|'>|)>\<in\>\<cal-T\><rsub|M>>
+      so that \ <math|<rigid|U<big|cap>U<rprime|'><big|cap>f<rsup|-1><around*|(|V<big|cap>V<rprime|'>|)>\<in\>\<cal-T\><rsub|M>>>
+      so that by [lemma: <reference|lemma 23.5.10>]
+
+      <\equation>
+        <label|eq 23.81.10>\<varphi\><around*|(|U<big|cap>U<rprime|'><big|cap>f<rsup|-1><around*|(|V<big|cap>V<rprime|'>|)>|)>\<in\>\<cal-T\><rsub|\<bbb-R\><rsup|m>>
+      </equation>
+
+      Hence if we define <math|W=U<big|cap>U<rprime|'><big|cap>f<rsup|-1><around*|(|V<big|cap>V<rprime|'>|)>>
+      then\ 
+
+      <\equation>
+        <label|eq 23.82.10>\<varphi\><around*|(|W|)>\<in\>\<cal-T\><rsub|\<bbb-R\><rsup|n>><text|,
+        >\<varphi\><around*|(|W|)>\<subseteq\>\<varphi\><around*|(|U<big|cap>U<rprime|'>|)><text|,
+        >\<varphi\><around*|(|W|)>\<subseteq\>\<varphi\><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)><text|
+        and >x<below|\<in\>|<text|[eq: <reference|eq
+        23.78.10>]>>\<varphi\><around*|(|W|)>
+      </equation>
+
+      So applying [corollary: <reference|diff class C^n sub-sets>] on [eqs:
+      <reference|eq 23.79.10>, <reference|eq 23.82.10>] it follows that
+
+      <\equation>
+        <label|eq 23.83.10><around*|(|\<varphi\><rprime|'>\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|W|)>>:\<varphi\><around*|(|W|)>\<rightarrow\>\<bbb-R\><rsup|m><text|
+        is of class >C<rsup|r>
+      </equation>
+
+      Further we have\ 
+
+      <\eqnarray*>
+        <tformat|<table|<row|<cell|<around*|(|\<varphi\><rprime|'>\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|W|)>><around*|(|\<varphi\><around*|(|W|)>|)>>|<cell|=>|<cell|\<varphi\><rprime|'><around*|(|<around*|(|\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|W|)>><around*|(|\<varphi\><around*|(|W|)>|)>|)>>>|<row|<cell|>|<cell|=>|<cell|\<varphi\><rprime|'><around*|(|W|)><eq-number><label|eq
+        23.84.10>>>|<row|<cell|>|<cell|=>|<cell|\<varphi\><rprime|'><around*|(|U<big|cap>U<rprime|'><big|cap>f<rsup|-1><around*|(|V<big|cap>V<rprime|'>|)>|)>>>|<row|<cell|>|<cell|\<subseteq\>>|<cell|\<varphi\><rprime|'><around*|(|U<rprime|'><big|cap>f<rsup|-1><around*|(|V<rprime|'>|)>|)>>>>>
+      </eqnarray*>
+
+      Using then the chain rule [see theorem: <reference|diff chain rule
+      higher order class>] it follows from the above and [eqs: <reference|eq
+      23.77.10>, <reference|eq 23.83.10>] that\ 
+
+      <\equation>
+        <label|eq 23.85.10><around*|(|\<psi\><rprime|'>\<circ\>f\<circ\><around*|(|\<varphi\><rprime|'>|)><rsup|-1>|)>\<circ\><around*|(|<around*|(|\<varphi\><rprime|'>\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|W|)>>|)>:\<varphi\><around*|(|W|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+        is of class >C<rsup|r>
+      </equation>
+
+      Now\ 
+
+      <\eqnarray*>
+        <tformat|<table|<row|<cell|<around*|(|\<psi\><rprime|'>\<circ\>f\<circ\><around*|(|\<varphi\><rprime|'>|)><rsup|-1>|)>\<circ\><around*|(|<around*|(|\<varphi\><rprime|'>\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|W|)>>|)><around*|(|\<varphi\><around*|(|W|)>|)>>|<cell|=>|<cell|>>|<row|<cell|<around*|(|\<psi\><rprime|'>\<circ\>f\<circ\><around*|(|\<varphi\><rprime|'>|)><rsup|-1>|)><around*|(|<around*|(|\<varphi\><rprime|'>\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|W|)>><around*|(|\<varphi\><around*|(|W|)>|)>|)>>|<cell|<below|=|<around*|[|eq:<reference|eq
+        23.84.10>|]>>>|<cell|>>|<row|<cell|<around*|(|\<psi\><rprime|'>\<circ\>f\<circ\><around*|(|\<varphi\><rprime|'>|)><rsup|-1>|)><around*|(|\<varphi\><rprime|'><around*|(|W|)>|)>>|<cell|=>|<cell|>>|<row|<cell|\<psi\><rprime|'><around*|(|f<around*|(|<around*|(|\<varphi\><rprime|'>|)><rsup|-1><around*|(|\<varphi\><rprime|'><around*|(|W|)>|)>|)>|)>>|<cell|=>|<cell|>>|<row|<cell|\<psi\><rprime|'><around*|(|f<around*|(|W|)>|)>>|<cell|=>|<cell|>>|<row|<cell|\<psi\><rprime|'><around*|(|f<around*|(|U<big|cap>U<rprime|'><big|cap>f<rsup|-1><around*|(|V<big|cap>V<rprime|'>|)>|)>|)>>|<cell|\<subseteq\>>|<cell|>>|<row|<cell|\<psi\><rprime|'><around*|(|f<around*|(|f<rsup|-1><around*|(|V<big|cap>V<rprime|'>|)>|)>|)>>|<cell|\<subseteq\>>|<cell|>>|<row|<cell|\<psi\><rprime|'><around*|(|V<big|cap>V<rprime|'>|)>>|<cell|>|<cell|>>>>
+      </eqnarray*>
+
+      proving that\ 
+
+      <\equation*>
+        <around*|(|\<psi\><rprime|'>\<circ\>f\<circ\><around*|(|\<varphi\><rprime|'>|)><rsup|-1>|)>\<circ\><around*|(|<around*|(|\<varphi\><rprime|'>\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|W|)>>|)><around*|(|\<varphi\><around*|(|W|)>|)>\<subseteq\>\<psi\><rprime|'><around*|(|V<big|cap>V<rprime|'>|)>
+      </equation*>
+
+      Using again the \ chain rule [see theorem: <reference|diff chain rule
+      higher order class>] it follows from the above and [eqs: <reference|eq
+      23.80.10>, <reference|eq 23.85.10>] that\ 
+
+      <\equation>
+        <label|eq 23.86.10><around*|(|\<psi\>\<circ\><around*|(|\<psi\><rprime|'>|)><rsup|-1>|)>\<circ\><around*|(|\<psi\><rprime|'>\<circ\>f\<circ\><around*|(|\<varphi\><rprime|'>|)><rsup|-1>|)>\<circ\><around*|(|<around*|(|\<varphi\><rprime|'>\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|W|)>>|)>:\<varphi\>*<around*|(|W|)>\<rightarrow\>\<bbb-R\><rsup|m><text|
+        is of class >C<rsup|r>
+      </equation>
+
+      Let <math|y\<in\>\<varphi\><around*|(|W|)>> then we have\ 
+
+      <\eqnarray*>
+        <tformat|<table|<row|<cell|<around*|(|<around*|(|\<psi\>\<circ\><around*|(|\<psi\><rprime|'>|)><rsup|-1>|)>\<circ\><around*|(|\<psi\><rprime|'>\<circ\>f\<circ\><around*|(|\<varphi\><rprime|'>|)><rsup|-1>|)>\<circ\><around*|(|<around*|\<nobracket\>|\<varphi\><rprime|'>\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|W|)>>|\<nobracket\>>|)><around*|(|y|)>>|<cell|=>|<cell|>>|<row|<cell|<around*|(|<around*|(|\<psi\>\<circ\><around*|(|\<psi\><rprime|'>|)><rsup|-1>|)>\<circ\><around*|(|\<psi\><rprime|'>\<circ\>f\<circ\><around*|(|\<varphi\><rprime|'>|)><rsup|-1>|)>\<circ\><around*|(|<around*|\<nobracket\>|\<varphi\><rprime|'>\<circ\>\<varphi\><rsup|-1>|)>|\<nobracket\>>|)><around*|(|y|)>>|<cell|=>|<cell|>>|<row|<cell|<around*|(|\<psi\>\<circ\><around*|(|\<psi\><rprime|'>|)><rsup|-1>|)><around*|(|<around*|(|\<psi\><rprime|'>\<circ\>f\<circ\><around*|(|\<varphi\><rprime|'>|)><rsup|-1>|)><around*|(|<around*|(|\<varphi\><rprime|'>\<circ\>\<varphi\><rsup|-1>|)><around*|(|y|)>|)>|)>>|<cell|=>|<cell|>>|<row|<cell|\<psi\><around*|(|<around*|(|\<psi\><rprime|'>|)><rsup|-1><around*|(|\<psi\><rprime|'><around*|(|f<around*|(|<around*|(|\<varphi\><rprime|'>|)><rsup|-1><around*|(|\<varphi\><rprime|'><around*|(|\<varphi\><rsup|-1><around*|(|y|)>|)>|)>|)>|)>|)>|)>>|<cell|=>|<cell|>>|<row|<cell|\<psi\><around*|(|f<around*|(|\<varphi\><rsup|-1><around*|(|y|)>|)>|)>>|<cell|=>|<cell|>>|<row|<cell|<around*|(|\<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>|)><around*|(|y|)>>|<cell|<below|=|y\<in\>\<varphi\><around*|(|W|)>>>|<cell|>>|<row|<cell|<around*|(|\<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|W|)>>>|<cell|>|<cell|>>>>
+      </eqnarray*>
+
+      proving that\ 
+
+      <\equation*>
+        <around*|(|\<psi\>\<circ\><around*|(|\<psi\><rprime|'>|)><rsup|-1>|)>\<circ\><around*|(|\<psi\><rprime|'>\<circ\>f\<circ\><around*|(|\<varphi\><rprime|'>|)><rsup|-1>|)>\<circ\><around*|(|<around*|(|\<varphi\><rprime|'>\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|W|)>>|)>=<around*|(|\<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|W|)>>
+      </equation*>
+
+      Substituting the above in [eq: <reference|eq 23.86.10>] gives\ 
+
+      <\equation>
+        <label|eq 23.87.10><around*|(|\<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|W|)>>:\<varphi\><around*|(|W|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+        is of class >C<rsup|r>
+      </equation>
+
+      To summarize [eqs: <reference|eq 23.82.10>, <reference|eq 23.87.10>] we
+      have <math|\<forall\>x\<in\>\<varphi\><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>>
+      a <math|\<varphi\><around*|(|W|)>\<in\>\<cal-T\><rsub|\<bbb-R\><rsup|m>>>
+      with <math|<rigid|x\<in\>\<varphi\>*<around*|(|W|)>\<subseteq\>\<varphi\><around*|(|U<big|cap>f<rsup|-1><around*|(|U|)>|)>>>
+      such that <math|<around*|(|\<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|W|)>>:\<varphi\><around*|(|W|)>\<rightarrow\>\<bbb-R\><rsup|n>>
+      is of class <math|C<rsup|r>>. Hence using [theorem: <reference|diff
+      higher order class condition>] it follows that\ 
+
+      <\equation*>
+        \<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+        is of class <math|C<rsup|r>>>
+      </equation*>
+
+      As this is true <math|\<forall\><around*|(|U,\<varphi\>|)>\<in\>\<cal-A\><rsub|M>>
+      and <math|\<forall\><around*|(|V,\<psi\>|)>\<in\>\<cal-A\><rsub|N>> and
+      <math|f> is continuous [see eq: <reference|eq 23.74.10>] (3) follows.
+
+      <item*|<math|3\<Rightarrow\>4>>Take
+      <math|\<cal-B\><rsub|M>=\<cal-A\><rsub|M>> and
+      <math|\<cal-B\><rsub|N>=\<cal-A\><rsub|N>> then (4) follows from (3)
+
+      <item*|<math|4\<Rightarrow\>2>>Assume that <math|f> is continuous and
+      there exist a <math|C<rsup|r>> atlas
+      <math|\<cal-B\><rsub|N>\<subseteq\>\<cal-A\><rsub|N>> and a
+      <math|C<rsup|r>> atlas <math|\<cal-B\><rsub|M>\<subseteq\>\<cal-A\><rsub|N>>
+      such that <math|\<forall\><around*|(|U,\<varphi\>|)>\<in\>\<cal-B\><rsub|M>>,
+      <math|\<forall\><around*|(|V,\<psi\>|)>\<in\>\<cal-B\><rsub|N>> we have
+      that\ 
+
+      <\equation*>
+        \<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+        is of class >C<rsup|r>
+      </equation*>
+
+      As <math|V\<in\>\<cal-T\><rsub|N>> it follows that
+      <math|f<rsup|-1><around*|(|V|)>\<in\>\<cal-T\><rsub|M>> so that
+
+      <\equation*>
+        U<big|cap>f<rsup|-1><around*|(|V|)>\<in\>\<cal-T\><rsub|M>
+      </equation*>
+
+      Let <math|p\<in\>M> then as <math|\<cal-B\><rsub|M>> is a atlas on
+      <math|<around*|\<langle\>|M,\<cal-T\><rsub|M>|\<rangle\>>> there exist
+      a <math|<around*|(|U,\<varphi\>|)>\<in\>\<cal-B\><rsub|M>> such that
+      <math|p\<in\>U>. likewise, as <math|f<around*|(|p|)>\<in\>N>, there
+      exist a <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-B\><rsub|N>> such that
+      <math|f<around*|(|p|)>\<in\>V>. Hence by the hypothesis we have that
+
+      <\equation*>
+        \<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|U<big|cap>f<rsup|-1><around*|(|V|)>|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+        is of class >C<rsup|r>
+      </equation*>
+
+      As this is true for every <math|p\<in\>M> (2) follows.
+    </description>
+  </proof>
+
+  \;
+
+  \;
 
   \;
 
@@ -5324,6 +6199,7 @@
     <associate|auto-2|<tuple|23.1|?>>
     <associate|auto-20|<tuple|23.2.2|?>>
     <associate|auto-21|<tuple|23.2.3|?>>
+    <associate|auto-22|<tuple|23.2.4|?>>
     <associate|auto-3|<tuple|23.1.1|?>>
     <associate|auto-4|<tuple|coordinate chart|?>>
     <associate|auto-5|<tuple|atlas|?>>
@@ -5410,22 +6286,53 @@
     <associate|eq 23.65|<tuple|23.67|?>>
     <associate|eq 23.65\<point\>10|<tuple|23.85|?>>
     <associate|eq 23.66|<tuple|23.68|?>>
+    <associate|eq 23.66.10|<tuple|23.111|?>>
     <associate|eq 23.67|<tuple|23.69|?>>
     <associate|eq 23.68|<tuple|23.70|?>>
+    <associate|eq 23.69.10|<tuple|23.113|?>>
+    <associate|eq 23.69.14|<tuple|23.101|?>>
     <associate|eq 23.7.1|<tuple|23.21|?>>
     <associate|eq 23.7.1000|<tuple|23.7|?>>
     <associate|eq 23.7.2|<tuple|23.19|?>>
+    <associate|eq 23.70.10|<tuple|23.114|?>>
+    <associate|eq 23.70.14|<tuple|23.102|?>>
+    <associate|eq 23.71.10|<tuple|23.115|?>>
+    <associate|eq 23.71.12|<tuple|23.112|?>>
+    <associate|eq 23.71.14|<tuple|23.103|?>>
+    <associate|eq 23.72.10|<tuple|23.116|?>>
+    <associate|eq 23.72.14|<tuple|23.104|?>>
+    <associate|eq 23.73.10|<tuple|23.117|?>>
+    <associate|eq 23.73.14|<tuple|23.105|?>>
     <associate|eq 23.74|<tuple|23.76|?>>
+    <associate|eq 23.74.10|<tuple|23.118|?>>
+    <associate|eq 23.74.14|<tuple|23.106|?>>
+    <associate|eq 23.75.10|<tuple|23.119|?>>
+    <associate|eq 23.75.14|<tuple|23.107|?>>
+    <associate|eq 23.76.10|<tuple|23.120|?>>
+    <associate|eq 23.76.14|<tuple|23.108|?>>
     <associate|eq 23.76.17|<tuple|23.90|?>>
+    <associate|eq 23.77.10|<tuple|23.121|?>>
+    <associate|eq 23.77.14|<tuple|23.109|?>>
+    <associate|eq 23.78.10|<tuple|23.122|?>>
+    <associate|eq 23.78.14|<tuple|23.110|?>>
     <associate|eq 23.78.29|<tuple|23.86|?>>
+    <associate|eq 23.79.10|<tuple|23.123|?>>
     <associate|eq 23.79.29|<tuple|23.87|?>>
     <associate|eq 23.8.1|<tuple|23.22|?>>
     <associate|eq 23.8.2|<tuple|23.20|?>>
+    <associate|eq 23.80.10|<tuple|23.124|?>>
     <associate|eq 23.80.29|<tuple|23.88|?>>
+    <associate|eq 23.81.10|<tuple|23.125|?>>
     <associate|eq 23.81.29|<tuple|23.89|?>>
+    <associate|eq 23.82.10|<tuple|23.126|?>>
+    <associate|eq 23.83.10|<tuple|23.127|?>>
     <associate|eq 23.83.29|<tuple|23.98|?>>
+    <associate|eq 23.84.10|<tuple|23.128|?>>
     <associate|eq 23.84.29|<tuple|23.99|?>>
+    <associate|eq 23.85.10|<tuple|23.129|?>>
     <associate|eq 23.85.29|<tuple|23.100|?>>
+    <associate|eq 23.86.10|<tuple|23.130|?>>
+    <associate|eq 23.87.10|<tuple|23.131|?>>
     <associate|eq 23.9.1|<tuple|23.23|?>>
     <associate|eq 23.9.1000|<tuple|23.9|?>>
     <associate|eq 23.91.1|<tuple|23.91|?>>
@@ -5440,7 +6347,7 @@
     <associate|lemma 23.13.2|<tuple|23.21|?>>
     <associate|lemma 23.13.8|<tuple|23.16|?>>
     <associate|lemma 23.5.10|<tuple|23.6|?>>
-    <associate|lemma 23.65|<tuple|23.65|?>>
+    <associate|lemma 23.65|<tuple|23.66|?>>
     <associate|manifold a finite dimensional vector space is a differentiable
     manifold|<tuple|23.62|?>>
     <associate|manifold a topological manifold is locally
@@ -5485,14 +6392,18 @@
     <associate|manifold singleton chart|<tuple|23.56|?>>
     <associate|manifold smooth atlas|<tuple|23.40|?>>
     <associate|manifold smooth atlas (1)|<tuple|23.41|?>>
-    <associate|manifold smooth function|<tuple|23.67|?>>
+    <associate|manifold smooth function|<tuple|23.68|?>>
     <associate|manifold smooth function using a atlas|<tuple|23.64|?>>
-    <associate|manifold smooth function using a atlas (1)|<tuple|23.66|?>>
+    <associate|manifold smooth function using a atlas (1)|<tuple|23.67|?>>
     <associate|manifold smooth function using a maximal
-    atlas|<tuple|23.69|?>>
-    <associate|manifold smooth functions properties|<tuple|23.72|?>>
-    <associate|manifold smootness is local|<tuple|23.70|?>>
-    <associate|manifold smootness is local (1)|<tuple|23.71|?>>
+    atlas|<tuple|23.70|?>>
+    <associate|manifold smooth functions properties|<tuple|23.73|?>>
+    <associate|manifold smooth mapping|<tuple|23.74|?>>
+    <associate|manifold smooth mappings are continuous|<tuple|23.78|?>>
+    <associate|manifold smooth mappings equivalences|<tuple|23.79|?>>
+    <associate|manifold smooth mappings equivalences (1)|<tuple|23.81|?>>
+    <associate|manifold smootness is local|<tuple|23.71|?>>
+    <associate|manifold smootness is local (1)|<tuple|23.72|?>>
     <associate|manifold sphere is a differentiable manifold|<tuple|23.61|?>>
     <associate|manifold sphere is a topological manifold|<tuple|23.17|?>>
     <associate|manifold topological|<tuple|23.3|?>>
