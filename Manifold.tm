@@ -5710,8 +5710,6 @@
     </description>
   </proof>
 
-  TODO
-
   <\theorem>
     <label|manifold smooth mappings equivalences (1)>Let
     <math|n,m\<in\>\<bbb-N\>>, <math|\<cal-M\><rsup|m><around*|\<langle\>|<rsup|>M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>
@@ -6170,7 +6168,7 @@
     manifold>] and [definition: <reference|manifold smooth mapping>] \ 
   </enumerate>
 
-  Luckily it turnces out that the types are equivalent in this case.
+  Luckily it turnces out that the two types are equivalent in this case.
 
   <\theorem>
     <label|manifold C^r functions are C^r mappings>Let
@@ -6201,8 +6199,8 @@
 
     <\description>
       <item*|<math|\<Rightarrow\>>>Let <math|p\<in\>M> then by [definition:
-      <reference|manifold differentiability real function>] there exist a
-      <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\>> with <math|p\<in\>M> such
+      <reference|manifold smooth function>] there exist a
+      <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\>> with <math|p\<in\>V> such
       that\ 
 
       <\equation*>
@@ -6210,44 +6208,56 @@
         is of class >C<rsup|r>
       </equation*>
 
-      Take <math|<around*|(|\<bbb-R\>,\<varphi\>|)>\<in\><around*|{|<around*|(|\<bbb-R\>,\<varphi\>|)>|}><rsup|r>>
+      Take <math|<around*|(|\<bbb-R\>,\<varphi\>|)>\<in\><around*|\<langle\>|<around*|{|<around*|(|\<bbb-R\>,\<varphi\>|)>|}>|\<rangle\>>>
       then <math|>we have by [example: <reference|diff diffeomorphism between
       R and R^1>] that\ 
 
       <\equation*>
         \<varphi\>:\<bbb-R\>\<rightarrow\>\<bbb-R\><rsup|1><text| is of class
-        >C<rsup|\<infty\>><text| hence of class >C<rsup|r>
+        >C<rsup|\<infty\>>
       </equation*>
 
-      Further <math|f<around*|(|p|)>\<in\>\<bbb-R\>>,
-      <math|f<around*|(|V|)>\<subseteq\>\<bbb-R\>> so that using the chain
-      rule [see theorem: <reference|diff chain rule higher order class>] it
-      follows that\ 
+      Further <math|<around*|(|f\<circ\>\<psi\><rsup|-1>|)><around*|(|\<psi\><around*|(|V|)>|)>=f<around*|(|\<psi\><rsup|-1><around*|(|\<psi\><around*|(|V|)>|)>|)>=f<around*|(|V|)>\<subseteq\>\<bbb-R\>>
+      hence we have\ 
+
+      so that by the chain rule [see theorem: <reference|diff chain rule
+      higher order class>] we have\ 
 
       <\equation*>
         \<varphi\>\<circ\>f\<circ\>\<psi\><rsup|-1>:\<varphi\><around*|(|V|)>\<rightarrow\>\<bbb-R\><rsup|1><text|
-        is of class >C<rsup|r>
+        is of class >C<rsup|\<infty\>>
       </equation*>
 
-      which proves that <math|f> is a <math|C<rsup|r>> mapping using
-      [definition: <reference|manifold differentiable mappings>].
+      Also we have\ 
 
-      <item*|<math|\<Leftarrow\>>>As <math|f> is a <math|C<rsup|r>> mapping
-      using [definition: <reference|manifold differentiable mappings>] it
-      follows from [theorem: <reference|manifold C^m mappings equivalences>]
-      and the fact that <math|<around*|{|\<bbb-R\>,\<varphi\>|}>> is a
-      <math|C<rsup|r>> atlas with <math|<around*|{|<around*|\<nobracket\>|\<bbb-R\>,\<varphi\>|)>|}>\<subseteq\><around*|{|<around*|(|\<bbb-R\>,\<varphi\>|)>|}><rsup|r>>
-      that\ 
+      <\equation*>
+        p\<in\>V<text|, >f<around*|(|p|)>\<in\>\<bbb-R\><text| and
+        >f<around*|(|V|)>\<subseteq\>\<bbb-R\>
+      </equation*>
+
+      so that by [definition: <reference|manifold smooth mapping>]\ 
+
+      <\equation*>
+        f<text| is a smooth mapping between
+        >\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>><text|
+        and >\<cal-M\><rsup|1><around*|\<langle\>|R,\<cal-T\><rsub|<around*|\|||\|>>,<around*|\<langle\>|<around*|{|<around*|(|\<bbb-R\>,\<varphi\>|)>|}>|\<rangle\>>|\<rangle\>>
+      </equation*>
+
+      <item*|<math|\<Leftarrow\>>>As <math|f> is a smooth \ mapping and
+      <math|<around*|{|<around*|(|\<bbb-R\>,\<varphi\>|)>|}>> is a smooth
+      atlas with <math|<around*|{|<around*|(|\<bbb-R\>,\<varphi\>|)>|}>\<subseteq\><around*|\<langle\>|<around*|{|<around*|(|\<bbb-R\>,\<varphi\>|)>|}>|\<rangle\>>>
+      \ we \ we have by [theorem: <reference|manifold smooth mappings
+      equivalences (1)>] that\ 
 
       <\equation*>
         f<text| is continuous>
       </equation*>
 
-      and <math|\<forall\><around*|(|W,\<gamma\>|)>\<in\>\<cal-A\>>\ 
+      and <math|\<forall\><around*|(|W,\<gamma\>|)>\<in\>\<cal-A\>>
 
       <\equation*>
         \<varphi\>\<circ\>f\<circ\>\<gamma\><rsup|-1>:\<gamma\><around*|(|W<big|cap>f<rsup|-1><around*|(|\<bbb-R\>|)>|)>\<rightarrow\>\<bbb-R\><rsup|1><text|
-        is of class >C<rsup|r>
+        is of class >C<rsup|\<infty\>>
       </equation*>
 
       As <math|f<rsup|-1><around*|(|\<bbb-R\>|)>=M> and <math|W\<subseteq\>M>
@@ -6256,15 +6266,16 @@
 
       <\equation*>
         \<varphi\>\<circ\>f\<circ\>\<gamma\><rsup|-1>:\<gamma\><around*|(|W|)>\<rightarrow\>\<bbb-R\><rsup|1><text|
-        is of class >C<rsup|r>
+        is of class >C<rsup|\<infty\>>
       </equation*>
 
       By [example: <reference|diff diffeomorphism between R and R^1>]
       <math|\<varphi\>:\<bbb-R\>\<rightarrow\>\<bbb-R\><rsup|1>> is a
-      diffeomorphism of class <math|C<rsup|r>> hence
+      diffeomorphism of class <math|C<rsup|\<infty\>>> hence
       <math|\<varphi\><rsup|-1>:\<bbb-R\><rsup|1>\<rightarrow\>\<bbb-R\>> is
-      of class <math|C<rsup|r>>. Using then the chain rule [see theorem:
-      <reference|diff chain rule higher order class>] it follows that\ 
+      of class <math|C<rsup|\<infty\>>>. Using then the chain rule [see
+      theorem: <reference|diff chain rule higher order class>] it follows
+      that\ 
 
       <\equation*>
         f\<circ\>\<gamma\><rsup|-1>=\<varphi\><rsup|-1>\<circ\>\<varphi\>\<circ\>f\<circ\>\<gamma\><rsup|-1>:\<gamma\><around*|(|W|)>\<rightarrow\>\<bbb-R\><rsup|1><text|
@@ -6272,16 +6283,573 @@
       </equation*>
 
       As this is true for every <math|<around*|(|W,\<gamma\>|)>\<in\>\<cal-A\>>
-      it follows from [theorem: <reference|manifold differentiability real
-      function (1)>] that\ 
+      it follows from [theorem: <reference|manifold smooth function>] that\ 
 
       <\equation*>
-        f:M\<rightarrow\>\<bbb-R\><text| is of class >C<rsup|r><text| using
-        >\<cal-A\><text| [see definition: <reference|manifold
-        differentiability real function>]>
+        f:M\<rightarrow\>\<bbb-R\><text| is a smooth function on
+        >\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>
       </equation*>
     </description>
   </proof>
+
+  Smooth mappings between manifolds have similar properties as class
+  <math|C<rsup|\<infty\>>> mappings between normed spaces. A first example of
+  this is that smootness is a local property.
+
+  <\theorem>
+    <label|manifold smooth mappings are local>Let <math|m,n\<in\>\<bbb-N\>>,
+    <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>
+    a <math|m>-dimensional differentiable manifold,
+    <math|\<cal-M\><rsup|n><around*|\<langle\>|N.\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>
+    a <math|n>-dimensional differentiable manifold and
+    <math|f:M\<rightarrow\>N> a functions such that
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|>|<cell|\<forall\>p\<in\>M<text|
+      >\<exists\>U\<in\>\<cal-T\><rsub|M><text| with >p\<in\>U<text| such
+      that >f<rsub|\|U>:U\<rightarrow\>N<text| is a smooth mapping
+      >>|<cell|>>|<row|<cell|>|<cell|between
+      \<cal-M\><rsup|m><around*|\<langle\>|U,<around*|(|\<cal-T\><rsub|\|M>|)><rsub|\|U>,<around*|\<langle\>|<around*|(|\<cal-A\><rsub|M>|)><rsub|\|U>|\<rangle\>>|\<rangle\>><text|
+      and >\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>|<cell|>>>>
+    </eqnarray*>
+
+    then\ 
+
+    <\equation*>
+      f:M\<rightarrow\>N<text| is a smooth mapping between
+      >\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>><text|
+      and >\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>
+    </equation*>
+  </theorem>
+
+  <\proof>
+    Let <math|p\<in\>M> then by the hypothesis there exist a
+    <math|U\<in\>\<cal-T\><rsub|U>> with <math|p\<in\>U> such that
+    <math|f<rsub|\|U>:U\<rightarrow\>N> is a smooth mapping between
+    <math|\<cal-M\><rsup|m><around*|\<langle\>|U,<around*|(|\<cal-T\><rsub|M>|)><rsub|\|U>,<around*|\<langle\>|<around*|(|\<cal-A\><rsub|\|M>|)><rsub|\|U>|\<rangle\>>|\<rangle\>>>
+    and <math|\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>.
+    Hence by [definition: <reference|manifold smooth mapping>] there exist a
+    <math|<around*|(|W,\<gamma\>|)>\<in\><around*|\<langle\>|<around*|\<nobracket\>|<around*|(|\<cal-A\><rsub|M>|)><rsub|\|U>|)>|\<rangle\>>>
+    with <math|p\<in\>W> and a <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\><rsub|N>>
+    with <math|f<rsub|\|U><around*|(|p|)>\<in\>V> and
+    <math|<rigid|f<rsub|\|U><around*|(|W|)>\<subseteq\>V>> such that
+
+    <\equation>
+      <label|eq 23.133>\<psi\>\<circ\>f<rsub|\|U>\<circ\>\<gamma\><rsup|-1>:\<gamma\><around*|(|W|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+      is of class >C<rsup|\<infty\>>
+    </equation>
+
+    As <math|<around*|(|W,\<gamma\>|)>\<in\><around*|\<langle\>|<around*|(|\<cal-A\><rsub|M>|)><rsub|\|U>|\<rangle\>>>
+    is a atlas on <math|U> we have that
+
+    <\equation*>
+      W\<subseteq\>U
+    </equation*>
+
+    Let <math|x\<in\>\<gamma\><around*|(|W|)>> then
+    <math|\<gamma\><rsup|-1><around*|(|x|)>\<in\><around*|(|\<gamma\><rsup|-1>|)><around*|(|\<gamma\><around*|(|W|)>|)><below|=|<text|[theorem:
+    <reference|function inverse image preimage>]>>W\<subseteq\>U> so that
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|<around*|(|\<psi\>\<circ\>f<rsub|\|U>\<circ\>\<gamma\><rsup|-1>|)><around*|(|x|)>>|<cell|=>|<cell|\<psi\><around*|(|f<rsub|\|U><around*|(|\<gamma\><rsup|-1><around*|(|x|)>|)>|)>>>|<row|<cell|>|<cell|<below|=|\<gamma\><rsup|-1><around*|(|x|)>\<in\>U>>|<cell|\<psi\><around*|(|f<around*|(|\<gamma\><rsup|-1><around*|(|x|)>|)>|)>>>|<row|<cell|>|<cell|=>|<cell|<around*|(|\<psi\>\<circ\>f\<circ\>\<gamma\><rsup|-1>|)><around*|(|x|)>>>>>
+    </eqnarray*>
+
+    which proves that <math|\<psi\>\<circ\>f\<circ\>\<gamma\><rsup|-1>=\<psi\>\<circ\>f<rsub|\|U>\<circ\>\<gamma\><rsup|-1>>.
+    Substituting this result in [eq: <reference|eq 23.133>] proves that\ 
+
+    <\equation*>
+      \<psi\>\<circ\>f\<circ\>\<gamma\><rsup|-1>:\<gamma\><around*|(|W|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+      is of class >C<rsup|\<infty\>>
+    </equation*>
+
+    By [example: <reference|manifold open subset of a differentiable
+    manifold>] <math|<around*|\<langle\>|<around*|(|\<cal-A\><rsub|M>|)><rsub|\|U>|\<rangle\>>\<subseteq\>\<cal-A\><rsub|M>>
+    so that <math|<around*|(|W,\<gamma\>|)>\<in\>\<cal-A\><rsub|M>>, further
+    we have as <math|p\<in\>U> that <rigid|<math|f<around*|(|p|)>=f<rsub|\|U><around*|(|p|)>\<in\>V>>
+    and <math|f<around*|(|W|)><below|=|W\<subseteq\>U\<wedge\><text|[theorem:
+    <reference|function restricted function
+    properties>(3)]>>f<rsub|\|U><around*|(|W|)>\<subseteq\>V>. To summarize
+    for every <math|p\<in\>M> we found a <math|<around*|(|W,\<gamma\>|)>\<in\>\<cal-A\><rsub|M>>
+    with <math|p\<in\>W>, a <math|<around*|(|V,\<psi\>|)>> with
+    <math|f<around*|(|p|)>\<in\>V> and <math|f<around*|(|W|)>\<subseteq\>V>
+    such that\ 
+
+    <\equation*>
+      \<psi\>\<circ\>f\<circ\>\<gamma\><rsup|-1>:\<gamma\><around*|(|W|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+      is of class >C<rsup|\<infty\>>
+    </equation*>
+
+    Hence, using [definition: <reference|manifold smooth mapping>] it follows
+    that\ 
+
+    <\equation*>
+      f<text| is a smooth mapping between
+      >\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>><text|
+      and >\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>|\<rangle\>>
+    </equation*>
+  </proof>
+
+  <\theorem>
+    <label|manifold smooth mappings are local (1)>Let
+    <math|m,n\<in\>\<bbb-N\>>, <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>
+    a <math|m>-dimensional differentiable manifold,
+    <math|\<cal-M\><rsup|n><around*|\<langle\>|N.\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>
+    a <math|n>-dimensional differentiable manifold and
+    <math|f:M\<rightarrow\>N> a smooth mapping between
+    <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>
+    and <math|\<cal-M\><rsup|m><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>
+    then we have <math|\<forall\>U\<in\>\<cal-T\><rsub|M>> that\ 
+
+    <\equation*>
+      f<rsub|\|U>:U\<rightarrow\>N<text| is a smooth mapping between
+      >\<cal-M\><rsup|m><around*|\<langle\>|U,<around*|(|\<cal-T\><rsub|M>|)><rsub|\|U>,<around*|\<langle\>|<around*|(|\<cal-A\><rsub|M>|)><rsub|\|U>|\<rangle\>>|\<rangle\>><text|
+      and >\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>
+    </equation*>
+  </theorem>
+
+  <\proof>
+    Let <math|p\<in\>U\<subseteq\>M> then as <math|f> is a smooth mapping
+    between <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>
+    and <math|<rigid|\<cal-M\><rsup|m><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>>
+    there exist by [definition: <reference|manifold smooth mapping> a
+    <math|<around*|(|W,\<varphi\>|)>\<in\>\<cal-A\><rsub|M>> with
+    <math|p\<in\>W> and a <math|<around*|(|V,\<psi\>|)>\<in\>\<cal-A\><rsub|N>>
+    with <math|f<around*|(|p|)>\<in\>V> and
+    <math|f<around*|(|W|)>\<subseteq\>V> such that\ 
+
+    <\equation*>
+      \<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>:\<varphi\><around*|(|W|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+      is of class >C<rsup|\<infty\>>
+    </equation*>
+
+    As <math|U<big|cap>W\<in\>\<cal-T\><rsub|M>> it follows from [lemma:
+    <reference|lemma 23.5.10>] that <math|\<varphi\><around*|(|U<big|cap>W|)>>
+    is open in <math|\<bbb-R\><rsup|m>>, hence it follows from [corollary:
+    <reference|diff class C^n sub-sets>] that\ 
+
+    <\equation>
+      <label|eq 23.88.10><around*|(|\<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|U<big|cap>W|)>>:\<varphi\><around*|(|U<big|cap>W|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+      is of class >C<rsup|\<infty\>>
+    </equation>
+
+    Now <math|<around*|(|f\<circ\>\<varphi\><rsup|-1>|)><around*|(|\<varphi\><around*|(|U<big|cap>W|)>|)>=f<around*|(|<around*|(|\<varphi\><rsup|-1>|)><around*|(|\<varphi\><around*|(|U<big|cap>W|)>|)>|)>=f<around*|(|U<big|cap>W|)>\<subseteq\>f<around*|(|W|)>\<subseteq\>V>
+    so that
+
+    <\equation*>
+      <around*|(|f\<circ\>\<varphi\><rsup|-1>|)><around*|(|\<varphi\><around*|(|U<big|cap>W|)>|)>\<subseteq\>V
+    </equation*>
+
+    Hence we have\ 
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|<around*|(|\<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|U<big|cap>W|)>>>|<cell|=>|<cell|<around*|(|\<psi\>\<circ\><around*|(|f\<circ\>\<varphi\><rsup|-1>|)>|)><rsub|\|\<varphi\><around*|(|U<big|cap>W|)>>>>|<row|<cell|>|<cell|<below|=|<text|[theorem:
+      <reference|function composition and
+      restriction>]>\<wedge\><around*|(|f\<circ\>\<varphi\><rsup|-1>|)><around*|(|\<varphi\><around*|(|U<big|cap>W|)>|)>\<subseteq\>V>>|<cell|\<psi\>\<circ\><around*|(|f\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|U<big|cap>W|)>>>>|<row|<cell|>|<cell|<below|=|<text|[theorem:
+      <reference|function composition and
+      restriction>]>\<wedge\>\<varphi\><rsup|-1><around*|(|\<varphi\><around*|(|U<big|cap>W|)>|)>\<subseteq\>U>>|<cell|\<psi\>\<circ\><around*|(|f<rsub|\|U>\<circ\><around*|(|\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|U<big|cap>W|)>>|)>>>|<row|<cell|>|<cell|<below|=|<text|[theorem:
+      <reference|function inverse and restriction>]>>>|<cell|\<psi\>\<circ\><around*|(|f<rsub|\|U>\<circ\><around*|(|\<varphi\><rsub|\|U<big|cap>W>|)><rsup|-1>|)>>>>>
+    </eqnarray*>
+
+    which proves that\ 
+
+    <\equation*>
+      <around*|(|\<psi\>\<circ\>f\<circ\>\<varphi\><rsup|-1>|)><rsub|\|\<varphi\><around*|(|U<big|cap>W|)>>=\<psi\>\<circ\>f<rsub|\|U>\<circ\><around*|(|\<varphi\><rsub|\|U<big|cap>W>|)><rsup|-1>
+    </equation*>
+
+    Substituting the above in [eq: <reference|eq 23.88.10>] gives then\ 
+
+    <\equation*>
+      \<psi\>\<circ\>f<rsub|\|U>\<circ\><around*|(|\<varphi\><rsub|\|U<big|cap>W>|)><rsup|-1>:\<varphi\><around*|(|U<big|cap>W|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+      is of class >C<rsup|\<infty\>>
+    </equation*>
+
+    Further we have <math|p\<in\>U,p\<in\>W\<Rightarrow\>p\<in\>U<big|cap>W>,
+    <math|f<around*|(|W<big|cap>U|)>\<subseteq\>f<around*|(|U|)>> and by
+    [example: <reference|manifold open subset of a differentiable manifold>]
+    that <math|<around*|(|U<big|cap>W,\<varphi\><rsub|\|U<big|cap>W>|)>\<in\><around*|(|\<cal-A\><rsub|M>|)><rsub|\|U>\<subseteq\><around*|\<langle\>|<around*|(|\<cal-A\><rsub|M>|)><rsub|\|U>|\<rangle\>>>.
+    As this is true for every <math|p\<in\>U> it follows by [definition:
+    <reference|manifold smooth mapping>] that
+
+    <\equation*>
+      f<rsub|\|U>:U\<rightarrow\>N<text| is a smooth mapping between
+      >\<cal-M\><rsup|m><around*|\<langle\>|U,<around*|(|\<cal-T\><rsub|M>|)><rsub|\|U>,<around*|\<langle\>|<around*|(|\<cal-A\><rsub|M>|)><rsub|\|U>|\<rangle\>>|\<rangle\>><text|
+      and >\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>
+    </equation*>
+  </proof>
+
+  We have also a variant of the chain rule for smooth mappings.
+
+  <\theorem>
+    <label|manifold smooth mappings chain rule>Let
+    <math|m,n,r\<in\>\<bbb-N\>>, <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>
+    a <math|m>-dimensional differentiable manifold,
+    <math|\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>
+    a <math|n>-dimensional differentiable manifold,
+    <math|\<cal-M\><rsup|r><around*|\<langle\>|R,\<cal-T\><rsub|R>,\<cal-A\><rsub|R>|\<rangle\>>>
+    a <math|r>-dimensional differentiable manifold, <math|f:M\<rightarrow\>N>
+    a smooth mapping between <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>
+    and <math|\<cal-M\><rsup|m><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>
+    and <math|g:N\<rightarrow\>R> a smooth mapping between
+    <math|\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>
+    and <math|\<cal-M\><rsup|r><around*|\<langle\>|R,\<cal-T\><rsub|R>,\<cal-A\><rsub|R>|\<rangle\>>>
+    then\ 
+
+    <\equation*>
+      g\<circ\>f:M\<rightarrow\>R<text| is a smooth mapping between
+      >\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>><text|
+      and >\<cal-M\><rsup|r><around*|\<langle\>|R,\<cal-T\><rsub|R>,\<cal-A\><rsub|R>|\<rangle\>>
+    </equation*>
+  </theorem>
+
+  <\proof>
+    Let <math|p\<in\>M>. As <math|f> is a smooth mapping between
+    <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>
+    and <math|\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|n>|\<rangle\>>>
+    there exist by [definition: <reference|manifold smooth mapping>] a
+    <math|<around*|(|U<rsub|1>,\<varphi\><rsub|1>|)>\<in\>\<cal-A\><rsub|M>>
+    with <math|p\<in\>U<rsub|1>> and a <math|<around*|(|V<rsub|1>,\<psi\><rsub|1>|)>\<in\>\<cal-A\><rsub|N>>
+    with <math|f<around*|(|p|)>\<in\>V<rsub|1>> and
+    <math|f<around*|(|U<rsub|1>|)>\<subseteq\>V<rsub|1>> such that\ 
+
+    <\equation>
+      <label|eq 23.92.12>\<psi\><rsub|1>\<circ\>f\<circ\><around*|(|\<varphi\><rsub|1>|)><rsup|-1>:\<varphi\><rsub|1><around*|(|U<rsub|1>|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+      is of class <math|C<rsup|\<infty\>>>>
+    </equation>
+
+    As <math|g> is a smooth mapping between
+    <math|\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>
+    and <math|\<cal-M\><rsup|r><around*|\<langle\>|R,\<cal-T\><rsub|R>,\<cal-A\><rsub|R>|\<rangle\>>>there
+    exist by [definition: <reference|manifold smooth mapping>] a
+    <math|<around*|(|V<rsub|2>,\<psi\><rsub|2>|)>\<in\>\<cal-A\><rsub|N>>
+    with <math|f<around*|(|p|)>\<in\>V<rsub|2>> and a
+    <math|<around*|(|W,\<gamma\>|)>\<in\>\<cal-A\><rsub|R>> with
+    <math|g<around*|(|f<around*|(|p|)>|)>\<in\>W> and
+    <math|g<around*|(|V<rsub|2>|)>\<subseteq\>W> such that\ 
+
+    <\equation>
+      <label|eq 23.93.12>\<gamma\>\<circ\>g\<circ\><around*|(|\<psi\><rsub|2>|)><rsup|-1>:\<psi\><rsub|2><around*|(|V<rsub|2>|)>\<rightarrow\>\<bbb-R\><rsup|r><text|
+      is of class <math|C<rsup|\<infty\>>>><rsup|>
+    </equation>
+
+    Let <math|V=V<rsub|1><big|cap>V<rsub|2>\<in\>\<cal-T\><rsub|N>> and
+    <math|U=U<rsub|1><big|cap>f<rsup|-1><around*|(|V|)>>. As <math|f> is a
+    smooth mapping it follows from [theorem: <reference|manifold smooth
+    mappings are continuous>] that <math|f> is continuous so that
+    <math|f<rsup|-1><around*|(|V|)>\<in\>\<cal-T\><rsub|M>>. Hence using
+    [lemma: <reference|lemma 23.5.10>] it follows that
+    <math|<rigid|\<varphi\><rsub|1><around*|(|U|)>\<in\>\<cal-T\><rsub|M>>>
+    so that by [corollary: <reference|diff class C^n sub-sets>] together with
+    [eq: <reference|eq 23.92.12>]\ 
+
+    <\equation>
+      <label|eq 23.94.12><around*|(|\<psi\><rsub|1>\<circ\>f\<circ\><around*|(|\<varphi\><rsub|1>|)><rsup|-1>|)><rsub|\|\<varphi\><rsub|1><around*|(|U|)>>:\<varphi\><rsub|1><around*|(|U|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+      is of class >C<rsup|\<infty\>>
+    </equation>
+
+    Further we have \ <math|>
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|<around*|(|\<psi\><rsub|1>\<circ\>f\<circ\><around*|(|\<varphi\><rsub|1>|)><rsup|-1>|)><rsub|\|\<varphi\><rsub|1><around*|(|U|)>><around*|(|\<varphi\><rsub|1><around*|(|U|)>|)>>|<cell|<below|=|<text|[theorem:
+      <reference|function restricted function
+      properties>(3)]>>>|<cell|<around*|(|\<psi\><rsub|1>\<circ\>f\<circ\><around*|(|\<varphi\><rsub|1>|)><rsup|-1>|)><around*|(|\<varphi\><rsub|1><around*|(|U|)>|)>>>|<row|<cell|>|<cell|=>|<cell|\<psi\><rsub|1><around*|(|f<around*|(|<around*|(|\<varphi\><rsub|1>|)><rsup|-1><around*|(|\<varphi\><rsub|1><around*|(|U|)>|)>|)>|)>>>|<row|<cell|>|<cell|=>|<cell|\<psi\><rsub|1><around*|(|f<around*|(|U|)>|)>>>|<row|<cell|>|<cell|=>|<cell|\<psi\><rsub|1><around*|(|f<around*|(|U<rsub|1><big|cap>f<rsup|-1><around*|(|V|)>|)>|)>>>|<row|<cell|>|<cell|\<subseteq\>>|<cell|\<psi\><rsub|1><around*|(|f<around*|(|f<rsup|-1><around*|(|V|)>|)>|)>>>|<row|<cell|>|<cell|\<subseteq\>>|<cell|\<psi\><rsub|1><around*|(|V|)>>>|<row|<cell|>|<cell|\<subseteq\>>|<cell|\<psi\><rsub|1><around*|(|V<rsub|1><big|cap>V<rsub|2>|)>>>>>
+    </eqnarray*>
+
+    so that\ 
+
+    <\equation>
+      <label|eq 23.96.12><around*|(|\<psi\><rsub|1>\<circ\>f\<circ\><around*|(|\<varphi\><rsub|1>|)><rsup|-1>|)><rsub|\|\<varphi\><rsub|1><around*|(|U|)>><around*|(|\<varphi\><rsub|1><around*|(|U|)>|)>\<subseteq\>\<psi\><rsub|1><around*|(|V<rsub|1><big|cap>V<rsub|2>|)>
+    </equation>
+
+    As <math|\<cal-A\><rsub|N>> is a smooth atlas and
+    <math|<around*|(|V<rsub|1>,\<psi\><rsub|1>|)>,<around*|(|V<rsub|2>,\<psi\><rsub|2>|)>\<in\>\<cal-A\><rsub|N>>
+    <math|<around*|(|V<rsub|1>,\<psi\><rsub|1>|)>> it follows that
+    <math|<around*|(|V<rsub|1>,\<psi\><rsub|1>|)>> is compatible with
+    <math|<around*|(|V<rsub|2>,\<psi\><rsub|2>|)>>. Hence we have that
+    <math|\<psi\><rsub|2>\<circ\><around*|(|\<psi\><rsub|1>|)><rsup|-1>:\<psi\><rsub|1><around*|(|V<rsub|1><big|cap>V<rsub|2>|)>\<rightarrow\>\<psi\><rsub|2><around*|(|V<rsub|1><big|cap>V<rsub|2>|)>=\<varphi\><rsub|2><around*|(|V|)>>
+    is a diffeomorphism of class <math|C<rsup|\<infty\>>>. Hence we have that
+
+    <\equation>
+      <label|eq 23.97.12>\<psi\><rsub|2>\<circ\><around*|(|\<psi\><rsub|1>|)><rsup|-1>:\<psi\><rsub|1><around*|(|V<rsub|1><big|cap>V<rsub|2>|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+      is of class >C<rsup|\<infty\>><text| and
+      ><around*|(|\<psi\><rsub|2>\<circ\><around*|(|\<psi\><rsub|1>|)><rsup|-1>|)><around*|(|\<psi\><rsub|1><around*|(|V<rsub|1><big|cap>V<rsub|2>|)>|)>=\<psi\><rsub|2><around*|(|V|)>
+    </equation>
+
+    Using now the chain rule [see theorem: <reference|diff chain rule higher
+    order class>] on [eqs: <reference|eq 23.94.12>, <reference|eq 23.96.12>
+    and <reference|eq 23.97.12>] gives
+
+    <\equation>
+      <label|eq 23.98.12>\<psi\><rsub|2>\<circ\><around*|(|\<psi\><rsub|1>|)><rsup|-1>\<circ\><around*|(|\<psi\><rsub|1>\<circ\>f\<circ\><around*|(|\<varphi\><rsub|1>|)><rsup|-1>|)><rsub|\|\<varphi\><rsub|1><around*|(|U|)>>:\<varphi\><rsub|1><around*|(|U|)>\<rightarrow\>\<bbb-R\><rsup|n><text|
+      is of class <math|C<rsup|\<infty\>>>>
+    </equation>
+
+    Now\ 
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|<around*|(|\<psi\><rsub|2>\<circ\><around*|(|\<psi\><rsub|1>|)><rsup|-1>|)>\<circ\><around*|(|\<psi\><rsub|1>\<circ\>f\<circ\><around*|(|\<varphi\><rsub|1>|)><rsup|-1>|)><rsub|\|\<varphi\><rsub|1><around*|(|U|)>><around*|(|\<varphi\><rsub|1><around*|(|U|)>|)>>|<cell|=>|<cell|>>|<row|<cell|<around*|(|\<psi\><rsub|2>\<circ\><around*|(|\<psi\><rsub|1>|)><rsup|-1>|)><around*|(|<around*|(|\<psi\><rsub|1>\<circ\>f\<circ\><around*|(|\<varphi\><rsub|1>|)><rsup|-1>|)><rsub|\|\<varphi\><rsub|1><around*|(|U|)>><around*|(|\<varphi\><rsub|1><around*|(|U|)>|)>|)>>|<cell|<below|\<subseteq\>|<text|[eq:
+      <reference|eq 23.96.12>]>>>|<cell|>>|<row|<cell|<around*|(|\<psi\><rsub|2>\<circ\><around*|(|\<psi\><rsub|1>|)><rsup|-1>|)><around*|(|\<psi\><rsub|1><around*|(|V<rsub|1><big|cap>V<rsub|2>|)>|)>>|<cell|<below|=|<text|[eq:
+      <reference|eq 23.97.12>]>>>|<cell|>>|<row|<cell|\<psi\><rsub|2><around*|(|V|)>>|<cell|=>|<cell|>>|<row|<cell|\<psi\><rsub|2><around*|(|V<rsub|1><big|cap>V<rsub|2>|)>>|<cell|\<subseteq\>>|<cell|>>|<row|<cell|\<psi\><rsub|2><around*|(|V<rsub|2>|)>>|<cell|>|<cell|>>>>
+    </eqnarray*>
+
+    so that\ 
+
+    <\equation>
+      <label|eq 23.99.12>\<psi\><rsub|2>\<circ\><around*|(|\<psi\><rsub|1>|)><rsup|-1>\<circ\><around*|(|\<psi\><rsub|1>\<circ\>f\<circ\><around*|(|\<varphi\><rsub|1>|)><rsup|-1>|)><rsub|\|\<varphi\><rsub|1><around*|(|U|)>><around*|(|\<varphi\><rsub|1><around*|(|U|)>|)>\<subseteq\>\<psi\><rsub|2><around*|(|V<rsub|2>|)>
+    </equation>
+
+    Using [eqs: <reference|eq 23.93.12>, <reference|eq 23.98.12> and
+    <reference|eq 23.99.12>] allows use to apply the chain rule [see theorem:
+    <reference|diff chain rule higher order class>] proving that\ 
+
+    <\equation>
+      <label|eq 23.100.12><around*|(|\<gamma\>\<circ\>g\<circ\><around*|(|\<psi\><rsub|2>|)><rsup|-1>|)>\<circ\><around*|(|\<psi\><rsub|2>\<circ\><around*|(|\<psi\><rsub|1>|)><rsup|-1>|)>\<circ\><around*|(|\<psi\><rsub|1>\<circ\>f\<circ\><around*|(|\<varphi\><rsub|1>|)><rsup|-1>|)><rsub|\|\<varphi\><rsub|1><around*|(|U|)>>:\<varphi\><rsub|1><around*|(|U|)>\<rightarrow\>\<bbb-R\><rsup|r><text|
+      is of class >C<rsup|\<infty\>>
+    </equation>
+
+    Consider now <math|<around*|(|U,<around*|(|\<varphi\><rsub|1>|)><rsub|\|U>|)>>
+    then by [theorem: <reference|manifold maximum atlas and sub charts>]
+
+    <\equation>
+      <label|eq 23.101.12><around*|(|U,<around*|(|\<varphi\><rsub|1>|)><rsub|\|U>|)>\<in\>\<cal-A\><rsub|m>
+    </equation>
+
+    Further we have
+
+    <\equation*>
+      <around*|(|f\<circ\><around*|(|\<varphi\><rsub|1>|)><rsup|-1>|)><around*|(|\<varphi\><rsub|1><around*|(|U|)>|)>=f<around*|(|<around*|(|<around*|(|\<varphi\><rsub|1>|)><rsup|-1>|)><around*|(|\<varphi\><rsub|1><around*|(|U|)>|)>|)>=f<around*|(|U|)>=f<around*|(|U<rsub|1><big|cap>f<rsup|-1><around*|(|V|)>|)>\<subseteq\>f<around*|(|f<rsup|-1><around*|(|V|)>|)>\<subseteq\>V\<subseteq\>V<rsub|1>
+    </equation*>
+
+    so that\ 
+
+    <\equation>
+      <label|eq 23.102.12><around*|(|f\<circ\><around*|(|\<varphi\><rsub|1>|)><rsup|-1>|)><around*|(|\<varphi\><rsub|1><around*|(|U|)>|)>\<subseteq\>V<rsub|1>=dom<around*|(|\<psi\><rsub|1>|)>
+    </equation>
+
+    Hence
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|<around*|(|\<psi\><rsub|1>\<circ\>f\<circ\><around*|(|\<varphi\><rsub|1>|)><rsup|-1>|)><rsub|\|\<varphi\><rsub|1><around*|(|U|)>>>|<cell|=>|<cell|<around*|(|\<psi\><rsub|1>\<circ\><around*|(|f\<circ\><around*|(|\<varphi\><rsub|1>|)><rsup|-1>|)><rsub|>|)><rsub|\|\<varphi\><rsub|1><around*|(|U|)>>>>|<row|<cell|>|<cell|<below|=|<text|[theorem:
+      <reference|function composition and restriction>]>\<wedge\><text|[eq:
+      <reference|eq 23.102.12>]>>>|<cell|\<psi\><rsub|1>\<circ\><around*|(|f\<circ\><around*|(|\<varphi\><rsub|1>|)><rsup|-1>|)><rsub|\|\<varphi\><rsub|1><around*|(|U|)>>>>|<row|<cell|>|<cell|<below|<below|=|<around*|(|<around*|(|\<varphi\><rsub|1>|)><rsup|-1>|)><around*|(|\<varphi\><rsub|1><around*|(|U|)>|)>\<subseteq\>M=dom<around*|(|f|)>\<wedge\><text|[eq:
+      <reference|eq 23.102.12>]>>|>>|<cell|\<psi\><rsub|1>\<circ\><around*|(|f\<circ\><around*|(|<around*|(|\<varphi\><rsub|1>|)><rsup|-1>|)><rsub|\|\<varphi\><rsub|1><around*|(|U|)>>|)>>>|<row|<cell|>|<cell|<below|=|<text|[theorem:
+      <reference|function inverse and restriction>]>>>|<cell|\<psi\><rsub|1>\<circ\>f\<circ\><around*|(|<around*|(|\<varphi\><rsub|1>|)><rsub|\|U>|)><rsup|-1>>>>>
+    </eqnarray*>
+
+    proving that\ 
+
+    <\equation>
+      <label|eq 23.103.12><around*|(|\<psi\><rsub|1>\<circ\>f\<circ\><around*|(|\<varphi\><rsub|1>|)><rsup|-1>|)><rsub|\|\<varphi\><rsub|1><around*|(|U|)>>=\<psi\><rsub|1>\<circ\>f\<circ\><around*|(|<around*|(|\<varphi\><rsub|1>|)><rsub|\|U>|)><rsup|-1>
+    </equation>
+
+    Hence we have that
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|<around*|(|\<gamma\>\<circ\>g\<circ\><around*|(|\<psi\><rsub|2>|)><rsup|-1>|)>\<circ\><around*|(|\<psi\><rsub|2>\<circ\><around*|(|\<psi\><rsub|1>|)><rsup|-1>|)>\<circ\><around*|(|\<psi\><rsub|1>\<circ\>f\<circ\><around*|(|\<varphi\><rsub|1>|)><rsup|-1>|)><rsub|\|\<varphi\><rsub|1><around*|(|U|)>>>|<cell|<below|=|<text|[eq:
+      <reference|eq 23.103.12>]>>>|<cell|>>|<row|<cell|<around*|(|\<gamma\>\<circ\>g\<circ\><around*|(|\<psi\><rsub|2>|)><rsup|-1>|)>\<circ\><around*|(|\<psi\><rsub|2>\<circ\><around*|(|\<psi\><rsub|1>|)><rsup|-1>|)>\<circ\><around*|(|\<psi\><rsub|1>\<circ\>f\<circ\><around*|(|<around*|(|\<varphi\><rsub|1>|)><rsub|\|U>|)><rsup|-1>|)>>|<cell|=>|<cell|>>|<row|<cell|\<gamma\>\<circ\>g\<circ\><around*|(|<around*|(|\<psi\><rsub|2>|)><rsup|-1>\<circ\>\<psi\><rsub|2>|)>\<circ\><around*|(|<around*|(|\<psi\><rsub|1>|)><rsup|-1>\<circ\>\<psi\><rsub|1>|)>\<circ\>f\<circ\><around*|(|<around*|(|\<varphi\><rsub|1>|)><rsub|\|U>|)><rsup|-1>>|<cell|=>|<cell|>>|<row|<cell|\<gamma\>\<circ\>g\<circ\>f\<circ\><around*|(|<around*|(|\<varphi\><rsub|1>|)><rsub|\|U>|)><rsup|-1>>|<cell|>|<cell|>>>>
+    </eqnarray*>
+
+    Substituting the above in [eq: <reference|eq 23.100.12>] proves that
+
+    <\equation>
+      <label|eq 23.104.12>\<gamma\>\<circ\>g\<circ\>f\<circ\><around*|(|<around*|(|\<varphi\><rsub|1>|)><rsub|\|U>|)><rsup|-1>:\<varphi\><rsub|1><around*|(|U|)>\<rightarrow\>\<bbb-R\><rsup|r<text|>><text|
+      is of class >C<rsup|\<infty\>>
+    </equation>
+
+    Further we have <math|f<around*|(|p|)>\<in\>V<rsub|1>\<wedge\>f<around*|(|p|)>\<in\>V<rsub|2>\<Rightarrow\>f<around*|(|p|)>\<in\>V<rsub|1><big|cap>V<rsub|2>=V>
+    so that <math|p\<in\>f<rsup|-1><around*|(|V|)>>, hence, as
+    <math|p\<in\>U<rsub|1>>, it follows that
+
+    <\equation>
+      <label|eq 23.104.13>p\<in\>U<rsub|1><big|cap>f<rsup|-1><around*|(|V|)>=U
+    </equation>
+
+    also we have
+
+    <\equation>
+      <label|eq 23.105.13><around*|(|g\<circ\>f|)><around*|(|p|)>=g<around*|(|f<around*|(|p|)>|)>\<in\>W
+    </equation>
+
+    finally <math|<around*|(|g\<circ\>f|)><around*|(|U|)>=g<around*|(|f<around*|(|U|)>|)>=g<around*|(|f<around*|(|U<rsub|1><big|cap>f<rsup|-1><around*|(|V|)>|)>|)>\<subseteq\>g<around*|(|f<around*|(|f<rsup|-1><around*|(|V|)>|)>|)>\<subseteq\>g<around*|(|V|)>\<subseteq\>g<around*|(|V<rsub|2>|)>\<subseteq\>W>
+    which proves that\ 
+
+    <\equation>
+      <label|eq 23.106.13><around*|(|g\<circ\>f|)><around*|(|U|)>\<subseteq\>W
+    </equation>
+
+    To summarize [eqs: <reference|eq 23.101.12>, <reference|eq 23.104.12>,
+    <reference|eq 23.104.13>, <reference|eq 23.105.13>, <reference|eq
+    23.106.13>] we have found for every <math|p\<in\>M> a
+    <math|<rigid|<around*|(|U,<around*|(|\<varphi\><rsub|1>|)><rsub|\|U>|)>\<in\>\<cal-A\><rsub|M>>>
+    and a <math|<around*|(|W,\<gamma\>|)>\<in\>\<cal-A\><rsub|R>> with
+    <math|p\<in\>U>, <math|<around*|(|g\<circ\>f|)><around*|(|p|)>\<in\>W>
+    and <math|<around*|(|g\<circ\>f|)><around*|(|U|)>\<subseteq\>W> such that\ 
+
+    <\equation*>
+      \<gamma\>\<circ\><around*|(|g\<circ\>f|)>\<circ\><around*|(|<around*|(|\<varphi\><rsub|1>|)><rsub|\|U>|)><rsup|-1>:\<varphi\><rsub|1><around*|(|U|)>\<rightarrow\>\<bbb-R\><rsup|r<text|>><text|
+      is of class >C<rsup|\<infty\>>
+    </equation*>
+
+    Hence we have by [definition: <reference|manifold smooth mapping>] that\ 
+
+    <\equation*>
+      g\<circ\>f<text| is a smooth mapping between
+      >\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>><text|
+      and >\<cal-M\><rsup|r><around*|\<langle\>|R,\<cal-T\><rsub|R>,\<cal-A\><rsub|R>|\<rangle\>>
+    </equation*>
+  </proof>
+
+  <subsection|Smooth diffeomorphism between manifolds>
+
+  We extend now the concept of diffeomorphisms between normed spaces to
+  diffeomorphisms between manifolds.
+
+  <\definition>
+    <label|manifold diffeomorphism><index|<math|C<rsup|q>> diffeomorphism>Let
+    <math|m,n\<in\>\<bbb-N\>>, <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>
+    a <math|m>-dimensional differentiable manifold,
+    <math|\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>
+    a <math|n>-dimensional differentiable manifold then a mapping
+    <math|<rigid|f:M\<rightarrow\>N>> is a smooth diffeomorphism between
+    <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>
+    and <math|\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>
+    iff\ 
+
+    <\enumerate>
+      <item><math|f:M\<rightarrow\>N> is a bijection.
+
+      <item><math|f:M\<rightarrow\>N> is a smooth mapping betweem
+      <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>
+      and <math|\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>.
+
+      <item><math|f<rsup|-1>:N\<rightarrow\>M> is a smooth mapping between
+      <math|\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>
+      and <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>.
+    </enumerate>
+  </definition>
+
+  <\definition>
+    <label|manifold diffeomorphic manifolds>Let <math|m,n\<in\>\<bbb-N\>>,
+    <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>
+    a <math|m>-dimensional differentiable manifold,
+    <math|<rigid|\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>>
+    a <math|n>-dimensional differentiable manifold then
+    <math|<rigid|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>>
+    and <math|<rigid|\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>>
+    are diffeomorphic if there exist a smooth diffeomorphism
+    <math|f:M\<rightarrow\>N> between <math|<rigid|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>>
+    and <math|<rigid|\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>>.
+  </definition>
+
+  We have now the following equivalences\ 
+
+  <\theorem>
+    <label|manifold diffeomorphism equivalences>Let
+    <math|m,n\<in\>\<bbb-N\>>, <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>
+    a <math|m>-dimensional differentiable manifold,
+    <math|<rigid|\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>>
+    a <math|n>-dimensional differentiable manifold and
+    <math|f:M\<rightarrow\>N> s function then we have the following
+    equivalences:\ 
+
+    <\eqnarray*>
+      <tformat|<table|<row|<cell|>|<cell|f:M\<rightarrow\>N<text| is a smooth
+      diffeomorphism between >\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>><text|
+      and <math|\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>>>|<cell|>>|<row|<cell|>|<cell|\<Updownarrow\>>|<cell|>>|<row|<cell|>|<cell|f<rsup|-1>:N\<rightarrow\>M<text|
+      is a smooth diffeomorphism between >\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>><text|
+      and <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>>>|<cell|>>>>
+    </eqnarray*>
+  </theorem>
+
+  <\proof>
+    \;
+
+    <\description>
+      <item*|<math|\<Rightarrow\>>>As <math|f> is a smooth diffeomorphism
+      between <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>
+      and <math|\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>
+      we have that:\ 
+
+      <\enumerate>
+        <item><math|f:M\<rightarrow\>N> is a bijection so that by [theorem:
+        <reference|function bijection and inverse>]
+        <math|f<rsup|-1>:N\<rightarrow\>M> is a bijection.
+
+        <item><math|f<rsup|-1>:N\<rightarrow\>M> is a smooth mapping between
+        <math|\<cal-M\><rsup|n><around*|\<langle\>|M,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>
+        and <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>.
+
+        <item><math|<around*|(|f<rsup|-1>|)><rsup|-1><below|=|<text|[theorem:
+        <reference|function inverse of a bijection is
+        unique>]>>f:M\<rightarrow\>N> is a \ smooth mapping between
+        <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>
+        and <math|\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>.
+      </enumerate>
+
+      so that by definition <math|f<rsup|-1>> is a smooth diffeomorphism
+      between <math|\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>
+      and <math|<rigid|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>>.
+
+      <item*|<math|\<Leftarrow\>>>As <math|f<rsup|-1>> is a smooth
+      diffeomorphism between <math|\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>
+      and <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>
+      we have that:
+
+      <\enumerate>
+        <item><math|f<rsup|-1>:N\<rightarrow\>M> is a bijection so that by
+        [theorem: <reference|function bijection and inverse>]
+
+        <\equation*>
+          f<below|=|<text|[theorem: <reference|function inverse of a
+          bijection is unique>]>><around*|(|f<rsup|-1>|)><rsup|-1>:M\<rightarrow\>N
+        </equation*>
+
+        is a bijection.
+
+        <item>Then <math|f<below|=|<text|[theorem: <reference|function
+        inverse of a bijection is unique>]>><around*|(|f<rsup|-1>|)><rsup|-1>:M\<rightarrow\>N>
+        is a \ smooth mapping between <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>
+        and <math|\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>.
+
+        <item>Then <math|f<rsup|-1>:V\<rightarrow\>X> is a \ smooth mapping
+        between <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>
+        and <math|<rigid|\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>>.
+      </enumerate>
+
+      so that definition <math|f> is a smooth diffeomorphism between
+      <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>
+      and <math|<rigid|\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>>.
+    </description>
+  </proof>
+
+  Just as a diffeomorphism between normed spaces is a homeomorphism [see
+  theorem: <reference|diff diffeomorphism is a homeomorphism>] a
+  diffeomorphism between differentiable manifolds is also a homeomorphism.
+
+  TODO
+
+  <\theorem>
+    <label|manifold diffeomorphism is a homeomorphism>Let
+    <math|m,n\<in\>\<bbb-N\>>, <math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>
+    a <math|m>-dimensional differentiable manifold,
+    <math|<rigid|\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>>
+    a <math|n>-dimensional differentiable manifold and
+    <math|f:M\<rightarrow\>N> a smooth diffeomorphism between
+    <math|\<cal-M\><rsup|n><around*|\<langle\>|N,\<cal-T\><rsub|N>,\<cal-A\><rsub|N>|\<rangle\>>>
+    and <math|<rigid|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\><rsub|M>,\<cal-A\><rsub|M>|\<rangle\>>>>
+    then <math|f:M\<rightarrow\>N> is a homeomorphism.
+  </theorem>
+
+  <\proof>
+    As <math|f:M\<rightarrow\>N> is a diffeomorphism we have by definition
+    that <math|f:M\<rightarrow\>N> is a bijection and
+    <math|<rigid|f:M\<rightarrow\>N>> and <math|f<rsup|-1>:N\<rightarrow\>M>
+    are smooth mappings. By [theorem: <reference|manifold smooth mappings are
+    continuous>] it follows then that <math|<rigid|f:M\<rightarrow\>N>> and
+    <math|f<rsup|-1>:N\<rightarrow\>M> are continuous. So by [definition:
+    <reference|continuity homeomorphism>] <math|f> is a homeomorphism.
+  </proof>
+
+  \;
 
   \;
 
@@ -6331,6 +6899,9 @@
     <associate|auto-20|<tuple|23.2.2|?>>
     <associate|auto-21|<tuple|23.2.3|?>>
     <associate|auto-22|<tuple|23.2.4|?>>
+    <associate|auto-23|<tuple|23.2.5|?>>
+    <associate|auto-24|<tuple|<with|mode|<quote|math>|C<rsup|q>>
+    diffeomorphism|?>>
     <associate|auto-3|<tuple|23.1.1|?>>
     <associate|auto-4|<tuple|coordinate chart|?>>
     <associate|auto-5|<tuple|atlas|?>>
@@ -6346,8 +6917,17 @@
     <associate|eq 23.1.1000|<tuple|23.1|?>>
     <associate|eq 23.1.3|<tuple|23.4|?>>
     <associate|eq 23.1.4|<tuple|23.3|?>>
+    <associate|eq 23.100.12|<tuple|23.142|?>>
+    <associate|eq 23.101.12|<tuple|23.143|?>>
+    <associate|eq 23.102.12|<tuple|23.144|?>>
+    <associate|eq 23.103.12|<tuple|23.145|?>>
+    <associate|eq 23.104.12|<tuple|23.146|?>>
+    <associate|eq 23.104.13|<tuple|23.147|?>>
+    <associate|eq 23.105.13|<tuple|23.148|?>>
+    <associate|eq 23.106.13|<tuple|23.149|?>>
     <associate|eq 23.13.1000|<tuple|23.13|?>>
     <associate|eq 23.13.3|<tuple|23.24|?>>
+    <associate|eq 23.133|<tuple|23.133|?>>
     <associate|eq 23.14.3|<tuple|23.25|?>>
     <associate|eq 23.15.1000|<tuple|23.15|?>>
     <associate|eq 23.15.2|<tuple|23.26|?>>
@@ -6464,15 +7044,23 @@
     <associate|eq 23.85.29|<tuple|23.100|?>>
     <associate|eq 23.86.10|<tuple|23.131|?>>
     <associate|eq 23.87.10|<tuple|23.132|?>>
+    <associate|eq 23.88.10|<tuple|23.134|?>>
     <associate|eq 23.9.1|<tuple|23.23|?>>
     <associate|eq 23.9.1000|<tuple|23.9|?>>
     <associate|eq 23.91.1|<tuple|23.91|?>>
     <associate|eq 23.92|<tuple|23.92|?>>
+    <associate|eq 23.92.12|<tuple|23.135|?>>
     <associate|eq 23.93|<tuple|23.93|?>>
+    <associate|eq 23.93.12|<tuple|23.136|?>>
     <associate|eq 23.94|<tuple|23.94|?>>
+    <associate|eq 23.94.12|<tuple|23.137|?>>
     <associate|eq 23.95|<tuple|23.95|?>>
     <associate|eq 23.96|<tuple|23.96|?>>
+    <associate|eq 23.96.12|<tuple|23.138|?>>
     <associate|eq 23.97|<tuple|23.97|?>>
+    <associate|eq 23.97.12|<tuple|23.139|?>>
+    <associate|eq 23.98.12|<tuple|23.140|?>>
+    <associate|eq 23.99.12|<tuple|23.141|?>>
     <associate|lemma 23.10.2|<tuple|23.19|?>>
     <associate|lemma 23.11.2|<tuple|23.20|?>>
     <associate|lemma 23.13.2|<tuple|23.21|?>>
@@ -6500,6 +7088,10 @@
     homeomorphism|<tuple|23.35|?>>
     <associate|manifold cooridinate chart|<tuple|23.5|?>>
     <associate|manifold countable basis of precompact sets|<tuple|23.23|?>>
+    <associate|manifold diffeomorphic manifolds|<tuple|23.88|?>>
+    <associate|manifold diffeomorphism|<tuple|23.87|?>>
+    <associate|manifold diffeomorphism equivalences|<tuple|23.89|?>>
+    <associate|manifold diffeomorphism is a homeomorphism|<tuple|23.90|?>>
     <associate|manifold differentiable manifold|<tuple|23.54|?>>
     <associate|manifold differentiable structure based on a smooth
     atlas|<tuple|23.52|?>>
@@ -6532,6 +7124,9 @@
     <associate|manifold smooth functions properties|<tuple|23.73|?>>
     <associate|manifold smooth mapping|<tuple|23.74|?>>
     <associate|manifold smooth mappings are continuous|<tuple|23.78|?>>
+    <associate|manifold smooth mappings are local|<tuple|23.84|?>>
+    <associate|manifold smooth mappings are local (1)|<tuple|23.85|?>>
+    <associate|manifold smooth mappings chain rule|<tuple|23.86|?>>
     <associate|manifold smooth mappings equivalences|<tuple|23.79|?>>
     <associate|manifold smooth mappings equivalences (1)|<tuple|23.81|?>>
     <associate|manifold smootness is local|<tuple|23.71|?>>

@@ -1099,57 +1099,81 @@
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-826>>
 
-    <vspace*|1fn><with|font-series|bold|math-font-series|bold|24<space|2spc>TODO>
-    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-827><vspace|0.5fn>
+    <with|par-left|1tab|23.1.3<space|2spc>Topological properties of a
+    Topological Manifold <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-827>>
 
-    24.1<space|2spc>Sets.tm <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    23.2<space|2spc>Differentiable manifolds
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
     <no-break><pageref|auto-828>
 
+    <with|par-left|1tab|23.2.1<space|2spc>Smooth atlasses on a topological
+    manifold <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-829>>
+
+    <with|par-left|1tab|23.2.2<space|2spc>Examples of differentiable
+    manifolds <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-837>>
+
+    <with|par-left|1tab|23.2.3<space|2spc>Smooth functions
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-838>>
+
+    <with|par-left|1tab|23.2.4<space|2spc>Smooth mappings between
+    differentiable manifolds <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-839>>
+
+    <vspace*|1fn><with|font-series|bold|math-font-series|bold|24<space|2spc>TODO>
+    <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-840><vspace|0.5fn>
+
+    24.1<space|2spc>Sets.tm <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+    <no-break><pageref|auto-841>
+
     24.2<space|2spc>NaturalNumbers.tm <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-829>
+    <no-break><pageref|auto-842>
 
     24.3<space|2spc>Numbers.tm <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-830>
+    <no-break><pageref|auto-843>
 
     24.4<space|2spc>LinearAlgebra.tm <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-831>
+    <no-break><pageref|auto-844>
 
     24.5<space|2spc>DirectSum.tm <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-832>
+    <no-break><pageref|auto-845>
 
     24.6<space|2spc>TensorProduct.tm <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-833>
+    <no-break><pageref|auto-846>
 
     24.7<space|2spc>Topology.tm <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-834>
+    <no-break><pageref|auto-847>
 
     24.8<space|2spc>IntegrationBanach.tm <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-835>
+    <no-break><pageref|auto-848>
 
     24.9<space|2spc>Differentiation.tm <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-836>
+    <no-break><pageref|auto-849>
 
     24.10<space|2spc>FundamentalTheorem.OfAlgebra.tm
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-837>
+    <no-break><pageref|auto-850>
 
     24.11<space|2spc>InnerProductSpaces.tm
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-838>
+    <no-break><pageref|auto-851>
 
     24.12<space|2spc>Exponential.tm <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-839>
+    <no-break><pageref|auto-852>
 
     24.13<space|2spc>Measure.tm <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-840>
+    <no-break><pageref|auto-853>
 
     24.14<space|2spc>Manifold.tm <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-841>
+    <no-break><pageref|auto-854>
 
     <vspace*|1fn><with|font-series|bold|math-font-series|bold|Index>
     <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-    <no-break><pageref|auto-842><vspace|0.5fn>
+    <no-break><pageref|auto-855><vspace|0.5fn>
   </table-of-contents>
 
   <include|Sets.tm>
@@ -1466,6 +1490,8 @@
 
     <index+1|convex set|<pageref|auto-501>>
 
+    <index+1|coordiinate transformation|<pageref|auto-831>>
+
     <index+1|coordinate ball|<pageref|auto-824>>
 
     <index+1|coordinate chart|<pageref|auto-821>>
@@ -1555,6 +1581,8 @@
     <index+1|diff diffeomorphism|<pageref|auto-533>>
 
     <index+1|differentiability|<pageref|auto-434>>
+
+    <index+1|differentiable manifold|<pageref|auto-835>>
 
     <index+1|differential|<pageref|auto-437>>
 
@@ -1870,6 +1898,8 @@
 
     <index+1|<with|mode|math|M<rsup|H>>|<pageref|auto-582>>
 
+    <index+1|<with|mode|math|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>|<pageref|auto-836>>
+
     <index+1|<with|mode|math|M<around*|[|X,\<cal-A\>,\<bbb-R\>|]>>|<pageref|auto-784>>
 
     <index+1|<with|mode|math|M<around*|(|X,\<cal-A\>,\<bbb-C\>|)>>|<pageref|auto-785>>
@@ -1881,6 +1911,8 @@
     <index+1|matrix|<pageref|auto-275>>
 
     <index+1|<with|mode|math|max<around*|(|A|)>>|<pageref|auto-87>>
+
+    <index+1|maximal atlas|<pageref|auto-834>>
 
     <index+1|maximal element|<pageref|auto-83>>
 
@@ -2080,6 +2112,8 @@
 
     <index+1|sinus|<pageref|auto-639>>
 
+    <index+1|smooth atlas|<pageref|auto-832>>
+
     <index+1|spectral Theorem (Complex)|<pageref|auto-606>>
 
     <index+1|sub-additive sub function|<pageref|auto-666>>
@@ -2138,6 +2172,8 @@
     <index+1|totally ordered class|<pageref|auto-71>>
 
     <index+1|transfinite induction|<pageref|auto-100>>
+
+    <index+1|transition mapping|<pageref|auto-830>>
 
     <index+1|transitive action|<pageref|auto-123>, <pageref|auto-125>>
 
@@ -2222,6 +2258,8 @@
 
     <index+1|<with|mode|math|\<Delta\><rsub|L>>|<pageref|auto-268>>
 
+    <index+1|<with|mode|math|\<Delta\><rsup|m><around*|[|M,\<cal-T\>|]>>|<pageref|auto-833>>
+
     <index+1|<with|mode|math|\<mu\><around*|(|\<cal-P\>|)>>|<pageref|auto-415>>
 
     <index+1|<with|mode|math|\<mu\><rsup|\<ast\>>>|<pageref|auto-700>>
@@ -2257,117 +2295,117 @@
 
 <\references>
   <\collection>
-    <associate|20.809.248|<tuple|21.865|1807|Measure.tm>>
-    <associate|21.1044.291|<tuple|21.1106|1884|Measure.tm>>
+    <associate|20.809.248|<tuple|21.865|1811|Measure.tm>>
+    <associate|21.1044.291|<tuple|21.1106|1887|Measure.tm>>
     <associate|\<less\>A,B,C\<gtr\>=\<less\>D,E,F\<gtr\>=\<gtr\>A=E,B=D,C=F|<tuple|2.5|34|Sets.tm>>
     <associate|\<less\>A,B\<gtr\>=\<less\>C,D\<gtr\>=\<gtr\>A=C,B=D|<tuple|2.3|33|Sets.tm>>
     <associate|Axiom of Replacement|<tuple|2.56|45|Sets.tm>>
-    <associate|Beppo Levi's Theorem|<tuple|21.377|1711|Measure.tm>>
-    <associate|Borel measure examples|<tuple|21.573|1863|Measure.tm>>
+    <associate|Beppo Levi's Theorem|<tuple|21.377|1715|Measure.tm>>
+    <associate|Borel measure examples|<tuple|21.573|1867|Measure.tm>>
     <associate|Borel measure on R and R^n are locally
-    finite|<tuple|21.590|1878|Measure.tm>>
+    finite|<tuple|21.590|1881|Measure.tm>>
     <associate|Constructing measures and sigma
-    alegebra|<tuple|21.3.4|1538|Measure.tm>>
-    <associate|Fatou's lemma|<tuple|21.381|1714|Measure.tm>>
-    <associate|Fubini's theorem|<tuple|21.570|1859|Measure.tm>>
-    <associate|Hahn Decomposition Theorem|<tuple|21.487|1784|Measure.tm>>
-    <associate|Hahn-Banach theorem|<tuple|14.226|773|Topology.tm>>
-    <associate|Holder's Inequality|<tuple|21.435|1741|Measure.tm>>
-    <associate|Jordon Decomposition|<tuple|21.489|1787|Measure.tm>>
+    alegebra|<tuple|21.3.4|1540|Measure.tm>>
+    <associate|Fatou's lemma|<tuple|21.381|1718|Measure.tm>>
+    <associate|Fubini's theorem|<tuple|21.570|1863|Measure.tm>>
+    <associate|Hahn Decomposition Theorem|<tuple|21.487|1788|Measure.tm>>
+    <associate|Hahn-Banach theorem|<tuple|14.226|775|Topology.tm>>
+    <associate|Holder's Inequality|<tuple|21.435|1745|Measure.tm>>
+    <associate|Jordon Decomposition|<tuple|21.489|1791|Measure.tm>>
     <associate|Jordon Decomposition complex
-    measures|<tuple|21.497|1794|Measure.tm>>
-    <associate|Jordon Decomposition theorem|<tuple|21.488|1786|Measure.tm>>
-    <associate|LP space density (1)|<tuple|21.453|1760|Measure.tm>>
-    <associate|LP space density (2)|<tuple|21.456|1762|Measure.tm>>
-    <associate|LP spaces|<tuple|21.413|1732|Measure.tm>>
-    <associate|LP spaces (@@)|<tuple|21.421|1736|Measure.tm>>
-    <associate|LP spaces LP norm is zero|<tuple|21.427|1738|Measure.tm>>
-    <associate|LP spaces Minkowski's Inequality|<tuple|21.436|1745|Measure.tm>>
-    <associate|LP spaces absolute value|<tuple|21.424|1738|Measure.tm>>
-    <associate|LP spaces are Banach spaces|<tuple|21.452|1760|Measure.tm>>
-    <associate|LP spaces are pseudo normed|<tuple|21.439|1747|Measure.tm>>
-    <associate|LP spaces canonical example|<tuple|21.414|1732|Measure.tm>>
-    <associate|LP spaces definition|<tuple|21.445|1751|Measure.tm>>
-    <associate|LP spaces density|<tuple|21.460|1764|Measure.tm>>
+    measures|<tuple|21.497|1798|Measure.tm>>
+    <associate|Jordon Decomposition theorem|<tuple|21.488|1790|Measure.tm>>
+    <associate|LP space density (1)|<tuple|21.453|1764|Measure.tm>>
+    <associate|LP space density (2)|<tuple|21.456|1766|Measure.tm>>
+    <associate|LP spaces|<tuple|21.413|1736|Measure.tm>>
+    <associate|LP spaces (@@)|<tuple|21.421|1741|Measure.tm>>
+    <associate|LP spaces LP norm is zero|<tuple|21.427|1742|Measure.tm>>
+    <associate|LP spaces Minkowski's Inequality|<tuple|21.436|1749|Measure.tm>>
+    <associate|LP spaces absolute value|<tuple|21.424|1742|Measure.tm>>
+    <associate|LP spaces are Banach spaces|<tuple|21.452|1764|Measure.tm>>
+    <associate|LP spaces are pseudo normed|<tuple|21.439|1751|Measure.tm>>
+    <associate|LP spaces canonical example|<tuple|21.414|1736|Measure.tm>>
+    <associate|LP spaces definition|<tuple|21.445|1755|Measure.tm>>
+    <associate|LP spaces density|<tuple|21.460|1768|Measure.tm>>
     <associate|LP spaces empty set is locally
-    m-null|<tuple|21.429|1739|Measure.tm>>
-    <associate|LP spaces finite sum|<tuple|21.438|1747|Measure.tm>>
+    m-null|<tuple|21.429|1743|Measure.tm>>
+    <associate|LP spaces finite sum|<tuple|21.438|1751|Measure.tm>>
     <associate|LP spaces locally m-null set
-    properties|<tuple|21.430|1739|Measure.tm>>
-    <associate|LP spaces locally u-null sets|<tuple|21.428|1739|Measure.tm>>
-    <associate|LP spaces neutral element|<tuple|21.415|1733|Measure.tm>>
-    <associate|LP spaces normed space|<tuple|21.446|1751|Measure.tm>>
-    <associate|LP spaces null sets is a subspace|<tuple|21.444|1751|Measure.tm>>
-    <associate|LP spaces p-norm (1)|<tuple|21.425|1738|Measure.tm>>
-    <associate|LP spaces p-norm (2)|<tuple|21.431|1739|Measure.tm>>
-    <associate|LP spaces p-null set|<tuple|21.442|1749|Measure.tm>>
-    <associate|LP spaces p-null set (1)|<tuple|21.443|1749|Measure.tm>>
-    <associate|LP spaces sum scalar product|<tuple|21.419|1735|Measure.tm>>
+    properties|<tuple|21.430|1743|Measure.tm>>
+    <associate|LP spaces locally u-null sets|<tuple|21.428|1743|Measure.tm>>
+    <associate|LP spaces neutral element|<tuple|21.415|1737|Measure.tm>>
+    <associate|LP spaces normed space|<tuple|21.446|1755|Measure.tm>>
+    <associate|LP spaces null sets is a subspace|<tuple|21.444|1755|Measure.tm>>
+    <associate|LP spaces p-norm (1)|<tuple|21.425|1742|Measure.tm>>
+    <associate|LP spaces p-norm (2)|<tuple|21.431|1743|Measure.tm>>
+    <associate|LP spaces p-null set|<tuple|21.442|1753|Measure.tm>>
+    <associate|LP spaces p-null set (1)|<tuple|21.443|1753|Measure.tm>>
+    <associate|LP spaces sum scalar product|<tuple|21.419|1739|Measure.tm>>
     <associate|LP spaces sum scalar product
-    (1)|<tuple|21.422|1737|Measure.tm>>
-    <associate|LP vector space|<tuple|21.423|1737|Measure.tm>>
+    (1)|<tuple|21.422|1741|Measure.tm>>
+    <associate|LP vector space|<tuple|21.423|1742|Measure.tm>>
     <associate|Lebesgue borel measures are Radon
-    measures|<tuple|21.592|1879|Measure.tm>>
+    measures|<tuple|21.592|1883|Measure.tm>>
     <associate|Lebesgue's Dominated Convergence
-    Theorem|<tuple|21.384|1715|Measure.tm>>
+    Theorem|<tuple|21.384|1719|Measure.tm>>
     <associate|Monotone Convergence Theorem
-    (1)|<tuple|21.372|1707|Measure.tm>>
+    (1)|<tuple|21.372|1711|Measure.tm>>
     <associate|Monotone Convergence Theorem
-    (2)|<tuple|21.375|1709|Measure.tm>>
+    (2)|<tuple|21.375|1713|Measure.tm>>
     <associate|NQ is conditional complete|<tuple|8.39|254|Numbers.tm>>
-    <associate|R^n is the union of ]-i,i[|<tuple|21.70|1506|Measure.tm>>
-    <associate|Radon measure definition|<tuple|21.580|1868|Measure.tm>>
-    <associate|Radon-Nikodym (finite case)|<tuple|21.526|1818|Measure.tm>>
-    <associate|Radon-Nikodym Theorem|<tuple|21.527|1823|Measure.tm>>
-    <associate|Radon-Nikodym absolute continuity|<tuple|21.518|1812|Measure.tm>>
+    <associate|R^n is the union of ]-i,i[|<tuple|21.70|1508|Measure.tm>>
+    <associate|Radon measure definition|<tuple|21.580|1872|Measure.tm>>
+    <associate|Radon-Nikodym (finite case)|<tuple|21.526|1822|Measure.tm>>
+    <associate|Radon-Nikodym Theorem|<tuple|21.527|1827|Measure.tm>>
+    <associate|Radon-Nikodym absolute continuity|<tuple|21.518|1816|Measure.tm>>
     <associate|Radon-Nikodym absolute continuity
-    alternative|<tuple|21.522|1813|Measure.tm>>
+    alternative|<tuple|21.522|1817|Measure.tm>>
     <associate|Radon-Nikodym absolute continuity
-    equivalence|<tuple|21.529|1826|Measure.tm>>
+    equivalence|<tuple|21.529|1830|Measure.tm>>
     <associate|Radon-Nikodym absolute continuity trivial
-    example|<tuple|21.519|1812|Measure.tm>>
-    <associate|Radon-Nikodym derivative|<tuple|21.533|1831|Measure.tm>>
-    <associate|Radon-Nikodym integral example|<tuple|21.520|1812|Measure.tm>>
-    <associate|Radon-Nikodym signed/complex|<tuple|21.532|1829|Measure.tm>>
-    <associate|Riemann partition interval|<tuple|15.5|902|IntegrationBanach.tm>>
+    example|<tuple|21.519|1816|Measure.tm>>
+    <associate|Radon-Nikodym derivative|<tuple|21.533|1835|Measure.tm>>
+    <associate|Radon-Nikodym integral example|<tuple|21.520|1816|Measure.tm>>
+    <associate|Radon-Nikodym signed/complex|<tuple|21.532|1833|Measure.tm>>
+    <associate|Riemann partition interval|<tuple|15.5|904|IntegrationBanach.tm>>
     <associate|Russell's class|<tuple|1.12|13|Sets.tm>>
-    <associate|Taylor's theorem (II.3)|<tuple|16.413|1225|Differentiation.tm>>
-    <associate|Tonelli theorem (1)|<tuple|21.565|1855|Measure.tm>>
-    <associate|affine Eucledean space|<tuple|22.24|1930|AffineSpaces.tm>>
-    <associate|affine P-Q=P'-Q'=\<gtr\>P-P'=Q=Q'|<tuple|22.5|1913|AffineSpaces.tm>>
+    <associate|Taylor's theorem (II.3)|<tuple|16.413|1227|Differentiation.tm>>
+    <associate|Tonelli theorem (1)|<tuple|21.565|1859|Measure.tm>>
+    <associate|affine Eucledean space|<tuple|22.24|1934|AffineSpaces.tm>>
+    <associate|affine P-Q=P'-Q'=\<gtr\>P-P'=Q=Q'|<tuple|22.5|1917|AffineSpaces.tm>>
     <associate|affine cartesian cooddinate
-    system|<tuple|22.11|1914|AffineSpaces.tm>>
+    system|<tuple|22.11|1918|AffineSpaces.tm>>
     <associate|affine cartesion coodinate system
-    transform|<tuple|22.13|1915|AffineSpaces.tm>>
+    transform|<tuple|22.13|1919|AffineSpaces.tm>>
     <associate|affine inverse of affine isomorphism is a affine
-    isomorphism|<tuple|22.19|1919|AffineSpaces.tm>>
-    <associate|affine isomorphism|<tuple|22.18|1919|AffineSpaces.tm>>
-    <associate|affine mapping|<tuple|22.16|1918|AffineSpaces.tm>>
-    <associate|affine mapping of a line|<tuple|22.23|1929|AffineSpaces.tm>>
+    isomorphism|<tuple|22.19|1923|AffineSpaces.tm>>
+    <associate|affine isomorphism|<tuple|22.18|1923|AffineSpaces.tm>>
+    <associate|affine mapping|<tuple|22.16|1922|AffineSpaces.tm>>
+    <associate|affine mapping of a line|<tuple|22.23|1933|AffineSpaces.tm>>
     <associate|affine orthonormal coordinate
-    system|<tuple|22.25|1930|AffineSpaces.tm>>
-    <associate|affine space|<tuple|22.1|1911|AffineSpaces.tm>>
-    <associate|affine space P-Q=(P+u)-(Q+u)|<tuple|22.9|1914|AffineSpaces.tm>>
-    <associate|affine space P-Q=-(Q-P)|<tuple|22.7|1914|AffineSpaces.tm>>
-    <associate|affine space Q+(P-Q)=P|<tuple|22.4|1913|AffineSpaces.tm>>
-    <associate|affine space associativity|<tuple|22.8|1914|AffineSpaces.tm>>
-    <associate|affine space isomorphism condition|<tuple|22.20|1920|AffineSpaces.tm>>
-    <associate|affine space line and segment|<tuple|22.22|1929|AffineSpaces.tm>>
+    system|<tuple|22.25|1934|AffineSpaces.tm>>
+    <associate|affine space|<tuple|22.1|1915|AffineSpaces.tm>>
+    <associate|affine space P-Q=(P+u)-(Q+u)|<tuple|22.9|1918|AffineSpaces.tm>>
+    <associate|affine space P-Q=-(Q-P)|<tuple|22.7|1918|AffineSpaces.tm>>
+    <associate|affine space Q+(P-Q)=P|<tuple|22.4|1917|AffineSpaces.tm>>
+    <associate|affine space associativity|<tuple|22.8|1918|AffineSpaces.tm>>
+    <associate|affine space isomorphism condition|<tuple|22.20|1924|AffineSpaces.tm>>
+    <associate|affine space line and segment|<tuple|22.22|1933|AffineSpaces.tm>>
     <associate|affine space local coordinate
-    system|<tuple|22.10|1914|AffineSpaces.tm>>
-    <associate|affine space zero vector|<tuple|22.6|1913|AffineSpaces.tm>>
-    <associate|almost everywhere|<tuple|21.278|1631|Measure.tm>>
-    <associate|almost everywhere and characteristic|<tuple|21.280|1631|Measure.tm>>
-    <associate|almost everywhere complex functions|<tuple|21.395|1722|Measure.tm>>
+    system|<tuple|22.10|1918|AffineSpaces.tm>>
+    <associate|affine space zero vector|<tuple|22.6|1917|AffineSpaces.tm>>
+    <associate|almost everywhere|<tuple|21.278|1634|Measure.tm>>
+    <associate|almost everywhere and characteristic|<tuple|21.280|1635|Measure.tm>>
+    <associate|almost everywhere complex functions|<tuple|21.395|1726|Measure.tm>>
     <associate|almost everywhere equality
-    complex|<tuple|21.394|1722|Measure.tm>>
+    complex|<tuple|21.394|1726|Measure.tm>>
     <associate|almost everywhere f=g \<less\>=\<gtr\>
-    f-g=0|<tuple|21.282|1633|Measure.tm>>
-    <associate|almost everywhere functions|<tuple|21.279|1631|Measure.tm>>
+    f-g=0|<tuple|21.282|1637|Measure.tm>>
+    <associate|almost everywhere functions|<tuple|21.279|1635|Measure.tm>>
     <associate|almost everywhere limit is
-    measurable|<tuple|21.286|1634|Measure.tm>>
-    <associate|almost everywhere measurability|<tuple|21.284|1633|Measure.tm>>
-    <associate|almost everywhere transitivity|<tuple|21.281|1631|Measure.tm>>
+    measurable|<tuple|21.286|1638|Measure.tm>>
+    <associate|almost everywhere measurability|<tuple|21.284|1637|Measure.tm>>
+    <associate|almost everywhere transitivity|<tuple|21.281|1635|Measure.tm>>
     <associate|auto-1|<tuple|1|11|Sets.tm>>
     <associate|auto-10|<tuple|1.3|22|Sets.tm>>
     <associate|auto-100|<tuple|transfinite induction|106|Sets.tm>>
@@ -2386,7 +2424,7 @@
     <associate|auto-112|<tuple|group|136|NaturalNumbers.tm>>
     <associate|auto-113|<tuple|sub-semi-group|137|NaturalNumbers.tm>>
     <associate|auto-114|<tuple|sup-group|137|NaturalNumbers.tm>>
-    <associate|auto-115|<tuple|group isomorphism|139|NaturalNumbers.tm>>
+    <associate|auto-115|<tuple|group isomorphism|140|NaturalNumbers.tm>>
     <associate|auto-116|<tuple|left action|142|NaturalNumbers.tm>>
     <associate|auto-117|<tuple|right action|142|NaturalNumbers.tm>>
     <associate|auto-118|<tuple|<with|mode|<quote|math>|g\<vartriangleright\>x>|142|NaturalNumbers.tm>>
@@ -2394,20 +2432,20 @@
     <associate|auto-12|<tuple|cartesian product|25|Sets.tm>>
     <associate|auto-120|<tuple|<with|mode|<quote|math>|g<rsub|\<vartriangleright\>>>|142|NaturalNumbers.tm>>
     <associate|auto-121|<tuple|<with|mode|<quote|math>|g<rsub|\<vartriangleleft\>>>|142|NaturalNumbers.tm>>
-    <associate|auto-122|<tuple|faithful action|142|NaturalNumbers.tm>>
-    <associate|auto-123|<tuple|transitive action|142|NaturalNumbers.tm>>
-    <associate|auto-124|<tuple|faithful action|142|NaturalNumbers.tm>>
-    <associate|auto-125|<tuple|transitive action|142|NaturalNumbers.tm>>
+    <associate|auto-122|<tuple|faithful action|143|NaturalNumbers.tm>>
+    <associate|auto-123|<tuple|transitive action|143|NaturalNumbers.tm>>
+    <associate|auto-124|<tuple|faithful action|143|NaturalNumbers.tm>>
+    <associate|auto-125|<tuple|transitive action|143|NaturalNumbers.tm>>
     <associate|auto-126|<tuple|4.2|143|NaturalNumbers.tm>>
     <associate|auto-127|<tuple|ring|143|NaturalNumbers.tm>>
     <associate|auto-128|<tuple|zero divisor|143|NaturalNumbers.tm>>
     <associate|auto-129|<tuple|subring|143|NaturalNumbers.tm>>
     <associate|auto-13|<tuple|<with|mode|<quote|math>|A\<times\>B>|25|Sets.tm>>
     <associate|auto-130|<tuple|ring homeomorphism|145|NaturalNumbers.tm>>
-    <associate|auto-131|<tuple|ring isomorphism|146|NaturalNumbers.tm>>
+    <associate|auto-131|<tuple|ring isomorphism|147|NaturalNumbers.tm>>
     <associate|auto-132|<tuple|4.3|150|NaturalNumbers.tm>>
-    <associate|auto-133|<tuple|field|150|NaturalNumbers.tm>>
-    <associate|auto-134|<tuple|subfield|152|NaturalNumbers.tm>>
+    <associate|auto-133|<tuple|field|151|NaturalNumbers.tm>>
+    <associate|auto-134|<tuple|subfield|153|NaturalNumbers.tm>>
     <associate|auto-135|<tuple|field homeomorphism|153|NaturalNumbers.tm>>
     <associate|auto-136|<tuple|5|161|NaturalNumbers.tm>>
     <associate|auto-137|<tuple|5.1|161|NaturalNumbers.tm>>
@@ -2417,7 +2455,7 @@
     <associate|auto-140|<tuple|transitive set|163|NaturalNumbers.tm>>
     <associate|auto-141|<tuple|5.2|164|NaturalNumbers.tm>>
     <associate|auto-142|<tuple|recursion|164|NaturalNumbers.tm>>
-    <associate|auto-143|<tuple|iteration|167|NaturalNumbers.tm>>
+    <associate|auto-143|<tuple|iteration|168|NaturalNumbers.tm>>
     <associate|auto-144|<tuple|5.3|170|NaturalNumbers.tm>>
     <associate|auto-145|<tuple|addition of natural
     numbers|170|NaturalNumbers.tm>>
@@ -2425,7 +2463,7 @@
     numbers|172|NaturalNumbers.tm>>
     <associate|auto-147|<tuple|absorbing element|172|NaturalNumbers.tm>>
     <associate|auto-148|<tuple|5.4|175|NaturalNumbers.tm>>
-    <associate|auto-149|<tuple|5.5|183|NaturalNumbers.tm>>
+    <associate|auto-149|<tuple|5.5|184|NaturalNumbers.tm>>
     <associate|auto-15|<tuple|successor set|28|Sets.tm>>
     <associate|auto-150|<tuple|6|189|NaturalNumbers.tm>>
     <associate|auto-151|<tuple|6.1|189|NaturalNumbers.tm>>
@@ -2442,11 +2480,11 @@
     <associate|auto-161|<tuple|denumerable set|193|NaturalNumbers.tm>>
     <associate|auto-162|<tuple|infinite countable set|193|NaturalNumbers.tm>>
     <associate|auto-163|<tuple|countable set|194|NaturalNumbers.tm>>
-    <associate|auto-164|<tuple|<with|mode|<quote|math>|#A>|198|NaturalNumbers.tm>>
+    <associate|auto-164|<tuple|<with|mode|<quote|math>|#A>|199|NaturalNumbers.tm>>
     <associate|auto-165|<tuple|6.2.2|202|NaturalNumbers.tm>>
     <associate|auto-166|<tuple|6.2.3|207|NaturalNumbers.tm>>
     <associate|auto-167|<tuple|6.2.4|211|NaturalNumbers.tm>>
-    <associate|auto-168|<tuple|6.3|214|NaturalNumbers.tm>>
+    <associate|auto-168|<tuple|6.3|215|NaturalNumbers.tm>>
     <associate|auto-169|<tuple|7|221|Numbers.tm>>
     <associate|auto-17|<tuple|axiom of union|30|Sets.tm>>
     <associate|auto-170|<tuple|7.1|221|Numbers.tm>>
@@ -2460,8 +2498,8 @@
     <associate|auto-178|<tuple|quotient|235|Numbers.tm>>
     <associate|auto-179|<tuple|<with|mode|<quote|math>|<frac|m|n>>|235|Numbers.tm>>
     <associate|auto-18|<tuple|power set|30|Sets.tm>>
-    <associate|auto-180|<tuple|even integers|237|Numbers.tm>>
-    <associate|auto-181|<tuple|odd integers|237|Numbers.tm>>
+    <associate|auto-180|<tuple|even integers|236|Numbers.tm>>
+    <associate|auto-181|<tuple|odd integers|236|Numbers.tm>>
     <associate|auto-182|<tuple|7.3|237|Numbers.tm>>
     <associate|auto-183|<tuple|8|239|Numbers.tm>>
     <associate|auto-184|<tuple|8.1|239|Numbers.tm>>
@@ -2496,10 +2534,10 @@
     <associate|auto-21|<tuple|2|33|Sets.tm>>
     <associate|auto-210|<tuple|10.2.3|322|Numbers.tm>>
     <associate|auto-211|<tuple|10.3|330|Numbers.tm>>
-    <associate|auto-212|<tuple|10.4|335|Numbers.tm>>
-    <associate|auto-213|<tuple|<with|mode|<quote|math>|<sqrt|x>>|337|Numbers.tm>>
-    <associate|auto-214|<tuple|10.5|339|Numbers.tm>>
-    <associate|auto-215|<tuple|10.5.1|339|Numbers.tm>>
+    <associate|auto-212|<tuple|10.4|336|Numbers.tm>>
+    <associate|auto-213|<tuple|<with|mode|<quote|math>|<sqrt|x>>|338|Numbers.tm>>
+    <associate|auto-214|<tuple|10.5|340|Numbers.tm>>
+    <associate|auto-215|<tuple|10.5.1|340|Numbers.tm>>
     <associate|auto-216|<tuple|<with|mode|<quote|math>|Re<around*|(|z|)>>|340|Numbers.tm>>
     <associate|auto-217|<tuple|<with|mode|<quote|math>|Img<around*|(|x|)>>|340|Numbers.tm>>
     <associate|auto-218|<tuple|10.5.2|342|Numbers.tm>>
@@ -2509,770 +2547,786 @@
     <associate|auto-221|<tuple|10.5.3|346|Numbers.tm>>
     <associate|auto-222|<tuple|<with|mode|<quote|math>|card<around*|(|I|)>>|347|Numbers.tm>>
     <associate|auto-223|<tuple|10.5.4|350|Numbers.tm>>
-    <associate|auto-224|<tuple|11|351|LinearAlgebra.tm>>
-    <associate|auto-225|<tuple|11.1|351|LinearAlgebra.tm>>
-    <associate|auto-226|<tuple|11.1.1|351|LinearAlgebra.tm>>
-    <associate|auto-227|<tuple|<with|mode|<quote|math>|<big|sum><rsub|i=0><rsup|n>x<rsub|i>>|351|LinearAlgebra.tm>>
-    <associate|auto-228|<tuple|11.1.2|358|LinearAlgebra.tm>>
-    <associate|auto-229|<tuple|11.1.3|360|LinearAlgebra.tm>>
+    <associate|auto-224|<tuple|11|353|LinearAlgebra.tm>>
+    <associate|auto-225|<tuple|11.1|353|LinearAlgebra.tm>>
+    <associate|auto-226|<tuple|11.1.1|353|LinearAlgebra.tm>>
+    <associate|auto-227|<tuple|<with|mode|<quote|math>|<big|sum><rsub|i=0><rsup|n>x<rsub|i>>|353|LinearAlgebra.tm>>
+    <associate|auto-228|<tuple|11.1.2|360|LinearAlgebra.tm>>
+    <associate|auto-229|<tuple|11.1.3|362|LinearAlgebra.tm>>
     <associate|auto-23|<tuple|<with|mode|<quote|math>|<around*|\<langle\>|A,B,C|\<rangle\>>>|34|Sets.tm>>
-    <associate|auto-230|<tuple|permutation|360|LinearAlgebra.tm>>
-    <associate|auto-231|<tuple|<with|mode|<quote|math>|\<sigma\>>|360|LinearAlgebra.tm>>
-    <associate|auto-232|<tuple|<with|mode|<quote|math>|S<rsub|I>>|360|LinearAlgebra.tm>>
-    <associate|auto-233|<tuple|<with|mode|<quote|math>|i\<leftrightarrowlim\><rsub|I>>j|361|LinearAlgebra.tm>>
-    <associate|auto-234|<tuple|11.1.4|365|LinearAlgebra.tm>>
-    <associate|auto-235|<tuple|11.2|381|LinearAlgebra.tm>>
-    <associate|auto-236|<tuple|11.2.1|381|LinearAlgebra.tm>>
-    <associate|auto-237|<tuple|vector space|381|LinearAlgebra.tm>>
-    <associate|auto-238|<tuple|11.2.2|384|LinearAlgebra.tm>>
-    <associate|auto-239|<tuple|complex vector space|385|LinearAlgebra.tm>>
+    <associate|auto-230|<tuple|permutation|362|LinearAlgebra.tm>>
+    <associate|auto-231|<tuple|<with|mode|<quote|math>|\<sigma\>>|362|LinearAlgebra.tm>>
+    <associate|auto-232|<tuple|<with|mode|<quote|math>|S<rsub|I>>|362|LinearAlgebra.tm>>
+    <associate|auto-233|<tuple|<with|mode|<quote|math>|i\<leftrightarrowlim\><rsub|I>>j|363|LinearAlgebra.tm>>
+    <associate|auto-234|<tuple|11.1.4|367|LinearAlgebra.tm>>
+    <associate|auto-235|<tuple|11.2|383|LinearAlgebra.tm>>
+    <associate|auto-236|<tuple|11.2.1|383|LinearAlgebra.tm>>
+    <associate|auto-237|<tuple|vector space|383|LinearAlgebra.tm>>
+    <associate|auto-238|<tuple|11.2.2|386|LinearAlgebra.tm>>
+    <associate|auto-239|<tuple|complex vector space|387|LinearAlgebra.tm>>
     <associate|auto-24|<tuple|2.2|35|Sets.tm>>
-    <associate|auto-240|<tuple|real vector space|385|LinearAlgebra.tm>>
-    <associate|auto-241|<tuple|11.2.3|389|LinearAlgebra.tm>>
-    <associate|auto-242|<tuple|11.3|391|LinearAlgebra.tm>>
-    <associate|auto-243|<tuple|11.3.1|391|LinearAlgebra.tm>>
-    <associate|auto-244|<tuple|11.3.2|395|LinearAlgebra.tm>>
-    <associate|auto-245|<tuple|11.3.2.1|395|LinearAlgebra.tm>>
-    <associate|auto-246|<tuple|11.3.2.2|398|LinearAlgebra.tm>>
-    <associate|auto-247|<tuple|11.3.2.3|406|LinearAlgebra.tm>>
-    <associate|auto-248|<tuple|linear dependent set|406|LinearAlgebra.tm>>
-    <associate|auto-249|<tuple|linear independent set|410|LinearAlgebra.tm>>
+    <associate|auto-240|<tuple|real vector space|387|LinearAlgebra.tm>>
+    <associate|auto-241|<tuple|11.2.3|391|LinearAlgebra.tm>>
+    <associate|auto-242|<tuple|11.3|393|LinearAlgebra.tm>>
+    <associate|auto-243|<tuple|11.3.1|393|LinearAlgebra.tm>>
+    <associate|auto-244|<tuple|11.3.2|397|LinearAlgebra.tm>>
+    <associate|auto-245|<tuple|11.3.2.1|397|LinearAlgebra.tm>>
+    <associate|auto-246|<tuple|11.3.2.2|400|LinearAlgebra.tm>>
+    <associate|auto-247|<tuple|11.3.2.3|408|LinearAlgebra.tm>>
+    <associate|auto-248|<tuple|linear dependent set|408|LinearAlgebra.tm>>
+    <associate|auto-249|<tuple|linear independent set|413|LinearAlgebra.tm>>
     <associate|auto-25|<tuple|2.2.1|35|Sets.tm>>
-    <associate|auto-250|<tuple|11.3.2.4|416|LinearAlgebra.tm>>
-    <associate|auto-251|<tuple|11.3.3|421|LinearAlgebra.tm>>
-    <associate|auto-252|<tuple|basis of a vector space|421|LinearAlgebra.tm>>
-    <associate|auto-253|<tuple|11.3.4|429|LinearAlgebra.tm>>
-    <associate|auto-254|<tuple|11.4|435|LinearAlgebra.tm>>
-    <associate|auto-255|<tuple|11.4.1|435|LinearAlgebra.tm>>
-    <associate|auto-256|<tuple|linear mapping|435|LinearAlgebra.tm>>
-    <associate|auto-257|<tuple|11.4.2|446|LinearAlgebra.tm>>
-    <associate|auto-258|<tuple|11.4.3|454|LinearAlgebra.tm>>
-    <associate|auto-259|<tuple|11.5|459|LinearAlgebra.tm>>
+    <associate|auto-250|<tuple|11.3.2.4|418|LinearAlgebra.tm>>
+    <associate|auto-251|<tuple|11.3.3|423|LinearAlgebra.tm>>
+    <associate|auto-252|<tuple|basis of a vector space|423|LinearAlgebra.tm>>
+    <associate|auto-253|<tuple|11.3.4|432|LinearAlgebra.tm>>
+    <associate|auto-254|<tuple|11.4|438|LinearAlgebra.tm>>
+    <associate|auto-255|<tuple|11.4.1|438|LinearAlgebra.tm>>
+    <associate|auto-256|<tuple|linear mapping|438|LinearAlgebra.tm>>
+    <associate|auto-257|<tuple|11.4.2|449|LinearAlgebra.tm>>
+    <associate|auto-258|<tuple|11.4.3|457|LinearAlgebra.tm>>
+    <associate|auto-259|<tuple|11.5|462|LinearAlgebra.tm>>
     <associate|auto-26|<tuple|image|36|Sets.tm>>
-    <associate|auto-260|<tuple|11.5.1|466|LinearAlgebra.tm>>
-    <associate|auto-261|<tuple|11.5.2|476|LinearAlgebra.tm>>
-    <associate|auto-262|<tuple|<with|mode|<quote|math>|sign<around*|(|\<sigma\>|)>>|485|LinearAlgebra.tm>>
-    <associate|auto-263|<tuple|11.6|492|LinearAlgebra.tm>>
-    <associate|auto-264|<tuple|<with|mode|<quote|math>|<around*|(|x<rsub|1>,\<ldots\>,x<rsub|i-1>,a,x<rsub|i+1>,\<ldots\>,x<rsub|n>|)>>|492|LinearAlgebra.tm>>
-    <associate|auto-265|<tuple|n-linear mapping|495|LinearAlgebra.tm>>
-    <associate|auto-266|<tuple|11.7|502|LinearAlgebra.tm>>
-    <associate|auto-267|<tuple|determinant mapping|513|LinearAlgebra.tm>>
-    <associate|auto-268|<tuple|<with|mode|<quote|math>|\<Delta\><rsub|L>>|533|LinearAlgebra.tm>>
-    <associate|auto-269|<tuple|<with|mode|<quote|math>|det<around*|(|L|)>>|534|LinearAlgebra.tm>>
+    <associate|auto-260|<tuple|11.5.1|468|LinearAlgebra.tm>>
+    <associate|auto-261|<tuple|11.5.2|478|LinearAlgebra.tm>>
+    <associate|auto-262|<tuple|<with|mode|<quote|math>|sign<around*|(|\<sigma\>|)>>|487|LinearAlgebra.tm>>
+    <associate|auto-263|<tuple|11.6|494|LinearAlgebra.tm>>
+    <associate|auto-264|<tuple|<with|mode|<quote|math>|<around*|(|x<rsub|1>,\<ldots\>,x<rsub|i-1>,a,x<rsub|i+1>,\<ldots\>,x<rsub|n>|)>>|494|LinearAlgebra.tm>>
+    <associate|auto-265|<tuple|n-linear mapping|498|LinearAlgebra.tm>>
+    <associate|auto-266|<tuple|11.7|504|LinearAlgebra.tm>>
+    <associate|auto-267|<tuple|determinant mapping|515|LinearAlgebra.tm>>
+    <associate|auto-268|<tuple|<with|mode|<quote|math>|\<Delta\><rsub|L>>|535|LinearAlgebra.tm>>
+    <associate|auto-269|<tuple|<with|mode|<quote|math>|det<around*|(|L|)>>|537|LinearAlgebra.tm>>
     <associate|auto-27|<tuple|<with|mode|<quote|math>|g\<circ\>f>|37|Sets.tm>>
-    <associate|auto-270|<tuple|<with|mode|<quote|math>|<wide|\<Delta\>L|\<wide-sqoverbrace\>>>|537|LinearAlgebra.tm>>
-    <associate|auto-271|<tuple|adjoint|554|LinearAlgebra.tm>>
-    <associate|auto-272|<tuple|<with|mode|<quote|math>|adjoint<around*|(|L|)>>|554|LinearAlgebra.tm>>
-    <associate|auto-273|<tuple|11.8|556|LinearAlgebra.tm>>
-    <associate|auto-274|<tuple|11.8.1|557|LinearAlgebra.tm>>
-    <associate|auto-275|<tuple|matrix|557|LinearAlgebra.tm>>
-    <associate|auto-276|<tuple|<with|mode|<quote|math>|E>|557|LinearAlgebra.tm>>
-    <associate|auto-277|<tuple|transpose|561|LinearAlgebra.tm>>
-    <associate|auto-278|<tuple|<with|mode|<quote|math>|M<rsup|T>>|561|LinearAlgebra.tm>>
-    <associate|auto-279|<tuple|<with|mode|<quote|math>|rank<around*|(|M|)>>|563|LinearAlgebra.tm>>
+    <associate|auto-270|<tuple|<with|mode|<quote|math>|<wide|\<Delta\>L|\<wide-sqoverbrace\>>>|540|LinearAlgebra.tm>>
+    <associate|auto-271|<tuple|adjoint|557|LinearAlgebra.tm>>
+    <associate|auto-272|<tuple|<with|mode|<quote|math>|adjoint<around*|(|L|)>>|557|LinearAlgebra.tm>>
+    <associate|auto-273|<tuple|11.8|559|LinearAlgebra.tm>>
+    <associate|auto-274|<tuple|11.8.1|560|LinearAlgebra.tm>>
+    <associate|auto-275|<tuple|matrix|560|LinearAlgebra.tm>>
+    <associate|auto-276|<tuple|<with|mode|<quote|math>|E>|560|LinearAlgebra.tm>>
+    <associate|auto-277|<tuple|transpose|564|LinearAlgebra.tm>>
+    <associate|auto-278|<tuple|<with|mode|<quote|math>|M<rsup|T>>|564|LinearAlgebra.tm>>
+    <associate|auto-279|<tuple|<with|mode|<quote|math>|rank<around*|(|M|)>>|566|LinearAlgebra.tm>>
     <associate|auto-28|<tuple|2.2.2|38|Sets.tm>>
-    <associate|auto-280|<tuple|11.8.2|563|LinearAlgebra.tm>>
-    <associate|auto-281|<tuple|11.8.3|574|LinearAlgebra.tm>>
-    <associate|auto-282|<tuple|inverse of a matrix|574|LinearAlgebra.tm>>
-    <associate|auto-283|<tuple|<with|mode|<quote|math>|M<rsup|-1>>|574|LinearAlgebra.tm>>
-    <associate|auto-284|<tuple|<with|mode|<quote|math>|det<around*|(|M|)>>|575|LinearAlgebra.tm>>
-    <associate|auto-285|<tuple|disgonal matrix|576|LinearAlgebra.tm>>
-    <associate|auto-286|<tuple|<with|mode|<quote|math>|<around*|[|+a|]>>|581|LinearAlgebra.tm>>
-    <associate|auto-287|<tuple|<with|mode|<quote|math>|<around*|[|\<less\>m|]><around*|(|M|)>>|584|LinearAlgebra.tm>>
-    <associate|auto-288|<tuple|<with|mode|<quote|math>|<around*|[|\<gtr\>m|]><around*|(|M|)>>|584|LinearAlgebra.tm>>
-    <associate|auto-289|<tuple|<with|mode|<quote|math>|adjoint<around*|(|M|)>>|592|LinearAlgebra.tm>>
+    <associate|auto-280|<tuple|11.8.2|566|LinearAlgebra.tm>>
+    <associate|auto-281|<tuple|11.8.3|577|LinearAlgebra.tm>>
+    <associate|auto-282|<tuple|inverse of a matrix|577|LinearAlgebra.tm>>
+    <associate|auto-283|<tuple|<with|mode|<quote|math>|M<rsup|-1>>|577|LinearAlgebra.tm>>
+    <associate|auto-284|<tuple|<with|mode|<quote|math>|det<around*|(|M|)>>|578|LinearAlgebra.tm>>
+    <associate|auto-285|<tuple|disgonal matrix|579|LinearAlgebra.tm>>
+    <associate|auto-286|<tuple|<with|mode|<quote|math>|<around*|[|+a|]>>|584|LinearAlgebra.tm>>
+    <associate|auto-287|<tuple|<with|mode|<quote|math>|<around*|[|\<less\>m|]><around*|(|M|)>>|587|LinearAlgebra.tm>>
+    <associate|auto-288|<tuple|<with|mode|<quote|math>|<around*|[|\<gtr\>m|]><around*|(|M|)>>|587|LinearAlgebra.tm>>
+    <associate|auto-289|<tuple|<with|mode|<quote|math>|adjoint<around*|(|M|)>>|595|LinearAlgebra.tm>>
     <associate|auto-29|<tuple|function|38|Sets.tm>>
-    <associate|auto-290|<tuple|11.9|603|LinearAlgebra.tm>>
-    <associate|auto-291|<tuple|12|627|DirectSum.tm>>
-    <associate|auto-292|<tuple|13|641|TensorProduct.tm>>
-    <associate|auto-293|<tuple|<with|mode|<quote|math>|F<around*|(|X,F|)>>|642|TensorProduct.tm>>
+    <associate|auto-290|<tuple|11.9|606|LinearAlgebra.tm>>
+    <associate|auto-291|<tuple|12|629|DirectSum.tm>>
+    <associate|auto-292|<tuple|13|643|TensorProduct.tm>>
+    <associate|auto-293|<tuple|<with|mode|<quote|math>|F<around*|(|X,F|)>>|644|TensorProduct.tm>>
     <associate|auto-294|<tuple|free vector space over a
-    set|642|TensorProduct.tm>>
-    <associate|auto-295|<tuple|14|689|Topology.tm>>
-    <associate|auto-296|<tuple|14.1|689|Topology.tm>>
-    <associate|auto-297|<tuple|interior|692|Topology.tm>>
-    <associate|auto-298|<tuple|<with|mode|<quote|math>|A<rsup|\<circ\>>>|692|Topology.tm>>
-    <associate|auto-299|<tuple|14.1.1|692|Topology.tm>>
+    set|644|TensorProduct.tm>>
+    <associate|auto-295|<tuple|14|691|Topology.tm>>
+    <associate|auto-296|<tuple|14.1|691|Topology.tm>>
+    <associate|auto-297|<tuple|interior|694|Topology.tm>>
+    <associate|auto-298|<tuple|<with|mode|<quote|math>|A<rsup|\<circ\>>>|694|Topology.tm>>
+    <associate|auto-299|<tuple|14.1.1|694|Topology.tm>>
     <associate|auto-3|<tuple|axiom of extent|12|Sets.tm>>
     <associate|auto-30|<tuple|<with|mode|<quote|math>|B<rsup|A>>|41|Sets.tm>>
-    <associate|auto-300|<tuple|closed set|692|Topology.tm>>
-    <associate|auto-301|<tuple|<with|mode|<quote|math>|\<cal-T\><rsup|\<cal-C\>>>|692|Topology.tm>>
-    <associate|auto-302|<tuple|limit point|696|Topology.tm>>
-    <associate|auto-303|<tuple|accumulation point|696|Topology.tm>>
-    <associate|auto-304|<tuple|<with|mode|<quote|math>|A<rprime|'>>|696|Topology.tm>>
-    <associate|auto-305|<tuple|14.1.2|697|Topology.tm>>
-    <associate|auto-306|<tuple|box topology|701|Topology.tm>>
-    <associate|auto-307|<tuple|14.1.3|706|Topology.tm>>
-    <associate|auto-308|<tuple|dense set|706|Topology.tm>>
-    <associate|auto-309|<tuple|Baire space|707|Topology.tm>>
+    <associate|auto-300|<tuple|closed set|694|Topology.tm>>
+    <associate|auto-301|<tuple|<with|mode|<quote|math>|\<cal-T\><rsup|\<cal-C\>>>|694|Topology.tm>>
+    <associate|auto-302|<tuple|limit point|698|Topology.tm>>
+    <associate|auto-303|<tuple|accumulation point|698|Topology.tm>>
+    <associate|auto-304|<tuple|<with|mode|<quote|math>|A<rprime|'>>|698|Topology.tm>>
+    <associate|auto-305|<tuple|14.1.2|699|Topology.tm>>
+    <associate|auto-306|<tuple|box topology|703|Topology.tm>>
+    <associate|auto-307|<tuple|14.1.3|708|Topology.tm>>
+    <associate|auto-308|<tuple|dense set|708|Topology.tm>>
+    <associate|auto-309|<tuple|Baire space|709|Topology.tm>>
     <associate|auto-31|<tuple|identity function|44|Sets.tm>>
-    <associate|auto-310|<tuple|14.2|708|Topology.tm>>
-    <associate|auto-311|<tuple|pseudo metric space|708|Topology.tm>>
-    <associate|auto-312|<tuple|<with|mode|<quote|math>|<around*|\<langle\>|X,d|\<rangle\>>>|708|Topology.tm>>
-    <associate|auto-313|<tuple|metric space|708|Topology.tm>>
-    <associate|auto-314|<tuple|open ball|709|Topology.tm>>
-    <associate|auto-315|<tuple|<with|mode|<quote|math>|B<rsub|d><around*|(|x,\<varepsilon\>|)>>|709|Topology.tm>>
-    <associate|auto-316|<tuple|closed ball|709|Topology.tm>>
-    <associate|auto-317|<tuple|<with|mode|<quote|math>|<wide|B<rsub|d><around*|(|x,\<varepsilon\>|)>|\<wide-bar\>>>|709|Topology.tm>>
-    <associate|auto-318|<tuple|equivalent pseudo metrics|711|Topology.tm>>
-    <associate|auto-319|<tuple|isometry|711|Topology.tm>>
+    <associate|auto-310|<tuple|14.2|710|Topology.tm>>
+    <associate|auto-311|<tuple|pseudo metric space|710|Topology.tm>>
+    <associate|auto-312|<tuple|<with|mode|<quote|math>|<around*|\<langle\>|X,d|\<rangle\>>>|710|Topology.tm>>
+    <associate|auto-313|<tuple|metric space|710|Topology.tm>>
+    <associate|auto-314|<tuple|open ball|711|Topology.tm>>
+    <associate|auto-315|<tuple|<with|mode|<quote|math>|B<rsub|d><around*|(|x,\<varepsilon\>|)>>|711|Topology.tm>>
+    <associate|auto-316|<tuple|closed ball|711|Topology.tm>>
+    <associate|auto-317|<tuple|<with|mode|<quote|math>|<wide|B<rsub|d><around*|(|x,\<varepsilon\>|)>|\<wide-bar\>>>|711|Topology.tm>>
+    <associate|auto-318|<tuple|equivalent pseudo metrics|713|Topology.tm>>
+    <associate|auto-319|<tuple|isometry|713|Topology.tm>>
     <associate|auto-32|<tuple|<with|mode|<quote|math>|Id<rsub|A>>|44|Sets.tm>>
-    <associate|auto-320|<tuple|bounded set|714|Topology.tm>>
-    <associate|auto-321|<tuple|diameter of a bounded set|714|Topology.tm>>
-    <associate|auto-322|<tuple|<with|mode|<quote|math>|diam<around*|(|A|)>>|714|Topology.tm>>
-    <associate|auto-323|<tuple|14.3|716|Topology.tm>>
-    <associate|auto-324|<tuple|pseudo normed space|716|Topology.tm>>
-    <associate|auto-325|<tuple|<with|mode|<quote|math>|<around*|\<\|\|\>||\<\|\|\>>>|716|Topology.tm>>
-    <associate|auto-326|<tuple|equivalent norms|735|Topology.tm>>
-    <associate|auto-327|<tuple|liner isometry|736|Topology.tm>>
-    <associate|auto-328|<tuple|14.4|737|Topology.tm>>
-    <associate|auto-329|<tuple|14.4.1|737|Topology.tm>>
+    <associate|auto-320|<tuple|bounded set|716|Topology.tm>>
+    <associate|auto-321|<tuple|diameter of a bounded set|716|Topology.tm>>
+    <associate|auto-322|<tuple|<with|mode|<quote|math>|diam<around*|(|A|)>>|716|Topology.tm>>
+    <associate|auto-323|<tuple|14.3|718|Topology.tm>>
+    <associate|auto-324|<tuple|pseudo normed space|718|Topology.tm>>
+    <associate|auto-325|<tuple|<with|mode|<quote|math>|<around*|\<\|\|\>||\<\|\|\>>>|718|Topology.tm>>
+    <associate|auto-326|<tuple|equivalent norms|737|Topology.tm>>
+    <associate|auto-327|<tuple|liner isometry|738|Topology.tm>>
+    <associate|auto-328|<tuple|14.4|739|Topology.tm>>
+    <associate|auto-329|<tuple|14.4.1|739|Topology.tm>>
     <associate|auto-33|<tuple|2.2.3|44|Sets.tm>>
-    <associate|auto-330|<tuple|continuity at a point|737|Topology.tm>>
-    <associate|auto-331|<tuple|continous function|740|Topology.tm>>
-    <associate|auto-332|<tuple|open function|744|Topology.tm>>
-    <associate|auto-333|<tuple|14.4.2|752|Topology.tm>>
-    <associate|auto-334|<tuple|uniform continuity|752|Topology.tm>>
-    <associate|auto-335|<tuple|Lipschitz condition|753|Topology.tm>>
-    <associate|auto-336|<tuple|distance function|754|Topology.tm>>
-    <associate|auto-337|<tuple|<with|mode|<quote|math>|\<delta\><rsub|S>>|754|Topology.tm>>
-    <associate|auto-338|<tuple|14.4.3|754|Topology.tm>>
-    <associate|auto-339|<tuple|14.5|760|Topology.tm>>
+    <associate|auto-330|<tuple|continuity at a point|739|Topology.tm>>
+    <associate|auto-331|<tuple|continous function|742|Topology.tm>>
+    <associate|auto-332|<tuple|open function|746|Topology.tm>>
+    <associate|auto-333|<tuple|14.4.2|754|Topology.tm>>
+    <associate|auto-334|<tuple|uniform continuity|754|Topology.tm>>
+    <associate|auto-335|<tuple|Lipschitz condition|755|Topology.tm>>
+    <associate|auto-336|<tuple|distance function|756|Topology.tm>>
+    <associate|auto-337|<tuple|<with|mode|<quote|math>|\<delta\><rsub|S>>|756|Topology.tm>>
+    <associate|auto-338|<tuple|14.4.3|756|Topology.tm>>
+    <associate|auto-339|<tuple|14.5|762|Topology.tm>>
     <associate|auto-34|<tuple|<with|mode|<quote|math>|i<rsub|B>>|45|Sets.tm>>
-    <associate|auto-340|<tuple|<with|mode|<quote|math>|L<around*|(|X,Y|)>>|760|Topology.tm>>
-    <associate|auto-341|<tuple|<with|mode|<quote|math>|<around*|\<\|\|\>||\<\|\|\>><rsub|L<around*|(|X,Y|)>>>|763|Topology.tm>>
-    <associate|auto-342|<tuple|14.5.1|768|Topology.tm>>
-    <associate|auto-343|<tuple|14.6|774|Topology.tm>>
-    <associate|auto-344|<tuple|<with|mode|<quote|math>|L<around*|(|X<rsub|1>,\<ldots\>,X<rsub|n>;Y|)>>|776|Topology.tm>>
+    <associate|auto-340|<tuple|<with|mode|<quote|math>|L<around*|(|X,Y|)>>|762|Topology.tm>>
+    <associate|auto-341|<tuple|<with|mode|<quote|math>|<around*|\<\|\|\>||\<\|\|\>><rsub|L<around*|(|X,Y|)>>>|765|Topology.tm>>
+    <associate|auto-342|<tuple|14.5.1|770|Topology.tm>>
+    <associate|auto-343|<tuple|14.6|776|Topology.tm>>
+    <associate|auto-344|<tuple|<with|mode|<quote|math>|L<around*|(|X<rsub|1>,\<ldots\>,X<rsub|n>;Y|)>>|778|Topology.tm>>
     <associate|auto-345|<tuple|operator norm of multlinear
-    mapping|779|Topology.tm>>
-    <associate|auto-346|<tuple|<with|mode|<quote|math>|<around*|\<\|\|\>|L|\<\|\|\>><rsub|L<around*|(|X<rsub|1>,\<ldots\>,X<rsub|n>;Y|)>>>|779|Topology.tm>>
-    <associate|auto-347|<tuple|<with|mode|<quote|math>|L<around*|(|X<rsup|n>;Y|)>>|782|Topology.tm>>
-    <associate|auto-348|<tuple|<with|mode|<quote|math>|<around*|\<\|\|\>|L|\<\|\|\>><rsub|L<around*|(|X<rsup|n>;Y|)>>>|782|Topology.tm>>
-    <associate|auto-349|<tuple|14.7|792|Topology.tm>>
+    mapping|781|Topology.tm>>
+    <associate|auto-346|<tuple|<with|mode|<quote|math>|<around*|\<\|\|\>|L|\<\|\|\>><rsub|L<around*|(|X<rsub|1>,\<ldots\>,X<rsub|n>;Y|)>>>|781|Topology.tm>>
+    <associate|auto-347|<tuple|<with|mode|<quote|math>|L<around*|(|X<rsup|n>;Y|)>>|784|Topology.tm>>
+    <associate|auto-348|<tuple|<with|mode|<quote|math>|<around*|\<\|\|\>|L|\<\|\|\>><rsub|L<around*|(|X<rsup|n>;Y|)>>>|784|Topology.tm>>
+    <associate|auto-349|<tuple|14.7|794|Topology.tm>>
     <associate|auto-35|<tuple|bijection|47|Sets.tm>>
-    <associate|auto-350|<tuple|Hausdorff topological space|792|Topology.tm>>
-    <associate|auto-351|<tuple|regular topological space|792|Topology.tm>>
-    <associate|auto-352|<tuple|normal topological space|793|Topology.tm>>
-    <associate|auto-353|<tuple|neighborhood|794|Topology.tm>>
-    <associate|auto-354|<tuple|open neighborhood|794|Topology.tm>>
+    <associate|auto-350|<tuple|Hausdorff topological space|794|Topology.tm>>
+    <associate|auto-351|<tuple|regular topological space|794|Topology.tm>>
+    <associate|auto-352|<tuple|normal topological space|795|Topology.tm>>
+    <associate|auto-353|<tuple|neighborhood|796|Topology.tm>>
+    <associate|auto-354|<tuple|open neighborhood|796|Topology.tm>>
     <associate|auto-355|<tuple|fundamental system of
-    neighborhoods|794|Topology.tm>>
+    neighborhoods|796|Topology.tm>>
     <associate|auto-356|<tuple|first countable topological
-    space|794|Topology.tm>>
+    space|796|Topology.tm>>
     <associate|auto-357|<tuple|second countable topological
-    space|794|Topology.tm>>
-    <associate|auto-358|<tuple|14.8|798|Topology.tm>>
-    <associate|auto-359|<tuple|compact space|798|Topology.tm>>
+    space|796|Topology.tm>>
+    <associate|auto-358|<tuple|14.8|800|Topology.tm>>
+    <associate|auto-359|<tuple|compact space|800|Topology.tm>>
     <associate|auto-36|<tuple|bijective|47|Sets.tm>>
-    <associate|auto-360|<tuple|compact set|798|Topology.tm>>
-    <associate|auto-361|<tuple|extreme value theorem|803|Topology.tm>>
-    <associate|auto-362|<tuple|extreme value theorem|803|Topology.tm>>
-    <associate|auto-363|<tuple|limit point compactness|804|Topology.tm>>
-    <associate|auto-364|<tuple|compact class|805|Topology.tm>>
-    <associate|auto-365|<tuple|14.8.1|806|Topology.tm>>
-    <associate|auto-366|<tuple|14.8.2|808|Topology.tm>>
-    <associate|auto-367|<tuple|14.8.2.1|808|Topology.tm>>
-    <associate|auto-368|<tuple|filter base|808|Topology.tm>>
-    <associate|auto-369|<tuple|neighborhood filter base|809|Topology.tm>>
+    <associate|auto-360|<tuple|compact set|800|Topology.tm>>
+    <associate|auto-361|<tuple|extreme value theorem|805|Topology.tm>>
+    <associate|auto-362|<tuple|extreme value theorem|805|Topology.tm>>
+    <associate|auto-363|<tuple|limit point compactness|806|Topology.tm>>
+    <associate|auto-364|<tuple|compact class|807|Topology.tm>>
+    <associate|auto-365|<tuple|14.8.1|808|Topology.tm>>
+    <associate|auto-366|<tuple|14.8.2|810|Topology.tm>>
+    <associate|auto-367|<tuple|14.8.2.1|810|Topology.tm>>
+    <associate|auto-368|<tuple|filter base|810|Topology.tm>>
+    <associate|auto-369|<tuple|neighborhood filter base|811|Topology.tm>>
     <associate|auto-37|<tuple|2.2.4|53|Sets.tm>>
-    <associate|auto-370|<tuple|converging to a point|810|Topology.tm>>
-    <associate|auto-371|<tuple|accumaling at a point|810|Topology.tm>>
-    <associate|auto-372|<tuple|<with|mode|<quote|math>|\<frak-U\>\<rightarrow\>x>|810|Topology.tm>>
-    <associate|auto-373|<tuple|<with|mode|<quote|math>|\<frak-U\>\<succ\>x>|810|Topology.tm>>
-    <associate|auto-374|<tuple|subordinate filter bases|811|Topology.tm>>
-    <associate|auto-375|<tuple|<with|mode|<quote|math>|\<frak-W\>\<geqslant\>\<frak-U\>>|811|Topology.tm>>
-    <associate|auto-376|<tuple|<with|mode|<quote|math>|\<frak-U\>\<ll\>\<frak-W\>>|811|Topology.tm>>
-    <associate|auto-377|<tuple|<with|mode|<quote|math>|\<frak-U\>\<sqsubseteq\>\<frak-W\>>|811|Topology.tm>>
-    <associate|auto-378|<tuple|ultra filter|814|Topology.tm>>
-    <associate|auto-379|<tuple|maximum filter base|814|Topology.tm>>
+    <associate|auto-370|<tuple|converging to a point|812|Topology.tm>>
+    <associate|auto-371|<tuple|accumaling at a point|812|Topology.tm>>
+    <associate|auto-372|<tuple|<with|mode|<quote|math>|\<frak-U\>\<rightarrow\>x>|812|Topology.tm>>
+    <associate|auto-373|<tuple|<with|mode|<quote|math>|\<frak-U\>\<succ\>x>|812|Topology.tm>>
+    <associate|auto-374|<tuple|subordinate filter bases|813|Topology.tm>>
+    <associate|auto-375|<tuple|<with|mode|<quote|math>|\<frak-W\>\<geqslant\>\<frak-U\>>|813|Topology.tm>>
+    <associate|auto-376|<tuple|<with|mode|<quote|math>|\<frak-U\>\<ll\>\<frak-W\>>|813|Topology.tm>>
+    <associate|auto-377|<tuple|<with|mode|<quote|math>|\<frak-U\>\<sqsubseteq\>\<frak-W\>>|813|Topology.tm>>
+    <associate|auto-378|<tuple|ultra filter|816|Topology.tm>>
+    <associate|auto-379|<tuple|maximum filter base|816|Topology.tm>>
     <associate|auto-38|<tuple|<with|mode|<quote|math>|f<rsub|\|C>>|53|Sets.tm>>
-    <associate|auto-380|<tuple|14.8.2.2|816|Topology.tm>>
-    <associate|auto-381|<tuple|Tychonoff's theorem|818|Topology.tm>>
-    <associate|auto-382|<tuple|14.8.2.3|819|Topology.tm>>
-    <associate|auto-383|<tuple|14.9|824|Topology.tm>>
-    <associate|auto-384|<tuple|14.9.1|824|Topology.tm>>
-    <associate|auto-385|<tuple|14.9.2|830|Topology.tm>>
-    <associate|auto-386|<tuple|14.9.3|836|Topology.tm>>
+    <associate|auto-380|<tuple|14.8.2.2|818|Topology.tm>>
+    <associate|auto-381|<tuple|Tychonoff's theorem|820|Topology.tm>>
+    <associate|auto-382|<tuple|14.8.2.3|821|Topology.tm>>
+    <associate|auto-383|<tuple|14.9|826|Topology.tm>>
+    <associate|auto-384|<tuple|14.9.1|826|Topology.tm>>
+    <associate|auto-385|<tuple|14.9.2|832|Topology.tm>>
+    <associate|auto-386|<tuple|14.9.3|838|Topology.tm>>
     <associate|auto-387|<tuple|<with|mode|<quote|math>|<below|lim
-    sup|n\<rightarrow\>\<infty\>> x<rsub|n>>|838|Topology.tm>>
+    sup|n\<rightarrow\>\<infty\>> x<rsub|n>>|840|Topology.tm>>
     <associate|auto-388|<tuple|<with|mode|<quote|math>|<below|lim
-    inf|n\<rightarrow\>\<infty\>> x<rsub|n>>|838|Topology.tm>>
-    <associate|auto-389|<tuple|14.10|842|Topology.tm>>
+    inf|n\<rightarrow\>\<infty\>> x<rsub|n>>|840|Topology.tm>>
+    <associate|auto-389|<tuple|14.10|844|Topology.tm>>
     <associate|auto-39|<tuple|2.2.5|61|Sets.tm>>
-    <associate|auto-390|<tuple|Cauchy sequence|843|Topology.tm>>
-    <associate|auto-391|<tuple|Cauchy sequence|843|Topology.tm>>
-    <associate|auto-392|<tuple|complete space|844|Topology.tm>>
-    <associate|auto-393|<tuple|Banach space|844|Topology.tm>>
-    <associate|auto-394|<tuple|14.10.1|845|Topology.tm>>
-    <associate|auto-395|<tuple|14.10.2|850|Topology.tm>>
-    <associate|auto-396|<tuple|bounded uniform convergence|851|Topology.tm>>
-    <associate|auto-397|<tuple|14.10.3|853|Topology.tm>>
-    <associate|auto-398|<tuple|series|853|Topology.tm>>
-    <associate|auto-399|<tuple|14.10.3.1|858|Topology.tm>>
+    <associate|auto-390|<tuple|Cauchy sequence|844|Topology.tm>>
+    <associate|auto-391|<tuple|Cauchy sequence|844|Topology.tm>>
+    <associate|auto-392|<tuple|complete space|846|Topology.tm>>
+    <associate|auto-393|<tuple|Banach space|846|Topology.tm>>
+    <associate|auto-394|<tuple|14.10.1|847|Topology.tm>>
+    <associate|auto-395|<tuple|14.10.2|852|Topology.tm>>
+    <associate|auto-396|<tuple|bounded uniform convergence|853|Topology.tm>>
+    <associate|auto-397|<tuple|14.10.3|855|Topology.tm>>
+    <associate|auto-398|<tuple|series|855|Topology.tm>>
+    <associate|auto-399|<tuple|14.10.3.1|860|Topology.tm>>
     <associate|auto-4|<tuple|axiom of subsets|12|Sets.tm>>
     <associate|auto-40|<tuple|2.2.6|63|Sets.tm>>
-    <associate|auto-400|<tuple|14.10.3.2|870|Topology.tm>>
-    <associate|auto-401|<tuple|absolute convergence|870|Topology.tm>>
-    <associate|auto-402|<tuple|dominant convergence|870|Topology.tm>>
-    <associate|auto-403|<tuple|14.10.4|877|Topology.tm>>
-    <associate|auto-404|<tuple|Baire Category theorem|880|Topology.tm>>
-    <associate|auto-405|<tuple|open mapping theorem|886|Topology.tm>>
-    <associate|auto-406|<tuple|14.11|886|Topology.tm>>
-    <associate|auto-407|<tuple|14.11.1|886|Topology.tm>>
-    <associate|auto-408|<tuple|connected space|886|Topology.tm>>
-    <associate|auto-409|<tuple|disconnected space|887|Topology.tm>>
+    <associate|auto-400|<tuple|14.10.3.2|872|Topology.tm>>
+    <associate|auto-401|<tuple|absolute convergence|872|Topology.tm>>
+    <associate|auto-402|<tuple|dominant convergence|872|Topology.tm>>
+    <associate|auto-403|<tuple|14.10.4|879|Topology.tm>>
+    <associate|auto-404|<tuple|Baire Category theorem|882|Topology.tm>>
+    <associate|auto-405|<tuple|open mapping theorem|888|Topology.tm>>
+    <associate|auto-406|<tuple|14.11|888|Topology.tm>>
+    <associate|auto-407|<tuple|14.11.1|888|Topology.tm>>
+    <associate|auto-408|<tuple|connected space|888|Topology.tm>>
+    <associate|auto-409|<tuple|disconnected space|889|Topology.tm>>
     <associate|auto-41|<tuple|2.3|64|Sets.tm>>
-    <associate|auto-410|<tuple|intermediate value theorem|892|Topology.tm>>
-    <associate|auto-411|<tuple|14.11.2|893|Topology.tm>>
-    <associate|auto-412|<tuple|15|901|IntegrationBanach.tm>>
+    <associate|auto-410|<tuple|intermediate value theorem|894|Topology.tm>>
+    <associate|auto-411|<tuple|14.11.2|895|Topology.tm>>
+    <associate|auto-412|<tuple|15|903|IntegrationBanach.tm>>
     <associate|auto-413|<tuple|partition of
-    <with|mode|<quote|math>|<around*|[|a,b|]>>|901|IntegrationBanach.tm>>
-    <associate|auto-414|<tuple|norm of a partition|909|IntegrationBanach.tm>>
-    <associate|auto-415|<tuple|<with|mode|<quote|math>|\<mu\><around*|(|\<cal-P\>|)>>|909|IntegrationBanach.tm>>
-    <associate|auto-416|<tuple|tagged partition|909|IntegrationBanach.tm>>
-    <associate|auto-417|<tuple|<with|mode|<quote|math>|\<bbb-P\>>|909|IntegrationBanach.tm>>
-    <associate|auto-418|<tuple|Riemann Integral|917|IntegrationBanach.tm>>
-    <associate|auto-419|<tuple|16|925|Differentiation.tm>>
+    <with|mode|<quote|math>|<around*|[|a,b|]>>|903|IntegrationBanach.tm>>
+    <associate|auto-414|<tuple|norm of a partition|911|IntegrationBanach.tm>>
+    <associate|auto-415|<tuple|<with|mode|<quote|math>|\<mu\><around*|(|\<cal-P\>|)>>|911|IntegrationBanach.tm>>
+    <associate|auto-416|<tuple|tagged partition|911|IntegrationBanach.tm>>
+    <associate|auto-417|<tuple|<with|mode|<quote|math>|\<bbb-P\>>|911|IntegrationBanach.tm>>
+    <associate|auto-418|<tuple|Riemann Integral|919|IntegrationBanach.tm>>
+    <associate|auto-419|<tuple|16|927|Differentiation.tm>>
     <associate|auto-42|<tuple|2.3.1|64|Sets.tm>>
-    <associate|auto-420|<tuple|16.1|925|Differentiation.tm>>
-    <associate|auto-421|<tuple|16.1.1|925|Differentiation.tm>>
+    <associate|auto-420|<tuple|16.1|927|Differentiation.tm>>
+    <associate|auto-421|<tuple|16.1.1|927|Differentiation.tm>>
     <associate|auto-422|<tuple|convergence of a
-    function|925|Differentiation.tm>>
-    <associate|auto-423|<tuple|<with|mode|<quote|math>|U<rsub|x>>|931|Differentiation.tm>>
-    <associate|auto-424|<tuple|<with|mode|<quote|math>|f<rprime|'><rsub|x>>|932|Differentiation.tm>>
-    <associate|auto-425|<tuple||932|Differentiation.tm>>
-    <associate|auto-426|<tuple|derivative at a point|932|Differentiation.tm>>
-    <associate|auto-427|<tuple|<with|mode|<quote|math>|f<rprime|'><around*|(|x|)>>|932|Differentiation.tm>>
-    <associate|auto-428|<tuple|<with|mode|<quote|math>|\<cal-D\><rsub|f>>|934|Differentiation.tm>>
-    <associate|auto-429|<tuple|derivative|934|Differentiation.tm>>
+    function|927|Differentiation.tm>>
+    <associate|auto-423|<tuple|<with|mode|<quote|math>|U<rsub|x>>|933|Differentiation.tm>>
+    <associate|auto-424|<tuple|<with|mode|<quote|math>|f<rprime|'><rsub|x>>|934|Differentiation.tm>>
+    <associate|auto-425|<tuple||934|Differentiation.tm>>
+    <associate|auto-426|<tuple|derivative at a point|934|Differentiation.tm>>
+    <associate|auto-427|<tuple|<with|mode|<quote|math>|f<rprime|'><around*|(|x|)>>|934|Differentiation.tm>>
+    <associate|auto-428|<tuple|<with|mode|<quote|math>|\<cal-D\><rsub|f>>|936|Differentiation.tm>>
+    <associate|auto-429|<tuple|derivative|936|Differentiation.tm>>
     <associate|auto-43|<tuple|<with|mode|<quote|math>|<around*|{|A<rsub|i>|}><rsub|i\<in\>I>>|64|Sets.tm>>
-    <associate|auto-430|<tuple|<with|mode|<quote|math>|f<rprime|'>>|934|Differentiation.tm>>
-    <associate|auto-431|<tuple|16.1.2|936|Differentiation.tm>>
-    <associate|auto-432|<tuple|16.1.3|943|Differentiation.tm>>
-    <associate|auto-433|<tuple|16.1.4|946|Differentiation.tm>>
-    <associate|auto-434|<tuple|differentiability|948|Differentiation.tm>>
-    <associate|auto-435|<tuple|<with|mode|<quote|math>|\<frak-D\><rsub|f>>|948|Differentiation.tm>>
+    <associate|auto-430|<tuple|<with|mode|<quote|math>|f<rprime|'>>|936|Differentiation.tm>>
+    <associate|auto-431|<tuple|16.1.2|938|Differentiation.tm>>
+    <associate|auto-432|<tuple|16.1.3|945|Differentiation.tm>>
+    <associate|auto-433|<tuple|16.1.4|948|Differentiation.tm>>
+    <associate|auto-434|<tuple|differentiability|950|Differentiation.tm>>
+    <associate|auto-435|<tuple|<with|mode|<quote|math>|\<frak-D\><rsub|f>>|950|Differentiation.tm>>
     <associate|auto-436|<tuple|<with|mode|<quote|math>|D
-    f>|948|Differentiation.tm>>
-    <associate|auto-437|<tuple|differential|948|Differentiation.tm>>
-    <associate|auto-438|<tuple|<with|mode|<quote|math>|\<varepsilon\>>-mapping|952|Differentiation.tm>>
-    <associate|auto-439|<tuple|16.1.5|957|Differentiation.tm>>
+    f>|950|Differentiation.tm>>
+    <associate|auto-437|<tuple|differential|950|Differentiation.tm>>
+    <associate|auto-438|<tuple|<with|mode|<quote|math>|\<varepsilon\>>-mapping|954|Differentiation.tm>>
+    <associate|auto-439|<tuple|16.1.5|959|Differentiation.tm>>
     <associate|auto-44|<tuple|<with|mode|<quote|math>|<around*|{|A<rsub|i>\|i\<in\>I|}>>|65|Sets.tm>>
-    <associate|auto-440|<tuple|Chain rule|959|Differentiation.tm>>
-    <associate|auto-441|<tuple|16.1.6|962|Differentiation.tm>>
-    <associate|auto-442|<tuple|<with|mode|<quote|math>|I<rsup|<around*|[|i,x|]>>>|962|Differentiation.tm>>
+    <associate|auto-440|<tuple|Chain rule|961|Differentiation.tm>>
+    <associate|auto-441|<tuple|16.1.6|964|Differentiation.tm>>
+    <associate|auto-442|<tuple|<with|mode|<quote|math>|I<rsup|<around*|[|i,x|]>>>|964|Differentiation.tm>>
     <associate|auto-443|<tuple|partial differential at a
-    point|965|Differentiation.tm>>
-    <associate|auto-444|<tuple|<with|mode|<quote|math>|D<rsub|x,i>f>|965|Differentiation.tm>>
-    <associate|auto-445|<tuple|partial differential|965|Differentiation.tm>>
-    <associate|auto-446|<tuple|<with|mode|<quote|math>|D<rsub|i,x>f>|965|Differentiation.tm>>
-    <associate|auto-447|<tuple|<with|mode|<quote|math>|\<frak-D\><rsub|i,f>>|965|Differentiation.tm>>
-    <associate|auto-448|<tuple|16.1.7|971|Differentiation.tm>>
-    <associate|auto-449|<tuple|partial derivate|971|Differentiation.tm>>
+    point|967|Differentiation.tm>>
+    <associate|auto-444|<tuple|<with|mode|<quote|math>|D<rsub|x,i>f>|967|Differentiation.tm>>
+    <associate|auto-445|<tuple|partial differential|968|Differentiation.tm>>
+    <associate|auto-446|<tuple|<with|mode|<quote|math>|D<rsub|i,x>f>|968|Differentiation.tm>>
+    <associate|auto-447|<tuple|<with|mode|<quote|math>|\<frak-D\><rsub|i,f>>|968|Differentiation.tm>>
+    <associate|auto-448|<tuple|16.1.7|974|Differentiation.tm>>
+    <associate|auto-449|<tuple|partial derivate|974|Differentiation.tm>>
     <associate|auto-45|<tuple|<with|mode|<quote|math>|<big|cap><rsub|i\<in\>I>A<rsub|i>>|67|Sets.tm>>
-    <associate|auto-450|<tuple|<with|mode|<quote|math>|\<partial\><rsub|x,i>f>|971|Differentiation.tm>>
+    <associate|auto-450|<tuple|<with|mode|<quote|math>|\<partial\><rsub|x,i>f>|974|Differentiation.tm>>
     <associate|auto-451|<tuple|partial derivative at a
-    point|971|Differentiation.tm>>
-    <associate|auto-452|<tuple|partial derivative|971|Differentiation.tm>>
-    <associate|auto-453|<tuple|<with|mode|<quote|math>|\<partial\><rsub|f>f>|971|Differentiation.tm>>
-    <associate|auto-454|<tuple|<with|mode|<quote|math>|\<cal-D\><rsub|i,f>>|971|Differentiation.tm>>
-    <associate|auto-455|<tuple|16.1.8|974|Differentiation.tm>>
-    <associate|auto-456|<tuple|<with|mode|<quote|math>|<around*|(|f<rsub|1>,\<ldots\>,f<rsub|n>|)>>|974|Differentiation.tm>>
-    <associate|auto-457|<tuple|Jacobian matrix|977|Differentiation.tm>>
-    <associate|auto-458|<tuple|<with|mode|<quote|math>|<around*|[|<frac|\<partial\><around*|(|f<rsub|1>\<ldots\>,f<rsub|m>|)>|\<partial\><around*|(|1,\<ldots\>,n|)>>|]><rsub|x>>|977|Differentiation.tm>>
-    <associate|auto-459|<tuple|16.1.9|982|Differentiation.tm>>
+    point|974|Differentiation.tm>>
+    <associate|auto-452|<tuple|partial derivative|974|Differentiation.tm>>
+    <associate|auto-453|<tuple|<with|mode|<quote|math>|\<partial\><rsub|f>f>|974|Differentiation.tm>>
+    <associate|auto-454|<tuple|<with|mode|<quote|math>|\<cal-D\><rsub|i,f>>|974|Differentiation.tm>>
+    <associate|auto-455|<tuple|16.1.8|977|Differentiation.tm>>
+    <associate|auto-456|<tuple|<with|mode|<quote|math>|<around*|(|f<rsub|1>,\<ldots\>,f<rsub|n>|)>>|977|Differentiation.tm>>
+    <associate|auto-457|<tuple|Jacobian matrix|980|Differentiation.tm>>
+    <associate|auto-458|<tuple|<with|mode|<quote|math>|<around*|[|<frac|\<partial\><around*|(|f<rsub|1>\<ldots\>,f<rsub|m>|)>|\<partial\><around*|(|1,\<ldots\>,n|)>>|]><rsub|x>>|980|Differentiation.tm>>
+    <associate|auto-459|<tuple|16.1.9|985|Differentiation.tm>>
     <associate|auto-46|<tuple|2.3.2|68|Sets.tm>>
-    <associate|auto-460|<tuple|16.2|985|Differentiation.tm>>
-    <associate|auto-461|<tuple|16.2.1|985|Differentiation.tm>>
-    <associate|auto-462|<tuple|<with|mode|<quote|math>|L<rsub|n><around*|(|X;Y|)>>|986|Differentiation.tm>>
-    <associate|auto-463|<tuple|<with|mode|<quote|math>|L<around*|(|x<rsub|1>:\<ldots\>:x<rsub|n>|)>>|987|Differentiation.tm>>
-    <associate|auto-464|<tuple|16.2.2|996|Differentiation.tm>>
-    <associate|auto-465|<tuple|<with|mode|<quote|math>|D<rsup|<around*|[|n|]>>f>|996|Differentiation.tm>>
-    <associate|auto-466|<tuple|<with|mode|<quote|math>|\<frak-D\><rsup|n><rsub|f>>|996|Differentiation.tm>>
+    <associate|auto-460|<tuple|16.2|988|Differentiation.tm>>
+    <associate|auto-461|<tuple|16.2.1|988|Differentiation.tm>>
+    <associate|auto-462|<tuple|<with|mode|<quote|math>|L<rsub|n><around*|(|X;Y|)>>|989|Differentiation.tm>>
+    <associate|auto-463|<tuple|<with|mode|<quote|math>|L<around*|(|x<rsub|1>:\<ldots\>:x<rsub|n>|)>>|990|Differentiation.tm>>
+    <associate|auto-464|<tuple|16.2.2|999|Differentiation.tm>>
+    <associate|auto-465|<tuple|<with|mode|<quote|math>|D<rsup|<around*|[|n|]>>f>|999|Differentiation.tm>>
+    <associate|auto-466|<tuple|<with|mode|<quote|math>|\<frak-D\><rsup|n><rsub|f>>|999|Differentiation.tm>>
     <associate|auto-467|<tuple|higher order
-    differential|996|Differentiation.tm>>
-    <associate|auto-468|<tuple|<with|mode|<quote|math>|D<rsup|n>f<around*|(|x|)>>|997|Differentiation.tm>>
+    differential|999|Differentiation.tm>>
+    <associate|auto-468|<tuple|<with|mode|<quote|math>|D<rsup|n>f<around*|(|x|)>>|1000|Differentiation.tm>>
     <associate|auto-469|<tuple|higher order differential at a
-    point|998|Differentiation.tm>>
+    point|1001|Differentiation.tm>>
     <associate|auto-47|<tuple|2.4|76|Sets.tm>>
-    <associate|auto-470|<tuple|<with|mode|<quote|math>|D<rsup|<around*|[|n|]>><rsub|x>f>|998|Differentiation.tm>>
+    <associate|auto-470|<tuple|<with|mode|<quote|math>|D<rsup|<around*|[|n|]>><rsub|x>f>|1001|Differentiation.tm>>
     <associate|auto-471|<tuple|<with|mode|<quote|math>|\<infty\>>-times
-    differentibility|998|Differentiation.tm>>
-    <associate|auto-472|<tuple|<with|mode|<quote|math>|C<rsup|n>>|1003|Differentiation.tm>>
-    <associate|auto-473|<tuple|<with|mode|<quote|math>|C<rsup|0>>|1003|Differentiation.tm>>
-    <associate|auto-474|<tuple|16.2.3|1010|Differentiation.tm>>
+    differentibility|1001|Differentiation.tm>>
+    <associate|auto-472|<tuple|<with|mode|<quote|math>|C<rsup|n>>|1006|Differentiation.tm>>
+    <associate|auto-473|<tuple|<with|mode|<quote|math>|C<rsup|0>>|1006|Differentiation.tm>>
+    <associate|auto-474|<tuple|16.2.3|1013|Differentiation.tm>>
     <associate|auto-475|<tuple|higher order
-    derivative|1012|Differentiation.tm>>
-    <associate|auto-476|<tuple|<with|mode|<quote|math>|\<cal-D\><rsup|n><rsub|f>>|1012|Differentiation.tm>>
-    <associate|auto-477|<tuple|<with|mode|<quote|math>|f<rsup|<around*|(|n|)>>>|1012|Differentiation.tm>>
+    derivative|1015|Differentiation.tm>>
+    <associate|auto-476|<tuple|<with|mode|<quote|math>|\<cal-D\><rsup|n><rsub|f>>|1015|Differentiation.tm>>
+    <associate|auto-477|<tuple|<with|mode|<quote|math>|f<rsup|<around*|(|n|)>>>|1015|Differentiation.tm>>
     <associate|auto-478|<tuple|higher order derivative at a
-    point|1013|Differentiation.tm>>
-    <associate|auto-479|<tuple|<with|mode|<quote|math>|f<rsup|<around*|(|n|)>><rsub|x>>|1013|Differentiation.tm>>
+    point|1016|Differentiation.tm>>
+    <associate|auto-479|<tuple|<with|mode|<quote|math>|f<rsup|<around*|(|n|)>><rsub|x>>|1016|Differentiation.tm>>
     <associate|auto-48|<tuple|<with|mode|<quote|math>|<big|prod><rsub|i\<in\>I>A<rsub|i>>|76|Sets.tm>>
-    <associate|auto-480|<tuple|16.2.4|1019|Differentiation.tm>>
-    <associate|auto-481|<tuple|16.2.5|1031|Differentiation.tm>>
-    <associate|auto-482|<tuple|16.2.6|1037|Differentiation.tm>>
+    <associate|auto-480|<tuple|16.2.4|1022|Differentiation.tm>>
+    <associate|auto-481|<tuple|16.2.5|1034|Differentiation.tm>>
+    <associate|auto-482|<tuple|16.2.6|1040|Differentiation.tm>>
     <associate|auto-483|<tuple|chain rule higher order
-    differentiation|1046|Differentiation.tm>>
+    differentiation|1049|Differentiation.tm>>
     <associate|auto-484|<tuple|higher order differentiation chain
-    rule|1046|Differentiation.tm>>
-    <associate|auto-485|<tuple|16.3|1058|Differentiation.tm>>
-    <associate|auto-486|<tuple|16.3.1|1058|Differentiation.tm>>
-    <associate|auto-487|<tuple|local weak minimum|1058|Differentiation.tm>>
-    <associate|auto-488|<tuple|local weak maximum|1058|Differentiation.tm>>
-    <associate|auto-489|<tuple|local extremum|1058|Differentiation.tm>>
+    rule|1049|Differentiation.tm>>
+    <associate|auto-485|<tuple|16.3|1061|Differentiation.tm>>
+    <associate|auto-486|<tuple|16.3.1|1061|Differentiation.tm>>
+    <associate|auto-487|<tuple|local weak minimum|1061|Differentiation.tm>>
+    <associate|auto-488|<tuple|local weak maximum|1061|Differentiation.tm>>
+    <associate|auto-489|<tuple|local extremum|1061|Differentiation.tm>>
     <associate|auto-49|<tuple|<with|mode|<quote|math>|\<pi\><rsub|i>>|82|Sets.tm>>
-    <associate|auto-490|<tuple|16.1|1060|Differentiation.tm>>
-    <associate|auto-491|<tuple|16.2|1061|Differentiation.tm>>
-    <associate|auto-492|<tuple|concave function|1063|Differentiation.tm>>
-    <associate|auto-493|<tuple|convex function|1063|Differentiation.tm>>
-    <associate|auto-494|<tuple|16.3|1063|Differentiation.tm>>
-    <associate|auto-495|<tuple|16.3.2|1067|Differentiation.tm>>
+    <associate|auto-490|<tuple|16.1|1063|Differentiation.tm>>
+    <associate|auto-491|<tuple|16.2|1064|Differentiation.tm>>
+    <associate|auto-492|<tuple|concave function|1066|Differentiation.tm>>
+    <associate|auto-493|<tuple|convex function|1066|Differentiation.tm>>
+    <associate|auto-494|<tuple|16.3|1066|Differentiation.tm>>
+    <associate|auto-495|<tuple|16.3.2|1070|Differentiation.tm>>
     <associate|auto-496|<tuple|fundamental theorem of calculus
-    (I)|1067|Differentiation.tm>>
+    (I)|1070|Differentiation.tm>>
     <associate|auto-497|<tuple|fundamental theorem of calculus
-    (II)|1069|Differentiation.tm>>
-    <associate|auto-498|<tuple|integration by parts|1071|Differentiation.tm>>
-    <associate|auto-499|<tuple|16.3.3|1072|Differentiation.tm>>
+    (II)|1072|Differentiation.tm>>
+    <associate|auto-498|<tuple|integration by parts|1074|Differentiation.tm>>
+    <associate|auto-499|<tuple|16.3.3|1075|Differentiation.tm>>
     <associate|auto-5|<tuple|<with|mode|<quote|math>|\<cal-U\>>|13|Sets.tm>>
     <associate|auto-50|<tuple|3|83|Sets.tm>>
     <associate|auto-500|<tuple|mean value theorem
-    (I)|1072|Differentiation.tm>>
-    <associate|auto-501|<tuple|convex set|1073|Differentiation.tm>>
-    <associate|auto-502|<tuple|mean value theorem|1074|Differentiation.tm>>
+    (I)|1075|Differentiation.tm>>
+    <associate|auto-501|<tuple|convex set|1076|Differentiation.tm>>
+    <associate|auto-502|<tuple|mean value theorem|1077|Differentiation.tm>>
     <associate|auto-503|<tuple|mean value theorem
-    (III)|1077|Differentiation.tm>>
+    (III)|1080|Differentiation.tm>>
     <associate|auto-504|<tuple|mean value theorem
-    (IV)|1078|Differentiation.tm>>
+    (IV)|1081|Differentiation.tm>>
     <associate|auto-505|<tuple|mean value theorem
-    (V)|1079|Differentiation.tm>>
+    (V)|1082|Differentiation.tm>>
     <associate|auto-506|<tuple|mean value theorem
-    (VI)|1083|Differentiation.tm>>
+    (VI)|1085|Differentiation.tm>>
     <associate|auto-507|<tuple|mean value theorem
-    (VII)|1083|Differentiation.tm>>
-    <associate|auto-508|<tuple|16.4|1084|Differentiation.tm>>
-    <associate|auto-509|<tuple|<with|mode|<quote|math>|ev<rsub|v<rsub|1>,\<ldots\>,v<rsub|n>>>|1089|Differentiation.tm>>
+    (VII)|1086|Differentiation.tm>>
+    <associate|auto-508|<tuple|16.4|1087|Differentiation.tm>>
+    <associate|auto-509|<tuple|<with|mode|<quote|math>|ev<rsub|v<rsub|1>,\<ldots\>,v<rsub|n>>>|1092|Differentiation.tm>>
     <associate|auto-51|<tuple|3.1|83|Sets.tm>>
-    <associate|auto-510|<tuple|evaluation operator|1089|Differentiation.tm>>
-    <associate|auto-511|<tuple|16.5|1096|Differentiation.tm>>
-    <associate|auto-512|<tuple|16.5.1|1096|Differentiation.tm>>
-    <associate|auto-513|<tuple|<with|mode|<quote|math>|L<rsub|n><around*|(|X<rsub|1>,\<ldots\>,X<rsub|n>;Y|)>>|1096|Differentiation.tm>>
-    <associate|auto-514|<tuple|<with|mode|<quote|math>|L<around*|(|x<rsub|1>:\<ldots\>:x<rsub|n>|)>>|1097|Differentiation.tm>>
-    <associate|auto-515|<tuple|16.5.2|1107|Differentiation.tm>>
+    <associate|auto-510|<tuple|evaluation operator|1092|Differentiation.tm>>
+    <associate|auto-511|<tuple|16.5|1099|Differentiation.tm>>
+    <associate|auto-512|<tuple|16.5.1|1099|Differentiation.tm>>
+    <associate|auto-513|<tuple|<with|mode|<quote|math>|L<rsub|n><around*|(|X<rsub|1>,\<ldots\>,X<rsub|n>;Y|)>>|1099|Differentiation.tm>>
+    <associate|auto-514|<tuple|<with|mode|<quote|math>|L<around*|(|x<rsub|1>:\<ldots\>:x<rsub|n>|)>>|1100|Differentiation.tm>>
+    <associate|auto-515|<tuple|16.5.2|1110|Differentiation.tm>>
     <associate|auto-516|<tuple|higher order partial
-    differential|1107|Differentiation.tm>>
-    <associate|auto-517|<tuple|<with|mode|<quote|math>|\<frak-D\><rsub|<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>,f>>|1107|Differentiation.tm>>
-    <associate|auto-518|<tuple|<with|mode|<quote|math>|D<rsub|<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>>f>|1107|Differentiation.tm>>
+    differential|1110|Differentiation.tm>>
+    <associate|auto-517|<tuple|<with|mode|<quote|math>|\<frak-D\><rsub|<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>,f>>|1110|Differentiation.tm>>
+    <associate|auto-518|<tuple|<with|mode|<quote|math>|D<rsub|<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>>f>|1110|Differentiation.tm>>
     <associate|auto-519|<tuple|higher order partial differential at a
-    point|1108|Differentiation.tm>>
+    point|1111|Differentiation.tm>>
     <associate|auto-52|<tuple|relation|83|Sets.tm>>
-    <associate|auto-520|<tuple|<with|mode|<quote|math>|D<rsub|x,<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>>f>|1108|Differentiation.tm>>
-    <associate|auto-521|<tuple|16.5.3|1137|Differentiation.tm>>
+    <associate|auto-520|<tuple|<with|mode|<quote|math>|D<rsub|x,<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>>f>|1111|Differentiation.tm>>
+    <associate|auto-521|<tuple|16.5.3|1140|Differentiation.tm>>
     <associate|auto-522|<tuple|higher order partial
-    derivative|1137|Differentiation.tm>>
-    <associate|auto-523|<tuple|<with|mode|<quote|math>|\<cal-D\><rsub|<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>,f>>|1137|Differentiation.tm>>
-    <associate|auto-524|<tuple|<with|mode|<quote|math>|\<partial\><rsub|<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>>f>|1137|Differentiation.tm>>
+    derivative|1140|Differentiation.tm>>
+    <associate|auto-523|<tuple|<with|mode|<quote|math>|\<cal-D\><rsub|<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>,f>>|1140|Differentiation.tm>>
+    <associate|auto-524|<tuple|<with|mode|<quote|math>|\<partial\><rsub|<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>>f>|1140|Differentiation.tm>>
     <associate|auto-525|<tuple|higher partial derivative at a
-    point|1138|Differentiation.tm>>
-    <associate|auto-526|<tuple|<with|mode|<quote|math>|\<partial\><rsub|x,<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>>f>|1138|Differentiation.tm>>
-    <associate|auto-527|<tuple|16.6|1151|Differentiation.tm>>
-    <associate|auto-528|<tuple|16.6.1|1151|Differentiation.tm>>
+    point|1141|Differentiation.tm>>
+    <associate|auto-526|<tuple|<with|mode|<quote|math>|\<partial\><rsub|x,<around*|[|i<rsub|1>\<ldots\>i<rsub|m>|]>>f>|1141|Differentiation.tm>>
+    <associate|auto-527|<tuple|16.6|1154|Differentiation.tm>>
+    <associate|auto-528|<tuple|16.6.1|1154|Differentiation.tm>>
     <associate|auto-529|<tuple|topological vector
-    space|1151|Differentiation.tm>>
+    space|1154|Differentiation.tm>>
     <associate|auto-53|<tuple|3.2|83|Sets.tm>>
-    <associate|auto-530|<tuple|toplinear isomorphism|1151|Differentiation.tm>>
-    <associate|auto-531|<tuple|<with|mode|<quote|math>|\<cal-G\>L<around*|(|X|)>>|1152|Differentiation.tm>>
-    <associate|auto-532|<tuple|<with|mode|<quote|math>|H<rsup|n>>|1153|Differentiation.tm>>
-    <associate|auto-533|<tuple|diff diffeomorphism|1169|Differentiation.tm>>
-    <associate|auto-534|<tuple|local diffeomorphism|1174|Differentiation.tm>>
+    <associate|auto-530|<tuple|toplinear isomorphism|1154|Differentiation.tm>>
+    <associate|auto-531|<tuple|<with|mode|<quote|math>|\<cal-G\>L<around*|(|X|)>>|1155|Differentiation.tm>>
+    <associate|auto-532|<tuple|<with|mode|<quote|math>|H<rsup|n>>|1156|Differentiation.tm>>
+    <associate|auto-533|<tuple|diff diffeomorphism|1171|Differentiation.tm>>
+    <associate|auto-534|<tuple|local diffeomorphism|1176|Differentiation.tm>>
     <associate|auto-535|<tuple|inverse function
-    theorem|1174|Differentiation.tm>>
-    <associate|auto-536|<tuple|16.6.2|1187|Differentiation.tm>>
-    <associate|auto-537|<tuple|16.4|1188|Differentiation.tm>>
-    <associate|auto-538|<tuple|16.5|1188|Differentiation.tm>>
+    theorem|1176|Differentiation.tm>>
+    <associate|auto-536|<tuple|16.6.2|1189|Differentiation.tm>>
+    <associate|auto-537|<tuple|16.4|1190|Differentiation.tm>>
+    <associate|auto-538|<tuple|16.5|1190|Differentiation.tm>>
     <associate|auto-539|<tuple|implicit function theorem
-    (1)|1189|Differentiation.tm>>
+    (1)|1191|Differentiation.tm>>
     <associate|auto-54|<tuple|3.2.1|83|Sets.tm>>
     <associate|auto-540|<tuple|implict function theorem
-    (2)|1196|Differentiation.tm>>
-    <associate|auto-541|<tuple|16.7|1197|Differentiation.tm>>
-    <associate|auto-542|<tuple|Taylor's theorem (I)|1198|Differentiation.tm>>
+    (2)|1198|Differentiation.tm>>
+    <associate|auto-541|<tuple|16.7|1199|Differentiation.tm>>
+    <associate|auto-542|<tuple|Taylor's theorem (I)|1200|Differentiation.tm>>
     <associate|auto-543|<tuple|Taylor's theorem
-    (I.1)|1202|Differentiation.tm>>
-    <associate|auto-544|<tuple|<with|mode|<quote|math>|<below|ord|x<below|\<rightarrow\>|A>x<rsub|0>>g<around*|(|x|)>>|1202|Differentiation.tm>>
+    (I.1)|1204|Differentiation.tm>>
+    <associate|auto-544|<tuple|<with|mode|<quote|math>|<below|ord|x<below|\<rightarrow\>|A>x<rsub|0>>g<around*|(|x|)>>|1204|Differentiation.tm>>
     <associate|auto-545|<tuple|Taylor's theorem
-    (I.2)|1202|Differentiation.tm>>
+    (I.2)|1204|Differentiation.tm>>
     <associate|auto-546|<tuple|Taylor's theorem
-    (I.3)|1203|Differentiation.tm>>
+    (I.3)|1205|Differentiation.tm>>
     <associate|auto-547|<tuple|Taylor's theorem
-    (I.4)|1213|Differentiation.tm>>
+    (I.4)|1215|Differentiation.tm>>
     <associate|auto-548|<tuple|Taylor's theorem
-    (II.1)|1216|Differentiation.tm>>
+    (II.1)|1218|Differentiation.tm>>
     <associate|auto-549|<tuple|Taylor's theorem
-    (II.2)|1223|Differentiation.tm>>
+    (II.2)|1225|Differentiation.tm>>
     <associate|auto-55|<tuple|equivalence relation|84|Sets.tm>>
     <associate|auto-550|<tuple|Taylor's theorem
-    (III)|1229|Differentiation.tm>>
+    (III)|1231|Differentiation.tm>>
     <associate|auto-551|<tuple|Taylor's theorem
-    (IV)|1233|Differentiation.tm>>
-    <associate|auto-552|<tuple|17|1235|FundamentalTheoremOfAlgebra.tm>>
-    <associate|auto-553|<tuple|17.1|1235|FundamentalTheoremOfAlgebra.tm>>
-    <associate|auto-554|<tuple|17.1.1|1235|FundamentalTheoremOfAlgebra.tm>>
+    (IV)|1235|Differentiation.tm>>
+    <associate|auto-552|<tuple|17|1237|FundamentalTheoremOfAlgebra.tm>>
+    <associate|auto-553|<tuple|17.1|1237|FundamentalTheoremOfAlgebra.tm>>
+    <associate|auto-554|<tuple|17.1.1|1237|FundamentalTheoremOfAlgebra.tm>>
     <associate|auto-555|<tuple|coefficients of a
-    polynomial|1237|FundamentalTheoremOfAlgebra.tm>>
+    polynomial|1239|FundamentalTheoremOfAlgebra.tm>>
     <associate|auto-556|<tuple|non constant
-    polynomial|1238|FundamentalTheoremOfAlgebra.tm>>
-    <associate|auto-557|<tuple|17.1.2|1240|FundamentalTheoremOfAlgebra.tm>>
-    <associate|auto-558|<tuple|divergent limit|1240|FundamentalTheoremOfAlgebra.tm>>
-    <associate|auto-559|<tuple|17.1.3|1242|FundamentalTheoremOfAlgebra.tm>>
+    polynomial|1240|FundamentalTheoremOfAlgebra.tm>>
+    <associate|auto-557|<tuple|17.1.2|1242|FundamentalTheoremOfAlgebra.tm>>
+    <associate|auto-558|<tuple|divergent limit|1242|FundamentalTheoremOfAlgebra.tm>>
+    <associate|auto-559|<tuple|17.1.3|1243|FundamentalTheoremOfAlgebra.tm>>
     <associate|auto-56|<tuple|partition of a set|84|Sets.tm>>
-    <associate|auto-560|<tuple|factorial|1247|FundamentalTheoremOfAlgebra.tm>>
-    <associate|auto-561|<tuple|<with|mode|<quote|math>|f!>|1247|FundamentalTheoremOfAlgebra.tm>>
-    <associate|auto-562|<tuple|binomial coefficient|1248|FundamentalTheoremOfAlgebra.tm>>
-    <associate|auto-563|<tuple|binomial coefficient|1248|FundamentalTheoremOfAlgebra.tm>>
-    <associate|auto-564|<tuple|<with|mode|<quote|math>|<with|math-level|<quote|1>|<left|(><resize|<tformat|<cwith|1|-1|1|-1|cell-halign|c>|<tformat|<cwith|1|-1|1|1|cell-lsep|0spc>|<cwith|1|-1|1|1|cell-rsep|0spc>|<table|<row|<cell|n>>|<row|<cell|k>>>>>||<plus|1b|2.5sep>||<minus|1t|2.5sep>><right|)>>>|1248|FundamentalTheoremOfAlgebra.tm>>
-    <associate|auto-565|<tuple|binomial formula|1248|FundamentalTheoremOfAlgebra.tm>>
-    <associate|auto-566|<tuple|17.1.4|1261|FundamentalTheoremOfAlgebra.tm>>
-    <associate|auto-567|<tuple|18|1277|InnerProductSpaces.tm>>
-    <associate|auto-568|<tuple|18.1|1277|InnerProductSpaces.tm>>
-    <associate|auto-569|<tuple|inner product|1277|InnerProductSpaces.tm>>
+    <associate|auto-560|<tuple|factorial|1249|FundamentalTheoremOfAlgebra.tm>>
+    <associate|auto-561|<tuple|<with|mode|<quote|math>|f!>|1249|FundamentalTheoremOfAlgebra.tm>>
+    <associate|auto-562|<tuple|binomial coefficient|1249|FundamentalTheoremOfAlgebra.tm>>
+    <associate|auto-563|<tuple|binomial coefficient|1249|FundamentalTheoremOfAlgebra.tm>>
+    <associate|auto-564|<tuple|<with|mode|<quote|math>|<with|math-level|<quote|1>|<left|(><resize|<tformat|<cwith|1|-1|1|-1|cell-halign|c>|<tformat|<cwith|1|-1|1|1|cell-lsep|0spc>|<cwith|1|-1|1|1|cell-rsep|0spc>|<table|<row|<cell|n>>|<row|<cell|k>>>>>||<plus|1b|2.5sep>||<minus|1t|2.5sep>><right|)>>>|1249|FundamentalTheoremOfAlgebra.tm>>
+    <associate|auto-565|<tuple|binomial formula|1250|FundamentalTheoremOfAlgebra.tm>>
+    <associate|auto-566|<tuple|17.1.4|1263|FundamentalTheoremOfAlgebra.tm>>
+    <associate|auto-567|<tuple|18|1279|InnerProductSpaces.tm>>
+    <associate|auto-568|<tuple|18.1|1279|InnerProductSpaces.tm>>
+    <associate|auto-569|<tuple|inner product|1279|InnerProductSpaces.tm>>
     <associate|auto-57|<tuple|<with|mode|<quote|math>|R<around*|[|x|]>>|85|Sets.tm>>
-    <associate|auto-570|<tuple|<with|mode|<quote|math>|<around*|\<langle\>||\<rangle\>>>|1277|InnerProductSpaces.tm>>
+    <associate|auto-570|<tuple|<with|mode|<quote|math>|<around*|\<langle\>||\<rangle\>>>|1279|InnerProductSpaces.tm>>
     <associate|auto-571|<tuple|complex inner
-    product|1278|InnerProductSpaces.tm>>
-    <associate|auto-572|<tuple|18.2|1284|InnerProductSpaces.tm>>
+    product|1280|InnerProductSpaces.tm>>
+    <associate|auto-572|<tuple|18.2|1286|InnerProductSpaces.tm>>
     <associate|auto-573|<tuple|inner product
-    norm|1284|InnerProductSpaces.tm>>
-    <associate|auto-574|<tuple|18.3|1289|InnerProductSpaces.tm>>
-    <associate|auto-575|<tuple|orthogonality|1289|InnerProductSpaces.tm>>
-    <associate|auto-576|<tuple|<with|mode|<quote|math>|x\<perp\>y>|1289|InnerProductSpaces.tm>>
-    <associate|auto-577|<tuple|Gram Schmidt|1290|InnerProductSpaces.tm>>
-    <associate|auto-578|<tuple|18.3.1|1292|InnerProductSpaces.tm>>
-    <associate|auto-579|<tuple|dual space|1292|InnerProductSpaces.tm>>
+    norm|1286|InnerProductSpaces.tm>>
+    <associate|auto-574|<tuple|18.3|1291|InnerProductSpaces.tm>>
+    <associate|auto-575|<tuple|orthogonality|1291|InnerProductSpaces.tm>>
+    <associate|auto-576|<tuple|<with|mode|<quote|math>|x\<perp\>y>|1291|InnerProductSpaces.tm>>
+    <associate|auto-577|<tuple|Gram Schmidt|1292|InnerProductSpaces.tm>>
+    <associate|auto-578|<tuple|18.3.1|1294|InnerProductSpaces.tm>>
+    <associate|auto-579|<tuple|dual space|1294|InnerProductSpaces.tm>>
     <associate|auto-58|<tuple|<with|mode|<quote|math>|A/R>|86|Sets.tm>>
     <associate|auto-580|<tuple|Riesz Representation
-    Theorm|1293|InnerProductSpaces.tm>>
-    <associate|auto-581|<tuple|adjoint mapping|1294|InnerProductSpaces.tm>>
-    <associate|auto-582|<tuple|<with|mode|<quote|math>|M<rsup|H>>|1297|InnerProductSpaces.tm>>
-    <associate|auto-583|<tuple|symmetric matrix|1297|InnerProductSpaces.tm>>
-    <associate|auto-584|<tuple|hermition matrix|1297|InnerProductSpaces.tm>>
-    <associate|auto-585|<tuple|unitary matrix|1298|InnerProductSpaces.tm>>
-    <associate|auto-586|<tuple|18.4|1299|InnerProductSpaces.tm>>
-    <associate|auto-587|<tuple|18.4.1|1299|InnerProductSpaces.tm>>
-    <associate|auto-588|<tuple|linear operator|1299|InnerProductSpaces.tm>>
-    <associate|auto-589|<tuple|linear operator|1299|InnerProductSpaces.tm>>
+    Theorm|1295|InnerProductSpaces.tm>>
+    <associate|auto-581|<tuple|adjoint mapping|1296|InnerProductSpaces.tm>>
+    <associate|auto-582|<tuple|<with|mode|<quote|math>|M<rsup|H>>|1299|InnerProductSpaces.tm>>
+    <associate|auto-583|<tuple|symmetric matrix|1299|InnerProductSpaces.tm>>
+    <associate|auto-584|<tuple|hermition matrix|1299|InnerProductSpaces.tm>>
+    <associate|auto-585|<tuple|unitary matrix|1299|InnerProductSpaces.tm>>
+    <associate|auto-586|<tuple|18.4|1300|InnerProductSpaces.tm>>
+    <associate|auto-587|<tuple|18.4.1|1300|InnerProductSpaces.tm>>
+    <associate|auto-588|<tuple|linear operator|1300|InnerProductSpaces.tm>>
+    <associate|auto-589|<tuple|linear operator|1300|InnerProductSpaces.tm>>
     <associate|auto-59|<tuple|3.2.2|87|Sets.tm>>
-    <associate|auto-590|<tuple|18.4.2|1304|InnerProductSpaces.tm>>
-    <associate|auto-591|<tuple|eigen vector|1304|InnerProductSpaces.tm>>
-    <associate|auto-592|<tuple|eigen value|1304|InnerProductSpaces.tm>>
-    <associate|auto-593|<tuple|eigenspace|1305|InnerProductSpaces.tm>>
-    <associate|auto-594|<tuple|<with|mode|<quote|math>|E<around*|(|L,\<lambda\>|)>>|1305|InnerProductSpaces.tm>>
-    <associate|auto-595|<tuple|18.4.3|1308|InnerProductSpaces.tm>>
-    <associate|auto-596|<tuple|invariant sub-space|1308|InnerProductSpaces.tm>>
+    <associate|auto-590|<tuple|18.4.2|1306|InnerProductSpaces.tm>>
+    <associate|auto-591|<tuple|eigen vector|1306|InnerProductSpaces.tm>>
+    <associate|auto-592|<tuple|eigen value|1306|InnerProductSpaces.tm>>
+    <associate|auto-593|<tuple|eigenspace|1307|InnerProductSpaces.tm>>
+    <associate|auto-594|<tuple|<with|mode|<quote|math>|E<around*|(|L,\<lambda\>|)>>|1307|InnerProductSpaces.tm>>
+    <associate|auto-595|<tuple|18.4.3|1310|InnerProductSpaces.tm>>
+    <associate|auto-596|<tuple|invariant sub-space|1310|InnerProductSpaces.tm>>
     <associate|auto-597|<tuple|upper triangular
-    matrix|1308|InnerProductSpaces.tm>>
+    matrix|1310|InnerProductSpaces.tm>>
     <associate|auto-598|<tuple|upper triangular
-    matrix|1308|InnerProductSpaces.tm>>
-    <associate|auto-599|<tuple|Schur's Theorem|1311|InnerProductSpaces.tm>>
+    matrix|1310|InnerProductSpaces.tm>>
+    <associate|auto-599|<tuple|Schur's Theorem|1313|InnerProductSpaces.tm>>
     <associate|auto-6|<tuple|1.2|14|Sets.tm>>
     <associate|auto-60|<tuple|canonical function|88|Sets.tm>>
-    <associate|auto-600|<tuple|18.4.4|1312|InnerProductSpaces.tm>>
-    <associate|auto-601|<tuple|diagonal matrix|1312|InnerProductSpaces.tm>>
+    <associate|auto-600|<tuple|18.4.4|1313|InnerProductSpaces.tm>>
+    <associate|auto-601|<tuple|diagonal matrix|1313|InnerProductSpaces.tm>>
     <associate|auto-602|<tuple|self-adjoint linear
-    transformation|1312|InnerProductSpaces.tm>>
-    <associate|auto-603|<tuple|unitary operator|1314|InnerProductSpaces.tm>>
+    transformation|1313|InnerProductSpaces.tm>>
+    <associate|auto-603|<tuple|unitary operator|1316|InnerProductSpaces.tm>>
     <associate|auto-604|<tuple|coordinate
-    transformation|1317|InnerProductSpaces.tm>>
-    <associate|auto-605|<tuple|normal operator|1322|InnerProductSpaces.tm>>
+    transformation|1318|InnerProductSpaces.tm>>
+    <associate|auto-605|<tuple|normal operator|1323|InnerProductSpaces.tm>>
     <associate|auto-606|<tuple|spectral Theorem
-    (Complex)|1323|InnerProductSpaces.tm>>
+    (Complex)|1325|InnerProductSpaces.tm>>
     <associate|auto-607|<tuple|orthogonal
-    complement|1329|InnerProductSpaces.tm>>
-    <associate|auto-608|<tuple|<with|mode|<quote|math>|U<rsup|\<perp\>>>|1329|InnerProductSpaces.tm>>
-    <associate|auto-609|<tuple|19|1337|Exponential.tm>>
+    complement|1331|InnerProductSpaces.tm>>
+    <associate|auto-608|<tuple|<with|mode|<quote|math>|U<rsup|\<perp\>>>|1331|InnerProductSpaces.tm>>
+    <associate|auto-609|<tuple|19|1339|Exponential.tm>>
     <associate|auto-61|<tuple|3.3|90|Sets.tm>>
-    <associate|auto-610|<tuple|19.1|1337|Exponential.tm>>
-    <associate|auto-611|<tuple|19.1.1|1337|Exponential.tm>>
-    <associate|auto-612|<tuple|power series|1337|Exponential.tm>>
-    <associate|auto-613|<tuple|<with|mode|<quote|math>|<big|sum><rsub|i=0><rsup|\<infty\>>a<rsub|i>\<cdot\>z<rsup|i>>|1337|Exponential.tm>>
-    <associate|auto-614|<tuple|convergence domain|1337|Exponential.tm>>
+    <associate|auto-610|<tuple|19.1|1339|Exponential.tm>>
+    <associate|auto-611|<tuple|19.1.1|1339|Exponential.tm>>
+    <associate|auto-612|<tuple|power series|1339|Exponential.tm>>
+    <associate|auto-613|<tuple|<with|mode|<quote|math>|<big|sum><rsub|i=0><rsup|\<infty\>>a<rsub|i>\<cdot\>z<rsup|i>>|1339|Exponential.tm>>
+    <associate|auto-614|<tuple|convergence domain|1339|Exponential.tm>>
     <associate|auto-615|<tuple|absolute convergence
-    domain|1337|Exponential.tm>>
-    <associate|auto-616|<tuple|<with|mode|<quote|math>|\<cal-D\><around*|[|<big|sum><rsub|i=0><rsup|\<infty\>>a<rsub|i>\<cdot\>z<rsup|i>|]>>|1337|Exponential.tm>>
-    <associate|auto-617|<tuple|<with|mode|<quote|math>|<wide|\<cal-D\><around*|[|<big|sum><rsub|i=0><rsup|\<infty\>>a<rsub|i>\<cdot\>z<rsup|i>|]>|\<wide-bar\>>>|1337|Exponential.tm>>
-    <associate|auto-618|<tuple|convergence radius|1338|Exponential.tm>>
-    <associate|auto-619|<tuple|<with|mode|<quote|math>|\<cal-R\><around*|[|<big|sum><rsub|i=0><rsup|\<infty\>>a<rsub|i>\<cdot\>z<rsup|i>|]>>|1338|Exponential.tm>>
+    domain|1339|Exponential.tm>>
+    <associate|auto-616|<tuple|<with|mode|<quote|math>|\<cal-D\><around*|[|<big|sum><rsub|i=0><rsup|\<infty\>>a<rsub|i>\<cdot\>z<rsup|i>|]>>|1339|Exponential.tm>>
+    <associate|auto-617|<tuple|<with|mode|<quote|math>|<wide|\<cal-D\><around*|[|<big|sum><rsub|i=0><rsup|\<infty\>>a<rsub|i>\<cdot\>z<rsup|i>|]>|\<wide-bar\>>>|1339|Exponential.tm>>
+    <associate|auto-618|<tuple|convergence radius|1341|Exponential.tm>>
+    <associate|auto-619|<tuple|<with|mode|<quote|math>|\<cal-R\><around*|[|<big|sum><rsub|i=0><rsup|\<infty\>>a<rsub|i>\<cdot\>z<rsup|i>|]>>|1341|Exponential.tm>>
     <associate|auto-62|<tuple|3.3.1|90|Sets.tm>>
-    <associate|auto-620|<tuple|<with|mode|<quote|math>|<big|sum><rsub|n=0><rsup|\<infty\>>a<rsub|n>\<cdot\><around*|(|\<ast\>|)><rsup|n>>|1341|Exponential.tm>>
-    <associate|auto-621|<tuple|19.1.2|1341|Exponential.tm>>
-    <associate|auto-622|<tuple|inequality of Abel|1342|Exponential.tm>>
-    <associate|auto-623|<tuple|Abel Dirichlet criteria|1343|Exponential.tm>>
-    <associate|auto-624|<tuple|19.1.3|1345|Exponential.tm>>
-    <associate|auto-625|<tuple|exponential function|1347|Exponential.tm>>
-    <associate|auto-626|<tuple|<with|mode|<quote|math>|exp<around*|(|z|)>>|1347|Exponential.tm>>
-    <associate|auto-627|<tuple|19.1.4|1347|Exponential.tm>>
-    <associate|auto-628|<tuple|derived power series|1347|Exponential.tm>>
-    <associate|auto-629|<tuple|19.1.5|1355|Exponential.tm>>
+    <associate|auto-620|<tuple|<with|mode|<quote|math>|<big|sum><rsub|n=0><rsup|\<infty\>>a<rsub|n>\<cdot\><around*|(|\<ast\>|)><rsup|n>>|1343|Exponential.tm>>
+    <associate|auto-621|<tuple|19.1.2|1343|Exponential.tm>>
+    <associate|auto-622|<tuple|inequality of Abel|1344|Exponential.tm>>
+    <associate|auto-623|<tuple|Abel Dirichlet criteria|1345|Exponential.tm>>
+    <associate|auto-624|<tuple|19.1.3|1347|Exponential.tm>>
+    <associate|auto-625|<tuple|exponential function|1349|Exponential.tm>>
+    <associate|auto-626|<tuple|<with|mode|<quote|math>|exp<around*|(|z|)>>|1349|Exponential.tm>>
+    <associate|auto-627|<tuple|19.1.4|1349|Exponential.tm>>
+    <associate|auto-628|<tuple|derived power series|1350|Exponential.tm>>
+    <associate|auto-629|<tuple|19.1.5|1357|Exponential.tm>>
     <associate|auto-63|<tuple|preorder|90|Sets.tm>>
-    <associate|auto-630|<tuple|<with|mode|<quote|math>|\<mathe\>>|1360|Exponential.tm>>
-    <associate|auto-631|<tuple|natural logarithm|1362|Exponential.tm>>
-    <associate|auto-632|<tuple|<with|mode|<quote|math>|log<around*|(|x|)>>|1362|Exponential.tm>>
-    <associate|auto-633|<tuple|19.1.6|1363|Exponential.tm>>
-    <associate|auto-634|<tuple|generalized power|1363|Exponential.tm>>
-    <associate|auto-635|<tuple|<with|mode|<quote|math>|a<rsup|x>>|1363|Exponential.tm>>
-    <associate|auto-636|<tuple|Young's inequality|1371|Exponential.tm>>
-    <associate|auto-637|<tuple|19.1.7|1374|Exponential.tm>>
-    <associate|auto-638|<tuple|trigoniometric functions|1375|Exponential.tm>>
-    <associate|auto-639|<tuple|sinus|1375|Exponential.tm>>
+    <associate|auto-630|<tuple|<with|mode|<quote|math>|\<mathe\>>|1363|Exponential.tm>>
+    <associate|auto-631|<tuple|natural logarithm|1364|Exponential.tm>>
+    <associate|auto-632|<tuple|<with|mode|<quote|math>|log<around*|(|x|)>>|1364|Exponential.tm>>
+    <associate|auto-633|<tuple|19.1.6|1366|Exponential.tm>>
+    <associate|auto-634|<tuple|generalized power|1366|Exponential.tm>>
+    <associate|auto-635|<tuple|<with|mode|<quote|math>|a<rsup|x>>|1366|Exponential.tm>>
+    <associate|auto-636|<tuple|Young's inequality|1374|Exponential.tm>>
+    <associate|auto-637|<tuple|19.1.7|1377|Exponential.tm>>
+    <associate|auto-638|<tuple|trigoniometric functions|1378|Exponential.tm>>
+    <associate|auto-639|<tuple|sinus|1378|Exponential.tm>>
     <associate|auto-64|<tuple|pre-ordered class|90|Sets.tm>>
-    <associate|auto-640|<tuple|cosinus|1375|Exponential.tm>>
-    <associate|auto-641|<tuple|<with|mode|<quote|math>|sin<around*|(|z|)>>|1375|Exponential.tm>>
-    <associate|auto-642|<tuple|<with|mode|<quote|math>|cos<around*|(|z|)>>|1375|Exponential.tm>>
-    <associate|auto-643|<tuple|<with|mode|<quote|math>|\<pi\>>|1380|Exponential.tm>>
-    <associate|auto-644|<tuple|Euler's equation|1384|Exponential.tm>>
-    <associate|auto-645|<tuple|<with|mode|<quote|math>|arccosine<around*|(|x|)>>|1385|Exponential.tm>>
-    <associate|auto-646|<tuple|<with|mode|<quote|math>|arcsine<around*|(|x|)>>|1385|Exponential.tm>>
-    <associate|auto-647|<tuple|20|1391|ExtendedRealNumbers.tm>>
-    <associate|auto-648|<tuple|20.1|1391|ExtendedRealNumbers.tm>>
-    <associate|auto-649|<tuple|20.2|1397|ExtendedRealNumbers.tm>>
+    <associate|auto-640|<tuple|cosinus|1378|Exponential.tm>>
+    <associate|auto-641|<tuple|<with|mode|<quote|math>|sin<around*|(|z|)>>|1378|Exponential.tm>>
+    <associate|auto-642|<tuple|<with|mode|<quote|math>|cos<around*|(|z|)>>|1378|Exponential.tm>>
+    <associate|auto-643|<tuple|<with|mode|<quote|math>|\<pi\>>|1383|Exponential.tm>>
+    <associate|auto-644|<tuple|Euler's equation|1387|Exponential.tm>>
+    <associate|auto-645|<tuple|<with|mode|<quote|math>|arccosine<around*|(|x|)>>|1388|Exponential.tm>>
+    <associate|auto-646|<tuple|<with|mode|<quote|math>|arcsine<around*|(|x|)>>|1388|Exponential.tm>>
+    <associate|auto-647|<tuple|20|1393|ExtendedRealNumbers.tm>>
+    <associate|auto-648|<tuple|20.1|1393|ExtendedRealNumbers.tm>>
+    <associate|auto-649|<tuple|20.2|1399|ExtendedRealNumbers.tm>>
     <associate|auto-65|<tuple|order relation|90|Sets.tm>>
-    <associate|auto-650|<tuple|<with|mode|<quote|math>|<wide|\<bbb-R\><rsup|>|\<wide-bar\>><rsup|+>>|1398|ExtendedRealNumbers.tm>>
-    <associate|auto-651|<tuple|<with|mode|<quote|math>|<wide|\<bbb-R\>|\<wide-bar\>><rsup|+><rsub|0>>|1398|ExtendedRealNumbers.tm>>
-    <associate|auto-652|<tuple|<with|mode|<quote|math>|<around*|\<langle\>|<wide|\<bbb-R\>|\<wide-bar\>><rsup|+><rsub|0>,+|\<rangle\>>>|1398|ExtendedRealNumbers.tm>>
-    <associate|auto-653|<tuple|20.3|1412|ExtendedRealNumbers.tm>>
-    <associate|auto-654|<tuple|<with|mode|<quote|math>|\<cal-T\><rsub|<wide|\<bbb-R\>|\<wide-bar\>>>>|1414|ExtendedRealNumbers.tm>>
-    <associate|auto-655|<tuple|20.4|1420|ExtendedRealNumbers.tm>>
+    <associate|auto-650|<tuple|<with|mode|<quote|math>|<wide|\<bbb-R\><rsup|>|\<wide-bar\>><rsup|+>>|1400|ExtendedRealNumbers.tm>>
+    <associate|auto-651|<tuple|<with|mode|<quote|math>|<wide|\<bbb-R\>|\<wide-bar\>><rsup|+><rsub|0>>|1400|ExtendedRealNumbers.tm>>
+    <associate|auto-652|<tuple|<with|mode|<quote|math>|<around*|\<langle\>|<wide|\<bbb-R\>|\<wide-bar\>><rsup|+><rsub|0>,+|\<rangle\>>>|1400|ExtendedRealNumbers.tm>>
+    <associate|auto-653|<tuple|20.3|1414|ExtendedRealNumbers.tm>>
+    <associate|auto-654|<tuple|<with|mode|<quote|math>|\<cal-T\><rsub|<wide|\<bbb-R\>|\<wide-bar\>>>>|1417|ExtendedRealNumbers.tm>>
+    <associate|auto-655|<tuple|20.4|1422|ExtendedRealNumbers.tm>>
     <associate|auto-656|<tuple|<with|mode|<quote|math>|<below|lim
-    inf|i\<rightarrow\>\<infty\>> x<rsub|i>>|1421|ExtendedRealNumbers.tm>>
+    inf|i\<rightarrow\>\<infty\>> x<rsub|i>>|1423|ExtendedRealNumbers.tm>>
     <associate|auto-657|<tuple|<with|mode|<quote|math>|<below|lim
-    sup|i\<rightarrow\>\<infty\>> x<rsub|i>>|1421|ExtendedRealNumbers.tm>>
-    <associate|auto-658|<tuple|limit in <with|mode|<quote|math>|<wide|\<bbb-R\>|\<wide-bar\>>>|1431|ExtendedRealNumbers.tm>>
-    <associate|auto-659|<tuple|<with|mode|<quote|math>|<below|lim|i\<rightarrow\>\<infty\>>x<rsub|i>>|1431|ExtendedRealNumbers.tm>>
+    sup|i\<rightarrow\>\<infty\>> x<rsub|i>>|1423|ExtendedRealNumbers.tm>>
+    <associate|auto-658|<tuple|limit in <with|mode|<quote|math>|<wide|\<bbb-R\>|\<wide-bar\>>>|1433|ExtendedRealNumbers.tm>>
+    <associate|auto-659|<tuple|<with|mode|<quote|math>|<below|lim|i\<rightarrow\>\<infty\>>x<rsub|i>>|1433|ExtendedRealNumbers.tm>>
     <associate|auto-66|<tuple|partial ordered class|90|Sets.tm>>
-    <associate|auto-660|<tuple|20.5|1450|ExtendedRealNumbers.tm>>
+    <associate|auto-660|<tuple|20.5|1452|ExtendedRealNumbers.tm>>
     <associate|auto-661|<tuple|<with|mode|<quote|math>|<big|sum><rsub|i=k><rsup|\<infty\>>x<rsub|i><with|mode|<quote|text>|
-    in >\<bbb-R\>>|1455|ExtendedRealNumbers.tm>>
-    <associate|auto-662|<tuple|21|1469|Measure.tm>>
-    <associate|auto-663|<tuple|21.1|1469|Measure.tm>>
-    <associate|auto-664|<tuple|pairwise disjoint family|1471|Measure.tm>>
-    <associate|auto-665|<tuple|additive set function|1478|Measure.tm>>
-    <associate|auto-666|<tuple|sub-additive sub function|1478|Measure.tm>>
+    in >\<bbb-R\>>|1457|ExtendedRealNumbers.tm>>
+    <associate|auto-662|<tuple|21|1471|Measure.tm>>
+    <associate|auto-663|<tuple|21.1|1471|Measure.tm>>
+    <associate|auto-664|<tuple|pairwise disjoint family|1473|Measure.tm>>
+    <associate|auto-665|<tuple|additive set function|1480|Measure.tm>>
+    <associate|auto-666|<tuple|sub-additive sub function|1480|Measure.tm>>
     <associate|auto-667|<tuple|countable additive set
-    function|1478|Measure.tm>>
+    function|1480|Measure.tm>>
     <associate|auto-668|<tuple|countable sub-additive sub
-    function|1478|Measure.tm>>
-    <associate|auto-669|<tuple|21.2|1480|Measure.tm>>
+    function|1480|Measure.tm>>
+    <associate|auto-669|<tuple|21.2|1482|Measure.tm>>
     <associate|auto-67|<tuple|<with|mode|<quote|math>|\<leqslant\>>|90|Sets.tm>>
-    <associate|auto-670|<tuple|ring of sets|1480|Measure.tm>>
-    <associate|auto-671|<tuple|algebra of sets|1481|Measure.tm>>
-    <associate|auto-672|<tuple|sigma algebra|1483|Measure.tm>>
-    <associate|auto-673|<tuple|<with|mode|<quote|math>|\<sigma\>>-algebra|1483|Measure.tm>>
-    <associate|auto-674|<tuple|measurable space|1483|Measure.tm>>
-    <associate|auto-675|<tuple|<with|mode|<quote|math>|<around*|\<langle\>|X,\<cal-A\>|\<rangle\>>>|1483|Measure.tm>>
-    <associate|auto-676|<tuple|21.2.1|1489|Measure.tm>>
-    <associate|auto-677|<tuple|Borel algebra|1489|Measure.tm>>
-    <associate|auto-678|<tuple|<with|mode|<quote|math>|\<cal-B\><around*|[|X,\<cal-T\>|]>>|1489|Measure.tm>>
-    <associate|auto-679|<tuple|21.2.1.1|1491|Measure.tm>>
-    <associate|auto-68|<tuple|<with|mode|<quote|math>|\<less\>>|91|Sets.tm>>
-    <associate|auto-680|<tuple|<with|mode|<quote|math>|\<cal-B\><around*|[|\<bbb-R\>|]>>|1491|Measure.tm>>
-    <associate|auto-681|<tuple|<with|mode|<quote|math>|\<cal-I\><rsub|<around*|[||]>>>|1491|Measure.tm>>
-    <associate|auto-682|<tuple|<with|mode|<quote|math>|\<cal-I\><rsub|<around*|[||[>>>|1491|Measure.tm>>
-    <associate|auto-683|<tuple|<with|mode|<quote|math>|\<cal-I\><rsub|<around*|]||]>>>|1491|Measure.tm>>
-    <associate|auto-684|<tuple|<with|mode|<quote|math>|\<cal-I\><rsub|<around*|]||[>>>|1491|Measure.tm>>
-    <associate|auto-685|<tuple|<with|mode|<quote|math>|\<cal-I\>>|1491|Measure.tm>>
-    <associate|auto-686|<tuple|21.2.1.2|1499|Measure.tm>>
-    <associate|auto-687|<tuple|21.2.1.3|1504|Measure.tm>>
-    <associate|auto-688|<tuple|begin|1509|Measure.tm>>
-    <associate|auto-689|<tuple|end|1509|Measure.tm>>
+    <associate|auto-670|<tuple|ring of sets|1482|Measure.tm>>
+    <associate|auto-671|<tuple|algebra of sets|1483|Measure.tm>>
+    <associate|auto-672|<tuple|sigma algebra|1485|Measure.tm>>
+    <associate|auto-673|<tuple|<with|mode|<quote|math>|\<sigma\>>-algebra|1485|Measure.tm>>
+    <associate|auto-674|<tuple|measurable space|1485|Measure.tm>>
+    <associate|auto-675|<tuple|<with|mode|<quote|math>|<around*|\<langle\>|X,\<cal-A\>|\<rangle\>>>|1485|Measure.tm>>
+    <associate|auto-676|<tuple|21.2.1|1491|Measure.tm>>
+    <associate|auto-677|<tuple|Borel algebra|1491|Measure.tm>>
+    <associate|auto-678|<tuple|<with|mode|<quote|math>|\<cal-B\><around*|[|X,\<cal-T\>|]>>|1491|Measure.tm>>
+    <associate|auto-679|<tuple|21.2.1.1|1493|Measure.tm>>
+    <associate|auto-68|<tuple|<with|mode|<quote|math>|\<less\>>|90|Sets.tm>>
+    <associate|auto-680|<tuple|<with|mode|<quote|math>|\<cal-B\><around*|[|\<bbb-R\>|]>>|1493|Measure.tm>>
+    <associate|auto-681|<tuple|<with|mode|<quote|math>|\<cal-I\><rsub|<around*|[||]>>>|1493|Measure.tm>>
+    <associate|auto-682|<tuple|<with|mode|<quote|math>|\<cal-I\><rsub|<around*|[||[>>>|1493|Measure.tm>>
+    <associate|auto-683|<tuple|<with|mode|<quote|math>|\<cal-I\><rsub|<around*|]||]>>>|1493|Measure.tm>>
+    <associate|auto-684|<tuple|<with|mode|<quote|math>|\<cal-I\><rsub|<around*|]||[>>>|1493|Measure.tm>>
+    <associate|auto-685|<tuple|<with|mode|<quote|math>|\<cal-I\>>|1493|Measure.tm>>
+    <associate|auto-686|<tuple|21.2.1.2|1501|Measure.tm>>
+    <associate|auto-687|<tuple|21.2.1.3|1506|Measure.tm>>
+    <associate|auto-688|<tuple|begin|1511|Measure.tm>>
+    <associate|auto-689|<tuple|end|1511|Measure.tm>>
     <associate|auto-69|<tuple|comparable elements|93|Sets.tm>>
-    <associate|auto-690|<tuple|<with|mode|<quote|math>|v<rsup|n><around*|(|I|)>>|1509|Measure.tm>>
-    <associate|auto-691|<tuple|Dyadic interval|1509|Measure.tm>>
-    <associate|auto-692|<tuple|21.3|1516|Measure.tm>>
-    <associate|auto-693|<tuple|21.3.1|1516|Measure.tm>>
-    <associate|auto-694|<tuple|measure space|1518|Measure.tm>>
-    <associate|auto-695|<tuple|<with|mode|<quote|math>|<around*|\<langle\>|X,\<cal-A\>,\<mu\>|\<rangle\>>>|1518|Measure.tm>>
+    <associate|auto-690|<tuple|<with|mode|<quote|math>|v<rsup|n><around*|(|I|)>>|1511|Measure.tm>>
+    <associate|auto-691|<tuple|Dyadic interval|1511|Measure.tm>>
+    <associate|auto-692|<tuple|21.3|1518|Measure.tm>>
+    <associate|auto-693|<tuple|21.3.1|1518|Measure.tm>>
+    <associate|auto-694|<tuple|measure space|1520|Measure.tm>>
+    <associate|auto-695|<tuple|<with|mode|<quote|math>|<around*|\<langle\>|X,\<cal-A\>,\<mu\>|\<rangle\>>>|1520|Measure.tm>>
     <associate|auto-696|<tuple|<with|mode|<quote|math>|\<sigma\>>-finite
-    set|1520|Measure.tm>>
-    <associate|auto-697|<tuple|finite measure|1523|Measure.tm>>
-    <associate|auto-698|<tuple|21.3.2|1528|Measure.tm>>
-    <associate|auto-699|<tuple|outer measure|1528|Measure.tm>>
+    set|1522|Measure.tm>>
+    <associate|auto-697|<tuple|finite measure|1525|Measure.tm>>
+    <associate|auto-698|<tuple|21.3.2|1530|Measure.tm>>
+    <associate|auto-699|<tuple|outer measure|1530|Measure.tm>>
     <associate|auto-7|<tuple|<with|mode|<quote|math>|A<big|cup>B>|14|Sets.tm>>
-    <associate|auto-70|<tuple|comparable elements|94|Sets.tm>>
-    <associate|auto-700|<tuple|<with|mode|<quote|math>|\<mu\><rsup|\<ast\>>>|1528|Measure.tm>>
-    <associate|auto-701|<tuple|measurable sets|1528|Measure.tm>>
-    <associate|auto-702|<tuple|<with|mode|<quote|math>|\<cal-M\><around*|[|\<mu\><rsup|\<ast\>>|]>>|1528|Measure.tm>>
-    <associate|auto-703|<tuple|21.3.3|1533|Measure.tm>>
-    <associate|auto-704|<tuple|21.3.3.1|1533|Measure.tm>>
-    <associate|auto-705|<tuple|Dynkim system|1533|Measure.tm>>
-    <associate|auto-706|<tuple|<with|mode|<quote|math>|\<frak-D\>>|1533|Measure.tm>>
-    <associate|auto-707|<tuple|21.3.4|1538|Measure.tm>>
-    <associate|auto-708|<tuple|21.3.4.1|1538|Measure.tm>>
-    <associate|auto-709|<tuple|proto-ring|1538|Measure.tm>>
+    <associate|auto-70|<tuple|comparable elements|93|Sets.tm>>
+    <associate|auto-700|<tuple|<with|mode|<quote|math>|\<mu\><rsup|\<ast\>>>|1530|Measure.tm>>
+    <associate|auto-701|<tuple|measurable sets|1530|Measure.tm>>
+    <associate|auto-702|<tuple|<with|mode|<quote|math>|\<cal-M\><around*|[|\<mu\><rsup|\<ast\>>|]>>|1530|Measure.tm>>
+    <associate|auto-703|<tuple|21.3.3|1535|Measure.tm>>
+    <associate|auto-704|<tuple|21.3.3.1|1535|Measure.tm>>
+    <associate|auto-705|<tuple|Dynkim system|1535|Measure.tm>>
+    <associate|auto-706|<tuple|<with|mode|<quote|math>|\<frak-D\>>|1535|Measure.tm>>
+    <associate|auto-707|<tuple|21.3.4|1540|Measure.tm>>
+    <associate|auto-708|<tuple|21.3.4.1|1540|Measure.tm>>
+    <associate|auto-709|<tuple|proto-ring|1540|Measure.tm>>
     <associate|auto-71|<tuple|totally ordered class|94|Sets.tm>>
-    <associate|auto-710|<tuple|proto-measure|1538|Measure.tm>>
-    <associate|auto-711|<tuple|semi-ring|1541|Measure.tm>>
-    <associate|auto-712|<tuple|pre-measure|1541|Measure.tm>>
-    <associate|auto-713|<tuple|21.3.4.2|1550|Measure.tm>>
-    <associate|auto-714|<tuple|<with|mode|<quote|math>|\<cal-R\><around*|[|\<cal-S\>|]>>|1559|Measure.tm>>
-    <associate|auto-715|<tuple|21.3.4.3|1567|Measure.tm>>
-    <associate|auto-716|<tuple|21.3.4.4|1577|Measure.tm>>
-    <associate|auto-717|<tuple|21.3.4.5|1584|Measure.tm>>
-    <associate|auto-718|<tuple|21.3.4.6|1585|Measure.tm>>
-    <associate|auto-719|<tuple|<with|mode|<quote|math>|vol<rsup|n><around*|(|R|)>>|1585|Measure.tm>>
+    <associate|auto-710|<tuple|proto-measure|1540|Measure.tm>>
+    <associate|auto-711|<tuple|semi-ring|1543|Measure.tm>>
+    <associate|auto-712|<tuple|pre-measure|1543|Measure.tm>>
+    <associate|auto-713|<tuple|21.3.4.2|1552|Measure.tm>>
+    <associate|auto-714|<tuple|<with|mode|<quote|math>|\<cal-R\><around*|[|\<cal-S\>|]>>|1561|Measure.tm>>
+    <associate|auto-715|<tuple|21.3.4.3|1569|Measure.tm>>
+    <associate|auto-716|<tuple|21.3.4.4|1579|Measure.tm>>
+    <associate|auto-717|<tuple|21.3.4.5|1587|Measure.tm>>
+    <associate|auto-718|<tuple|21.3.4.6|1588|Measure.tm>>
+    <associate|auto-719|<tuple|<with|mode|<quote|math>|vol<rsup|n><around*|(|R|)>>|1588|Measure.tm>>
     <associate|auto-72|<tuple|fully ordered class|94|Sets.tm>>
-    <associate|auto-720|<tuple|21.1|1586|Measure.tm>>
-    <associate|auto-721|<tuple|21.2|1586|Measure.tm>>
-    <associate|auto-722|<tuple|21.3|1589|Measure.tm>>
-    <associate|auto-723|<tuple|21.4|1591|Measure.tm>>
-    <associate|auto-724|<tuple|21.3.5|1601|Measure.tm>>
+    <associate|auto-720|<tuple|21.1|1589|Measure.tm>>
+    <associate|auto-721|<tuple|21.2|1589|Measure.tm>>
+    <associate|auto-722|<tuple|21.3|1592|Measure.tm>>
+    <associate|auto-723|<tuple|21.4|1594|Measure.tm>>
+    <associate|auto-724|<tuple|21.3.5|1604|Measure.tm>>
     <associate|auto-725|<tuple|<with|mode|<quote|math>|\<mu\><with|mode|<quote|text>|-null
-    set>>|1601|Measure.tm>>
+    set>>|1604|Measure.tm>>
     <associate|auto-726|<tuple|<with|mode|<quote|math>|\<mu\><with|mode|<quote|text>|-negligible
-    set>>|1601|Measure.tm>>
-    <associate|auto-727|<tuple|<with|mode|<quote|math>|\<cal-A\>\<mu\>>|1603|Measure.tm>>
-    <associate|auto-728|<tuple|21.4|1606|Measure.tm>>
-    <associate|auto-729|<tuple|21.4.1|1606|Measure.tm>>
+    set>>|1604|Measure.tm>>
+    <associate|auto-727|<tuple|<with|mode|<quote|math>|\<cal-A\>\<mu\>>|1607|Measure.tm>>
+    <associate|auto-728|<tuple|21.4|1609|Measure.tm>>
+    <associate|auto-729|<tuple|21.4.1|1609|Measure.tm>>
     <associate|auto-73|<tuple|linear ordered class|94|Sets.tm>>
-    <associate|auto-730|<tuple|measurable function|1606|Measure.tm>>
-    <associate|auto-731|<tuple|<with|mode|<quote|math>|\<cal-A\>,\<cal-B\>>-measurable|1606|Measure.tm>>
+    <associate|auto-730|<tuple|measurable function|1609|Measure.tm>>
+    <associate|auto-731|<tuple|<with|mode|<quote|math>|\<cal-A\>,\<cal-B\>>-measurable|1609|Measure.tm>>
     <associate|auto-732|<tuple|<with|mode|<quote|math>|\<cal-A\><with|mode|<quote|text>|-measurable
-    function>>|1609|Measure.tm>>
-    <associate|auto-733|<tuple|<with|mode|<quote|math>|<wide|\<cal-M\><around*|[|A,\<cal-A\>|]>|\<wide-bar\>>>|1609|Measure.tm>>
-    <associate|auto-734|<tuple|<with|mode|<quote|math>|\<cal-M\><around*|[|A,\<cal-A\>|]>>|1609|Measure.tm>>
-    <associate|auto-735|<tuple|Lebesgue measurable function|1610|Measure.tm>>
-    <associate|auto-736|<tuple|<with|mode|<quote|math>|\<cal-L\><rsup|n>>|1610|Measure.tm>>
-    <associate|auto-737|<tuple|<with|mode|<quote|math>|f<rsub|A\<uparrow\>X>>|1610|Measure.tm>>
-    <associate|auto-738|<tuple|21.4.2|1614|Measure.tm>>
-    <associate|auto-739|<tuple|21.4.3|1631|Measure.tm>>
+    function>>|1613|Measure.tm>>
+    <associate|auto-733|<tuple|<with|mode|<quote|math>|<wide|\<cal-M\><around*|[|A,\<cal-A\>|]>|\<wide-bar\>>>|1613|Measure.tm>>
+    <associate|auto-734|<tuple|<with|mode|<quote|math>|\<cal-M\><around*|[|A,\<cal-A\>|]>>|1613|Measure.tm>>
+    <associate|auto-735|<tuple|Lebesgue measurable function|1613|Measure.tm>>
+    <associate|auto-736|<tuple|<with|mode|<quote|math>|\<cal-L\><rsup|n>>|1613|Measure.tm>>
+    <associate|auto-737|<tuple|<with|mode|<quote|math>|f<rsub|A\<uparrow\>X>>|1614|Measure.tm>>
+    <associate|auto-738|<tuple|21.4.2|1617|Measure.tm>>
+    <associate|auto-739|<tuple|21.4.3|1634|Measure.tm>>
     <associate|auto-74|<tuple|chain|94|Sets.tm>>
-    <associate|auto-740|<tuple|<with|mode|<quote|math>|\<mu\><with|mode|<quote|text>|-a.e.>>|1631|Measure.tm>>
-    <associate|auto-741|<tuple|21.5|1635|Measure.tm>>
-    <associate|auto-742|<tuple|21.5.1|1635|Measure.tm>>
-    <associate|auto-743|<tuple|simple function|1635|Measure.tm>>
-    <associate|auto-744|<tuple|21.5|1638|Measure.tm>>
+    <associate|auto-740|<tuple|<with|mode|<quote|math>|\<mu\><with|mode|<quote|text>|-a.e.>>|1634|Measure.tm>>
+    <associate|auto-741|<tuple|21.5|1639|Measure.tm>>
+    <associate|auto-742|<tuple|21.5.1|1639|Measure.tm>>
+    <associate|auto-743|<tuple|simple function|1639|Measure.tm>>
+    <associate|auto-744|<tuple|21.5|1642|Measure.tm>>
     <associate|auto-745|<tuple|integral of a simple
-    function|1647|Measure.tm>>
-    <associate|auto-746|<tuple|<with|mode|<quote|math>|<big|int><rsup|S>f>|1647|Measure.tm>>
-    <associate|auto-747|<tuple|21.5.2|1658|Measure.tm>>
-    <associate|auto-748|<tuple|21.5.2.1|1658|Measure.tm>>
-    <associate|auto-749|<tuple|21.5.2.2|1659|Measure.tm>>
+    function|1651|Measure.tm>>
+    <associate|auto-746|<tuple|<with|mode|<quote|math>|<big|int><rsup|S>f>|1651|Measure.tm>>
+    <associate|auto-747|<tuple|21.5.2|1662|Measure.tm>>
+    <associate|auto-748|<tuple|21.5.2.1|1662|Measure.tm>>
+    <associate|auto-749|<tuple|21.5.2.2|1663|Measure.tm>>
     <associate|auto-75|<tuple|initial segment|94|Sets.tm>>
-    <associate|auto-750|<tuple|21.5.2.3|1663|Measure.tm>>
-    <associate|auto-751|<tuple|21.6|1664|Measure.tm>>
-    <associate|auto-752|<tuple|21.7|1668|Measure.tm>>
-    <associate|auto-753|<tuple|21.5.2.4|1671|Measure.tm>>
-    <associate|auto-754|<tuple|21.5.3|1676|Measure.tm>>
-    <associate|auto-755|<tuple|21.5.3.1|1676|Measure.tm>>
-    <associate|auto-756|<tuple|21.5.3.2|1688|Measure.tm>>
-    <associate|auto-757|<tuple|21.5.3.3|1692|Measure.tm>>
-    <associate|auto-758|<tuple|21.5.4|1707|Measure.tm>>
-    <associate|auto-759|<tuple|21.5.5|1719|Measure.tm>>
+    <associate|auto-750|<tuple|21.5.2.3|1667|Measure.tm>>
+    <associate|auto-751|<tuple|21.6|1668|Measure.tm>>
+    <associate|auto-752|<tuple|21.7|1672|Measure.tm>>
+    <associate|auto-753|<tuple|21.5.2.4|1675|Measure.tm>>
+    <associate|auto-754|<tuple|21.5.3|1680|Measure.tm>>
+    <associate|auto-755|<tuple|21.5.3.1|1680|Measure.tm>>
+    <associate|auto-756|<tuple|21.5.3.2|1692|Measure.tm>>
+    <associate|auto-757|<tuple|21.5.3.3|1696|Measure.tm>>
+    <associate|auto-758|<tuple|21.5.4|1711|Measure.tm>>
+    <associate|auto-759|<tuple|21.5.5|1723|Measure.tm>>
     <associate|auto-76|<tuple|<with|mode|<quote|math>|\<cal-S\><rsub|a>>|94|Sets.tm>>
-    <associate|auto-760|<tuple|21.5.5.1|1722|Measure.tm>>
-    <associate|auto-761|<tuple|<with|mode|<quote|math>|Re<around*|(|f|)>>|1722|Measure.tm>>
-    <associate|auto-762|<tuple|<with|mode|<quote|math>|Img<around*|(|f|)>>|1722|Measure.tm>>
-    <associate|auto-763|<tuple|21.5.5.2|1727|Measure.tm>>
-    <associate|auto-764|<tuple|complex integral|1727|Measure.tm>>
+    <associate|auto-760|<tuple|21.5.5.1|1726|Measure.tm>>
+    <associate|auto-761|<tuple|<with|mode|<quote|math>|Re<around*|(|f|)>>|1726|Measure.tm>>
+    <associate|auto-762|<tuple|<with|mode|<quote|math>|Img<around*|(|f|)>>|1726|Measure.tm>>
+    <associate|auto-763|<tuple|21.5.5.2|1731|Measure.tm>>
+    <associate|auto-764|<tuple|complex integral|1731|Measure.tm>>
     <associate|auto-765|<tuple|<with|mode|<quote|math>|<big|int><rsup|\<bbb-C\>>f
-    d\<mu\>>|1727|Measure.tm>>
-    <associate|auto-766|<tuple|21.5.6|1732|Measure.tm>>
-    <associate|auto-767|<tuple|21.5.6.1|1732|Measure.tm>>
-    <associate|auto-768|<tuple|<with|mode|<quote|math>|\<cal-L\><rsup|p><around*|[|X,\<cal-A\>,\<mu\>,\<bbb-K\>|]>>|1732|Measure.tm>>
-    <associate|auto-769|<tuple|<with|mode|<quote|math>|\<cal-L\><rsup|\<infty\>><around*|[|X,\<cal-A\>,\<mu\>,\<bbb-K\>|]>>|1736|Measure.tm>>
+    d\<mu\>>|1731|Measure.tm>>
+    <associate|auto-766|<tuple|21.5.6|1736|Measure.tm>>
+    <associate|auto-767|<tuple|21.5.6.1|1736|Measure.tm>>
+    <associate|auto-768|<tuple|<with|mode|<quote|math>|\<cal-L\><rsup|p><around*|[|X,\<cal-A\>,\<mu\>,\<bbb-K\>|]>>|1736|Measure.tm>>
+    <associate|auto-769|<tuple|<with|mode|<quote|math>|\<cal-L\><rsup|\<infty\>><around*|[|X,\<cal-A\>,\<mu\>,\<bbb-K\>|]>>|1741|Measure.tm>>
     <associate|auto-77|<tuple|3.3.2|95|Sets.tm>>
-    <associate|auto-770|<tuple|<with|mode|<quote|math>|\<cal-N\><rsup|p>>|1749|Measure.tm>>
-    <associate|auto-771|<tuple|21.5.6.2|1752|Measure.tm>>
-    <associate|auto-772|<tuple|21.5.6.3|1760|Measure.tm>>
-    <associate|auto-773|<tuple|21.6|1764|Measure.tm>>
-    <associate|auto-774|<tuple|21.6.1|1764|Measure.tm>>
-    <associate|auto-775|<tuple|21.6.1.1|1764|Measure.tm>>
-    <associate|auto-776|<tuple|21.6.1.2|1779|Measure.tm>>
-    <associate|auto-777|<tuple|Hahn Decomposition Theorem|1784|Measure.tm>>
-    <associate|auto-778|<tuple|Jordon Decomposition|1787|Measure.tm>>
-    <associate|auto-779|<tuple|21.6.2|1789|Measure.tm>>
+    <associate|auto-770|<tuple|<with|mode|<quote|math>|\<cal-N\><rsup|p>>|1753|Measure.tm>>
+    <associate|auto-771|<tuple|21.5.6.2|1756|Measure.tm>>
+    <associate|auto-772|<tuple|21.5.6.3|1764|Measure.tm>>
+    <associate|auto-773|<tuple|21.6|1768|Measure.tm>>
+    <associate|auto-774|<tuple|21.6.1|1768|Measure.tm>>
+    <associate|auto-775|<tuple|21.6.1.1|1768|Measure.tm>>
+    <associate|auto-776|<tuple|21.6.1.2|1784|Measure.tm>>
+    <associate|auto-777|<tuple|Hahn Decomposition Theorem|1788|Measure.tm>>
+    <associate|auto-778|<tuple|Jordon Decomposition|1791|Measure.tm>>
+    <associate|auto-779|<tuple|21.6.2|1793|Measure.tm>>
     <associate|auto-78|<tuple|increasing function|95|Sets.tm>>
-    <associate|auto-780|<tuple|21.6.2.1|1789|Measure.tm>>
-    <associate|auto-781|<tuple|complex measure|1789|Measure.tm>>
-    <associate|auto-782|<tuple|21.6.2.2|1794|Measure.tm>>
-    <associate|auto-783|<tuple|21.6.3|1799|Measure.tm>>
-    <associate|auto-784|<tuple|<with|mode|<quote|math>|M<around*|[|X,\<cal-A\>,\<bbb-R\>|]>>|1799|Measure.tm>>
-    <associate|auto-785|<tuple|<with|mode|<quote|math>|M<around*|(|X,\<cal-A\>,\<bbb-C\>|)>>|1799|Measure.tm>>
-    <associate|auto-786|<tuple|21.6.3.1|1809|Measure.tm>>
-    <associate|auto-787|<tuple|bounded measurable function|1809|Measure.tm>>
-    <associate|auto-788|<tuple|<with|mode|<quote|math>|B<around*|[|X,\<cal-A\>,\<bbb-K\>|]>>|1809|Measure.tm>>
-    <associate|auto-789|<tuple|21.6.3.2|1812|Measure.tm>>
+    <associate|auto-780|<tuple|21.6.2.1|1793|Measure.tm>>
+    <associate|auto-781|<tuple|complex measure|1793|Measure.tm>>
+    <associate|auto-782|<tuple|21.6.2.2|1798|Measure.tm>>
+    <associate|auto-783|<tuple|21.6.3|1803|Measure.tm>>
+    <associate|auto-784|<tuple|<with|mode|<quote|math>|M<around*|[|X,\<cal-A\>,\<bbb-R\>|]>>|1803|Measure.tm>>
+    <associate|auto-785|<tuple|<with|mode|<quote|math>|M<around*|(|X,\<cal-A\>,\<bbb-C\>|)>>|1803|Measure.tm>>
+    <associate|auto-786|<tuple|21.6.3.1|1813|Measure.tm>>
+    <associate|auto-787|<tuple|bounded measurable function|1813|Measure.tm>>
+    <associate|auto-788|<tuple|<with|mode|<quote|math>|B<around*|[|X,\<cal-A\>,\<bbb-K\>|]>>|1813|Measure.tm>>
+    <associate|auto-789|<tuple|21.6.3.2|1816|Measure.tm>>
     <associate|auto-79|<tuple|decreasing function|95|Sets.tm>>
     <associate|auto-790|<tuple|absolute continuity of
-    measures|1812|Measure.tm>>
+    measures|1816|Measure.tm>>
     <associate|auto-791|<tuple|absolute continuity of signed
-    measures|1825|Measure.tm>>
+    measures|1829|Measure.tm>>
     <associate|auto-792|<tuple|absolute continuity of complex
-    measures|1825|Measure.tm>>
-    <associate|auto-793|<tuple|21.7|1832|Measure.tm>>
-    <associate|auto-794|<tuple|21.7.1|1832|Measure.tm>>
-    <associate|auto-795|<tuple|21.7.2|1836|Measure.tm>>
-    <associate|auto-796|<tuple|Tonelli's theorem|1855|Measure.tm>>
-    <associate|auto-797|<tuple|21.8|1863|Measure.tm>>
-    <associate|auto-798|<tuple|21.8.1|1863|Measure.tm>>
-    <associate|auto-799|<tuple|21.8.1.1|1863|Measure.tm>>
+    measures|1829|Measure.tm>>
+    <associate|auto-793|<tuple|21.7|1836|Measure.tm>>
+    <associate|auto-794|<tuple|21.7.1|1836|Measure.tm>>
+    <associate|auto-795|<tuple|21.7.2|1840|Measure.tm>>
+    <associate|auto-796|<tuple|Tonelli's theorem|1859|Measure.tm>>
+    <associate|auto-797|<tuple|21.8|1866|Measure.tm>>
+    <associate|auto-798|<tuple|21.8.1|1867|Measure.tm>>
+    <associate|auto-799|<tuple|21.8.1.1|1867|Measure.tm>>
     <associate|auto-8|<tuple|<with|mode|<quote|math>|A<big|cap>B>|14|Sets.tm>>
     <associate|auto-80|<tuple|order homomorphism|95|Sets.tm>>
-    <associate|auto-800|<tuple|21.8.1.2|1871|Measure.tm>>
-    <associate|auto-801|<tuple|21.8.1.3|1879|Measure.tm>>
-    <associate|auto-802|<tuple|Dyadic interval|1883|Measure.tm>>
-    <associate|auto-803|<tuple|<with|mode|<quote|math>|\<cal-D\><rsub|n>>|1883|Measure.tm>>
-    <associate|auto-804|<tuple|<with|mode|<quote|math>|\<cal-D\>>|1883|Measure.tm>>
-    <associate|auto-805|<tuple|21.8.2|1892|Measure.tm>>
-    <associate|auto-806|<tuple|21.8.3|1903|Measure.tm>>
-    <associate|auto-807|<tuple|22|1911|AffineSpaces.tm>>
-    <associate|auto-808|<tuple|22.1|1911|AffineSpaces.tm>>
-    <associate|auto-809|<tuple|affine space|1911|AffineSpaces.tm>>
+    <associate|auto-800|<tuple|21.8.1.2|1874|Measure.tm>>
+    <associate|auto-801|<tuple|21.8.1.3|1883|Measure.tm>>
+    <associate|auto-802|<tuple|Dyadic interval|1887|Measure.tm>>
+    <associate|auto-803|<tuple|<with|mode|<quote|math>|\<cal-D\><rsub|n>>|1887|Measure.tm>>
+    <associate|auto-804|<tuple|<with|mode|<quote|math>|\<cal-D\>>|1887|Measure.tm>>
+    <associate|auto-805|<tuple|21.8.2|1895|Measure.tm>>
+    <associate|auto-806|<tuple|21.8.3|1906|Measure.tm>>
+    <associate|auto-807|<tuple|22|1915|AffineSpaces.tm>>
+    <associate|auto-808|<tuple|22.1|1915|AffineSpaces.tm>>
+    <associate|auto-809|<tuple|affine space|1915|AffineSpaces.tm>>
     <associate|auto-81|<tuple|<with|mode|<quote|math>|A\<cong\>B>|95|Sets.tm>>
-    <associate|auto-810|<tuple|22.1|1912|AffineSpaces.tm>>
-    <associate|auto-811|<tuple|22.2|1913|AffineSpaces.tm>>
-    <associate|auto-812|<tuple|local coordinate system|1914|AffineSpaces.tm>>
+    <associate|auto-810|<tuple|22.1|1916|AffineSpaces.tm>>
+    <associate|auto-811|<tuple|22.2|1917|AffineSpaces.tm>>
+    <associate|auto-812|<tuple|local coordinate system|1918|AffineSpaces.tm>>
     <associate|auto-813|<tuple|global coordinate
-    system|1914|AffineSpaces.tm>>
-    <associate|auto-814|<tuple|affine mapping|1918|AffineSpaces.tm>>
-    <associate|auto-815|<tuple|affine isomorphism|1919|AffineSpaces.tm>>
-    <associate|auto-816|<tuple|line|1929|AffineSpaces.tm>>
-    <associate|auto-817|<tuple|22.2|1929|AffineSpaces.tm>>
-    <associate|auto-818|<tuple|23|1931|Manifold.tm>>
-    <associate|auto-819|<tuple|23.1|1931|Manifold.tm>>
+    system|1918|AffineSpaces.tm>>
+    <associate|auto-814|<tuple|affine mapping|1922|AffineSpaces.tm>>
+    <associate|auto-815|<tuple|affine isomorphism|1923|AffineSpaces.tm>>
+    <associate|auto-816|<tuple|line|1933|AffineSpaces.tm>>
+    <associate|auto-817|<tuple|22.2|1933|AffineSpaces.tm>>
+    <associate|auto-818|<tuple|23|1935|Manifold.tm>>
+    <associate|auto-819|<tuple|23.1|1935|Manifold.tm>>
     <associate|auto-82|<tuple|3.3.3|97|Sets.tm>>
-    <associate|auto-820|<tuple|23.1.1|1931|Manifold.tm>>
-    <associate|auto-821|<tuple|coordinate chart|1931|Manifold.tm>>
-    <associate|auto-822|<tuple|atlas|1932|Manifold.tm>>
-    <associate|auto-823|<tuple|coordinate domain|1933|Manifold.tm>>
-    <associate|auto-824|<tuple|coordinate ball|1933|Manifold.tm>>
-    <associate|auto-825|<tuple|coordinate cube|1933|Manifold.tm>>
-    <associate|auto-826|<tuple|23.1.2|1933|Manifold.tm>>
-    <associate|auto-827|<tuple|24|1945|ToDO.tm>>
-    <associate|auto-828|<tuple|24.1|1945|ToDO.tm>>
-    <associate|auto-829|<tuple|24.2|1945|ToDO.tm>>
+    <associate|auto-820|<tuple|23.1.1|1935|Manifold.tm>>
+    <associate|auto-821|<tuple|coordinate chart|1936|Manifold.tm>>
+    <associate|auto-822|<tuple|atlas|1937|Manifold.tm>>
+    <associate|auto-823|<tuple|coordinate domain|1937|Manifold.tm>>
+    <associate|auto-824|<tuple|coordinate ball|1937|Manifold.tm>>
+    <associate|auto-825|<tuple|coordinate cube|1937|Manifold.tm>>
+    <associate|auto-826|<tuple|23.1.2|1938|Manifold.tm>>
+    <associate|auto-827|<tuple|23.1.3|1947|Manifold.tm>>
+    <associate|auto-828|<tuple|23.2|1954|Manifold.tm>>
+    <associate|auto-829|<tuple|23.2.1|1954|Manifold.tm>>
     <associate|auto-83|<tuple|maximal element|97|Sets.tm>>
-    <associate|auto-830|<tuple|24.3|1945|ToDO.tm>>
-    <associate|auto-831|<tuple|24.4|1945|ToDO.tm>>
-    <associate|auto-832|<tuple|24.5|1945|ToDO.tm>>
-    <associate|auto-833|<tuple|24.6|1945|ToDO.tm>>
-    <associate|auto-834|<tuple|24.7|1945|ToDO.tm>>
-    <associate|auto-835|<tuple|24.8|1946|ToDO.tm>>
-    <associate|auto-836|<tuple|24.9|1946|ToDO.tm>>
-    <associate|auto-837|<tuple|24.10|1946|ToDO.tm>>
-    <associate|auto-838|<tuple|24.11|1946|ToDO.tm>>
-    <associate|auto-839|<tuple|24.12|1946|ToDO.tm>>
+    <associate|auto-830|<tuple|transition mapping|1954|Manifold.tm>>
+    <associate|auto-831|<tuple|coordiinate transformation|1954|Manifold.tm>>
+    <associate|auto-832|<tuple|smooth atlas|1957|Manifold.tm>>
+    <associate|auto-833|<tuple|<with|mode|<quote|math>|\<Delta\><rsup|m><around*|[|M,\<cal-T\>|]>>|1957|Manifold.tm>>
+    <associate|auto-834|<tuple|maximal atlas|1959|Manifold.tm>>
+    <associate|auto-835|<tuple|differentiable manifold|1966|Manifold.tm>>
+    <associate|auto-836|<tuple|<with|mode|<quote|math>|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>|1966|Manifold.tm>>
+    <associate|auto-837|<tuple|23.2.2|1966|Manifold.tm>>
+    <associate|auto-838|<tuple|23.2.3|1972|Manifold.tm>>
+    <associate|auto-839|<tuple|23.2.4|1978|Manifold.tm>>
     <associate|auto-84|<tuple|minimal element|97|Sets.tm>>
-    <associate|auto-840|<tuple|24.13|1946|ToDO.tm>>
-    <associate|auto-841|<tuple|24.14|1946|ToDO.tm>>
-    <associate|auto-842|<tuple|24.14|1947>>
+    <associate|auto-840|<tuple|24|1989|ToDO.tm>>
+    <associate|auto-841|<tuple|24.1|1989|ToDO.tm>>
+    <associate|auto-842|<tuple|24.2|1989|ToDO.tm>>
+    <associate|auto-843|<tuple|24.3|1989|ToDO.tm>>
+    <associate|auto-844|<tuple|24.4|1989|ToDO.tm>>
+    <associate|auto-845|<tuple|24.5|1989|ToDO.tm>>
+    <associate|auto-846|<tuple|24.6|1989|ToDO.tm>>
+    <associate|auto-847|<tuple|24.7|1989|ToDO.tm>>
+    <associate|auto-848|<tuple|24.8|1990|ToDO.tm>>
+    <associate|auto-849|<tuple|24.9|1990|ToDO.tm>>
     <associate|auto-85|<tuple|greatest element|97|Sets.tm>>
+    <associate|auto-850|<tuple|24.10|1990|ToDO.tm>>
+    <associate|auto-851|<tuple|24.11|1990|ToDO.tm>>
+    <associate|auto-852|<tuple|24.12|1990|ToDO.tm>>
+    <associate|auto-853|<tuple|24.13|1990|ToDO.tm>>
+    <associate|auto-854|<tuple|24.14|1990|ToDO.tm>>
+    <associate|auto-855|<tuple|24.14|1991>>
+    <associate|auto-856|<tuple|23.2.5|?|Manifold.tm>>
+    <associate|auto-857|<tuple|<with|mode|<quote|math>|C<rsup|q>>
+    diffeomorphism|?|Manifold.tm>>
     <associate|auto-86|<tuple|lowest element|97|Sets.tm>>
-    <associate|auto-87|<tuple|<with|mode|<quote|math>|max<around*|(|A|)>>|98|Sets.tm>>
-    <associate|auto-88|<tuple|<with|mode|<quote|math>|min<around*|(|A|)>>|98|Sets.tm>>
-    <associate|auto-89|<tuple|upper bound|100|Sets.tm>>
+    <associate|auto-87|<tuple|<with|mode|<quote|math>|max<around*|(|A|)>>|97|Sets.tm>>
+    <associate|auto-88|<tuple|<with|mode|<quote|math>|min<around*|(|A|)>>|97|Sets.tm>>
+    <associate|auto-89|<tuple|upper bound|99|Sets.tm>>
     <associate|auto-9|<tuple|<with|mode|<quote|math>|\<emptyset\>>|14|Sets.tm>>
-    <associate|auto-90|<tuple|lower bound|100|Sets.tm>>
+    <associate|auto-90|<tuple|lower bound|99|Sets.tm>>
     <associate|auto-91|<tuple|supremum|100|Sets.tm>>
     <associate|auto-92|<tuple|infinum|100|Sets.tm>>
     <associate|auto-93|<tuple|<with|mode|<quote|math>|inf<around*|(|A|)>>|100|Sets.tm>>
@@ -3290,58 +3344,58 @@
     <associate|axiom of power|<tuple|1.70|30|Sets.tm>>
     <associate|axiom of subsets|<tuple|1.8|12|Sets.tm>>
     <associate|axiom of union|<tuple|1.67|30|Sets.tm>>
-    <associate|basis|<tuple|11.136|421|LinearAlgebra.tm>>
-    <associate|basis F^n|<tuple|11.167|434|LinearAlgebra.tm>>
-    <associate|basis Kronecker delta|<tuple|11.164|433|LinearAlgebra.tm>>
-    <associate|basis alternative (1)|<tuple|11.139|421|LinearAlgebra.tm>>
-    <associate|basis alternative (2)|<tuple|11.141|423|LinearAlgebra.tm>>
-    <associate|basis alternative (3)|<tuple|11.140|422|LinearAlgebra.tm>>
+    <associate|basis|<tuple|11.136|423|LinearAlgebra.tm>>
+    <associate|basis F^n|<tuple|11.167|437|LinearAlgebra.tm>>
+    <associate|basis Kronecker delta|<tuple|11.164|436|LinearAlgebra.tm>>
+    <associate|basis alternative (1)|<tuple|11.139|424|LinearAlgebra.tm>>
+    <associate|basis alternative (2)|<tuple|11.141|425|LinearAlgebra.tm>>
+    <associate|basis alternative (3)|<tuple|11.140|424|LinearAlgebra.tm>>
     <associate|basis card(S) \<gtr\> dim(V) then S is linear
-    dependent|<tuple|11.161|433|LinearAlgebra.tm>>
-    <associate|basis dimension|<tuple|11.152|430|LinearAlgebra.tm>>
+    dependent|<tuple|11.161|435|LinearAlgebra.tm>>
+    <associate|basis dimension|<tuple|11.152|433|LinearAlgebra.tm>>
     <associate|basis dimension of trivial
-    space|<tuple|11.153|430|LinearAlgebra.tm>>
-    <associate|basis dimensionality|<tuple|11.151|430|LinearAlgebra.tm>>
-    <associate|basis exist|<tuple|11.148|429|LinearAlgebra.tm>>
-    <associate|basis existence (1)|<tuple|11.145|427|LinearAlgebra.tm>>
+    space|<tuple|11.153|433|LinearAlgebra.tm>>
+    <associate|basis dimensionality|<tuple|11.151|433|LinearAlgebra.tm>>
+    <associate|basis exist|<tuple|11.148|432|LinearAlgebra.tm>>
+    <associate|basis existence (1)|<tuple|11.145|429|LinearAlgebra.tm>>
     <associate|basis extending linear independent
-    set|<tuple|11.146|429|LinearAlgebra.tm>>
+    set|<tuple|11.146|432|LinearAlgebra.tm>>
     <associate|basis extending linear independent set
-    (1)|<tuple|11.157|431|LinearAlgebra.tm>>
-    <associate|basis finite alternative (1)|<tuple|11.142|423|LinearAlgebra.tm>>
-    <associate|basis finite alternative (2)|<tuple|11.143|424|LinearAlgebra.tm>>
+    (1)|<tuple|11.157|434|LinearAlgebra.tm>>
+    <associate|basis finite alternative (1)|<tuple|11.142|426|LinearAlgebra.tm>>
+    <associate|basis finite alternative (2)|<tuple|11.143|427|LinearAlgebra.tm>>
     <associate|basis finite dimensional spanning
-    set|<tuple|11.158|432|LinearAlgebra.tm>>
+    set|<tuple|11.158|434|LinearAlgebra.tm>>
     <associate|basis finite dimensional vector space is a linear independent
-    family|<tuple|11.155|431|LinearAlgebra.tm>>
-    <associate|basis finite dimensions|<tuple|11.149|429|LinearAlgebra.tm>>
-    <associate|basis finite scaling|<tuple|11.144|425|LinearAlgebra.tm>>
-    <associate|basis infinite dimensions|<tuple|11.150|430|LinearAlgebra.tm>>
-    <associate|basis of a field|<tuple|11.160|432|LinearAlgebra.tm>>
-    <associate|basis of field examples|<tuple|11.162|433|LinearAlgebra.tm>>
-    <associate|basis of trivial vector space|<tuple|11.138|421|LinearAlgebra.tm>>
-    <associate|basis real complex vector space|<tuple|11.163|433|LinearAlgebra.tm>>
+    family|<tuple|11.155|433|LinearAlgebra.tm>>
+    <associate|basis finite dimensions|<tuple|11.149|432|LinearAlgebra.tm>>
+    <associate|basis finite scaling|<tuple|11.144|428|LinearAlgebra.tm>>
+    <associate|basis infinite dimensions|<tuple|11.150|432|LinearAlgebra.tm>>
+    <associate|basis of a field|<tuple|11.160|435|LinearAlgebra.tm>>
+    <associate|basis of field examples|<tuple|11.162|436|LinearAlgebra.tm>>
+    <associate|basis of trivial vector space|<tuple|11.138|423|LinearAlgebra.tm>>
+    <associate|basis real complex vector space|<tuple|11.163|436|LinearAlgebra.tm>>
     <associate|basis reducing spanning set to a
-    basis|<tuple|11.147|429|LinearAlgebra.tm>>
-    <associate|basis span finite family|<tuple|11.154|430|LinearAlgebra.tm>>
-    <associate|basis sub-space|<tuple|11.159|432|LinearAlgebra.tm>>
-    <associate|basis sum of delta|<tuple|11.165|434|LinearAlgebra.tm>>
-    <associate|basis sum of delta (1)|<tuple|11.166|434|LinearAlgebra.tm>>
+    basis|<tuple|11.147|432|LinearAlgebra.tm>>
+    <associate|basis span finite family|<tuple|11.154|433|LinearAlgebra.tm>>
+    <associate|basis sub-space|<tuple|11.159|435|LinearAlgebra.tm>>
+    <associate|basis sum of delta|<tuple|11.165|436|LinearAlgebra.tm>>
+    <associate|basis sum of delta (1)|<tuple|11.166|437|LinearAlgebra.tm>>
     <associate|bijection|<tuple|2.64|47|Sets.tm>>
     <associate|bijective classes|<tuple|2.65|47|Sets.tm>>
     <associate|bounded B(X,Y) is a normed
-    space|<tuple|14.404|851|Topology.tm>>
-    <associate|bounded function|<tuple|14.402|850|Topology.tm>>
+    space|<tuple|14.404|852|Topology.tm>>
+    <associate|bounded function|<tuple|14.402|852|Topology.tm>>
     <associate|bounded function B(X,Y) is a vector
-    space|<tuple|14.403|850|Topology.tm>>
+    space|<tuple|14.403|852|Topology.tm>>
     <associate|bounded uniform convergence and
-    continuity|<tuple|14.407|851|Topology.tm>>
+    continuity|<tuple|14.407|853|Topology.tm>>
     <associate|bounded uniform convergence is convergence in supremum
-    nrom|<tuple|14.408|852|Topology.tm>>
-    <associate|cardinality of a product of sets|<tuple|21.1|1469|Measure.tm>>
-    <associate|cardinality of natural numbers|<tuple|6.39|198|NaturalNumbers.tm>>
+    nrom|<tuple|14.408|854|Topology.tm>>
+    <associate|cardinality of a product of sets|<tuple|21.1|1471|Measure.tm>>
+    <associate|cardinality of natural numbers|<tuple|6.39|199|NaturalNumbers.tm>>
     <associate|cardinality of the empty set is
-    0|<tuple|6.40|198|NaturalNumbers.tm>>
+    0|<tuple|6.40|199|NaturalNumbers.tm>>
     <associate|cardinality of union of two disjoint finite
     sets|<tuple|6.42|199|NaturalNumbers.tm>>
     <associate|cartesian product|<tuple|1.51|25|Sets.tm>>
@@ -3349,7 +3403,7 @@
     <associate|cartesian product of the empty set|<tuple|1.53|25|Sets.tm>>
     <associate|cartesian product properties (1)|<tuple|1.56|26|Sets.tm>>
     <associate|cartesian product with enpty set|<tuple|1.54|25|Sets.tm>>
-    <associate|charasteristic function|<tuple|21.271|1626|Measure.tm>>
+    <associate|charasteristic function|<tuple|21.271|1629|Measure.tm>>
     <associate|choice Axiom of choice consequences|<tuple|3.135|124|Sets.tm>>
     <associate|choice Hausdorff maximal principle|<tuple|3.126|118|Sets.tm>>
     <associate|choice Hausdorff's Maximal
@@ -3361,7 +3415,7 @@
     <associate|choice Zorn's lemma|<tuple|3.128|119|Sets.tm>>
     <associate|choice Zorn's lemma for pre-order|<tuple|3.136|125|Sets.tm>>
     <associate|choice axiom of choice equivalences
-    (1)|<tuple|3.106|112|Sets.tm>>
+    (1)|<tuple|3.106|111|Sets.tm>>
     <associate|choice choice function|<tuple|3.103|111|Sets.tm>>
     <associate|choice existence of successor|<tuple|3.116|116|Sets.tm>>
     <associate|choice family on preimage|<tuple|3.138|126|Sets.tm>>
@@ -3374,7 +3428,7 @@
     <associate|choice lemma property of select
     elements|<tuple|3.121|117|Sets.tm>>
     <associate|choice lemma select elements froms a
-    p-sewuence|<tuple|3.124|118|Sets.tm>>
+    p-sewuence|<tuple|3.124|117|Sets.tm>>
     <associate|choice lemma upper bound of chain|<tuple|3.132|121|Sets.tm>>
     <associate|choice lemma well ordering lemma
     (1)|<tuple|3.131|120|Sets.tm>>
@@ -3407,99 +3461,102 @@
     <associate|class union{A,B}|<tuple|1.65|29|Sets.tm>>
     <associate|class universal and empotyset
     properties|<tuple|1.35|18|Sets.tm>>
-    <associate|closed set properties|<tuple|14.22|694|Topology.tm>>
+    <associate|closed set properties|<tuple|14.22|696|Topology.tm>>
     <associate|compact Hausdorff space is regular and
-    compact|<tuple|14.284|804|Topology.tm>>
-    <associate|compact Heine Borel (1)|<tuple|14.280|802|Topology.tm>>
-    <associate|compact Heine Borel (2)|<tuple|14.333|823|Topology.tm>>
-    <associate|compact Heine-Borel (1)|<tuple|14.325|819|Topology.tm>>
-    <associate|compact Heine-Borel complex|<tuple|14.332|823|Topology.tm>>
+    compact|<tuple|14.284|806|Topology.tm>>
+    <associate|compact Heine Borel (1)|<tuple|14.280|804|Topology.tm>>
+    <associate|compact Heine Borel (2)|<tuple|14.333|825|Topology.tm>>
+    <associate|compact Heine-Borel (1)|<tuple|14.325|821|Topology.tm>>
+    <associate|compact Heine-Borel complex|<tuple|14.332|825|Topology.tm>>
     <associate|compact Heine-Borel general
-    form|<tuple|14.334|824|Topology.tm>>
-    <associate|compact Tychonoff's|<tuple|14.321|818|Topology.tm>>
-    <associate|compact Tychonoff's (1)|<tuple|14.322|819|Topology.tm>>
+    form|<tuple|14.334|825|Topology.tm>>
+    <associate|compact Tychonoff's|<tuple|14.321|820|Topology.tm>>
+    <associate|compact Tychonoff's (1)|<tuple|14.322|821|Topology.tm>>
     <associate|compact a second countable locally compact Hausdorff space has
-    a exhausting|<tuple|14.293|806|Topology.tm>>
-    <associate|compact and basis|<tuple|14.269|799|Topology.tm>>
-    <associate|compact and bounded|<tuple|14.274|800|Topology.tm>>
-    <associate|compact and bounded (1)|<tuple|14.275|800|Topology.tm>>
-    <associate|compact and continuous functions|<tuple|14.276|800|Topology.tm>>
-    <associate|compact ball in R^n|<tuple|14.328|820|Topology.tm>>
-    <associate|compact class|<tuple|14.287|805|Topology.tm>>
+    a exhausting|<tuple|14.293|808|Topology.tm>>
+    <associate|compact and basis|<tuple|14.269|801|Topology.tm>>
+    <associate|compact and bounded|<tuple|14.274|802|Topology.tm>>
+    <associate|compact and bounded (1)|<tuple|14.275|802|Topology.tm>>
+    <associate|compact and continuous functions|<tuple|14.276|802|Topology.tm>>
+    <associate|compact ball in R^n|<tuple|14.328|822|Topology.tm>>
+    <associate|compact class|<tuple|14.287|807|Topology.tm>>
     <associate|compact class and sets of compact
-    sets|<tuple|14.288|805|Topology.tm>>
+    sets|<tuple|14.288|807|Topology.tm>>
     <associate|compact closed bounded sets in R are
-    compact|<tuple|14.281|803|Topology.tm>>
+    compact|<tuple|14.281|805|Topology.tm>>
     <associate|compact compact implies limit point
-    compactness|<tuple|14.286|804|Topology.tm>>
+    compactness|<tuple|14.286|806|Topology.tm>>
     <associate|compact continuous function on a compact is uniform
-    continuous|<tuple|14.289|805|Topology.tm>>
-    <associate|compact empty set|<tuple|14.270|799|Topology.tm>>
+    continuous|<tuple|14.289|807|Topology.tm>>
+    <associate|compact empty set|<tuple|14.270|801|Topology.tm>>
     <associate|compact every closed subset of a compact set is
-    compact|<tuple|14.278|801|Topology.tm>>
+    compact|<tuple|14.278|803|Topology.tm>>
     <associate|compact exhausting by compact
-    sets|<tuple|14.292|806|Topology.tm>>
-    <associate|compact extreme value theorem|<tuple|14.283|803|Topology.tm>>
-    <associate|compact finite measure|<tuple|21.580|1868|Measure.tm>>
+    sets|<tuple|14.292|808|Topology.tm>>
+    <associate|compact extreme value theorem|<tuple|14.283|805|Topology.tm>>
+    <associate|compact finite measure|<tuple|21.580|1872|Measure.tm>>
     <associate|compact finite union of compact
-    sets|<tuple|14.272|799|Topology.tm>>
+    sets|<tuple|14.272|801|Topology.tm>>
     <associate|compact image of a cmpact set by a continuous
-    function|<tuple|14.282|803|Topology.tm>>
-    <associate|compact isometric isomorphism|<tuple|14.331|822|Topology.tm>>
-    <associate|compact limit point compact|<tuple|14.285|804|Topology.tm>>
-    <associate|compact locally compact|<tuple|14.290|806|Topology.tm>>
-    <associate|compact locally compact (1)|<tuple|14.291|806|Topology.tm>>
-    <associate|compact precompact set|<tuple|14.266|798|Topology.tm>>
-    <associate|compact rectangles are compact|<tuple|14.324|819|Topology.tm>>
-    <associate|compact set|<tuple|14.265|798|Topology.tm>>
-    <associate|compact set alternative definition|<tuple|14.268|798|Topology.tm>>
+    function|<tuple|14.282|805|Topology.tm>>
+    <associate|compact isometric isomorphism|<tuple|14.331|824|Topology.tm>>
+    <associate|compact limit point compact|<tuple|14.285|806|Topology.tm>>
+    <associate|compact locally compact|<tuple|14.290|808|Topology.tm>>
+    <associate|compact locally compact (1)|<tuple|14.291|808|Topology.tm>>
+    <associate|compact locally finite|<tuple|23.28|1951|Manifold.tm>>
+    <associate|compact paracompactness|<tuple|23.29|1951|Manifold.tm>>
+    <associate|compact precompact set|<tuple|14.266|800|Topology.tm>>
+    <associate|compact rectangles are compact|<tuple|14.324|821|Topology.tm>>
+    <associate|compact refinement|<tuple|23.27|1951|Manifold.tm>>
+    <associate|compact set|<tuple|14.265|800|Topology.tm>>
+    <associate|compact set alternative definition|<tuple|14.268|800|Topology.tm>>
     <associate|compact set is closed in a Hausdorff
-    space|<tuple|14.277|801|Topology.tm>>
-    <associate|compact singleton|<tuple|14.271|799|Topology.tm>>
-    <associate|compact space|<tuple|14.264|798|Topology.tm>>
-    <associate|compact space is compact subset|<tuple|14.267|798|Topology.tm>>
-    <associate|compact subspace equivalences|<tuple|14.273|799|Topology.tm>>
-    <associate|complete Baire Category|<tuple|14.450|880|Topology.tm>>
-    <associate|complete Cauchy metric|<tuple|14.383|843|Topology.tm>>
-    <associate|complete Cauchy normed|<tuple|14.384|843|Topology.tm>>
+    space|<tuple|14.277|803|Topology.tm>>
+    <associate|compact singleton|<tuple|14.271|801|Topology.tm>>
+    <associate|compact space|<tuple|14.264|800|Topology.tm>>
+    <associate|compact space is compact subset|<tuple|14.267|800|Topology.tm>>
+    <associate|compact subspace equivalences|<tuple|14.273|801|Topology.tm>>
+    <associate|complete Baire Category|<tuple|14.450|882|Topology.tm>>
+    <associate|complete Cauchy metric|<tuple|14.383|844|Topology.tm>>
+    <associate|complete Cauchy normed|<tuple|14.384|844|Topology.tm>>
     <associate|complete Cauchy sequence is bounded
-    (2)|<tuple|14.386|843|Topology.tm>>
-    <associate|complete L(X,Y) is Banach|<tuple|14.399|847|Topology.tm>>
-    <associate|complete L(X1,..,Xn;Y) is Banach|<tuple|14.400|848|Topology.tm>>
-    <associate|complete L^n(X;Y) is Banach|<tuple|14.401|850|Topology.tm>>
-    <associate|complete R^n is complete|<tuple|14.396|847|Topology.tm>>
+    (2)|<tuple|14.386|845|Topology.tm>>
+    <associate|complete L(X,Y) is Banach|<tuple|14.399|849|Topology.tm>>
+    <associate|complete L(X1,..,Xn;Y) is Banach|<tuple|14.400|850|Topology.tm>>
+    <associate|complete L^n(X;Y) is Banach|<tuple|14.401|852|Topology.tm>>
+    <associate|complete R^n is complete|<tuple|14.396|848|Topology.tm>>
     <associate|complete bounded functions to a complete space are
-    complete|<tuple|14.409|852|Topology.tm>>
+    complete|<tuple|14.409|854|Topology.tm>>
     <associate|complete closed subset of a complete space is
-    complete|<tuple|14.394|846|Topology.tm>>
+    complete|<tuple|14.394|847|Topology.tm>>
     <associate|complete compact spaces are
-    complete|<tuple|14.393|845|Topology.tm>>
+    complete|<tuple|14.393|847|Topology.tm>>
     <associate|complete continuous linear isomorphism is a
-    homeomorphism|<tuple|14.454|886|Topology.tm>>
+    homeomorphism|<tuple|14.454|888|Topology.tm>>
     <associate|complete convergence implies
-    Cauchy|<tuple|14.387|843|Topology.tm>>
+    Cauchy|<tuple|14.387|845|Topology.tm>>
     <associate|complete every finite dimensional normed space is a Banach
-    space|<tuple|14.397|847|Topology.tm>>
+    space|<tuple|14.397|849|Topology.tm>>
     <associate|complete limit point of a Cauchy sequence is unique in a
-    metric space|<tuple|14.392|845|Topology.tm>>
-    <associate|complete open mapping theorem|<tuple|14.453|886|Topology.tm>>
+    metric space|<tuple|14.392|847|Topology.tm>>
+    <associate|complete open mapping theorem|<tuple|14.453|888|Topology.tm>>
     <associate|complete product of Banach
-    spaces|<tuple|14.390|844|Topology.tm>>
+    spaces|<tuple|14.390|846|Topology.tm>>
     <associate|complete sequence and limit
-    point|<tuple|14.391|844|Topology.tm>>
-    <associate|complete set of real numbers|<tuple|14.395|846|Topology.tm>>
-    <associate|complete space|<tuple|14.389|844|Topology.tm>>
+    point|<tuple|14.391|846|Topology.tm>>
+    <associate|complete set of real numbers|<tuple|14.395|848|Topology.tm>>
+    <associate|complete space|<tuple|14.389|846|Topology.tm>>
     <associate|complete the complex numbers are
-    complete|<tuple|14.398|847|Topology.tm>>
-    <associate|complete uniform convergion|<tuple|14.405|851|Topology.tm>>
-    <associate|complex (x^n)^m|<tuple|10.54|331|Numbers.tm>>
+    complete|<tuple|14.398|849|Topology.tm>>
+    <associate|complete uniform convergion|<tuple|14.405|853|Topology.tm>>
+    <associate|complex (x^n)^m|<tuple|10.54|332|Numbers.tm>>
     <associate|complex (x^n-1)\<gtr\>=n.(x-1)|<tuple|10.60|334|Numbers.tm>>
     <associate|complex 0\<less\>1|<tuple|10.10|311|Numbers.tm>>
     <associate|complex 0\<less\>=x\<less\>=z then
     x^2\<less\>=y^2|<tuple|10.51|330|Numbers.tm>>
     <associate|complex 0\<less\>x^n\<less\>e|<tuple|10.65|335|Numbers.tm>>
-    <associate|complex 1\<less\>x then a\<less\>x^n|<tuple|10.62|334|Numbers.tm>>
-    <associate|complex Archimedean property|<tuple|10.29|318|Numbers.tm>>
+    <associate|complex 1\<less\>x then a\<less\>x^n|<tuple|10.62|335|Numbers.tm>>
+    <associate|complex Archimedean property|<tuple|10.29|319|Numbers.tm>>
     <associate|complex Archimedean property consequence
     (1)|<tuple|10.30|319|Numbers.tm>>
     <associate|complex Archimedean property consequence
@@ -3513,18 +3570,18 @@
     <associate|complex RC order (1)|<tuple|10.7|310|Numbers.tm>>
     <associate|complex RC order (2)|<tuple|10.8|310|Numbers.tm>>
     <associate|complex RC order properties|<tuple|10.14|312|Numbers.tm>>
-    <associate|complex a\<less\>2^n|<tuple|10.59|333|Numbers.tm>>
+    <associate|complex a\<less\>2^n|<tuple|10.59|334|Numbers.tm>>
     <associate|complex cardinality|<tuple|10.90|347|Numbers.tm>>
     <associate|complex cardinality adding
     element|<tuple|10.94|348|Numbers.tm>>
-    <associate|complex cardinality alternative|<tuple|10.91|347|Numbers.tm>>
+    <associate|complex cardinality alternative|<tuple|10.91|348|Numbers.tm>>
     <associate|complex cardinality and finite
     family|<tuple|10.97|349|Numbers.tm>>
     <associate|complex cardinality equality and
-    subset|<tuple|10.96|348|Numbers.tm>>
+    subset|<tuple|10.96|349|Numbers.tm>>
     <associate|complex cardinality properties|<tuple|10.93|348|Numbers.tm>>
     <associate|complex cardinality removing a
-    element|<tuple|10.95|348|Numbers.tm>>
+    element|<tuple|10.95|349|Numbers.tm>>
     <associate|complex conjugate|<tuple|10.83|342|Numbers.tm>>
     <associate|complex conjugate properties|<tuple|10.84|342|Numbers.tm>>
     <associate|complex definition by recursion
@@ -3539,81 +3596,81 @@
     minimum|<tuple|10.37|325|Numbers.tm>>
     <associate|complex field|<tuple|10.2|305|Numbers.tm>>
     <associate|complex finite lemma|<tuple|10.87|346|Numbers.tm>>
-    <associate|complex finite set condition|<tuple|10.88|346|Numbers.tm>>
+    <associate|complex finite set condition|<tuple|10.88|347|Numbers.tm>>
     <associate|complex finite set condition (1)|<tuple|10.89|347|Numbers.tm>>
     <associate|complex finite subset|<tuple|10.92|348|Numbers.tm>>
-    <associate|complex i^2=-1|<tuple|10.77|339|Numbers.tm>>
+    <associate|complex i^2=-1|<tuple|10.77|340|Numbers.tm>>
     <associate|complex integers are conditional
     complete|<tuple|10.16|313|Numbers.tm>>
-    <associate|complex integral|<tuple|21.403|1727|Measure.tm>>
-    <associate|complex integral alternative|<tuple|21.410|1730|Measure.tm>>
+    <associate|complex integral|<tuple|21.403|1731|Measure.tm>>
+    <associate|complex integral alternative|<tuple|21.410|1734|Measure.tm>>
     <associate|complex integral characteristics
-    multiplication|<tuple|21.405|1728|Measure.tm>>
-    <associate|complex integral of zero function|<tuple|21.404|1727|Measure.tm>>
-    <associate|complex integral property|<tuple|21.409|1729|Measure.tm>>
+    multiplication|<tuple|21.405|1732|Measure.tm>>
+    <associate|complex integral of zero function|<tuple|21.404|1731|Measure.tm>>
+    <associate|complex integral property|<tuple|21.409|1733|Measure.tm>>
     <associate|complex integral real integrable functions are complex
-    integrable|<tuple|21.408|1728|Measure.tm>>
+    integrable|<tuple|21.408|1732|Measure.tm>>
     <associate|complex irrational numbers|<tuple|10.20|314|Numbers.tm>>
     <associate|complex mathematical induction|<tuple|10.35|323|Numbers.tm>>
     <associate|complex max(S+T),min(S+T)|<tuple|10.25|317|Numbers.tm>>
     <associate|complex max(S+s), min(S+s)|<tuple|10.26|318|Numbers.tm>>
     <associate|complex max(a.x) 0\<less\>=a|<tuple|10.27|318|Numbers.tm>>
-    <associate|complex measurable function|<tuple|21.396|1723|Measure.tm>>
+    <associate|complex measurable function|<tuple|21.396|1727|Measure.tm>>
     <associate|complex measurable function Re, Img and absolute
-    value|<tuple|21.398|1723|Measure.tm>>
+    value|<tuple|21.398|1727|Measure.tm>>
     <associate|complex measurable function absolute
-    value|<tuple|21.402|1727|Measure.tm>>
+    value|<tuple|21.402|1731|Measure.tm>>
     <associate|complex measurable function
-    alternative|<tuple|21.399|1723|Measure.tm>>
+    alternative|<tuple|21.399|1727|Measure.tm>>
     <associate|complex measurable function
-    properties|<tuple|21.401|1724|Measure.tm>>
-    <associate|complex measurable space|<tuple|21.385|1719|Measure.tm>>
-    <associate|complex measurable space (1)|<tuple|21.391|1721|Measure.tm>>
-    <associate|complex measure|<tuple|21.490|1789|Measure.tm>>
-    <associate|complex measure condition|<tuple|21.496|1792|Measure.tm>>
-    <associate|complex measure finite addivity|<tuple|21.494|1790|Measure.tm>>
+    properties|<tuple|21.401|1728|Measure.tm>>
+    <associate|complex measurable space|<tuple|21.385|1723|Measure.tm>>
+    <associate|complex measurable space (1)|<tuple|21.391|1725|Measure.tm>>
+    <associate|complex measure|<tuple|21.490|1793|Measure.tm>>
+    <associate|complex measure condition|<tuple|21.496|1796|Measure.tm>>
+    <associate|complex measure finite addivity|<tuple|21.494|1794|Measure.tm>>
     <associate|complex measure integral complex
-    function|<tuple|21.516|1812|Measure.tm>>
+    function|<tuple|21.516|1816|Measure.tm>>
     <associate|complex measure integral real
-    function|<tuple|21.514|1812|Measure.tm>>
-    <associate|complex measure properties|<tuple|21.495|1791|Measure.tm>>
+    function|<tuple|21.514|1816|Measure.tm>>
+    <associate|complex measure properties|<tuple|21.495|1795|Measure.tm>>
     <associate|complex measure real/imaginare
-    part|<tuple|21.492|1789|Measure.tm>>
-    <associate|complex measure variation|<tuple|21.498|1795|Measure.tm>>
+    part|<tuple|21.492|1793|Measure.tm>>
+    <associate|complex measure variation|<tuple|21.498|1799|Measure.tm>>
     <associate|complex measure variation is a
-    measure|<tuple|21.500|1795|Measure.tm>>
-    <associate|complex n\<less\>2^n|<tuple|10.58|333|Numbers.tm>>
+    measure|<tuple|21.500|1799|Measure.tm>>
+    <associate|complex n\<less\>2^n|<tuple|10.58|334|Numbers.tm>>
     <associate|complex n\<less\>m and 0\<less\>x\<less\>1 then
-    x^n\<less\>x^m|<tuple|10.63|334|Numbers.tm>>
+    x^n\<less\>x^m|<tuple|10.63|335|Numbers.tm>>
     <associate|complex n\<less\>m and 1\<less\>=x then
     x^n\<less\>x^m|<tuple|10.64|335|Numbers.tm>>
     <associate|complex norm|<tuple|10.85|344|Numbers.tm>>
     <associate|complex norm properties|<tuple|10.86|344|Numbers.tm>>
     <associate|complex notation|<tuple|10.3|306|Numbers.tm>>
-    <associate|complex notation (0)|<tuple|10.78|339|Numbers.tm>>
+    <associate|complex notation (0)|<tuple|10.78|340|Numbers.tm>>
     <associate|complex numbers|<tuple|10.1|304|Numbers.tm>>
     <associate|complex order isomorphisms|<tuple|10.9|310|Numbers.tm>>
     <associate|complex power|<tuple|10.49|330|Numbers.tm>>
-    <associate|complex power and inequality|<tuple|10.57|332|Numbers.tm>>
-    <associate|complex power is internal|<tuple|10.52|330|Numbers.tm>>
+    <associate|complex power and inequality|<tuple|10.57|333|Numbers.tm>>
+    <associate|complex power is internal|<tuple|10.52|331|Numbers.tm>>
     <associate|complex power of i|<tuple|10.82|341|Numbers.tm>>
-    <associate|complex power of inverse|<tuple|10.55|331|Numbers.tm>>
+    <associate|complex power of inverse|<tuple|10.55|332|Numbers.tm>>
     <associate|complex power properties|<tuple|10.56|332|Numbers.tm>>
     <associate|complex rational numbers specification|<tuple|10.6|309|Numbers.tm>>
     <associate|complex real imaginair|<tuple|10.80|340|Numbers.tm>>
-    <associate|complex real. imaginair properties|<tuple|10.81|340|Numbers.tm>>
+    <associate|complex real. imaginair properties|<tuple|10.81|341|Numbers.tm>>
     <associate|complex recursion|<tuple|10.38|325|Numbers.tm>>
     <associate|complex recursion iteration|<tuple|10.39|326|Numbers.tm>>
     <associate|complex recursion step|<tuple|10.40|327|Numbers.tm>>
-    <associate|complex recursion step (2)|<tuple|10.41|327|Numbers.tm>>
+    <associate|complex recursion step (2)|<tuple|10.41|328|Numbers.tm>>
     <associate|complex recursion step form
     finite|<tuple|10.42|328|Numbers.tm>>
     <associate|complex root is strictly increasing|<tuple|10.72|338|Numbers.tm>>
     <associate|complex sqrt x\<less\>sqrt x^2|<tuple|10.74|339|Numbers.tm>>
-    <associate|complex sqrt(0) and sqrt(1)|<tuple|10.70|337|Numbers.tm>>
+    <associate|complex sqrt(0) and sqrt(1)|<tuple|10.70|338|Numbers.tm>>
     <associate|complex square operator is a
-    bijection|<tuple|10.67|335|Numbers.tm>>
-    <associate|complex square root|<tuple|10.68|337|Numbers.tm>>
+    bijection|<tuple|10.67|336|Numbers.tm>>
+    <associate|complex square root|<tuple|10.68|338|Numbers.tm>>
     <associate|complex square root norm|<tuple|10.76|339|Numbers.tm>>
     <associate|complex square root of 2 is
     irational|<tuple|10.71|338|Numbers.tm>>
@@ -3622,7 +3679,7 @@
     (1)|<tuple|10.73|338|Numbers.tm>>
     <associate|complex sup(-S),inf(-S)|<tuple|10.21|314|Numbers.tm>>
     <associate|complex sup(S+T) and inf(S+T)|<tuple|10.23|316|Numbers.tm>>
-    <associate|complex sup(S+s) inf(T+t)|<tuple|10.24|316|Numbers.tm>>
+    <associate|complex sup(S+s) inf(T+t)|<tuple|10.24|317|Numbers.tm>>
     <associate|complex sup(a.x) inf(a.x)|<tuple|10.22|315|Numbers.tm>>
     <associate|complex x\<less\>x+1 and x-1\<less\>x|<tuple|10.15|313|Numbers.tm>>
     <associate|complex x\<less\>y=\<gtr\>x+1\<less\>=y|<tuple|10.28|318|Numbers.tm>>
@@ -3631,203 +3688,205 @@
     <associate|complex x^n\<gtr\>n if x\<gtr\>1
     (R)|<tuple|10.61|334|Numbers.tm>>
     <associate|complex {n,..,m}|<tuple|10.34|322|Numbers.tm>>
-    <associate|conjecture 16.245.136|<tuple|16.374|1175|Differentiation.tm>>
-    <associate|conjecture 16.246.136|<tuple|16.375|1176|Differentiation.tm>>
-    <associate|conjecture 16.247.136|<tuple|16.376|1178|Differentiation.tm>>
-    <associate|conjecture 16.248.136|<tuple|16.377|1178|Differentiation.tm>>
-    <associate|conjecture 16.252|<tuple|16.379|1183|Differentiation.tm>>
-    <associate|connected alternative definition|<tuple|14.461|888|Topology.tm>>
+    <associate|conjecture 16.245.136|<tuple|16.374|1177|Differentiation.tm>>
+    <associate|conjecture 16.246.136|<tuple|16.375|1178|Differentiation.tm>>
+    <associate|conjecture 16.247.136|<tuple|16.376|1180|Differentiation.tm>>
+    <associate|conjecture 16.248.136|<tuple|16.377|1180|Differentiation.tm>>
+    <associate|conjecture 16.252|<tuple|16.379|1185|Differentiation.tm>>
+    <associate|connected alternative definition|<tuple|14.461|890|Topology.tm>>
     <associate|connected closed interval is
-    connected|<tuple|14.465|890|Topology.tm>>
-    <associate|connected component|<tuple|14.469|892|Topology.tm>>
-    <associate|connected component is maximal|<tuple|14.470|893|Topology.tm>>
-    <associate|connected convex set|<tuple|14.474|894|Topology.tm>>
+    connected|<tuple|14.465|892|Topology.tm>>
+    <associate|connected component|<tuple|14.469|894|Topology.tm>>
+    <associate|connected component is maximal|<tuple|14.470|895|Topology.tm>>
+    <associate|connected convex set|<tuple|14.474|896|Topology.tm>>
     <associate|connected convex set are path
-    connected|<tuple|14.475|894|Topology.tm>>
-    <associate|connected disconnected space|<tuple|14.456|887|Topology.tm>>
-    <associate|connected generalized intervals|<tuple|14.466|891|Topology.tm>>
+    connected|<tuple|14.475|896|Topology.tm>>
+    <associate|connected disconnected space|<tuple|14.456|889|Topology.tm>>
+    <associate|connected generalized intervals|<tuple|14.466|893|Topology.tm>>
     <associate|connected image by a real continuous function of a closed
-    interval is a closed interval|<tuple|14.467|892|Topology.tm>>
+    interval is a closed interval|<tuple|14.467|894|Topology.tm>>
     <associate|connected image of a connected set by a continuous function is
-    connected|<tuple|14.464|889|Topology.tm>>
+    connected|<tuple|14.464|891|Topology.tm>>
     <associate|connected image of a path connected set by a continuous
-    function is path connected|<tuple|14.476|894|Topology.tm>>
+    function is path connected|<tuple|14.476|896|Topology.tm>>
     <associate|connected intermediate value
-    theorem|<tuple|14.468|892|Topology.tm>>
-    <associate|connected local connected|<tuple|14.481|898|Topology.tm>>
-    <associate|connected local path connected|<tuple|14.482|898|Topology.tm>>
-    <associate|connected path connected|<tuple|14.472|893|Topology.tm>>
-    <associate|connected path connected component|<tuple|14.479|897|Topology.tm>>
+    theorem|<tuple|14.468|894|Topology.tm>>
+    <associate|connected local connected|<tuple|14.481|900|Topology.tm>>
+    <associate|connected local path connected|<tuple|14.482|900|Topology.tm>>
+    <associate|connected path connected|<tuple|14.472|895|Topology.tm>>
+    <associate|connected path connected component|<tuple|14.479|899|Topology.tm>>
     <associate|connected path connected component is
-    maximal|<tuple|14.480|898|Topology.tm>>
+    maximal|<tuple|14.480|900|Topology.tm>>
     <associate|connected path connected spaces are connected
-    spaces|<tuple|14.473|893|Topology.tm>>
-    <associate|connected path connection|<tuple|14.471|893|Topology.tm>>
+    spaces|<tuple|14.473|895|Topology.tm>>
+    <associate|connected path connection|<tuple|14.471|895|Topology.tm>>
     <associate|connected properties of locally connected
-    spaces|<tuple|14.483|899|Topology.tm>>
-    <associate|connected set|<tuple|14.457|887|Topology.tm>>
-    <associate|connected set alternative|<tuple|14.458|887|Topology.tm>>
-    <associate|connected singleton is connected|<tuple|14.459|887|Topology.tm>>
-    <associate|connected space|<tuple|14.455|886|Topology.tm>>
+    spaces|<tuple|14.483|901|Topology.tm>>
+    <associate|connected set|<tuple|14.457|889|Topology.tm>>
+    <associate|connected set alternative|<tuple|14.458|889|Topology.tm>>
+    <associate|connected singleton is connected|<tuple|14.459|889|Topology.tm>>
+    <associate|connected space|<tuple|14.455|888|Topology.tm>>
     <associate|connected subset of disconnected
-    set|<tuple|14.462|888|Topology.tm>>
+    set|<tuple|14.462|890|Topology.tm>>
     <associate|connected union of connected
-    subsets|<tuple|14.463|888|Topology.tm>>
-    <associate|continuity 1/f is continuous|<tuple|14.171|751|Topology.tm>>
-    <associate|continuity 1/f^2 is continuous|<tuple|14.172|751|Topology.tm>>
-    <associate|continuity Id is a homeomorphism|<tuple|14.188|755|Topology.tm>>
-    <associate|continuity K^n|<tuple|14.230|776|Topology.tm>>
-    <associate|continuity K^n norm|<tuple|14.236|782|Topology.tm>>
+    subsets|<tuple|14.463|890|Topology.tm>>
+    <associate|continuity 1/f is continuous|<tuple|14.171|753|Topology.tm>>
+    <associate|continuity 1/f^2 is continuous|<tuple|14.172|753|Topology.tm>>
+    <associate|continuity Id is a homeomorphism|<tuple|14.188|757|Topology.tm>>
+    <associate|continuity K^n|<tuple|14.230|778|Topology.tm>>
+    <associate|continuity K^n norm|<tuple|14.236|784|Topology.tm>>
     <associate|continuity L(X,L(Y,Z)) is isometric with
-    L(X,Y;Z)|<tuple|14.239|784|Topology.tm>>
-    <associate|continuity L(X,Y) and sub space|<tuple|14.219|766|Topology.tm>>
+    L(X,Y;Z)|<tuple|14.239|786|Topology.tm>>
+    <associate|continuity L(X,Y) and sub space|<tuple|14.219|768|Topology.tm>>
     <associate|continuity L(X,Y) is a subspace of
-    Hom(X,Y)|<tuple|14.200|760|Topology.tm>>
-    <associate|continuity L^n(X;Y)|<tuple|14.235|782|Topology.tm>>
+    Hom(X,Y)|<tuple|14.200|762|Topology.tm>>
+    <associate|continuity L^n(X;Y)|<tuple|14.235|784|Topology.tm>>
     <associate|continuity L^n+1(X;Y) is isomorph with
-    L(X,L^n(X;Y))|<tuple|14.240|787|Topology.tm>>
-    <associate|continuity Lispschitz condition|<tuple|14.180|753|Topology.tm>>
+    L(X,L^n(X;Y))|<tuple|14.240|789|Topology.tm>>
+    <associate|continuity Lispschitz condition|<tuple|14.180|755|Topology.tm>>
     <associate|continuity Lispschitz implies uniform
-    continuity|<tuple|14.181|753|Topology.tm>>
-    <associate|continuity R and R^1 are homeomorphism|<tuple|14.189|755|Topology.tm>>
-    <associate|continuity Re, Img|<tuple|14.139|740|Topology.tm>>
+    continuity|<tuple|14.181|755|Topology.tm>>
+    <associate|continuity R and R^1 are homeomorphism|<tuple|14.189|757|Topology.tm>>
+    <associate|continuity Re, Img|<tuple|14.139|742|Topology.tm>>
     <associate|continuity [a,b] is homeomorph with
-    [c,d]|<tuple|14.477|894|Topology.tm>>
-    <associate|continuity and basis|<tuple|14.133|737|Topology.tm>>
+    [c,d]|<tuple|14.477|896|Topology.tm>>
+    <associate|continuity and basis|<tuple|14.133|739|Topology.tm>>
     <associate|continuity and subspace topology
-    (1)|<tuple|14.146|742|Topology.tm>>
+    (1)|<tuple|14.146|743|Topology.tm>>
     <associate|continuity and subspace topology
-    (2)|<tuple|14.152|743|Topology.tm>>
+    (2)|<tuple|14.152|745|Topology.tm>>
     <associate|continuity and subspace topology
-    (3)|<tuple|14.149|742|Topology.tm>>
+    (3)|<tuple|14.149|744|Topology.tm>>
     <associate|continuity and subspace topology
-    (4)|<tuple|14.145|741|Topology.tm>>
+    (4)|<tuple|14.145|743|Topology.tm>>
     <associate|continuity and subspace topology
-    (5)|<tuple|14.147|742|Topology.tm>>
+    (5)|<tuple|14.147|744|Topology.tm>>
     <associate|continuity and subspace topology
-    (6)|<tuple|14.150|742|Topology.tm>>
+    (6)|<tuple|14.150|744|Topology.tm>>
     <associate|continuity and subspace topology
-    (7)|<tuple|14.153|743|Topology.tm>>
-    <associate|continuity at a point|<tuple|14.130|737|Topology.tm>>
-    <associate|continuity composition|<tuple|14.158|745|Topology.tm>>
-    <associate|continuity composition (1)|<tuple|14.159|745|Topology.tm>>
-    <associate|continuity composition is multilinear|<tuple|14.238|783|Topology.tm>>
+    (7)|<tuple|14.153|745|Topology.tm>>
+    <associate|continuity at a point|<tuple|14.130|739|Topology.tm>>
+    <associate|continuity composition|<tuple|14.158|747|Topology.tm>>
+    <associate|continuity composition (1)|<tuple|14.159|747|Topology.tm>>
+    <associate|continuity composition is multilinear|<tuple|14.238|785|Topology.tm>>
     <associate|continuity composition of continuous linear
-    mapping|<tuple|14.218|766|Topology.tm>>
+    mapping|<tuple|14.218|768|Topology.tm>>
     <associate|continuity composition of multilinear and linear
-    mapping|<tuple|14.237|782|Topology.tm>>
-    <associate|continuity constant function|<tuple|14.142|741|Topology.tm>>
-    <associate|continuity continuous function|<tuple|14.140|740|Topology.tm>>
+    mapping|<tuple|14.237|784|Topology.tm>>
+    <associate|continuity constant function|<tuple|14.142|743|Topology.tm>>
+    <associate|continuity continuous function|<tuple|14.140|742|Topology.tm>>
     <associate|continuity continuous function
-    (1)|<tuple|14.141|740|Topology.tm>>
+    (1)|<tuple|14.141|742|Topology.tm>>
     <associate|continuity distance function is
-    Lipschitz|<tuple|14.185|754|Topology.tm>>
-    <associate|continuity equivalences|<tuple|14.154|743|Topology.tm>>
-    <associate|continuity f(x)=a.x+b|<tuple|14.137|739|Topology.tm>>
+    Lipschitz|<tuple|14.185|756|Topology.tm>>
+    <associate|continuity equivalences|<tuple|14.154|745|Topology.tm>>
+    <associate|continuity f(x)=a.x+b|<tuple|14.137|741|Topology.tm>>
     <associate|continuity function partial
-    application|<tuple|14.162|747|Topology.tm>>
+    application|<tuple|14.162|749|Topology.tm>>
     <associate|continuity homemorphism between
-    K|<tuple|14.205|761|Topology.tm>>
+    K|<tuple|14.205|763|Topology.tm>>
     <associate|continuity homemorphism between powers of
-    R|<tuple|14.207|762|Topology.tm>>
-    <associate|continuity homeomorphism|<tuple|14.186|754|Topology.tm>>
-    <associate|continuity homeomorphism (1)|<tuple|14.187|754|Topology.tm>>
+    R|<tuple|14.207|764|Topology.tm>>
+    <associate|continuity homeomorphism|<tuple|14.186|756|Topology.tm>>
+    <associate|continuity homeomorphism (1)|<tuple|14.187|756|Topology.tm>>
     <associate|continuity homeomorphism and
-    closure|<tuple|14.191|756|Topology.tm>>
+    closure|<tuple|14.191|758|Topology.tm>>
     <associate|continuity homeomorphism and
-    restriction|<tuple|14.193|756|Topology.tm>>
+    restriction|<tuple|14.193|758|Topology.tm>>
+    <associate|continuity homeomorphism and restriction
+    (1)|<tuple|23.1|1935|Manifold.tm>>
     <associate|continuity homeomorphism between K^n and finite dimensional
-    space|<tuple|14.197|759|Topology.tm>>
-    <associate|continuity homeomorphism composition|<tuple|14.192|756|Topology.tm>>
+    space|<tuple|14.197|761|Topology.tm>>
+    <associate|continuity homeomorphism composition|<tuple|14.192|758|Topology.tm>>
     <associate|continuity homeomorphisms preserves topological
-    properties|<tuple|14.263|796|Topology.tm>>
-    <associate|continuity identity function|<tuple|14.143|741|Topology.tm>>
+    properties|<tuple|14.263|798|Topology.tm>>
+    <associate|continuity identity function|<tuple|14.143|743|Topology.tm>>
     <associate|continuity identity function
-    norm|<tuple|14.215|765|Topology.tm>>
+    norm|<tuple|14.215|767|Topology.tm>>
     <associate|continuity identity map is linear and
-    continuous|<tuple|14.199|760|Topology.tm>>
-    <associate|continuity in a metric space|<tuple|14.134|738|Topology.tm>>
-    <associate|continuity in a normed space|<tuple|14.135|738|Topology.tm>>
-    <associate|continuity in normed subspace|<tuple|14.136|739|Topology.tm>>
-    <associate|continuity induced topology|<tuple|14.195|757|Topology.tm>>
+    continuous|<tuple|14.199|762|Topology.tm>>
+    <associate|continuity in a metric space|<tuple|14.134|740|Topology.tm>>
+    <associate|continuity in a normed space|<tuple|14.135|740|Topology.tm>>
+    <associate|continuity in normed subspace|<tuple|14.136|741|Topology.tm>>
+    <associate|continuity induced topology|<tuple|14.195|759|Topology.tm>>
     <associate|continuity inverse induced
-    topology|<tuple|14.196|758|Topology.tm>>
-    <associate|continuity inverse of a homeomorphism|<tuple|14.190|756|Topology.tm>>
-    <associate|continuity isometry is a homeomorphism|<tuple|14.194|757|Topology.tm>>
+    topology|<tuple|14.196|760|Topology.tm>>
+    <associate|continuity inverse of a homeomorphism|<tuple|14.190|758|Topology.tm>>
+    <associate|continuity isometry is a homeomorphism|<tuple|14.194|759|Topology.tm>>
     <associate|continuity limit of composition of linear
-    maps|<tuple|16.345|1152|Differentiation.tm>>
-    <associate|continuity linear mapping (1)|<tuple|14.201|760|Topology.tm>>
+    maps|<tuple|16.345|1155|Differentiation.tm>>
+    <associate|continuity linear mapping (1)|<tuple|14.201|762|Topology.tm>>
     <associate|continuity linear mapping between
-    K|<tuple|14.204|761|Topology.tm>>
+    K|<tuple|14.204|763|Topology.tm>>
     <associate|continuity linear mapping between
-    R^n|<tuple|14.206|761|Topology.tm>>
+    R^n|<tuple|14.206|763|Topology.tm>>
     <associate|continuity multilinear mapping
-    (1)|<tuple|14.228|774|Topology.tm>>
+    (1)|<tuple|14.228|776|Topology.tm>>
     <associate|continuity multilinear mapping (2)
-    norm|<tuple|14.232|778|Topology.tm>>
+    norm|<tuple|14.232|780|Topology.tm>>
     <associate|continuity multilinear mappings vector
-    space|<tuple|14.231|777|Topology.tm>>
-    <associate|continuity norm L(x)=a.x|<tuple|14.216|765|Topology.tm>>
-    <associate|continuity norm is continuous|<tuple|14.173|751|Topology.tm>>
+    space|<tuple|14.231|779|Topology.tm>>
+    <associate|continuity norm L(x)=a.x|<tuple|14.216|767|Topology.tm>>
+    <associate|continuity norm is continuous|<tuple|14.173|753|Topology.tm>>
     <associate|continuity norm is uniform
-    continuous|<tuple|14.177|752|Topology.tm>>
+    continuous|<tuple|14.177|754|Topology.tm>>
     <associate|continuity norm of continuous linear mapping
-    (1)|<tuple|14.208|762|Topology.tm>>
+    (1)|<tuple|14.208|764|Topology.tm>>
     <associate|continuity norm of projection
-    operator|<tuple|14.217|766|Topology.tm>>
-    <associate|continuity norm on L(X,Y)|<tuple|14.212|765|Topology.tm>>
+    operator|<tuple|14.217|768|Topology.tm>>
+    <associate|continuity norm on L(X,Y)|<tuple|14.212|767|Topology.tm>>
     <associate|continuity of finite sum of continuous
-    functions|<tuple|14.166|749|Topology.tm>>
-    <associate|continuity of power function|<tuple|14.170|751|Topology.tm>>
-    <associate|continuity of sum|<tuple|14.179|753|Topology.tm>>
-    <associate|continuity of sum (1)|<tuple|14.182|753|Topology.tm>>
+    functions|<tuple|14.166|751|Topology.tm>>
+    <associate|continuity of power function|<tuple|14.170|753|Topology.tm>>
+    <associate|continuity of sum|<tuple|14.179|755|Topology.tm>>
+    <associate|continuity of sum (1)|<tuple|14.182|755|Topology.tm>>
     <associate|continuity of sum of continuous
-    functions|<tuple|14.165|748|Topology.tm>>
-    <associate|continuity on a open set|<tuple|14.151|742|Topology.tm>>
-    <associate|continuity on a set|<tuple|14.132|737|Topology.tm>>
+    functions|<tuple|14.165|750|Topology.tm>>
+    <associate|continuity on a open set|<tuple|14.151|744|Topology.tm>>
+    <associate|continuity on a set|<tuple|14.132|739|Topology.tm>>
     <associate|continuity on a set and sub-space
-    topology|<tuple|14.148|742|Topology.tm>>
-    <associate|continuity open function|<tuple|14.157|744|Topology.tm>>
-    <associate|continuity open linear mapping|<tuple|14.220|767|Topology.tm>>
-    <associate|continuity operator norm|<tuple|14.209|763|Topology.tm>>
-    <associate|continuity operator norm (1)|<tuple|14.210|763|Topology.tm>>
-    <associate|continuity operator norm (2)|<tuple|14.211|764|Topology.tm>>
+    topology|<tuple|14.148|744|Topology.tm>>
+    <associate|continuity open function|<tuple|14.157|746|Topology.tm>>
+    <associate|continuity open linear mapping|<tuple|14.220|769|Topology.tm>>
+    <associate|continuity operator norm|<tuple|14.209|765|Topology.tm>>
+    <associate|continuity operator norm (1)|<tuple|14.210|765|Topology.tm>>
+    <associate|continuity operator norm (2)|<tuple|14.211|766|Topology.tm>>
     <associate|continuity operator norm of multilinear
-    mappings|<tuple|14.233|779|Topology.tm>>
+    mappings|<tuple|14.233|781|Topology.tm>>
     <associate|continuity operator norm of multilinear mappings
-    (1)|<tuple|14.234|779|Topology.tm>>
-    <associate|continuity pasting lemma|<tuple|14.155|744|Topology.tm>>
+    (1)|<tuple|14.234|781|Topology.tm>>
+    <associate|continuity pasting lemma|<tuple|14.155|746|Topology.tm>>
     <associate|continuity power of continuous
-    functions|<tuple|14.169|750|Topology.tm>>
+    functions|<tuple|14.169|752|Topology.tm>>
     <associate|continuity product and continuous
-    functions|<tuple|14.161|746|Topology.tm>>
+    functions|<tuple|14.161|748|Topology.tm>>
     <associate|continuity product of continuous
-    functions|<tuple|14.167|750|Topology.tm>>
+    functions|<tuple|14.167|752|Topology.tm>>
     <associate|continuity projection map is open and
-    continuous|<tuple|14.160|746|Topology.tm>>
+    continuous|<tuple|14.160|748|Topology.tm>>
     <associate|continuity real and complex
-    part|<tuple|14.178|753|Topology.tm>>
-    <associate|continuity scalar product|<tuple|14.163|748|Topology.tm>>
-    <associate|continuity scalar product (1)|<tuple|14.164|748|Topology.tm>>
-    <associate|continuity translation function|<tuple|14.144|741|Topology.tm>>
-    <associate|continuity uniform continuity|<tuple|14.174|752|Topology.tm>>
+    part|<tuple|14.178|755|Topology.tm>>
+    <associate|continuity scalar product|<tuple|14.163|750|Topology.tm>>
+    <associate|continuity scalar product (1)|<tuple|14.164|750|Topology.tm>>
+    <associate|continuity translation function|<tuple|14.144|743|Topology.tm>>
+    <associate|continuity uniform continuity|<tuple|14.174|754|Topology.tm>>
     <associate|continuity uniform continuity
-    (1)|<tuple|14.175|752|Topology.tm>>
+    (1)|<tuple|14.175|754|Topology.tm>>
     <associate|continuity universal continuity implies
-    continuity|<tuple|14.176|752|Topology.tm>>
-    <associate|convention 16.161|<tuple|16.160|1003|Differentiation.tm>>
+    continuity|<tuple|14.176|754|Topology.tm>>
+    <associate|convention 16.161|<tuple|16.160|1006|Differentiation.tm>>
     <associate|convergence of a function to a
-    point|<tuple|16.3|925|Differentiation.tm>>
-    <associate|corollary 16.50.192|<tuple|16.125|987|Differentiation.tm>>
-    <associate|corollary 20.111.218|<tuple|21.12|1476|Measure.tm>>
-    <associate|corollary 21.533.285|<tuple|21.577|1868|Measure.tm>>
+    point|<tuple|16.3|927|Differentiation.tm>>
+    <associate|corollary 16.50.192|<tuple|16.125|989|Differentiation.tm>>
+    <associate|corollary 20.111.218|<tuple|21.12|1478|Measure.tm>>
+    <associate|corollary 21.533.285|<tuple|21.577|1871|Measure.tm>>
     <associate|countable AUB and AxB|<tuple|6.81|214|NaturalNumbers.tm>>
     <associate|countable product of a finite family of countable sets is
-    countable (2)|<tuple|6.83|214|NaturalNumbers.tm>>
+    countable (2)|<tuple|6.83|215|NaturalNumbers.tm>>
     <associate|countable product of finite family of countable sets is
     countable|<tuple|6.82|214|NaturalNumbers.tm>>
     <associate|countable set|<tuple|6.25|194|NaturalNumbers.tm>>
-    <associate|countable set conditions (1)|<tuple|6.75|211|NaturalNumbers.tm>>
+    <associate|countable set conditions (1)|<tuple|6.75|212|NaturalNumbers.tm>>
     <associate|countable subset of countable set is
     countable|<tuple|6.71|211|NaturalNumbers.tm>>
     <associate|countable subset of denumerable set is
@@ -3838,7 +3897,7 @@
     denumerable|<tuple|6.77|213|NaturalNumbers.tm>>
     <associate|countable union of finite family of countable sets is
     countable|<tuple|6.76|212|NaturalNumbers.tm>>
-    <associate|definition 14.414.294|<tuple|14.222|770|Topology.tm>>
+    <associate|definition 14.414.294|<tuple|14.222|772|Topology.tm>>
     <associate|definition by recursion (1)|<tuple|5.89|186|NaturalNumbers.tm>>
     <associate|definition by recursion (2)|<tuple|5.90|186|NaturalNumbers.tm>>
     <associate|denumerable every subset is finite
@@ -3850,7 +3909,7 @@
     <associate|denumerable product of denumerable sets is
     denumerable|<tuple|6.63|209|NaturalNumbers.tm>>
     <associate|denumerable product of finite family of denumerable sets is
-    denumerable|<tuple|6.66|209|NaturalNumbers.tm>>
+    denumerable|<tuple|6.66|210|NaturalNumbers.tm>>
     <associate|denumerable product of finite family of denumerable sets is
     denumerable (1)|<tuple|6.67|210|NaturalNumbers.tm>>
     <associate|denumerable product of finite set and a denumerable set is
@@ -3861,426 +3920,426 @@
     <associate|denumerable sets are infinite|<tuple|6.30|195|NaturalNumbers.tm>>
     <associate|denumerable subsets of N_0|<tuple|6.59|207|NaturalNumbers.tm>>
     <associate|denumerable union of a denumerable family of denumerable sets
-    is denumerable|<tuple|6.69|210|NaturalNumbers.tm>>
+    is denumerable|<tuple|6.69|211|NaturalNumbers.tm>>
     <associate|denumerable union of a finite family of denumerable sets is
     denumerable|<tuple|6.68|210|NaturalNumbers.tm>>
     <associate|denumerable union of pairwise disjoint non empty countable
     sets if denumerable|<tuple|6.79|213|NaturalNumbers.tm>>
-    <associate|denumerable union properties|<tuple|21.13|1477|Measure.tm>>
+    <associate|denumerable union properties|<tuple|21.13|1479|Measure.tm>>
     <associate|denumerable with one less element|<tuple|6.27|194|NaturalNumbers.tm>>
-    <associate|determinant (y,(x..))|<tuple|11.308|520|LinearAlgebra.tm>>
-    <associate|determinant (y,x1,..,xi-1...)|<tuple|11.305|518|LinearAlgebra.tm>>
-    <associate|determinant adjoint|<tuple|11.323|554|LinearAlgebra.tm>>
+    <associate|determinant (y,(x..))|<tuple|11.308|522|LinearAlgebra.tm>>
+    <associate|determinant (y,x1,..,xi-1...)|<tuple|11.305|521|LinearAlgebra.tm>>
+    <associate|determinant adjoint|<tuple|11.323|557|LinearAlgebra.tm>>
     <associate|determinant adjoint in a one dimensional
-    space|<tuple|11.324|554|LinearAlgebra.tm>>
-    <associate|determinant adjoint properties|<tuple|11.325|555|LinearAlgebra.tm>>
+    space|<tuple|11.324|557|LinearAlgebra.tm>>
+    <associate|determinant adjoint properties|<tuple|11.325|558|LinearAlgebra.tm>>
     <associate|determinant construct of skew symmetric
-    mapping|<tuple|11.292|507|LinearAlgebra.tm>>
-    <associate|determinant definition|<tuple|11.314|534|LinearAlgebra.tm>>
-    <associate|determinant definition (condition)|<tuple|11.313|534|LinearAlgebra.tm>>
-    <associate|determinant definition alternative|<tuple|11.315|535|LinearAlgebra.tm>>
-    <associate|determinant delta upperscore|<tuple|11.320|537|LinearAlgebra.tm>>
+    mapping|<tuple|11.292|509|LinearAlgebra.tm>>
+    <associate|determinant definition|<tuple|11.314|537|LinearAlgebra.tm>>
+    <associate|determinant definition (condition)|<tuple|11.313|536|LinearAlgebra.tm>>
+    <associate|determinant definition alternative|<tuple|11.315|537|LinearAlgebra.tm>>
+    <associate|determinant delta upperscore|<tuple|11.320|540|LinearAlgebra.tm>>
     <associate|determinant delta upperscore
-    property|<tuple|11.322|542|LinearAlgebra.tm>>
-    <associate|determinant det(L) properties|<tuple|11.318|535|LinearAlgebra.tm>>
-    <associate|determinant determinant insert|<tuple|11.306|519|LinearAlgebra.tm>>
-    <associate|determinant determinant underscore|<tuple|11.305|518|LinearAlgebra.tm>>
+    property|<tuple|11.322|545|LinearAlgebra.tm>>
+    <associate|determinant det(L) properties|<tuple|11.318|538|LinearAlgebra.tm>>
+    <associate|determinant determinant insert|<tuple|11.306|521|LinearAlgebra.tm>>
+    <associate|determinant determinant underscore|<tuple|11.305|521|LinearAlgebra.tm>>
     <associate|determinant determinant underscore
-    (1)|<tuple|11.307|520|LinearAlgebra.tm>>
+    (1)|<tuple|11.307|522|LinearAlgebra.tm>>
     <associate|determinant determinant underscore
-    equivalence|<tuple|11.309|524|LinearAlgebra.tm>>
-    <associate|determinant finite composition|<tuple|11.319|537|LinearAlgebra.tm>>
+    equivalence|<tuple|11.309|526|LinearAlgebra.tm>>
+    <associate|determinant finite composition|<tuple|11.319|540|LinearAlgebra.tm>>
     <associate|determinant function and linear
-    mapping|<tuple|11.310|533|LinearAlgebra.tm>>
+    mapping|<tuple|11.310|535|LinearAlgebra.tm>>
     <associate|determinant function and linear mapping
-    (1)|<tuple|11.311|533|LinearAlgebra.tm>>
-    <associate|determinant identity function|<tuple|11.316|535|LinearAlgebra.tm>>
+    (1)|<tuple|11.311|535|LinearAlgebra.tm>>
+    <associate|determinant identity function|<tuple|11.316|537|LinearAlgebra.tm>>
     <associate|determinant in one dimensional
-    space|<tuple|11.317|535|LinearAlgebra.tm>>
+    space|<tuple|11.317|538|LinearAlgebra.tm>>
     <associate|determinant inverse of linear
-    mapping|<tuple|11.326|556|LinearAlgebra.tm>>
-    <associate|determinant lemma 11.261|<tuple|11.321|538|LinearAlgebra.tm>>
-    <associate|determinant mapping|<tuple|11.300|513|LinearAlgebra.tm>>
+    mapping|<tuple|11.326|559|LinearAlgebra.tm>>
+    <associate|determinant lemma 11.261|<tuple|11.321|541|LinearAlgebra.tm>>
+    <associate|determinant mapping|<tuple|11.300|515|LinearAlgebra.tm>>
     <associate|determinant mapping existence of non
-    trivial|<tuple|11.302|514|LinearAlgebra.tm>>
+    trivial|<tuple|11.302|516|LinearAlgebra.tm>>
     <associate|determinant non zero determinant mappings are multiples of
-    each other|<tuple|11.304|518|LinearAlgebra.tm>>
+    each other|<tuple|11.304|520|LinearAlgebra.tm>>
     <associate|determinant of a matrix with unit
-    cross|<tuple|11.379|589|LinearAlgebra.tm>>
+    cross|<tuple|11.379|592|LinearAlgebra.tm>>
     <associate|determinant of matrix and linear
-    transformation|<tuple|11.362|577|LinearAlgebra.tm>>
+    transformation|<tuple|11.362|580|LinearAlgebra.tm>>
     <associate|determinant permutation applied on n-linear
-    function|<tuple|11.290|505|LinearAlgebra.tm>>
+    function|<tuple|11.290|508|LinearAlgebra.tm>>
     <associate|determinant skew symetric functions and determinant
-    function|<tuple|11.303|517|LinearAlgebra.tm>>
+    function|<tuple|11.303|519|LinearAlgebra.tm>>
     <associate|determinant skew symmetric mappings is only determined by
-    values on the basis (1)|<tuple|11.298|512|LinearAlgebra.tm>>
+    values on the basis (1)|<tuple|11.298|514|LinearAlgebra.tm>>
     <associate|determinant skew symmetric mappings is only determined by
-    values on the basis (2)|<tuple|11.299|512|LinearAlgebra.tm>>
-    <associate|determinant skew-symmetric|<tuple|11.288|505|LinearAlgebra.tm>>
+    values on the basis (2)|<tuple|11.299|515|LinearAlgebra.tm>>
+    <associate|determinant skew-symmetric|<tuple|11.288|507|LinearAlgebra.tm>>
     <associate|determinant skew-symmetric
-    condition|<tuple|11.294|507|LinearAlgebra.tm>>
+    condition|<tuple|11.294|510|LinearAlgebra.tm>>
     <associate|determinant skew-symmetric condition
-    (1)|<tuple|11.295|510|LinearAlgebra.tm>>
+    (1)|<tuple|11.295|512|LinearAlgebra.tm>>
     <associate|determinant skew-symmetric mapping and
-    basis|<tuple|11.297|511|LinearAlgebra.tm>>
+    basis|<tuple|11.297|513|LinearAlgebra.tm>>
     <associate|determinant skew-symmetric property
-    (1)|<tuple|11.296|510|LinearAlgebra.tm>>
+    (1)|<tuple|11.296|512|LinearAlgebra.tm>>
     <associate|determinant skew-symmetric/symmetric n-linear
-    function|<tuple|11.289|505|LinearAlgebra.tm>>
-    <associate|determinant symmetric|<tuple|11.287|505|LinearAlgebra.tm>>
-    <associate|diff (f+g)'=f'+g'|<tuple|16.44|940|Differentiation.tm>>
+    function|<tuple|11.289|507|LinearAlgebra.tm>>
+    <associate|determinant symmetric|<tuple|11.287|507|LinearAlgebra.tm>>
+    <associate|diff (f+g)'=f'+g'|<tuple|16.44|942|Differentiation.tm>>
     <associate|diff 1/t is infinite times
-    differentiable|<tuple|16.205|1034|Differentiation.tm>>
-    <associate|diff Bx(x,d)|<tuple|16.19|931|Differentiation.tm>>
-    <associate|diff C-infinity condition|<tuple|16.173|1009|Differentiation.tm>>
-    <associate|diff C-infinity condition (1)|<tuple|16.172|1008|Differentiation.tm>>
-    <associate|diff C^(n+m)|<tuple|16.193|1022|Differentiation.tm>>
-    <associate|diff C^(n+m) (1)|<tuple|16.192|1022|Differentiation.tm>>
-    <associate|diff C^1 and derivatives|<tuple|16.177|1011|Differentiation.tm>>
-    <associate|diff C^1 equivalence (1)|<tuple|16.167|1005|Differentiation.tm>>
-    <associate|diff C^n and C^m|<tuple|16.175|1010|Differentiation.tm>>
-    <associate|diff C^n and C^m (1)|<tuple|16.174|1009|Differentiation.tm>>
-    <associate|diff Frechet approximation|<tuple|16.55|946|Differentiation.tm>>
+    differentiable|<tuple|16.205|1037|Differentiation.tm>>
+    <associate|diff Bx(x,d)|<tuple|16.19|933|Differentiation.tm>>
+    <associate|diff C-infinity condition|<tuple|16.173|1012|Differentiation.tm>>
+    <associate|diff C-infinity condition (1)|<tuple|16.172|1011|Differentiation.tm>>
+    <associate|diff C^(n+m)|<tuple|16.193|1025|Differentiation.tm>>
+    <associate|diff C^(n+m) (1)|<tuple|16.192|1025|Differentiation.tm>>
+    <associate|diff C^1 and derivatives|<tuple|16.177|1014|Differentiation.tm>>
+    <associate|diff C^1 equivalence (1)|<tuple|16.167|1008|Differentiation.tm>>
+    <associate|diff C^n and C^m|<tuple|16.175|1013|Differentiation.tm>>
+    <associate|diff C^n and C^m (1)|<tuple|16.174|1012|Differentiation.tm>>
+    <associate|diff Frechet approximation|<tuple|16.55|948|Differentiation.tm>>
     <associate|diff Frechet differentation implies partial differentiability
-    |<tuple|16.95|967|Differentiation.tm>>
-    <associate|diff GL(X) is a group|<tuple|16.344|1152|Differentiation.tm>>
-    <associate|diff H^n properties|<tuple|16.348|1153|Differentiation.tm>>
+    |<tuple|16.95|969|Differentiation.tm>>
+    <associate|diff GL(X) is a group|<tuple|16.344|1155|Differentiation.tm>>
+    <associate|diff H^n properties|<tuple|16.348|1156|Differentiation.tm>>
     <associate|diff I+H has inverse if norm of H is less then
-    1|<tuple|16.352|1160|Differentiation.tm>>
-    <associate|diff Jacobian matrix|<tuple|16.115|977|Differentiation.tm>>
-    <associate|diff L(x1:..:xn) (1)|<tuple|16.276|1097|Differentiation.tm>>
-    <associate|diff L(x1:..xn)|<tuple|16.126|987|Differentiation.tm>>
+    1|<tuple|16.352|1163|Differentiation.tm>>
+    <associate|diff Jacobian matrix|<tuple|16.115|980|Differentiation.tm>>
+    <associate|diff L(x1:..:xn) (1)|<tuple|16.276|1100|Differentiation.tm>>
+    <associate|diff L(x1:..xn)|<tuple|16.126|990|Differentiation.tm>>
     <associate|diff L(x1:..xn)=L(1:..:1).
-    product|<tuple|16.130|988|Differentiation.tm>>
-    <associate|diff L_n(X;Y)|<tuple|16.122|986|Differentiation.tm>>
-    <associate|diff L_n(x1,..,xn;Y)|<tuple|16.271|1096|Differentiation.tm>>
-    <associate|diff Lagrange theorem|<tuple|16.229|1061|Differentiation.tm>>
-    <associate|diff Lagrange theorem (1)|<tuple|16.231|1062|Differentiation.tm>>
-    <associate|diff Rolle's theorem|<tuple|16.227|1060|Differentiation.tm>>
-    <associate|diff Taylor I|<tuple|16.385|1198|Differentiation.tm>>
-    <associate|diff Taylor I.1|<tuple|16.387|1202|Differentiation.tm>>
-    <associate|diff Taylor I.2|<tuple|16.390|1202|Differentiation.tm>>
-    <associate|diff Taylor I.3|<tuple|16.394|1203|Differentiation.tm>>
-    <associate|diff Taylor I.4|<tuple|16.401|1213|Differentiation.tm>>
-    <associate|diff Taylor II|<tuple|16.404|1216|Differentiation.tm>>
-    <associate|diff Taylor II.1|<tuple|16.412|1223|Differentiation.tm>>
-    <associate|diff Taylor II.2|<tuple|16.413|1225|Differentiation.tm>>
-    <associate|diff Taylor III|<tuple|16.416|1229|Differentiation.tm>>
-    <associate|diff Taylor series (1))|<tuple|16.419|1230|Differentiation.tm>>
-    <associate|diff Taylor series (IV)|<tuple|16.421|1233|Differentiation.tm>>
-    <associate|diff Ux|<tuple|16.14|931|Differentiation.tm>>
-    <associate|diff Ux is open if U is open|<tuple|16.18|931|Differentiation.tm>>
-    <associate|diff Ux=-x+U=U-x|<tuple|16.17|931|Differentiation.tm>>
-    <associate|diff balls are convex|<tuple|16.243|1073|Differentiation.tm>>
-    <associate|diff bilinear functions|<tuple|16.116|979|Differentiation.tm>>
+    product|<tuple|16.130|991|Differentiation.tm>>
+    <associate|diff L_n(X;Y)|<tuple|16.122|989|Differentiation.tm>>
+    <associate|diff L_n(x1,..,xn;Y)|<tuple|16.271|1099|Differentiation.tm>>
+    <associate|diff Lagrange theorem|<tuple|16.229|1064|Differentiation.tm>>
+    <associate|diff Lagrange theorem (1)|<tuple|16.231|1065|Differentiation.tm>>
+    <associate|diff Rolle's theorem|<tuple|16.227|1063|Differentiation.tm>>
+    <associate|diff Taylor I|<tuple|16.385|1200|Differentiation.tm>>
+    <associate|diff Taylor I.1|<tuple|16.387|1204|Differentiation.tm>>
+    <associate|diff Taylor I.2|<tuple|16.390|1204|Differentiation.tm>>
+    <associate|diff Taylor I.3|<tuple|16.394|1205|Differentiation.tm>>
+    <associate|diff Taylor I.4|<tuple|16.401|1215|Differentiation.tm>>
+    <associate|diff Taylor II|<tuple|16.404|1218|Differentiation.tm>>
+    <associate|diff Taylor II.1|<tuple|16.412|1225|Differentiation.tm>>
+    <associate|diff Taylor II.2|<tuple|16.413|1227|Differentiation.tm>>
+    <associate|diff Taylor III|<tuple|16.416|1231|Differentiation.tm>>
+    <associate|diff Taylor series (1))|<tuple|16.419|1232|Differentiation.tm>>
+    <associate|diff Taylor series (IV)|<tuple|16.421|1235|Differentiation.tm>>
+    <associate|diff Ux|<tuple|16.14|933|Differentiation.tm>>
+    <associate|diff Ux is open if U is open|<tuple|16.18|933|Differentiation.tm>>
+    <associate|diff Ux=-x+U=U-x|<tuple|16.17|933|Differentiation.tm>>
+    <associate|diff balls are convex|<tuple|16.243|1076|Differentiation.tm>>
+    <associate|diff bilinear functions|<tuple|16.116|982|Differentiation.tm>>
     <associate|diff bilinear mappings are infinite times
-    differentiable|<tuple|16.206|1035|Differentiation.tm>>
-    <associate|diff calculus derivate|<tuple|16.24|932|Differentiation.tm>>
-    <associate|diff calculus derivate (1)|<tuple|16.22|932|Differentiation.tm>>
-    <associate|diff calculus derivate (2)|<tuple|16.26|933|Differentiation.tm>>
-    <associate|diff chain rule|<tuple|16.79|959|Differentiation.tm>>
+    differentiable|<tuple|16.206|1038|Differentiation.tm>>
+    <associate|diff calculus derivate|<tuple|16.24|934|Differentiation.tm>>
+    <associate|diff calculus derivate (1)|<tuple|16.22|934|Differentiation.tm>>
+    <associate|diff calculus derivate (2)|<tuple|16.26|935|Differentiation.tm>>
+    <associate|diff chain rule|<tuple|16.79|961|Differentiation.tm>>
     <associate|diff chain rule and partial
-    differential|<tuple|16.99|970|Differentiation.tm>>
-    <associate|diff chain rule calculus|<tuple|16.80|962|Differentiation.tm>>
-    <associate|diff chain rule higher order|<tuple|16.216|1046|Differentiation.tm>>
+    differential|<tuple|16.99|973|Differentiation.tm>>
+    <associate|diff chain rule calculus|<tuple|16.80|964|Differentiation.tm>>
+    <associate|diff chain rule higher order|<tuple|16.216|1049|Differentiation.tm>>
     <associate|diff chain rule higher order
-    class|<tuple|16.217|1048|Differentiation.tm>>
-    <associate|diff class C^@@ at a point|<tuple|16.162|1003|Differentiation.tm>>
+    class|<tuple|16.217|1051|Differentiation.tm>>
+    <associate|diff class C^@@ at a point|<tuple|16.162|1006|Differentiation.tm>>
     <associate|diff class C^m is equivalent with continuous partial
-    differentials|<tuple|16.318|1137|Differentiation.tm>>
-    <associate|diff class C^n (2)|<tuple|16.166|1004|Differentiation.tm>>
-    <associate|diff class C^n (domain)|<tuple|16.165|1004|Differentiation.tm>>
-    <associate|diff class C^n at a point|<tuple|16.161|1003|Differentiation.tm>>
+    differentials|<tuple|16.318|1140|Differentiation.tm>>
+    <associate|diff class C^n (2)|<tuple|16.166|1007|Differentiation.tm>>
+    <associate|diff class C^n (domain)|<tuple|16.165|1007|Differentiation.tm>>
+    <associate|diff class C^n at a point|<tuple|16.161|1006|Differentiation.tm>>
     <associate|diff class C^n is equivalent with continuous
-    derivatives|<tuple|16.332|1148|Differentiation.tm>>
-    <associate|diff class C^n on a open set|<tuple|16.163|1004|Differentiation.tm>>
+    derivatives|<tuple|16.332|1151|Differentiation.tm>>
+    <associate|diff class C^n on a open set|<tuple|16.163|1007|Differentiation.tm>>
     <associate|diff class C^n on a open set
-    (1)|<tuple|16.164|1004|Differentiation.tm>>
-    <associate|diff class C^n sub-sets|<tuple|16.171|1008|Differentiation.tm>>
+    (1)|<tuple|16.164|1007|Differentiation.tm>>
+    <associate|diff class C^n sub-sets|<tuple|16.171|1011|Differentiation.tm>>
     <associate|diff composition with a linear
-    mapping|<tuple|16.81|962|Differentiation.tm>>
+    mapping|<tuple|16.81|964|Differentiation.tm>>
     <associate|diff constant function and partial
-    differentiation|<tuple|16.96|968|Differentiation.tm>>
-    <associate|diff constant function is differentiable|<tuple|16.66|949|Differentiation.tm>>
+    differentiation|<tuple|16.96|971|Differentiation.tm>>
+    <associate|diff constant function is differentiable|<tuple|16.66|951|Differentiation.tm>>
     <associate|diff constant function is infinitely times
-    differentiable|<tuple|16.198|1031|Differentiation.tm>>
+    differentiable|<tuple|16.198|1034|Differentiation.tm>>
     <associate|diff continuity of partial derivatives of lower
-    order|<tuple|16.316|1134|Differentiation.tm>>
+    order|<tuple|16.316|1137|Differentiation.tm>>
     <associate|diff continuous partial differentials implies
-    differentiability|<tuple|16.308|1121|Differentiation.tm>>
+    differentiability|<tuple|16.308|1124|Differentiation.tm>>
     <associate|diff continuous partial differentials implies
-    differentiability (1)|<tuple|16.317|1135|Differentiation.tm>>
-    <associate|diff convex concave|<tuple|16.234|1063|Differentiation.tm>>
-    <associate|diff convex set|<tuple|16.242|1073|Differentiation.tm>>
-    <associate|diff convex/concave alternative|<tuple|16.235|1063|Differentiation.tm>>
-    <associate|diff derivate and frechet differential|<tuple|16.76|957|Differentiation.tm>>
-    <associate|diff derivate and local extremum|<tuple|16.226|1058|Differentiation.tm>>
-    <associate|diff derivate of inverse function|<tuple|16.119|982|Differentiation.tm>>
-    <associate|diff derivate operator is linear|<tuple|16.78|957|Differentiation.tm>>
-    <associate|diff derivative and restriction|<tuple|16.37|937|Differentiation.tm>>
-    <associate|diff derivative function|<tuple|16.27|934|Differentiation.tm>>
+    differentiability (1)|<tuple|16.317|1138|Differentiation.tm>>
+    <associate|diff convex concave|<tuple|16.234|1066|Differentiation.tm>>
+    <associate|diff convex set|<tuple|16.242|1076|Differentiation.tm>>
+    <associate|diff convex/concave alternative|<tuple|16.235|1066|Differentiation.tm>>
+    <associate|diff derivate and frechet differential|<tuple|16.76|959|Differentiation.tm>>
+    <associate|diff derivate and local extremum|<tuple|16.226|1061|Differentiation.tm>>
+    <associate|diff derivate of inverse function|<tuple|16.119|985|Differentiation.tm>>
+    <associate|diff derivate operator is linear|<tuple|16.78|959|Differentiation.tm>>
+    <associate|diff derivative and restriction|<tuple|16.37|939|Differentiation.tm>>
+    <associate|diff derivative function|<tuple|16.27|936|Differentiation.tm>>
     <associate|diff derivative implies left and right
-    derivative|<tuple|16.51|944|Differentiation.tm>>
-    <associate|diff derivative is local|<tuple|16.40|938|Differentiation.tm>>
+    derivative|<tuple|16.51|946|Differentiation.tm>>
+    <associate|diff derivative is local|<tuple|16.40|940|Differentiation.tm>>
     <associate|diff derivative of a scalar
-    product|<tuple|16.45|941|Differentiation.tm>>
-    <associate|diff derivative of constant|<tuple|16.33|935|Differentiation.tm>>
-    <associate|diff derivative of f/g|<tuple|16.121|985|Differentiation.tm>>
+    product|<tuple|16.45|943|Differentiation.tm>>
+    <associate|diff derivative of constant|<tuple|16.33|937|Differentiation.tm>>
+    <associate|diff derivative of f/g|<tuple|16.121|987|Differentiation.tm>>
     <associate|diff derivative of identity
-    function|<tuple|16.34|936|Differentiation.tm>>
+    function|<tuple|16.34|938|Differentiation.tm>>
     <associate|diff derivative of the empty
-    function|<tuple|16.32|935|Differentiation.tm>>
-    <associate|diff derivative on a open set|<tuple|16.31|935|Differentiation.tm>>
+    function|<tuple|16.32|937|Differentiation.tm>>
+    <associate|diff derivative on a open set|<tuple|16.31|937|Differentiation.tm>>
     <associate|diff derivative on a open set
-    (2)|<tuple|16.43|939|Differentiation.tm>>
-    <associate|diff derivatives and continuity|<tuple|16.36|937|Differentiation.tm>>
-    <associate|diff diffeomorphism|<tuple|16.354|1169|Differentiation.tm>>
-    <associate|diff diffeomorphism C^n C^m|<tuple|16.356|1170|Differentiation.tm>>
-    <associate|diff diffeomorphism D(f@f^-1)|<tuple|16.367|1173|Differentiation.tm>>
-    <associate|diff diffeomorphism and dimension|<tuple|16.368|1173|Differentiation.tm>>
+    (2)|<tuple|16.43|941|Differentiation.tm>>
+    <associate|diff derivatives and continuity|<tuple|16.36|939|Differentiation.tm>>
+    <associate|diff diffeomorphism|<tuple|16.354|1171|Differentiation.tm>>
+    <associate|diff diffeomorphism C^n C^m|<tuple|16.356|1172|Differentiation.tm>>
+    <associate|diff diffeomorphism D(f@f^-1)|<tuple|16.367|1175|Differentiation.tm>>
+    <associate|diff diffeomorphism and dimension|<tuple|16.368|1175|Differentiation.tm>>
     <associate|diff diffeomorphism between R and
-    R^1|<tuple|16.363|1171|Differentiation.tm>>
-    <associate|diff diffeomorphism composition|<tuple|16.369|1173|Differentiation.tm>>
-    <associate|diff diffeomorphism identity|<tuple|16.364|1171|Differentiation.tm>>
-    <associate|diff diffeomorphism inverse|<tuple|16.355|1169|Differentiation.tm>>
-    <associate|diff diffeomorphism is a homeomorphism|<tuple|16.357|1170|Differentiation.tm>>
-    <associate|diff diffeomorphism local condition|<tuple|16.366|1172|Differentiation.tm>>
+    R^1|<tuple|16.363|1173|Differentiation.tm>>
+    <associate|diff diffeomorphism composition|<tuple|16.369|1176|Differentiation.tm>>
+    <associate|diff diffeomorphism identity|<tuple|16.364|1174|Differentiation.tm>>
+    <associate|diff diffeomorphism inverse|<tuple|16.355|1171|Differentiation.tm>>
+    <associate|diff diffeomorphism is a homeomorphism|<tuple|16.357|1172|Differentiation.tm>>
+    <associate|diff diffeomorphism local condition|<tuple|16.366|1174|Differentiation.tm>>
     <associate|diff diffeomorphism of class C^q 1\<less\>=q is a
-    diffeomorphism|<tuple|16.358|1170|Differentiation.tm>>
-    <associate|diff differentiability|<tuple|16.58|948|Differentiation.tm>>
+    diffeomorphism|<tuple|16.358|1172|Differentiation.tm>>
+    <associate|diff differentiability|<tuple|16.58|950|Differentiation.tm>>
     <associate|diff differentiability alternative
-    definitions|<tuple|16.73|952|Differentiation.tm>>
+    definitions|<tuple|16.73|954|Differentiation.tm>>
     <associate|diff differentiability alternative definitions
-    (1)|<tuple|16.74|955|Differentiation.tm>>
+    (1)|<tuple|16.74|957|Differentiation.tm>>
     <associate|diff differentiability and
-    K^n|<tuple|16.108|973|Differentiation.tm>>
+    K^n|<tuple|16.108|976|Differentiation.tm>>
     <associate|diff differentiability is a local
-    property|<tuple|16.69|951|Differentiation.tm>>
+    property|<tuple|16.69|953|Differentiation.tm>>
     <associate|diff differentiability on a
-    set|<tuple|16.64|949|Differentiation.tm>>
+    set|<tuple|16.64|951|Differentiation.tm>>
     <associate|diff differentiability on a set
-    (2)|<tuple|16.71|952|Differentiation.tm>>
+    (2)|<tuple|16.71|954|Differentiation.tm>>
     <associate|diff differentiable function is
-    continuous|<tuple|16.75|956|Differentiation.tm>>
-    <associate|diff differential|<tuple|16.60|948|Differentiation.tm>>
+    continuous|<tuple|16.75|958|Differentiation.tm>>
+    <associate|diff differential|<tuple|16.60|950|Differentiation.tm>>
     <associate|diff differential of a vector valued
-    function|<tuple|16.113|976|Differentiation.tm>>
+    function|<tuple|16.113|978|Differentiation.tm>>
     <associate|diff differential of product of
-    functions|<tuple|16.117|981|Differentiation.tm>>
-    <associate|diff e-mapping|<tuple|16.72|952|Differentiation.tm>>
-    <associate|diff empty function is C@@|<tuple|16.197|1031|Differentiation.tm>>
-    <associate|diff empty function is a diffeomorphism|<tuple|16.359|1170|Differentiation.tm>>
-    <associate|diff equivalent norms|<tuple|16.68|950|Differentiation.tm>>
-    <associate|diff evaluation operator|<tuple|16.261|1089|Differentiation.tm>>
+    functions|<tuple|16.117|983|Differentiation.tm>>
+    <associate|diff e-mapping|<tuple|16.72|954|Differentiation.tm>>
+    <associate|diff empty function is C@@|<tuple|16.197|1034|Differentiation.tm>>
+    <associate|diff empty function is a diffeomorphism|<tuple|16.359|1173|Differentiation.tm>>
+    <associate|diff equivalent norms|<tuple|16.68|952|Differentiation.tm>>
+    <associate|diff evaluation operator|<tuple|16.261|1092|Differentiation.tm>>
     <associate|diff existence of left and right derivative implies existance
-    of the derivative|<tuple|16.54|945|Differentiation.tm>>
+    of the derivative|<tuple|16.54|947|Differentiation.tm>>
     <associate|diff f(t)=a.x+y is infinite
-    differentiable|<tuple|16.201|1032|Differentiation.tm>>
-    <associate|diff f(x)=x-a is a diffeomorphism|<tuple|16.360|1170|Differentiation.tm>>
+    differentiable|<tuple|16.201|1035|Differentiation.tm>>
+    <associate|diff f(x)=x-a is a diffeomorphism|<tuple|16.360|1173|Differentiation.tm>>
     <associate|diff fundamental theorem of calculus
-    (1)|<tuple|16.237|1067|Differentiation.tm>>
+    (1)|<tuple|16.237|1070|Differentiation.tm>>
     <associate|diff fundamental theorem of calculus
-    (2)|<tuple|16.238|1069|Differentiation.tm>>
-    <associate|diff higher order class condition|<tuple|16.170|1008|Differentiation.tm>>
+    (2)|<tuple|16.238|1072|Differentiation.tm>>
+    <associate|diff higher order class condition|<tuple|16.170|1010|Differentiation.tm>>
     <associate|diff higher order continuous differential and higher order
-    continuous derivate|<tuple|16.331|1147|Differentiation.tm>>
+    continuous derivate|<tuple|16.331|1150|Differentiation.tm>>
     <associate|diff higher order derivate and
-    differential|<tuple|16.188|1016|Differentiation.tm>>
+    differential|<tuple|16.188|1019|Differentiation.tm>>
     <associate|diff higher order derivate implies the higher order
-    differential|<tuple|16.189|1018|Differentiation.tm>>
-    <associate|diff higher order derivates|<tuple|16.319|1137|Differentiation.tm>>
+    differential|<tuple|16.189|1021|Differentiation.tm>>
+    <associate|diff higher order derivates|<tuple|16.319|1140|Differentiation.tm>>
     <associate|diff higher order derivative and
-    restriction|<tuple|16.185|1014|Differentiation.tm>>
+    restriction|<tuple|16.185|1017|Differentiation.tm>>
     <associate|diff higher order derivative at a
-    point|<tuple|16.181|1013|Differentiation.tm>>
+    point|<tuple|16.181|1016|Differentiation.tm>>
     <associate|diff higher order derivative at a point
-    (1)|<tuple|16.184|1013|Differentiation.tm>>
+    (1)|<tuple|16.184|1016|Differentiation.tm>>
     <associate|diff higher order derivative
-    function|<tuple|16.178|1012|Differentiation.tm>>
+    function|<tuple|16.178|1015|Differentiation.tm>>
     <associate|diff higher order derivative function
-    domain|<tuple|16.180|1012|Differentiation.tm>>
+    domain|<tuple|16.180|1015|Differentiation.tm>>
     <associate|diff higher order derivative of product and
-    power|<tuple|16.223|1054|Differentiation.tm>>
+    power|<tuple|16.223|1057|Differentiation.tm>>
     <associate|diff higher order derivative on a
-    set|<tuple|16.183|1013|Differentiation.tm>>
+    set|<tuple|16.183|1016|Differentiation.tm>>
     <associate|diff higher order differation implies higher order partial
-    differation|<tuple|16.298|1113|Differentiation.tm>>
-    <associate|diff higher order differential|<tuple|16.141|996|Differentiation.tm>>
+    differation|<tuple|16.298|1116|Differentiation.tm>>
+    <associate|diff higher order differential|<tuple|16.141|999|Differentiation.tm>>
     <associate|diff higher order differential
-    domains|<tuple|16.147|997|Differentiation.tm>>
+    domains|<tuple|16.147|1000|Differentiation.tm>>
     <associate|diff higher order differential is
-    linear|<tuple|16.196|1025|Differentiation.tm>>
+    linear|<tuple|16.196|1028|Differentiation.tm>>
     <associate|diff higher order differential of a
-    product|<tuple|16.219|1051|Differentiation.tm>>
+    product|<tuple|16.219|1054|Differentiation.tm>>
     <associate|diff higher order differential of a product
-    (1)|<tuple|16.220|1052|Differentiation.tm>>
+    (1)|<tuple|16.220|1055|Differentiation.tm>>
     <associate|diff higher order differential of
-    quotient|<tuple|16.222|1053|Differentiation.tm>>
+    quotient|<tuple|16.222|1056|Differentiation.tm>>
     <associate|diff higher order differentials are symmetric in there
-    arguments|<tuple|16.269|1095|Differentiation.tm>>
-    <associate|diff higher order differentiation|<tuple|16.148|998|Differentiation.tm>>
+    arguments|<tuple|16.269|1098|Differentiation.tm>>
+    <associate|diff higher order differentiation|<tuple|16.148|1001|Differentiation.tm>>
     <associate|diff higher order differentiation
-    (1)|<tuple|16.152|999|Differentiation.tm>>
+    (1)|<tuple|16.152|1002|Differentiation.tm>>
     <associate|diff higher order differentiation
-    (2)|<tuple|16.145|997|Differentiation.tm>>
+    (2)|<tuple|16.145|1000|Differentiation.tm>>
     <associate|diff higher order differentiation
-    (4)|<tuple|16.155|1000|Differentiation.tm>>
+    (4)|<tuple|16.155|1003|Differentiation.tm>>
     <associate|diff higher order differentiation and vector
-    functions|<tuple|16.212|1041|Differentiation.tm>>
+    functions|<tuple|16.212|1044|Differentiation.tm>>
     <associate|diff higher order differentiation
-    classes|<tuple|16.213|1043|Differentiation.tm>>
+    classes|<tuple|16.213|1046|Differentiation.tm>>
     <associate|diff higher order differentiation implies higher order
-    derivates|<tuple|16.335|1150|Differentiation.tm>>
+    derivates|<tuple|16.335|1153|Differentiation.tm>>
     <associate|diff higher order differentiation implies higher order partial
-    differation (1)|<tuple|16.299|1115|Differentiation.tm>>
+    differation (1)|<tuple|16.299|1118|Differentiation.tm>>
     <associate|diff higher order differentiation is
-    local|<tuple|16.156|1001|Differentiation.tm>>
+    local|<tuple|16.156|1004|Differentiation.tm>>
     <associate|diff higher order differentiation is local
-    (1)|<tuple|16.158|1002|Differentiation.tm>>
+    (1)|<tuple|16.158|1005|Differentiation.tm>>
     <associate|diff higher order differentiation is local
-    (2)|<tuple|16.169|1006|Differentiation.tm>>
+    (2)|<tuple|16.169|1009|Differentiation.tm>>
     <associate|diff higher order differentiation on a open
-    set|<tuple|16.153|1000|Differentiation.tm>>
+    set|<tuple|16.153|1003|Differentiation.tm>>
     <associate|diff higher order differentiation on a open set
-    condition|<tuple|16.159|1003|Differentiation.tm>>
+    condition|<tuple|16.159|1006|Differentiation.tm>>
     <associate|diff higher order partial derivative
-    (1)|<tuple|16.322|1138|Differentiation.tm>>
+    (1)|<tuple|16.322|1141|Differentiation.tm>>
     <associate|diff higher order partial derivative
-    (3)|<tuple|16.323|1138|Differentiation.tm>>
+    (3)|<tuple|16.323|1142|Differentiation.tm>>
     <associate|diff higher order partial derivative
-    (4)|<tuple|16.324|1139|Differentiation.tm>>
+    (4)|<tuple|16.324|1142|Differentiation.tm>>
     <associate|diff higher order partial derivative
-    (domains)|<tuple|16.321|1138|Differentiation.tm>>
-    <associate|diff higher order partial differentiation|<tuple|16.286|1107|Differentiation.tm>>
+    (domains)|<tuple|16.321|1141|Differentiation.tm>>
+    <associate|diff higher order partial differentiation|<tuple|16.286|1110|Differentiation.tm>>
     <associate|diff higher order partial differentiation
-    (1)|<tuple|16.289|1108|Differentiation.tm>>
+    (1)|<tuple|16.289|1111|Differentiation.tm>>
     <associate|diff higher order partial differentiation
-    (2)|<tuple|16.295|1109|Differentiation.tm>>
+    (2)|<tuple|16.295|1112|Differentiation.tm>>
     <associate|diff higher order partial differentiation
-    (domain)|<tuple|16.288|1107|Differentiation.tm>>
+    (domain)|<tuple|16.288|1110|Differentiation.tm>>
     <associate|diff higher order partial differentiation is
-    symmetric|<tuple|16.300|1116|Differentiation.tm>>
+    symmetric|<tuple|16.300|1119|Differentiation.tm>>
     <associate|diff higher order partial differentiation
-    n,m|<tuple|16.294|1109|Differentiation.tm>>
+    n,m|<tuple|16.294|1112|Differentiation.tm>>
     <associate|diff higher order partial differentiation on open
-    domain|<tuple|16.292|1108|Differentiation.tm>>
+    domain|<tuple|16.292|1111|Differentiation.tm>>
     <associate|diff higher order partial differentiation on open
-    set|<tuple|16.291|1108|Differentiation.tm>>
-    <associate|diff higher order power function|<tuple|16.221|1053|Differentiation.tm>>
+    set|<tuple|16.291|1111|Differentiation.tm>>
+    <associate|diff higher order power function|<tuple|16.221|1056|Differentiation.tm>>
     <associate|diff homeomorphism is a diffeomorphism of class
-    C^0|<tuple|16.361|1171|Differentiation.tm>>
-    <associate|diff identity function is differentiable|<tuple|16.65|949|Differentiation.tm>>
+    C^0|<tuple|16.361|1173|Differentiation.tm>>
+    <associate|diff identity function is differentiable|<tuple|16.65|951|Differentiation.tm>>
     <associate|diff identity function is infinite times
-    differentiable|<tuple|16.200|1032|Differentiation.tm>>
-    <associate|diff implicit function theorem|<tuple|16.383|1189|Differentiation.tm>>
+    differentiable|<tuple|16.200|1035|Differentiation.tm>>
+    <associate|diff implicit function theorem|<tuple|16.383|1191|Differentiation.tm>>
     <associate|diff implicit function theorem
-    (1)|<tuple|16.384|1196|Differentiation.tm>>
+    (1)|<tuple|16.384|1198|Differentiation.tm>>
     <associate|diff increasing decreasing
-    function|<tuple|16.233|1062|Differentiation.tm>>
-    <associate|diff inifint=ite differentiable|<tuple|16.151|998|Differentiation.tm>>
-    <associate|diff integration by part|<tuple|16.239|1071|Differentiation.tm>>
-    <associate|diff inverse function theorem|<tuple|16.371|1174|Differentiation.tm>>
+    function|<tuple|16.233|1065|Differentiation.tm>>
+    <associate|diff inifint=ite differentiable|<tuple|16.151|1001|Differentiation.tm>>
+    <associate|diff integration by part|<tuple|16.239|1074|Differentiation.tm>>
+    <associate|diff inverse function theorem|<tuple|16.371|1176|Differentiation.tm>>
     <associate|diff inverse function theorem and
-    Jacobian|<tuple|16.380|1186|Differentiation.tm>>
-    <associate|diff inverse mapping on GL(X)|<tuple|16.353|1160|Differentiation.tm>>
-    <associate|diff left and right derivative|<tuple|16.47|943|Differentiation.tm>>
+    Jacobian|<tuple|16.380|1188|Differentiation.tm>>
+    <associate|diff inverse mapping on GL(X)|<tuple|16.353|1163|Differentiation.tm>>
+    <associate|diff left and right derivative|<tuple|16.47|945|Differentiation.tm>>
     <associate|diff left and right derivative
-    (1)|<tuple|16.49|944|Differentiation.tm>>
+    (1)|<tuple|16.49|946|Differentiation.tm>>
     <associate|diff left and right derivative are
-    unique|<tuple|16.48|943|Differentiation.tm>>
-    <associate|diff limit of a function|<tuple|16.11|928|Differentiation.tm>>
-    <associate|diff limit of a function properties|<tuple|16.13|929|Differentiation.tm>>
-    <associate|diff line segment [0,1]|<tuple|16.248|1076|Differentiation.tm>>
+    unique|<tuple|16.48|945|Differentiation.tm>>
+    <associate|diff limit of a function|<tuple|16.11|930|Differentiation.tm>>
+    <associate|diff limit of a function properties|<tuple|16.13|931|Differentiation.tm>>
+    <associate|diff line segment [0,1]|<tuple|16.248|1079|Differentiation.tm>>
     <associate|diff linear isomorphism between Banach spaces are
-    diffeomorphisms|<tuple|16.362|1171|Differentiation.tm>>
+    diffeomorphisms|<tuple|16.362|1173|Differentiation.tm>>
     <associate|diff linear mapping is infinite times
-    differentiable|<tuple|16.199|1031|Differentiation.tm>>
-    <associate|diff linear mappings are differentiable|<tuple|16.67|950|Differentiation.tm>>
-    <associate|diff linear to multilinear|<tuple|16.138|995|Differentiation.tm>>
+    differentiable|<tuple|16.199|1034|Differentiation.tm>>
+    <associate|diff linear mappings are differentiable|<tuple|16.67|952|Differentiation.tm>>
+    <associate|diff linear to multilinear|<tuple|16.138|998|Differentiation.tm>>
     <associate|diff linear to multilinear
-    (1)|<tuple|16.284|1105|Differentiation.tm>>
-    <associate|diff linesegement|<tuple|16.246|1075|Differentiation.tm>>
-    <associate|diff little o|<tuple|16.389|1202|Differentiation.tm>>
-    <associate|diff little o and limits|<tuple|16.391|1203|Differentiation.tm>>
-    <associate|diff local diffeomorphism|<tuple|16.370|1174|Differentiation.tm>>
+    (1)|<tuple|16.284|1108|Differentiation.tm>>
+    <associate|diff linesegement|<tuple|16.246|1078|Differentiation.tm>>
+    <associate|diff little o|<tuple|16.389|1204|Differentiation.tm>>
+    <associate|diff little o and limits|<tuple|16.391|1205|Differentiation.tm>>
+    <associate|diff local diffeomorphism|<tuple|16.370|1176|Differentiation.tm>>
     <associate|diff mean value theorem (0)|<tuple|mean value
-    theorem|1074|Differentiation.tm>>
-    <associate|diff mean value theorem (1)|<tuple|16.241|1072|Differentiation.tm>>
-    <associate|diff mean value theorem (2)|<tuple|16.244|1074|Differentiation.tm>>
-    <associate|diff mean value theorem (2.1)|<tuple|16.250|1077|Differentiation.tm>>
-    <associate|diff mean value theorem (3)|<tuple|16.251|1077|Differentiation.tm>>
-    <associate|diff mean value theorem (3.1)|<tuple|16.252|1077|Differentiation.tm>>
-    <associate|diff mean value theorem (4)|<tuple|16.253|1078|Differentiation.tm>>
-    <associate|diff mean value theorem (5)|<tuple|16.256|1079|Differentiation.tm>>
-    <associate|diff mean value theorem (6)|<tuple|16.257|1083|Differentiation.tm>>
-    <associate|diff mean value theorem (7)|<tuple|16.258|1083|Differentiation.tm>>
-    <associate|diff minimum maximum|<tuple|16.224|1058|Differentiation.tm>>
-    <associate|diff n+m derivative|<tuple|16.194|1023|Differentiation.tm>>
-    <associate|diff n+m derivative (1)|<tuple|16.195|1024|Differentiation.tm>>
-    <associate|diff n+m differentiation|<tuple|16.190|1019|Differentiation.tm>>
-    <associate|diff n+m differentiation (1)|<tuple|16.191|1021|Differentiation.tm>>
-    <associate|diff n-times and m-times derivating|<tuple|16.186|1015|Differentiation.tm>>
-    <associate|diff n-times and m-times differentiability|<tuple|16.150|998|Differentiation.tm>>
-    <associate|diff partial derivate|<tuple|16.103|971|Differentiation.tm>>
+    theorem|1077|Differentiation.tm>>
+    <associate|diff mean value theorem (1)|<tuple|16.241|1075|Differentiation.tm>>
+    <associate|diff mean value theorem (2)|<tuple|16.244|1077|Differentiation.tm>>
+    <associate|diff mean value theorem (2.1)|<tuple|16.250|1080|Differentiation.tm>>
+    <associate|diff mean value theorem (3)|<tuple|16.251|1080|Differentiation.tm>>
+    <associate|diff mean value theorem (3.1)|<tuple|16.252|1080|Differentiation.tm>>
+    <associate|diff mean value theorem (4)|<tuple|16.253|1081|Differentiation.tm>>
+    <associate|diff mean value theorem (5)|<tuple|16.256|1082|Differentiation.tm>>
+    <associate|diff mean value theorem (6)|<tuple|16.257|1085|Differentiation.tm>>
+    <associate|diff mean value theorem (7)|<tuple|16.258|1086|Differentiation.tm>>
+    <associate|diff minimum maximum|<tuple|16.224|1061|Differentiation.tm>>
+    <associate|diff n+m derivative|<tuple|16.194|1026|Differentiation.tm>>
+    <associate|diff n+m derivative (1)|<tuple|16.195|1027|Differentiation.tm>>
+    <associate|diff n+m differentiation|<tuple|16.190|1022|Differentiation.tm>>
+    <associate|diff n+m differentiation (1)|<tuple|16.191|1024|Differentiation.tm>>
+    <associate|diff n-times and m-times derivating|<tuple|16.186|1018|Differentiation.tm>>
+    <associate|diff n-times and m-times differentiability|<tuple|16.150|1001|Differentiation.tm>>
+    <associate|diff partial derivate|<tuple|16.103|974|Differentiation.tm>>
     <associate|diff partial derivate and partial
-    differential|<tuple|16.107|972|Differentiation.tm>>
+    differential|<tuple|16.107|974|Differentiation.tm>>
     <associate|diff partial derivate and partial differential of higher
-    order|<tuple|16.325|1140|Differentiation.tm>>
+    order|<tuple|16.325|1143|Differentiation.tm>>
     <associate|diff partial derivate and partial differential of higher order
-    (1)|<tuple|16.329|1143|Differentiation.tm>>
+    (1)|<tuple|16.329|1146|Differentiation.tm>>
     <associate|diff partial derivate and partial differential of higher order
-    (2)|<tuple|16.330|1146|Differentiation.tm>>
-    <associate|diff partial derivate definition|<tuple|16.100|971|Differentiation.tm>>
+    (2)|<tuple|16.330|1149|Differentiation.tm>>
+    <associate|diff partial derivate definition|<tuple|16.100|974|Differentiation.tm>>
     <associate|diff partial derivative on a
-    set|<tuple|16.106|972|Differentiation.tm>>
+    set|<tuple|16.106|974|Differentiation.tm>>
     <associate|diff partial differentiability does not mean
-    differentiaility|<tuple|16.97|969|Differentiation.tm>>
-    <associate|diff partial differential|<tuple|16.90|965|Differentiation.tm>>
-    <associate|diff partial differential definition|<tuple|16.86|965|Differentiation.tm>>
+    differentiaility|<tuple|16.97|971|Differentiation.tm>>
+    <associate|diff partial differential|<tuple|16.90|968|Differentiation.tm>>
+    <associate|diff partial differential definition|<tuple|16.86|967|Differentiation.tm>>
     <associate|diff partial differential on a
-    set|<tuple|16.93|966|Differentiation.tm>>
-    <associate|diff partial differential properties|<tuple|16.98|969|Differentiation.tm>>
+    set|<tuple|16.93|968|Differentiation.tm>>
+    <associate|diff partial differential properties|<tuple|16.98|972|Differentiation.tm>>
     <associate|diff partial differentiation is
-    local|<tuple|16.94|966|Differentiation.tm>>
-    <associate|diff power|<tuple|16.120|983|Differentiation.tm>>
-    <associate|diff power of composition|<tuple|16.347|1153|Differentiation.tm>>
+    local|<tuple|16.94|968|Differentiation.tm>>
+    <associate|diff power|<tuple|16.120|986|Differentiation.tm>>
+    <associate|diff power of composition|<tuple|16.347|1156|Differentiation.tm>>
     <associate|diff projection functon is infinite times
-    differentiable|<tuple|16.204|1034|Differentiation.tm>>
+    differentiable|<tuple|16.204|1037|Differentiation.tm>>
     <associate|diff restriction of a diffeomorphism is a
-    diffeomorphism|<tuple|16.365|1172|Differentiation.tm>>
+    diffeomorphism|<tuple|16.365|1174|Differentiation.tm>>
     <associate|diff scalar product function has a
-    derivate|<tuple|16.35|936|Differentiation.tm>>
+    derivate|<tuple|16.35|938|Differentiation.tm>>
     <associate|diff second derivate convex
-    concave|<tuple|16.236|1066|Differentiation.tm>>
-    <associate|diff space of toplinear isomorphism|<tuple|16.343|1152|Differentiation.tm>>
+    concave|<tuple|16.236|1069|Differentiation.tm>>
+    <associate|diff space of toplinear isomorphism|<tuple|16.343|1155|Differentiation.tm>>
     <associate|diff toplinear isomorphism between Banach
-    spaces|<tuple|16.342|1152|Differentiation.tm>>
+    spaces|<tuple|16.342|1155|Differentiation.tm>>
     <associate|diff translation is infinite
-    differentiable|<tuple|16.203|1033|Differentiation.tm>>
-    <associate|diff unprojection|<tuple|16.82|962|Differentiation.tm>>
+    differentiable|<tuple|16.203|1036|Differentiation.tm>>
+    <associate|diff unprojection|<tuple|16.82|964|Differentiation.tm>>
     <associate|diff unprojection is infinite times
-    differentiable|<tuple|16.202|1033|Differentiation.tm>>
-    <associate|diff vector functions|<tuple|16.109|974|Differentiation.tm>>
-    <associate|diff vector functions (1)|<tuple|16.112|975|Differentiation.tm>>
-    <associate|diff vector functions (2)|<tuple|16.114|977|Differentiation.tm>>
-    <associate|diff vector functions and linearity|<tuple|16.111|975|Differentiation.tm>>
-    <associate|direct sum|<tuple|12.5|631|DirectSum.tm>>
-    <associate|direct sum and bijection|<tuple|12.13|637|DirectSum.tm>>
-    <associate|direct sum and isomorphism|<tuple|12.16|639|DirectSum.tm>>
-    <associate|direct sum decomposition|<tuple|12.8|632|DirectSum.tm>>
-    <associate|direct sum dimension|<tuple|12.15|638|DirectSum.tm>>
-    <associate|direct sum empty sum|<tuple|12.2|627|DirectSum.tm>>
-    <associate|direct sum index union (1)|<tuple|12.9|633|DirectSum.tm>>
-    <associate|direct sum index union (2)|<tuple|12.10|635|DirectSum.tm>>
-    <associate|direct sum index union (3)|<tuple|12.11|635|DirectSum.tm>>
-    <associate|direct sum of a empty family|<tuple|12.6|632|DirectSum.tm>>
-    <associate|direct sum of sets|<tuple|12.1|627|DirectSum.tm>>
-    <associate|direct sum of sets properties|<tuple|12.3|627|DirectSum.tm>>
-    <associate|direct sum of subspaces|<tuple|12.4|630|DirectSum.tm>>
-    <associate|direct sum of two vector spaces|<tuple|12.14|638|DirectSum.tm>>
-    <associate|direct sum singleton|<tuple|12.7|632|DirectSum.tm>>
-    <associate|divergent limit of sums|<tuple|17.16|1241|FundamentalTheoremOfAlgebra.tm>>
+    differentiable|<tuple|16.202|1036|Differentiation.tm>>
+    <associate|diff vector functions|<tuple|16.109|977|Differentiation.tm>>
+    <associate|diff vector functions (1)|<tuple|16.112|978|Differentiation.tm>>
+    <associate|diff vector functions (2)|<tuple|16.114|979|Differentiation.tm>>
+    <associate|diff vector functions and linearity|<tuple|16.111|977|Differentiation.tm>>
+    <associate|direct sum|<tuple|12.5|633|DirectSum.tm>>
+    <associate|direct sum and bijection|<tuple|12.13|639|DirectSum.tm>>
+    <associate|direct sum and isomorphism|<tuple|12.16|641|DirectSum.tm>>
+    <associate|direct sum decomposition|<tuple|12.8|634|DirectSum.tm>>
+    <associate|direct sum dimension|<tuple|12.15|640|DirectSum.tm>>
+    <associate|direct sum empty sum|<tuple|12.2|629|DirectSum.tm>>
+    <associate|direct sum index union (1)|<tuple|12.9|635|DirectSum.tm>>
+    <associate|direct sum index union (2)|<tuple|12.10|637|DirectSum.tm>>
+    <associate|direct sum index union (3)|<tuple|12.11|637|DirectSum.tm>>
+    <associate|direct sum of a empty family|<tuple|12.6|634|DirectSum.tm>>
+    <associate|direct sum of sets|<tuple|12.1|629|DirectSum.tm>>
+    <associate|direct sum of sets properties|<tuple|12.3|629|DirectSum.tm>>
+    <associate|direct sum of subspaces|<tuple|12.4|632|DirectSum.tm>>
+    <associate|direct sum of two vector spaces|<tuple|12.14|640|DirectSum.tm>>
+    <associate|direct sum singleton|<tuple|12.7|634|DirectSum.tm>>
+    <associate|divergent limit of sums|<tuple|17.16|1243|FundamentalTheoremOfAlgebra.tm>>
     <associate|element a=b=\<gtr\>{a}={b}|<tuple|1.41|23|Sets.tm>>
     <associate|element equalitiy of unordered pairs|<tuple|1.46|23|Sets.tm>>
     <associate|element equality of unordered pairs
@@ -4315,7 +4374,7 @@
     <associate|eq 10.19.050|<tuple|10.26|316|Numbers.tm>>
     <associate|eq 10.19.052.1|<tuple|10.19|311|Numbers.tm>>
     <associate|eq 10.2.048|<tuple|10.2|307|Numbers.tm>>
-    <associate|eq 10.20.049|<tuple|10.45|322|Numbers.tm>>
+    <associate|eq 10.20.049|<tuple|10.45|323|Numbers.tm>>
     <associate|eq 10.20.050|<tuple|10.27|316|Numbers.tm>>
     <associate|eq 10.21.049|<tuple|10.46|323|Numbers.tm>>
     <associate|eq 10.21.050|<tuple|10.28|316|Numbers.tm>>
@@ -4326,9 +4385,9 @@
     <associate|eq 10.23.050|<tuple|10.34|318|Numbers.tm>>
     <associate|eq 10.23.153|<tuple|10.25|315|Numbers.tm>>
     <associate|eq 10.23.155|<tuple|10.23|314|Numbers.tm>>
-    <associate|eq 10.24.049|<tuple|10.49|325|Numbers.tm>>
+    <associate|eq 10.24.049|<tuple|10.49|326|Numbers.tm>>
     <associate|eq 10.24.050|<tuple|10.35|318|Numbers.tm>>
-    <associate|eq 10.25.049|<tuple|10.50|325|Numbers.tm>>
+    <associate|eq 10.25.049|<tuple|10.50|326|Numbers.tm>>
     <associate|eq 10.25.050|<tuple|10.36|318|Numbers.tm>>
     <associate|eq 10.26.049|<tuple|10.51|327|Numbers.tm>>
     <associate|eq 10.26.050|<tuple|10.37|319|Numbers.tm>>
@@ -4339,13 +4398,13 @@
     <associate|eq 10.28.050|<tuple|10.39|321|Numbers.tm>>
     <associate|eq 10.28.146|<tuple|10.32|317|Numbers.tm>>
     <associate|eq 10.29.050|<tuple|10.40|321|Numbers.tm>>
-    <associate|eq 10.29.146|<tuple|10.33|317|Numbers.tm>>
+    <associate|eq 10.29.146|<tuple|10.33|318|Numbers.tm>>
     <associate|eq 10.3.048|<tuple|10.3|307|Numbers.tm>>
     <associate|eq 10.30.050|<tuple|10.41|321|Numbers.tm>>
     <associate|eq 10.31.050|<tuple|10.42|321|Numbers.tm>>
     <associate|eq 10.4.048|<tuple|10.4|307|Numbers.tm>>
     <associate|eq 10.42.050|<tuple|10.55|333|Numbers.tm>>
-    <associate|eq 10.43.050|<tuple|10.56|333|Numbers.tm>>
+    <associate|eq 10.43.050|<tuple|10.56|334|Numbers.tm>>
     <associate|eq 10.44.050|<tuple|10.57|334|Numbers.tm>>
     <associate|eq 10.44.053|<tuple|10.53|328|Numbers.tm>>
     <associate|eq 10.45.050|<tuple|10.58|334|Numbers.tm>>
@@ -4356,9 +4415,9 @@
     <associate|eq 10.48.1|<tuple|10.48|325|Numbers.tm>>
     <associate|eq 10.49.050|<tuple|10.62|336|Numbers.tm>>
     <associate|eq 10.5.048|<tuple|10.5|308|Numbers.tm>>
-    <associate|eq 10.50.050|<tuple|10.63|336|Numbers.tm>>
-    <associate|eq 10.51.050|<tuple|10.64|336|Numbers.tm>>
-    <associate|eq 10.52.050|<tuple|10.65|336|Numbers.tm>>
+    <associate|eq 10.50.050|<tuple|10.63|337|Numbers.tm>>
+    <associate|eq 10.51.050|<tuple|10.64|337|Numbers.tm>>
+    <associate|eq 10.52.050|<tuple|10.65|337|Numbers.tm>>
     <associate|eq 10.53.050|<tuple|10.66|337|Numbers.tm>>
     <associate|eq 10.54.050|<tuple|10.67|337|Numbers.tm>>
     <associate|eq 10.55.050|<tuple|10.68|337|Numbers.tm>>
@@ -4369,1703 +4428,1702 @@
     <associate|eq 10.7.048|<tuple|10.7|308|Numbers.tm>>
     <associate|eq 10.8.048|<tuple|10.8|308|Numbers.tm>>
     <associate|eq 10.9.048|<tuple|10.9|308|Numbers.tm>>
-    <associate|eq 11.081.94|<tuple|11.119|478|LinearAlgebra.tm>>
-    <associate|eq 11.1.054|<tuple|11.1|356|LinearAlgebra.tm>>
-    <associate|eq 11.10.054|<tuple|11.15|392|LinearAlgebra.tm>>
-    <associate|eq 11.10.064|<tuple|11.14|376|LinearAlgebra.tm>>
-    <associate|eq 11.100.095|<tuple|11.146|498|LinearAlgebra.tm>>
-    <associate|eq 11.101.097|<tuple|11.139|488|LinearAlgebra.tm>>
-    <associate|eq 11.102.097|<tuple|11.140|489|LinearAlgebra.tm>>
-    <associate|eq 11.103.097|<tuple|11.141|489|LinearAlgebra.tm>>
-    <associate|eq 11.104.097|<tuple|11.143|490|LinearAlgebra.tm>>
-    <associate|eq 11.104.294|<tuple|11.105|458|LinearAlgebra.tm>>
-    <associate|eq 11.105.097|<tuple|11.144|491|LinearAlgebra.tm>>
-    <associate|eq 11.105.294|<tuple|11.106|458|LinearAlgebra.tm>>
-    <associate|eq 11.106.097|<tuple|11.145|491|LinearAlgebra.tm>>
-    <associate|eq 11.108.206|<tuple|11.114|470|LinearAlgebra.tm>>
-    <associate|eq 11.109.206|<tuple|11.115|470|LinearAlgebra.tm>>
-    <associate|eq 11.11.054|<tuple|11.17|394|LinearAlgebra.tm>>
-    <associate|eq 11.11.055|<tuple|11.16|393|LinearAlgebra.tm>>
-    <associate|eq 11.11.143|<tuple|11.11|372|LinearAlgebra.tm>>
-    <associate|eq 11.110.206|<tuple|11.116|472|LinearAlgebra.tm>>
-    <associate|eq 11.113.101|<tuple|11.147|500|LinearAlgebra.tm>>
-    <associate|eq 11.115.101|<tuple|11.149|501|LinearAlgebra.tm>>
-    <associate|eq 11.116.100|<tuple|11.156|508|LinearAlgebra.tm>>
-    <associate|eq 11.116.101|<tuple|11.150|501|LinearAlgebra.tm>>
-    <associate|eq 11.117.100|<tuple|11.157|509|LinearAlgebra.tm>>
-    <associate|eq 11.117.101|<tuple|11.151|501|LinearAlgebra.tm>>
-    <associate|eq 11.117.121|<tuple|11.138|487|LinearAlgebra.tm>>
-    <associate|eq 11.118.101|<tuple|11.152|501|LinearAlgebra.tm>>
-    <associate|eq 11.119.101|<tuple|11.153|502|LinearAlgebra.tm>>
-    <associate|eq 11.12.224|<tuple|11.12|374|LinearAlgebra.tm>>
-    <associate|eq 11.120.104|<tuple|11.154|506|LinearAlgebra.tm>>
-    <associate|eq 11.121.104|<tuple|11.155|506|LinearAlgebra.tm>>
-    <associate|eq 11.121.121|<tuple|11.142|489|LinearAlgebra.tm>>
-    <associate|eq 11.126.101|<tuple|11.163|511|LinearAlgebra.tm>>
-    <associate|eq 11.127.121|<tuple|11.148|501|LinearAlgebra.tm>>
-    <associate|eq 11.128.102|<tuple|11.165|514|LinearAlgebra.tm>>
-    <associate|eq 11.129.0|<tuple|11.166|514|LinearAlgebra.tm>>
-    <associate|eq 11.13.055|<tuple|11.18|395|LinearAlgebra.tm>>
-    <associate|eq 11.13.224|<tuple|11.13|374|LinearAlgebra.tm>>
-    <associate|eq 11.130.102|<tuple|11.167|516|LinearAlgebra.tm>>
-    <associate|eq 11.131.102|<tuple|11.168|516|LinearAlgebra.tm>>
-    <associate|eq 11.135.102|<tuple|11.170|517|LinearAlgebra.tm>>
-    <associate|eq 11.136.103|<tuple|11.173|520|LinearAlgebra.tm>>
-    <associate|eq 11.137.103|<tuple|11.174|522|LinearAlgebra.tm>>
-    <associate|eq 11.137.121|<tuple|11.158|509|LinearAlgebra.tm>>
-    <associate|eq 11.138.103|<tuple|11.175|524|LinearAlgebra.tm>>
-    <associate|eq 11.138.121|<tuple|11.159|509|LinearAlgebra.tm>>
-    <associate|eq 11.139.103|<tuple|11.176|525|LinearAlgebra.tm>>
-    <associate|eq 11.139.122|<tuple|11.160|510|LinearAlgebra.tm>>
-    <associate|eq 11.140.103|<tuple|11.177|525|LinearAlgebra.tm>>
-    <associate|eq 11.140.122|<tuple|11.161|510|LinearAlgebra.tm>>
-    <associate|eq 11.141.103|<tuple|11.178|525|LinearAlgebra.tm>>
-    <associate|eq 11.141.121|<tuple|11.162|511|LinearAlgebra.tm>>
-    <associate|eq 11.142.103|<tuple|11.179|525|LinearAlgebra.tm>>
-    <associate|eq 11.143.103|<tuple|11.180|525|LinearAlgebra.tm>>
-    <associate|eq 11.144.103|<tuple|11.181|526|LinearAlgebra.tm>>
-    <associate|eq 11.145.103|<tuple|11.182|526|LinearAlgebra.tm>>
-    <associate|eq 11.146.103|<tuple|11.183|526|LinearAlgebra.tm>>
-    <associate|eq 11.147.103|<tuple|11.184|527|LinearAlgebra.tm>>
-    <associate|eq 11.148.103|<tuple|11.185|527|LinearAlgebra.tm>>
-    <associate|eq 11.149.103|<tuple|11.186|527|LinearAlgebra.tm>>
-    <associate|eq 11.150.103|<tuple|11.187|528|LinearAlgebra.tm>>
-    <associate|eq 11.151.103|<tuple|11.188|528|LinearAlgebra.tm>>
-    <associate|eq 11.151.122|<tuple|11.169|517|LinearAlgebra.tm>>
-    <associate|eq 11.152.103|<tuple|11.189|528|LinearAlgebra.tm>>
-    <associate|eq 11.152.121|<tuple|11.171|517|LinearAlgebra.tm>>
-    <associate|eq 11.153.103|<tuple|11.190|529|LinearAlgebra.tm>>
-    <associate|eq 11.153.121|<tuple|11.172|517|LinearAlgebra.tm>>
-    <associate|eq 11.154.103|<tuple|11.191|529|LinearAlgebra.tm>>
-    <associate|eq 11.155.103|<tuple|11.192|529|LinearAlgebra.tm>>
-    <associate|eq 11.156.103|<tuple|11.193|530|LinearAlgebra.tm>>
-    <associate|eq 11.157.103|<tuple|11.194|531|LinearAlgebra.tm>>
-    <associate|eq 11.158.103|<tuple|11.195|531|LinearAlgebra.tm>>
-    <associate|eq 11.159.103|<tuple|11.196|531|LinearAlgebra.tm>>
-    <associate|eq 11.16.111|<tuple|11.19|398|LinearAlgebra.tm>>
-    <associate|eq 11.160.103|<tuple|11.197|531|LinearAlgebra.tm>>
-    <associate|eq 11.161.103|<tuple|11.198|531|LinearAlgebra.tm>>
-    <associate|eq 11.162.103|<tuple|11.199|532|LinearAlgebra.tm>>
-    <associate|eq 11.163.103|<tuple|11.200|532|LinearAlgebra.tm>>
-    <associate|eq 11.164.103|<tuple|11.201|532|LinearAlgebra.tm>>
-    <associate|eq 11.166.103|<tuple|11.204|538|LinearAlgebra.tm>>
-    <associate|eq 11.168.103|<tuple|11.206|540|LinearAlgebra.tm>>
-    <associate|eq 11.169.103|<tuple|11.207|540|LinearAlgebra.tm>>
-    <associate|eq 11.17.121|<tuple|11.24|400|LinearAlgebra.tm>>
-    <associate|eq 11.17.123|<tuple|11.20|399|LinearAlgebra.tm>>
-    <associate|eq 11.174.105|<tuple|11.217|552|LinearAlgebra.tm>>
-    <associate|eq 11.175.105|<tuple|11.218|553|LinearAlgebra.tm>>
-    <associate|eq 11.176.105|<tuple|11.219|553|LinearAlgebra.tm>>
-    <associate|eq 11.178.105|<tuple|11.220|561|LinearAlgebra.tm>>
-    <associate|eq 11.179.105|<tuple|11.221|562|LinearAlgebra.tm>>
-    <associate|eq 11.18.121|<tuple|11.25|400|LinearAlgebra.tm>>
-    <associate|eq 11.18.123|<tuple|11.21|399|LinearAlgebra.tm>>
-    <associate|eq 11.180.105|<tuple|11.222|562|LinearAlgebra.tm>>
-    <associate|eq 11.181.106|<tuple|11.223|562|LinearAlgebra.tm>>
-    <associate|eq 11.182.106|<tuple|11.224|562|LinearAlgebra.tm>>
-    <associate|eq 11.185.108|<tuple|11.225|566|LinearAlgebra.tm>>
-    <associate|eq 11.185.122|<tuple|11.202|534|LinearAlgebra.tm>>
-    <associate|eq 11.186.108|<tuple|11.226|566|LinearAlgebra.tm>>
-    <associate|eq 11.186.122|<tuple|11.203|534|LinearAlgebra.tm>>
-    <associate|eq 11.187.107|<tuple|11.227|566|LinearAlgebra.tm>>
-    <associate|eq 11.188.107|<tuple|11.228|566|LinearAlgebra.tm>>
-    <associate|eq 11.188.122|<tuple|11.205|538|LinearAlgebra.tm>>
-    <associate|eq 11.189.107|<tuple|11.229|566|LinearAlgebra.tm>>
-    <associate|eq 11.19.090|<tuple|11.34|405|LinearAlgebra.tm>>
-    <associate|eq 11.19.121|<tuple|11.26|400|LinearAlgebra.tm>>
-    <associate|eq 11.19.123|<tuple|11.22|399|LinearAlgebra.tm>>
-    <associate|eq 11.190.107|<tuple|11.230|568|LinearAlgebra.tm>>
-    <associate|eq 11.191.107|<tuple|11.231|568|LinearAlgebra.tm>>
-    <associate|eq 11.191.122|<tuple|11.208|542|LinearAlgebra.tm>>
-    <associate|eq 11.192.107|<tuple|11.232|568|LinearAlgebra.tm>>
-    <associate|eq 11.192.122|<tuple|11.209|542|LinearAlgebra.tm>>
-    <associate|eq 11.193.107|<tuple|11.233|571|LinearAlgebra.tm>>
-    <associate|eq 11.193.122|<tuple|11.210|542|LinearAlgebra.tm>>
-    <associate|eq 11.194.108|<tuple|11.235|577|LinearAlgebra.tm>>
-    <associate|eq 11.194.122|<tuple|11.211|543|LinearAlgebra.tm>>
-    <associate|eq 11.195.108|<tuple|11.236|577|LinearAlgebra.tm>>
-    <associate|eq 11.195.122|<tuple|11.213|544|LinearAlgebra.tm>>
-    <associate|eq 11.195.123|<tuple|11.212|543|LinearAlgebra.tm>>
-    <associate|eq 11.196.108|<tuple|11.237|578|LinearAlgebra.tm>>
-    <associate|eq 11.196.122|<tuple|11.214|547|LinearAlgebra.tm>>
-    <associate|eq 11.197.108|<tuple|11.238|578|LinearAlgebra.tm>>
-    <associate|eq 11.197.122|<tuple|11.215|548|LinearAlgebra.tm>>
-    <associate|eq 11.198.108|<tuple|11.239|579|LinearAlgebra.tm>>
-    <associate|eq 11.199.108|<tuple|11.240|579|LinearAlgebra.tm>>
-    <associate|eq 11.199.123|<tuple|11.216|551|LinearAlgebra.tm>>
-    <associate|eq 11.2.053|<tuple|11.2|359|LinearAlgebra.tm>>
-    <associate|eq 11.20.090|<tuple|11.35|405|LinearAlgebra.tm>>
-    <associate|eq 11.20.121|<tuple|11.27|400|LinearAlgebra.tm>>
-    <associate|eq 11.20.123|<tuple|11.23|399|LinearAlgebra.tm>>
-    <associate|eq 11.200.108|<tuple|11.241|580|LinearAlgebra.tm>>
-    <associate|eq 11.201.108|<tuple|11.242|580|LinearAlgebra.tm>>
-    <associate|eq 11.202.108|<tuple|11.243|580|LinearAlgebra.tm>>
-    <associate|eq 11.204.108|<tuple|11.249|589|LinearAlgebra.tm>>
-    <associate|eq 11.204.109|<tuple|11.248|588|LinearAlgebra.tm>>
-    <associate|eq 11.205.108|<tuple|11.250|589|LinearAlgebra.tm>>
-    <associate|eq 11.206.108|<tuple|11.251|589|LinearAlgebra.tm>>
-    <associate|eq 11.208.109|<tuple|11.252|590|LinearAlgebra.tm>>
-    <associate|eq 11.209.109|<tuple|11.253|590|LinearAlgebra.tm>>
-    <associate|eq 11.21.090|<tuple|11.36|405|LinearAlgebra.tm>>
-    <associate|eq 11.21.121|<tuple|11.28|400|LinearAlgebra.tm>>
-    <associate|eq 11.210.0109|<tuple|11.254|591|LinearAlgebra.tm>>
-    <associate|eq 11.211.109|<tuple|11.255|591|LinearAlgebra.tm>>
-    <associate|eq 11.212.109|<tuple|11.256|592|LinearAlgebra.tm>>
-    <associate|eq 11.213.109|<tuple|11.257|593|LinearAlgebra.tm>>
-    <associate|eq 11.214.109|<tuple|11.258|593|LinearAlgebra.tm>>
-    <associate|eq 11.215.110|<tuple|11.259|593|LinearAlgebra.tm>>
-    <associate|eq 11.215\<point\>109|<tuple|11.260|593|LinearAlgebra.tm>>
-    <associate|eq 11.216.109|<tuple|11.261|593|LinearAlgebra.tm>>
-    <associate|eq 11.217.109|<tuple|11.262|594|LinearAlgebra.tm>>
-    <associate|eq 11.219.109|<tuple|11.263|596|LinearAlgebra.tm>>
-    <associate|eq 11.22.090|<tuple|11.37|405|LinearAlgebra.tm>>
-    <associate|eq 11.22.111|<tuple|11.38|413|LinearAlgebra.tm>>
-    <associate|eq 11.22.121|<tuple|11.29|401|LinearAlgebra.tm>>
-    <associate|eq 11.220.109|<tuple|11.264|596|LinearAlgebra.tm>>
-    <associate|eq 11.221.109|<tuple|11.265|596|LinearAlgebra.tm>>
-    <associate|eq 11.221.123|<tuple|11.234|577|LinearAlgebra.tm>>
-    <associate|eq 11.222.109|<tuple|11.266|597|LinearAlgebra.tm>>
-    <associate|eq 11.223.109|<tuple|11.267|598|LinearAlgebra.tm>>
-    <associate|eq 11.224.109|<tuple|11.269|600|LinearAlgebra.tm>>
-    <associate|eq 11.225.109|<tuple|11.270|600|LinearAlgebra.tm>>
-    <associate|eq 11.226.109|<tuple|11.271|601|LinearAlgebra.tm>>
-    <associate|eq 11.227.109|<tuple|11.272|601|LinearAlgebra.tm>>
-    <associate|eq 11.228.109|<tuple|11.273|602|LinearAlgebra.tm>>
-    <associate|eq 11.229.109|<tuple|11.274|602|LinearAlgebra.tm>>
-    <associate|eq 11.23.111|<tuple|11.39|413|LinearAlgebra.tm>>
-    <associate|eq 11.23.121|<tuple|11.30|401|LinearAlgebra.tm>>
-    <associate|eq 11.230.109|<tuple|11.275|617|LinearAlgebra.tm>>
-    <associate|eq 11.231.109|<tuple|11.276|617|LinearAlgebra.tm>>
-    <associate|eq 11.231.123|<tuple|11.244|581|LinearAlgebra.tm>>
-    <associate|eq 11.232.109|<tuple|11.277|618|LinearAlgebra.tm>>
-    <associate|eq 11.232.123|<tuple|11.245|586|LinearAlgebra.tm>>
-    <associate|eq 11.233.109|<tuple|11.278|618|LinearAlgebra.tm>>
-    <associate|eq 11.233.123|<tuple|11.246|587|LinearAlgebra.tm>>
-    <associate|eq 11.234.109|<tuple|11.279|619|LinearAlgebra.tm>>
-    <associate|eq 11.234.123|<tuple|11.247|587|LinearAlgebra.tm>>
-    <associate|eq 11.235.109|<tuple|11.280|619|LinearAlgebra.tm>>
-    <associate|eq 11.236.109|<tuple|11.281|619|LinearAlgebra.tm>>
-    <associate|eq 11.237.109|<tuple|11.282|620|LinearAlgebra.tm>>
-    <associate|eq 11.238.109|<tuple|11.283|620|LinearAlgebra.tm>>
-    <associate|eq 11.239.109|<tuple|11.284|620|LinearAlgebra.tm>>
-    <associate|eq 11.24.111|<tuple|11.40|413|LinearAlgebra.tm>>
-    <associate|eq 11.24.121|<tuple|11.31|401|LinearAlgebra.tm>>
-    <associate|eq 11.240.109|<tuple|11.285|620|LinearAlgebra.tm>>
-    <associate|eq 11.241.109|<tuple|11.286|620|LinearAlgebra.tm>>
-    <associate|eq 11.242.109|<tuple|11.287|620|LinearAlgebra.tm>>
-    <associate|eq 11.243.109|<tuple|11.288|620|LinearAlgebra.tm>>
-    <associate|eq 11.244.109|<tuple|11.289|620|LinearAlgebra.tm>>
-    <associate|eq 11.245.109|<tuple|11.290|620|LinearAlgebra.tm>>
-    <associate|eq 11.246.109|<tuple|11.291|620|LinearAlgebra.tm>>
-    <associate|eq 11.247.109|<tuple|11.292|621|LinearAlgebra.tm>>
-    <associate|eq 11.248.109|<tuple|11.293|621|LinearAlgebra.tm>>
-    <associate|eq 11.249.109|<tuple|11.294|622|LinearAlgebra.tm>>
-    <associate|eq 11.25.111|<tuple|11.41|413|LinearAlgebra.tm>>
-    <associate|eq 11.250.109|<tuple|11.295|622|LinearAlgebra.tm>>
-    <associate|eq 11.251.109|<tuple|11.296|623|LinearAlgebra.tm>>
-    <associate|eq 11.252.109|<tuple|11.297|623|LinearAlgebra.tm>>
-    <associate|eq 11.255.123|<tuple|11.268|600|LinearAlgebra.tm>>
-    <associate|eq 11.26.111|<tuple|11.42|413|LinearAlgebra.tm>>
-    <associate|eq 11.27.102|<tuple|11.164|514|LinearAlgebra.tm>>
-    <associate|eq 11.27.111|<tuple|11.43|413|LinearAlgebra.tm>>
-    <associate|eq 11.28.111|<tuple|11.44|413|LinearAlgebra.tm>>
-    <associate|eq 11.29.086|<tuple|11.62|428|LinearAlgebra.tm>>
-    <associate|eq 11.29.111|<tuple|11.45|413|LinearAlgebra.tm>>
-    <associate|eq 11.29.123|<tuple|11.32|401|LinearAlgebra.tm>>
-    <associate|eq 11.3.053|<tuple|11.3|364|LinearAlgebra.tm>>
-    <associate|eq 11.30.111|<tuple|11.46|413|LinearAlgebra.tm>>
-    <associate|eq 11.30.123|<tuple|11.33|402|LinearAlgebra.tm>>
-    <associate|eq 11.31.111|<tuple|11.47|413|LinearAlgebra.tm>>
-    <associate|eq 11.32.111|<tuple|11.48|414|LinearAlgebra.tm>>
-    <associate|eq 11.33.111|<tuple|11.49|414|LinearAlgebra.tm>>
-    <associate|eq 11.34.111|<tuple|11.50|414|LinearAlgebra.tm>>
-    <associate|eq 11.35.111|<tuple|11.51|414|LinearAlgebra.tm>>
-    <associate|eq 11.36.111|<tuple|11.52|415|LinearAlgebra.tm>>
-    <associate|eq 11.38.120|<tuple|11.53|415|LinearAlgebra.tm>>
-    <associate|eq 11.4.053|<tuple|11.4|364|LinearAlgebra.tm>>
-    <associate|eq 11.47.121|<tuple|11.54|426|LinearAlgebra.tm>>
-    <associate|eq 11.48.121|<tuple|11.55|426|LinearAlgebra.tm>>
-    <associate|eq 11.49.121|<tuple|11.56|426|LinearAlgebra.tm>>
-    <associate|eq 11.5.053|<tuple|11.5|364|LinearAlgebra.tm>>
-    <associate|eq 11.50.090|<tuple|11.67|428|LinearAlgebra.tm>>
-    <associate|eq 11.51.090|<tuple|11.68|428|LinearAlgebra.tm>>
-    <associate|eq 11.52.090|<tuple|11.69|428|LinearAlgebra.tm>>
-    <associate|eq 11.53.120|<tuple|11.71|435|LinearAlgebra.tm>>
-    <associate|eq 11.54.086|<tuple|11.57|427|LinearAlgebra.tm>>
-    <associate|eq 11.54.092|<tuple|11.73|442|LinearAlgebra.tm>>
-    <associate|eq 11.54.120|<tuple|11.72|435|LinearAlgebra.tm>>
-    <associate|eq 11.55.086|<tuple|11.58|427|LinearAlgebra.tm>>
-    <associate|eq 11.55.092|<tuple|11.74|442|LinearAlgebra.tm>>
-    <associate|eq 11.55.120|<tuple|11.103|457|LinearAlgebra.tm>>
-    <associate|eq 11.56.086|<tuple|11.59|427|LinearAlgebra.tm>>
-    <associate|eq 11.56.092|<tuple|11.75|442|LinearAlgebra.tm>>
-    <associate|eq 11.56.120|<tuple|11.104|457|LinearAlgebra.tm>>
-    <associate|eq 11.57.086|<tuple|11.60|427|LinearAlgebra.tm>>
-    <associate|eq 11.57.093|<tuple|11.76|447|LinearAlgebra.tm>>
-    <associate|eq 11.58.086|<tuple|11.61|427|LinearAlgebra.tm>>
-    <associate|eq 11.58.093|<tuple|11.77|447|LinearAlgebra.tm>>
-    <associate|eq 11.59.093|<tuple|11.78|447|LinearAlgebra.tm>>
-    <associate|eq 11.6.053|<tuple|11.7|368|LinearAlgebra.tm>>
-    <associate|eq 11.6.110|<tuple|11.6|365|LinearAlgebra.tm>>
-    <associate|eq 11.60.093|<tuple|11.79|448|LinearAlgebra.tm>>
-    <associate|eq 11.61.086|<tuple|11.64|428|LinearAlgebra.tm>>
-    <associate|eq 11.61.093|<tuple|11.80|448|LinearAlgebra.tm>>
-    <associate|eq 11.62.086|<tuple|11.65|428|LinearAlgebra.tm>>
-    <associate|eq 11.62.093|<tuple|11.81|448|LinearAlgebra.tm>>
-    <associate|eq 11.63.086|<tuple|11.66|428|LinearAlgebra.tm>>
-    <associate|eq 11.63.093|<tuple|11.83|450|LinearAlgebra.tm>>
-    <associate|eq 11.64.093|<tuple|11.84|450|LinearAlgebra.tm>>
-    <associate|eq 11.65.086|<tuple|11.70|429|LinearAlgebra.tm>>
-    <associate|eq 11.65.093|<tuple|11.85|450|LinearAlgebra.tm>>
-    <associate|eq 11.66.093|<tuple|11.86|450|LinearAlgebra.tm>>
-    <associate|eq 11.67.093|<tuple|11.87|451|LinearAlgebra.tm>>
-    <associate|eq 11.68.093|<tuple|11.88|451|LinearAlgebra.tm>>
-    <associate|eq 11.69.093|<tuple|11.89|451|LinearAlgebra.tm>>
-    <associate|eq 11.7.053|<tuple|11.8|369|LinearAlgebra.tm>>
-    <associate|eq 11.7.053.1|<tuple|11.9|370|LinearAlgebra.tm>>
-    <associate|eq 11.70.093|<tuple|11.91|452|LinearAlgebra.tm>>
-    <associate|eq 11.70.094|<tuple|11.90|452|LinearAlgebra.tm>>
-    <associate|eq 11.71.093|<tuple|11.92|452|LinearAlgebra.tm>>
-    <associate|eq 11.72.093|<tuple|11.93|453|LinearAlgebra.tm>>
-    <associate|eq 11.73.093|<tuple|11.95|453|LinearAlgebra.tm>>
-    <associate|eq 11.74.093|<tuple|11.96|453|LinearAlgebra.tm>>
-    <associate|eq 11.75.093|<tuple|11.97|454|LinearAlgebra.tm>>
-    <associate|eq 11.77.094|<tuple|11.112|469|LinearAlgebra.tm>>
-    <associate|eq 11.78.094|<tuple|11.113|469|LinearAlgebra.tm>>
-    <associate|eq 11.78.098|<tuple|11.108|462|LinearAlgebra.tm>>
-    <associate|eq 11.78.100|<tuple|11.107|461|LinearAlgebra.tm>>
-    <associate|eq 11.79.094|<tuple|11.117|475|LinearAlgebra.tm>>
-    <associate|eq 11.79.098|<tuple|11.110|463|LinearAlgebra.tm>>
-    <associate|eq 11.79.099|<tuple|11.109|463|LinearAlgebra.tm>>
-    <associate|eq 11.81.099|<tuple|11.111|464|LinearAlgebra.tm>>
-    <associate|eq 11.82.094|<tuple|11.120|478|LinearAlgebra.tm>>
-    <associate|eq 11.82.10|<tuple|11.82|449|LinearAlgebra.tm>>
-    <associate|eq 11.83.094|<tuple|11.121|478|LinearAlgebra.tm>>
-    <associate|eq 11.83.121|<tuple|11.94|453|LinearAlgebra.tm>>
-    <associate|eq 11.84.094|<tuple|11.122|478|LinearAlgebra.tm>>
-    <associate|eq 11.85.094|<tuple|11.123|478|LinearAlgebra.tm>>
-    <associate|eq 11.86.094|<tuple|11.124|479|LinearAlgebra.tm>>
-    <associate|eq 11.87.094|<tuple|11.125|479|LinearAlgebra.tm>>
-    <associate|eq 11.88.094|<tuple|11.126|479|LinearAlgebra.tm>>
-    <associate|eq 11.89.094|<tuple|11.127|480|LinearAlgebra.tm>>
-    <associate|eq 11.9.053|<tuple|11.10|371|LinearAlgebra.tm>>
-    <associate|eq 11.90.094|<tuple|11.128|480|LinearAlgebra.tm>>
-    <associate|eq 11.91.094|<tuple|11.129|481|LinearAlgebra.tm>>
-    <associate|eq 11.92.094|<tuple|11.130|481|LinearAlgebra.tm>>
-    <associate|eq 11.93.094|<tuple|11.131|482|LinearAlgebra.tm>>
-    <associate|eq 11.94.094|<tuple|11.132|482|LinearAlgebra.tm>>
-    <associate|eq 11.95.094|<tuple|11.133|482|LinearAlgebra.tm>>
-    <associate|eq 11.95.125|<tuple|11.100|456|LinearAlgebra.tm>>
-    <associate|eq 11.95.126|<tuple|11.99|456|LinearAlgebra.tm>>
-    <associate|eq 11.95.127|<tuple|11.98|455|LinearAlgebra.tm>>
-    <associate|eq 11.96.094|<tuple|11.134|483|LinearAlgebra.tm>>
-    <associate|eq 11.96.125|<tuple|11.101|456|LinearAlgebra.tm>>
-    <associate|eq 11.97.094|<tuple|11.135|483|LinearAlgebra.tm>>
-    <associate|eq 11.97.121|<tuple|11.118|475|LinearAlgebra.tm>>
-    <associate|eq 11.97.125|<tuple|11.102|456|LinearAlgebra.tm>>
-    <associate|eq 11.98.094|<tuple|11.136|483|LinearAlgebra.tm>>
-    <associate|eq 11.99.094|<tuple|11.137|484|LinearAlgebra.tm>>
-    <associate|eq 12.1.1224|<tuple|12.1|628|DirectSum.tm>>
-    <associate|eq 12.10.132|<tuple|12.11|636|DirectSum.tm>>
-    <associate|eq 12.11.132|<tuple|12.12|636|DirectSum.tm>>
-    <associate|eq 12.12.127|<tuple|12.27|639|DirectSum.tm>>
-    <associate|eq 12.12.132|<tuple|12.13|636|DirectSum.tm>>
-    <associate|eq 12.13.132|<tuple|12.14|636|DirectSum.tm>>
-    <associate|eq 12.14.132|<tuple|12.15|636|DirectSum.tm>>
-    <associate|eq 12.15.132|<tuple|12.16|636|DirectSum.tm>>
-    <associate|eq 12.16.132|<tuple|12.17|636|DirectSum.tm>>
-    <associate|eq 12.17.132|<tuple|12.18|636|DirectSum.tm>>
-    <associate|eq 12.18.132|<tuple|12.19|637|DirectSum.tm>>
-    <associate|eq 12.19.132|<tuple|12.20|637|DirectSum.tm>>
-    <associate|eq 12.2.124|<tuple|12.2|628|DirectSum.tm>>
-    <associate|eq 12.20.132|<tuple|12.21|637|DirectSum.tm>>
-    <associate|eq 12.21.132|<tuple|12.22|637|DirectSum.tm>>
-    <associate|eq 12.3.124|<tuple|12.4|629|DirectSum.tm>>
-    <associate|eq 12.3.125|<tuple|12.3|628|DirectSum.tm>>
-    <associate|eq 12.5.125|<tuple|12.23|638|DirectSum.tm>>
-    <associate|eq 12.5.132|<tuple|12.6|634|DirectSum.tm>>
-    <associate|eq 12.5.133|<tuple|12.5|634|DirectSum.tm>>
-    <associate|eq 12.6.125|<tuple|12.24|638|DirectSum.tm>>
-    <associate|eq 12.6.132|<tuple|12.7|634|DirectSum.tm>>
-    <associate|eq 12.7.125|<tuple|12.25|638|DirectSum.tm>>
-    <associate|eq 12.7.132|<tuple|12.8|634|DirectSum.tm>>
-    <associate|eq 12.8.132|<tuple|12.9|634|DirectSum.tm>>
-    <associate|eq 12.9.132|<tuple|12.10|636|DirectSum.tm>>
-    <associate|eq 13.1.127|<tuple|13.11|651|TensorProduct.tm>>
-    <associate|eq 13.1.129|<tuple|13.1|641|TensorProduct.tm>>
-    <associate|eq 13.10.127|<tuple|13.4|648|TensorProduct.tm>>
-    <associate|eq 13.11.127|<tuple|13.5|648|TensorProduct.tm>>
-    <associate|eq 13.110.144|<tuple|13.110|684|TensorProduct.tm>>
-    <associate|eq 13.111.144|<tuple|13.111|686|TensorProduct.tm>>
-    <associate|eq 13.112.144|<tuple|13.112|687|TensorProduct.tm>>
-    <associate|eq 13.12.127|<tuple|13.6|649|TensorProduct.tm>>
-    <associate|eq 13.13.128|<tuple|13.7|649|TensorProduct.tm>>
-    <associate|eq 13.14.127|<tuple|13.8|650|TensorProduct.tm>>
-    <associate|eq 13.15.128|<tuple|13.9|650|TensorProduct.tm>>
-    <associate|eq 13.16.128|<tuple|13.10|651|TensorProduct.tm>>
-    <associate|eq 13.19.135|<tuple|13.19|654|TensorProduct.tm>>
-    <associate|eq 13.19129|<tuple|13.32|656|TensorProduct.tm>>
-    <associate|eq 13.2.127|<tuple|13.12|651|TensorProduct.tm>>
-    <associate|eq 13.2.129|<tuple|13.2|641|TensorProduct.tm>>
-    <associate|eq 13.20.129|<tuple|13.33|656|TensorProduct.tm>>
-    <associate|eq 13.20.135|<tuple|13.20|654|TensorProduct.tm>>
-    <associate|eq 13.21.129|<tuple|13.34|657|TensorProduct.tm>>
-    <associate|eq 13.21.135|<tuple|13.21|654|TensorProduct.tm>>
-    <associate|eq 13.22.129|<tuple|13.47|664|TensorProduct.tm>>
-    <associate|eq 13.22.137|<tuple|13.23|654|TensorProduct.tm>>
-    <associate|eq 13.22.139|<tuple|13.22|654|TensorProduct.tm>>
-    <associate|eq 13.23.129|<tuple|13.48|664|TensorProduct.tm>>
-    <associate|eq 13.23.137|<tuple|13.24|655|TensorProduct.tm>>
-    <associate|eq 13.24.129|<tuple|13.49|664|TensorProduct.tm>>
-    <associate|eq 13.24.137|<tuple|13.25|655|TensorProduct.tm>>
-    <associate|eq 13.25.129|<tuple|13.50|665|TensorProduct.tm>>
-    <associate|eq 13.25.137|<tuple|13.27|655|TensorProduct.tm>>
-    <associate|eq 13.25.138|<tuple|13.26|655|TensorProduct.tm>>
-    <associate|eq 13.26.129|<tuple|13.51|665|TensorProduct.tm>>
-    <associate|eq 13.26.137|<tuple|13.29|655|TensorProduct.tm>>
-    <associate|eq 13.27.129|<tuple|13.52|665|TensorProduct.tm>>
-    <associate|eq 13.27.137|<tuple|13.30|655|TensorProduct.tm>>
-    <associate|eq 13.28.129|<tuple|13.53|665|TensorProduct.tm>>
-    <associate|eq 13.29.129|<tuple|13.54|665|TensorProduct.tm>>
-    <associate|eq 13.3.127|<tuple|13.13|652|TensorProduct.tm>>
-    <associate|eq 13.30.129|<tuple|13.55|665|TensorProduct.tm>>
-    <associate|eq 13.30.138|<tuple|13.31|655|TensorProduct.tm>>
-    <associate|eq 13.31.129|<tuple|13.56|665|TensorProduct.tm>>
-    <associate|eq 13.32.129|<tuple|13.57|666|TensorProduct.tm>>
-    <associate|eq 13.33.129|<tuple|13.58|666|TensorProduct.tm>>
-    <associate|eq 13.34.129|<tuple|13.59|666|TensorProduct.tm>>
-    <associate|eq 13.35.129|<tuple|13.60|666|TensorProduct.tm>>
-    <associate|eq 13.35.140|<tuple|13.36|662|TensorProduct.tm>>
-    <associate|eq 13.35.143|<tuple|13.35|662|TensorProduct.tm>>
-    <associate|eq 13.36.129|<tuple|13.61|667|TensorProduct.tm>>
-    <associate|eq 13.36.140|<tuple|13.41|663|TensorProduct.tm>>
-    <associate|eq 13.36.141|<tuple|13.40|663|TensorProduct.tm>>
-    <associate|eq 13.36.142|<tuple|13.37|662|TensorProduct.tm>>
-    <associate|eq 13.37.129|<tuple|13.62|667|TensorProduct.tm>>
-    <associate|eq 13.37.140|<tuple|13.42|664|TensorProduct.tm>>
-    <associate|eq 13.38.129|<tuple|13.63|667|TensorProduct.tm>>
-    <associate|eq 13.38.140|<tuple|13.44|664|TensorProduct.tm>>
-    <associate|eq 13.38.143|<tuple|13.38|663|TensorProduct.tm>>
-    <associate|eq 13.39.129|<tuple|13.64|667|TensorProduct.tm>>
-    <associate|eq 13.39.140|<tuple|13.45|664|TensorProduct.tm>>
-    <associate|eq 13.39.143|<tuple|13.39|663|TensorProduct.tm>>
-    <associate|eq 13.4.127|<tuple|13.14|652|TensorProduct.tm>>
-    <associate|eq 13.40.129|<tuple|13.65|667|TensorProduct.tm>>
-    <associate|eq 13.41.129|<tuple|13.66|668|TensorProduct.tm>>
-    <associate|eq 13.41.140|<tuple|13.46|664|TensorProduct.tm>>
-    <associate|eq 13.42.129|<tuple|13.67|668|TensorProduct.tm>>
-    <associate|eq 13.43.129|<tuple|13.68|668|TensorProduct.tm>>
-    <associate|eq 13.43.144|<tuple|13.43|664|TensorProduct.tm>>
-    <associate|eq 13.44.129|<tuple|13.69|668|TensorProduct.tm>>
-    <associate|eq 13.45.129|<tuple|13.70|668|TensorProduct.tm>>
-    <associate|eq 13.46.129|<tuple|13.71|669|TensorProduct.tm>>
-    <associate|eq 13.47.129|<tuple|13.72|669|TensorProduct.tm>>
-    <associate|eq 13.48.129|<tuple|13.73|669|TensorProduct.tm>>
-    <associate|eq 13.49.129|<tuple|13.74|669|TensorProduct.tm>>
-    <associate|eq 13.5.127|<tuple|13.15|652|TensorProduct.tm>>
-    <associate|eq 13.50.129|<tuple|13.75|670|TensorProduct.tm>>
-    <associate|eq 13.51.129|<tuple|13.76|671|TensorProduct.tm>>
-    <associate|eq 13.52.130|<tuple|13.77|672|TensorProduct.tm>>
-    <associate|eq 13.53.129|<tuple|13.78|674|TensorProduct.tm>>
-    <associate|eq 13.54.129|<tuple|13.79|674|TensorProduct.tm>>
-    <associate|eq 13.55.130|<tuple|13.80|674|TensorProduct.tm>>
-    <associate|eq 13.56.130|<tuple|13.81|674|TensorProduct.tm>>
-    <associate|eq 13.56.133|<tuple|13.90|678|TensorProduct.tm>>
-    <associate|eq 13.57.130|<tuple|13.82|674|TensorProduct.tm>>
-    <associate|eq 13.58.130|<tuple|13.83|675|TensorProduct.tm>>
-    <associate|eq 13.59.130|<tuple|13.84|675|TensorProduct.tm>>
-    <associate|eq 13.6.127|<tuple|13.16|652|TensorProduct.tm>>
-    <associate|eq 13.60.130|<tuple|13.85|675|TensorProduct.tm>>
-    <associate|eq 13.61.130|<tuple|13.86|676|TensorProduct.tm>>
-    <associate|eq 13.62.130|<tuple|13.87|676|TensorProduct.tm>>
-    <associate|eq 13.63.130|<tuple|13.88|676|TensorProduct.tm>>
-    <associate|eq 13.64.130|<tuple|13.89|677|TensorProduct.tm>>
-    <associate|eq 13.65.130|<tuple|13.96|680|TensorProduct.tm>>
-    <associate|eq 13.66.130|<tuple|13.97|680|TensorProduct.tm>>
-    <associate|eq 13.66.133|<tuple|13.91|678|TensorProduct.tm>>
-    <associate|eq 13.67\<point\>133|<tuple|13.92|678|TensorProduct.tm>>
-    <associate|eq 13.68.133|<tuple|13.93|678|TensorProduct.tm>>
-    <associate|eq 13.69.133|<tuple|13.94|678|TensorProduct.tm>>
-    <associate|eq 13.7.127|<tuple|13.17|653|TensorProduct.tm>>
-    <associate|eq 13.70\<point\>133|<tuple|13.95|678|TensorProduct.tm>>
-    <associate|eq 13.73.133|<tuple|13.98|680|TensorProduct.tm>>
-    <associate|eq 13.74.133|<tuple|13.99|680|TensorProduct.tm>>
-    <associate|eq 13.75.133|<tuple|13.100|680|TensorProduct.tm>>
-    <associate|eq 13.76.133|<tuple|13.101|681|TensorProduct.tm>>
-    <associate|eq 13.77.133|<tuple|13.102|681|TensorProduct.tm>>
-    <associate|eq 13.78.133|<tuple|13.103|681|TensorProduct.tm>>
-    <associate|eq 13.8.127|<tuple|13.18|653|TensorProduct.tm>>
-    <associate|eq 13.9.127|<tuple|13.3|645|TensorProduct.tm>>
-    <associate|eq 13.92.138|<tuple|13.104|683|TensorProduct.tm>>
-    <associate|eq 13.93.138|<tuple|13.105|683|TensorProduct.tm>>
-    <associate|eq 13.94.138|<tuple|13.106|683|TensorProduct.tm>>
-    <associate|eq 13.95.138|<tuple|13.107|683|TensorProduct.tm>>
-    <associate|eq 13.96.138|<tuple|13.108|683|TensorProduct.tm>>
-    <associate|eq 13.97.138|<tuple|13.109|684|TensorProduct.tm>>
-    <associate|eq 14.1.145|<tuple|14.3|696|Topology.tm>>
-    <associate|eq 14.1.162|<tuple|14.2|693|Topology.tm>>
-    <associate|eq 14.1.167|<tuple|14.1|693|Topology.tm>>
-    <associate|eq 14.10.146|<tuple|14.17|704|Topology.tm>>
-    <associate|eq 14.100.150|<tuple|14.145|790|Topology.tm>>
-    <associate|eq 14.101.150|<tuple|14.146|790|Topology.tm>>
-    <associate|eq 14.102.150|<tuple|14.147|790|Topology.tm>>
-    <associate|eq 14.103.150|<tuple|14.148|790|Topology.tm>>
-    <associate|eq 14.104.150|<tuple|14.149|790|Topology.tm>>
-    <associate|eq 14.105.150|<tuple|14.150|791|Topology.tm>>
-    <associate|eq 14.106.150|<tuple|14.151|791|Topology.tm>>
-    <associate|eq 14.107.150|<tuple|14.153|792|Topology.tm>>
-    <associate|eq 14.109.150|<tuple|14.156|800|Topology.tm>>
-    <associate|eq 14.11.146|<tuple|14.18|705|Topology.tm>>
-    <associate|eq 14.111.169|<tuple|14.154|793|Topology.tm>>
-    <associate|eq 14.111.183|<tuple|14.152|791|Topology.tm>>
-    <associate|eq 14.112.152|<tuple|14.161|802|Topology.tm>>
-    <associate|eq 14.112.169|<tuple|14.155|793|Topology.tm>>
-    <associate|eq 14.113.152|<tuple|14.162|803|Topology.tm>>
-    <associate|eq 14.114.151|<tuple|14.159|802|Topology.tm>>
-    <associate|eq 14.114.152|<tuple|14.163|804|Topology.tm>>
-    <associate|eq 14.115.151|<tuple|14.160|802|Topology.tm>>
-    <associate|eq 14.115.152|<tuple|14.165|805|Topology.tm>>
-    <associate|eq 14.115.154|<tuple|14.164|804|Topology.tm>>
-    <associate|eq 14.116.152|<tuple|14.166|805|Topology.tm>>
-    <associate|eq 14.117.152|<tuple|14.167|805|Topology.tm>>
-    <associate|eq 14.118.152|<tuple|14.182|809|Topology.tm>>
-    <associate|eq 14.119.152|<tuple|14.183|809|Topology.tm>>
-    <associate|eq 14.12.146|<tuple|14.19|705|Topology.tm>>
-    <associate|eq 14.120.152|<tuple|14.184|809|Topology.tm>>
-    <associate|eq 14.121.152|<tuple|14.185|813|Topology.tm>>
-    <associate|eq 14.122.152|<tuple|14.186|813|Topology.tm>>
-    <associate|eq 14.123.152|<tuple|14.187|813|Topology.tm>>
-    <associate|eq 14.123.170|<tuple|14.168|805|Topology.tm>>
-    <associate|eq 14.124.152|<tuple|14.189|814|Topology.tm>>
-    <associate|eq 14.124.153|<tuple|14.188|814|Topology.tm>>
-    <associate|eq 14.124.176|<tuple|14.170|805|Topology.tm>>
-    <associate|eq 14.125.152|<tuple|14.190|815|Topology.tm>>
-    <associate|eq 14.125.176|<tuple|14.171|806|Topology.tm>>
-    <associate|eq 14.126.176|<tuple|14.172|806|Topology.tm>>
-    <associate|eq 14.127.153|<tuple|14.191|815|Topology.tm>>
-    <associate|eq 14.127.176|<tuple|14.173|806|Topology.tm>>
-    <associate|eq 14.128.153|<tuple|14.192|815|Topology.tm>>
-    <associate|eq 14.129.153|<tuple|14.193|815|Topology.tm>>
-    <associate|eq 14.13.146|<tuple|14.20|711|Topology.tm>>
-    <associate|eq 14.130.153|<tuple|14.194|816|Topology.tm>>
-    <associate|eq 14.131.153|<tuple|14.195|816|Topology.tm>>
-    <associate|eq 14.132.153|<tuple|14.197|818|Topology.tm>>
-    <associate|eq 14.133.153|<tuple|14.198|818|Topology.tm>>
-    <associate|eq 14.134.153|<tuple|14.199|818|Topology.tm>>
-    <associate|eq 14.135.153|<tuple|14.200|820|Topology.tm>>
-    <associate|eq 14.136.153|<tuple|14.201|820|Topology.tm>>
-    <associate|eq 14.137.153|<tuple|14.202|820|Topology.tm>>
-    <associate|eq 14.138.153|<tuple|14.203|820|Topology.tm>>
-    <associate|eq 14.138.170|<tuple|14.196|818|Topology.tm>>
-    <associate|eq 14.139.153|<tuple|14.204|820|Topology.tm>>
-    <associate|eq 14.14.146|<tuple|14.21|711|Topology.tm>>
-    <associate|eq 14.140.153|<tuple|14.205|822|Topology.tm>>
-    <associate|eq 14.141.153|<tuple|14.206|822|Topology.tm>>
-    <associate|eq 14.142.153|<tuple|14.207|822|Topology.tm>>
-    <associate|eq 14.143.153|<tuple|14.208|823|Topology.tm>>
-    <associate|eq 14.144.153|<tuple|14.209|823|Topology.tm>>
-    <associate|eq 14.145.153|<tuple|14.210|823|Topology.tm>>
-    <associate|eq 14.146.153|<tuple|14.211|823|Topology.tm>>
-    <associate|eq 14.147.153|<tuple|14.213|824|Topology.tm>>
-    <associate|eq 14.148.153|<tuple|14.214|824|Topology.tm>>
-    <associate|eq 14.149\<point\>153|<tuple|14.247|852|Topology.tm>>
-    <associate|eq 14.15.146|<tuple|14.22|713|Topology.tm>>
-    <associate|eq 14.150.153|<tuple|14.248|852|Topology.tm>>
-    <associate|eq 14.150.154|<tuple|14.234|846|Topology.tm>>
-    <associate|eq 14.150.155|<tuple|14.229|841|Topology.tm>>
-    <associate|eq 14.150.158|<tuple|14.224|840|Topology.tm>>
-    <associate|eq 14.151.153|<tuple|14.249|852|Topology.tm>>
-    <associate|eq 14.151.154|<tuple|14.238|847|Topology.tm>>
-    <associate|eq 14.151.155|<tuple|14.236|847|Topology.tm>>
-    <associate|eq 14.151.156|<tuple|14.230|841|Topology.tm>>
-    <associate|eq 14.151.158|<tuple|14.225|840|Topology.tm>>
-    <associate|eq 14.152.153|<tuple|14.250|852|Topology.tm>>
-    <associate|eq 14.152.155|<tuple|14.237|847|Topology.tm>>
-    <associate|eq 14.152.156|<tuple|14.231|841|Topology.tm>>
-    <associate|eq 14.152.158|<tuple|14.226|840|Topology.tm>>
-    <associate|eq 14.153.155|<tuple|14.232|841|Topology.tm>>
-    <associate|eq 14.153.158|<tuple|14.227|840|Topology.tm>>
-    <associate|eq 14.154.155|<tuple|14.239|848|Topology.tm>>
-    <associate|eq 14.154.156|<tuple|14.233|846|Topology.tm>>
-    <associate|eq 14.154.158|<tuple|14.228|840|Topology.tm>>
-    <associate|eq 14.154.400|<tuple|14.157|801|Topology.tm>>
-    <associate|eq 14.155.155|<tuple|14.240|848|Topology.tm>>
-    <associate|eq 14.155.400|<tuple|14.158|801|Topology.tm>>
-    <associate|eq 14.156.155|<tuple|14.241|848|Topology.tm>>
-    <associate|eq 14.156.170|<tuple|14.215|824|Topology.tm>>
-    <associate|eq 14.157.155|<tuple|14.242|848|Topology.tm>>
-    <associate|eq 14.158.155|<tuple|14.243|848|Topology.tm>>
-    <associate|eq 14.159.155|<tuple|14.244|849|Topology.tm>>
-    <associate|eq 14.16.146|<tuple|14.23|713|Topology.tm>>
-    <associate|eq 14.160.155|<tuple|14.245|849|Topology.tm>>
-    <associate|eq 14.161.155|<tuple|14.246|849|Topology.tm>>
-    <associate|eq 14.163.155|<tuple|14.212|823|Topology.tm>>
-    <associate|eq 14.17.146|<tuple|14.24|713|Topology.tm>>
-    <associate|eq 14.171.156|<tuple|14.251|859|Topology.tm>>
-    <associate|eq 14.171.193|<tuple|14.219|831|Topology.tm>>
-    <associate|eq 14.171.402|<tuple|14.174|807|Topology.tm>>
-    <associate|eq 14.172.156|<tuple|14.252|859|Topology.tm>>
-    <associate|eq 14.172.293|<tuple|14.220|831|Topology.tm>>
-    <associate|eq 14.172.402|<tuple|14.175|807|Topology.tm>>
-    <associate|eq 14.173.156|<tuple|14.253|859|Topology.tm>>
-    <associate|eq 14.173.293|<tuple|14.221|831|Topology.tm>>
-    <associate|eq 14.173.402|<tuple|14.176|807|Topology.tm>>
-    <associate|eq 14.174.156|<tuple|14.254|861|Topology.tm>>
-    <associate|eq 14.174.402|<tuple|14.177|807|Topology.tm>>
-    <associate|eq 14.175.156|<tuple|14.255|861|Topology.tm>>
-    <associate|eq 14.175.402|<tuple|14.178|807|Topology.tm>>
-    <associate|eq 14.176.156|<tuple|14.257|864|Topology.tm>>
-    <associate|eq 14.176.402|<tuple|14.179|807|Topology.tm>>
-    <associate|eq 14.177.156|<tuple|14.258|865|Topology.tm>>
-    <associate|eq 14.177.402|<tuple|14.180|807|Topology.tm>>
-    <associate|eq 14.178.156|<tuple|14.259|866|Topology.tm>>
-    <associate|eq 14.178.402|<tuple|14.181|808|Topology.tm>>
-    <associate|eq 14.179.156|<tuple|14.260|866|Topology.tm>>
-    <associate|eq 14.18.146|<tuple|14.25|715|Topology.tm>>
-    <associate|eq 14.180.156|<tuple|14.261|866|Topology.tm>>
-    <associate|eq 14.181.156|<tuple|14.262|866|Topology.tm>>
-    <associate|eq 14.182.156|<tuple|14.263|866|Topology.tm>>
-    <associate|eq 14.183.156|<tuple|14.264|866|Topology.tm>>
-    <associate|eq 14.184.156|<tuple|14.265|867|Topology.tm>>
-    <associate|eq 14.185.156|<tuple|14.266|867|Topology.tm>>
-    <associate|eq 14.186.156|<tuple|14.267|867|Topology.tm>>
-    <associate|eq 14.187.156|<tuple|14.268|868|Topology.tm>>
-    <associate|eq 14.188.156|<tuple|14.269|868|Topology.tm>>
-    <associate|eq 14.188.170|<tuple|14.256|864|Topology.tm>>
-    <associate|eq 14.189.156|<tuple|14.270|868|Topology.tm>>
-    <associate|eq 14.19.146|<tuple|14.26|715|Topology.tm>>
-    <associate|eq 14.190.156|<tuple|14.271|868|Topology.tm>>
-    <associate|eq 14.191.156|<tuple|14.272|868|Topology.tm>>
-    <associate|eq 14.192.156|<tuple|14.273|869|Topology.tm>>
-    <associate|eq 14.193.156|<tuple|14.274|870|Topology.tm>>
-    <associate|eq 14.196.198|<tuple|14.216|827|Topology.tm>>
-    <associate|eq 14.199.156|<tuple|14.280|874|Topology.tm>>
-    <associate|eq 14.199.157|<tuple|14.279|874|Topology.tm>>
-    <associate|eq 14.2.145|<tuple|14.4|696|Topology.tm>>
-    <associate|eq 14.20.146|<tuple|14.27|716|Topology.tm>>
-    <associate|eq 14.200.1|<tuple|14.217|829|Topology.tm>>
-    <associate|eq 14.200.156|<tuple|14.281|874|Topology.tm>>
-    <associate|eq 14.201.1|<tuple|14.218|830|Topology.tm>>
-    <associate|eq 14.201.156|<tuple|14.282|874|Topology.tm>>
-    <associate|eq 14.203.158|<tuple|14.283|875|Topology.tm>>
-    <associate|eq 14.204.158|<tuple|14.284|875|Topology.tm>>
-    <associate|eq 14.205.158|<tuple|14.285|875|Topology.tm>>
-    <associate|eq 14.206.158|<tuple|14.286|875|Topology.tm>>
-    <associate|eq 14.207.158|<tuple|14.287|875|Topology.tm>>
-    <associate|eq 14.207.172|<tuple|14.275|872|Topology.tm>>
-    <associate|eq 14.208.158|<tuple|14.288|876|Topology.tm>>
-    <associate|eq 14.208.172|<tuple|14.276|872|Topology.tm>>
-    <associate|eq 14.209.172|<tuple|14.277|872|Topology.tm>>
-    <associate|eq 14.209.528|<tuple|14.289|876|Topology.tm>>
-    <associate|eq 14.21.146|<tuple|14.28|717|Topology.tm>>
-    <associate|eq 14.210.158|<tuple|14.290|876|Topology.tm>>
-    <associate|eq 14.210.172|<tuple|14.278|873|Topology.tm>>
-    <associate|eq 14.214.1|<tuple|14.235|846|Topology.tm>>
-    <associate|eq 14.219.23|<tuple|14.222|835|Topology.tm>>
-    <associate|eq 14.22.146|<tuple|14.33|722|Topology.tm>>
-    <associate|eq 14.220.23|<tuple|14.223|835|Topology.tm>>
-    <associate|eq 14.228.171|<tuple|14.300|882|Topology.tm>>
-    <associate|eq 14.229.171|<tuple|14.301|882|Topology.tm>>
-    <associate|eq 14.23.146|<tuple|14.34|723|Topology.tm>>
-    <associate|eq 14.230.171|<tuple|14.302|882|Topology.tm>>
-    <associate|eq 14.234.164|<tuple|14.291|877|Topology.tm>>
-    <associate|eq 14.235.164|<tuple|14.292|878|Topology.tm>>
-    <associate|eq 14.236.164|<tuple|14.293|879|Topology.tm>>
-    <associate|eq 14.237.164|<tuple|14.294|879|Topology.tm>>
-    <associate|eq 14.238.164|<tuple|14.295|879|Topology.tm>>
-    <associate|eq 14.239.164|<tuple|14.297|880|Topology.tm>>
-    <associate|eq 14.239.165|<tuple|14.296|880|Topology.tm>>
-    <associate|eq 14.24.146|<tuple|14.35|724|Topology.tm>>
-    <associate|eq 14.240.164|<tuple|14.299|881|Topology.tm>>
-    <associate|eq 14.245.166|<tuple|14.303|883|Topology.tm>>
-    <associate|eq 14.246.166|<tuple|14.304|883|Topology.tm>>
-    <associate|eq 14.247.166|<tuple|14.305|883|Topology.tm>>
-    <associate|eq 14.248.166|<tuple|14.306|884|Topology.tm>>
-    <associate|eq 14.249.166|<tuple|14.307|884|Topology.tm>>
-    <associate|eq 14.25.146|<tuple|14.36|726|Topology.tm>>
-    <associate|eq 14.250.166|<tuple|14.308|885|Topology.tm>>
-    <associate|eq 14.251.166|<tuple|14.309|885|Topology.tm>>
-    <associate|eq 14.251.173|<tuple|14.321|890|Topology.tm>>
-    <associate|eq 14.252.166|<tuple|14.310|885|Topology.tm>>
-    <associate|eq 14.253.166|<tuple|14.311|886|Topology.tm>>
-    <associate|eq 14.254.166|<tuple|14.314|889|Topology.tm>>
-    <associate|eq 14.255.166|<tuple|14.315|889|Topology.tm>>
-    <associate|eq 14.256.166|<tuple|14.316|890|Topology.tm>>
-    <associate|eq 14.257.166|<tuple|14.317|890|Topology.tm>>
-    <associate|eq 14.259.167|<tuple|14.318|890|Topology.tm>>
-    <associate|eq 14.26.146|<tuple|14.37|727|Topology.tm>>
-    <associate|eq 14.26.246|<tuple|14.29|717|Topology.tm>>
-    <associate|eq 14.260.167|<tuple|14.319|890|Topology.tm>>
-    <associate|eq 14.261.167|<tuple|14.320|890|Topology.tm>>
-    <associate|eq 14.262.167|<tuple|14.322|891|Topology.tm>>
-    <associate|eq 14.263.167|<tuple|14.323|891|Topology.tm>>
-    <associate|eq 14.264.167|<tuple|14.324|891|Topology.tm>>
-    <associate|eq 14.265.167|<tuple|14.325|891|Topology.tm>>
-    <associate|eq 14.266.167|<tuple|14.326|891|Topology.tm>>
-    <associate|eq 14.267.167|<tuple|14.327|891|Topology.tm>>
-    <associate|eq 14.268.167|<tuple|14.328|891|Topology.tm>>
-    <associate|eq 14.269.167|<tuple|14.329|891|Topology.tm>>
-    <associate|eq 14.27.146|<tuple|14.38|727|Topology.tm>>
-    <associate|eq 14.27.246|<tuple|14.30|717|Topology.tm>>
-    <associate|eq 14.277.294|<tuple|14.83|768|Topology.tm>>
-    <associate|eq 14.278.294|<tuple|14.84|768|Topology.tm>>
-    <associate|eq 14.279.294|<tuple|14.85|769|Topology.tm>>
-    <associate|eq 14.28.147|<tuple|14.39|727|Topology.tm>>
-    <associate|eq 14.28.246|<tuple|14.31|717|Topology.tm>>
-    <associate|eq 14.280.294|<tuple|14.86|769|Topology.tm>>
-    <associate|eq 14.281.294|<tuple|14.87|769|Topology.tm>>
-    <associate|eq 14.282.294|<tuple|14.88|769|Topology.tm>>
-    <associate|eq 14.283.294|<tuple|14.89|769|Topology.tm>>
-    <associate|eq 14.284.294|<tuple|14.90|769|Topology.tm>>
-    <associate|eq 14.285.294|<tuple|14.91|769|Topology.tm>>
-    <associate|eq 14.286.294|<tuple|14.92|770|Topology.tm>>
-    <associate|eq 14.288.294|<tuple|14.93|770|Topology.tm>>
-    <associate|eq 14.289.294|<tuple|14.94|770|Topology.tm>>
-    <associate|eq 14.29.146|<tuple|14.41|728|Topology.tm>>
-    <associate|eq 14.29.147|<tuple|14.40|728|Topology.tm>>
-    <associate|eq 14.29.246|<tuple|14.32|717|Topology.tm>>
-    <associate|eq 14.290.294|<tuple|14.95|771|Topology.tm>>
-    <associate|eq 14.291.294|<tuple|14.96|771|Topology.tm>>
-    <associate|eq 14.292.294|<tuple|14.97|771|Topology.tm>>
-    <associate|eq 14.293.291|<tuple|14.98|771|Topology.tm>>
-    <associate|eq 14.294.294|<tuple|14.99|772|Topology.tm>>
-    <associate|eq 14.295.294|<tuple|14.100|772|Topology.tm>>
-    <associate|eq 14.296.294|<tuple|14.101|772|Topology.tm>>
-    <associate|eq 14.297.294|<tuple|14.102|772|Topology.tm>>
-    <associate|eq 14.298.294|<tuple|14.103|772|Topology.tm>>
-    <associate|eq 14.299.294|<tuple|14.104|772|Topology.tm>>
-    <associate|eq 14.299.401|<tuple|14.312|888|Topology.tm>>
-    <associate|eq 14.3.146|<tuple|14.8|703|Topology.tm>>
-    <associate|eq 14.30.146|<tuple|14.42|729|Topology.tm>>
-    <associate|eq 14.300.294|<tuple|14.105|772|Topology.tm>>
-    <associate|eq 14.300.401|<tuple|14.313|889|Topology.tm>>
-    <associate|eq 14.301.294|<tuple|14.106|773|Topology.tm>>
-    <associate|eq 14.302.294|<tuple|14.107|773|Topology.tm>>
-    <associate|eq 14.31.146|<tuple|14.43|729|Topology.tm>>
-    <associate|eq 14.317.401|<tuple|14.330|895|Topology.tm>>
-    <associate|eq 14.318.401|<tuple|14.331|895|Topology.tm>>
-    <associate|eq 14.32.146|<tuple|14.44|729|Topology.tm>>
-    <associate|eq 14.320.401|<tuple|14.333|896|Topology.tm>>
-    <associate|eq 14.321.401|<tuple|14.334|896|Topology.tm>>
-    <associate|eq 14.322.401|<tuple|14.335|896|Topology.tm>>
-    <associate|eq 14.323.401|<tuple|14.336|899|Topology.tm>>
-    <associate|eq 14.324.401|<tuple|14.337|899|Topology.tm>>
-    <associate|eq 14.325.401|<tuple|14.338|899|Topology.tm>>
-    <associate|eq 14.326.401|<tuple|14.339|899|Topology.tm>>
-    <associate|eq 14.327.401|<tuple|14.340|899|Topology.tm>>
-    <associate|eq 14.328.401|<tuple|14.341|900|Topology.tm>>
-    <associate|eq 14.329.401|<tuple|14.342|900|Topology.tm>>
-    <associate|eq 14.33.146|<tuple|14.45|729|Topology.tm>>
-    <associate|eq 14.330.401|<tuple|14.343|900|Topology.tm>>
-    <associate|eq 14.331.401|<tuple|14.344|900|Topology.tm>>
-    <associate|eq 14.332.401|<tuple|14.345|900|Topology.tm>>
-    <associate|eq 14.35.147|<tuple|14.46|730|Topology.tm>>
-    <associate|eq 14.36.147|<tuple|14.47|732|Topology.tm>>
-    <associate|eq 14.37.147|<tuple|14.48|733|Topology.tm>>
-    <associate|eq 14.38.147|<tuple|14.49|733|Topology.tm>>
-    <associate|eq 14.39.147|<tuple|14.50|733|Topology.tm>>
-    <associate|eq 14.4.146|<tuple|14.9|703|Topology.tm>>
-    <associate|eq 14.41.147|<tuple|14.52|734|Topology.tm>>
-    <associate|eq 14.411.143|<tuple|16.570|1191|Differentiation.tm>>
-    <associate|eq 14.43.147|<tuple|14.56|743|Topology.tm>>
-    <associate|eq 14.44.147|<tuple|14.57|746|Topology.tm>>
-    <associate|eq 14.45.147|<tuple|14.58|747|Topology.tm>>
-    <associate|eq 14.46.147|<tuple|14.59|747|Topology.tm>>
-    <associate|eq 14.47.147|<tuple|14.69|756|Topology.tm>>
-    <associate|eq 14.47.148|<tuple|14.60|750|Topology.tm>>
-    <associate|eq 14.48.147|<tuple|14.70|756|Topology.tm>>
-    <associate|eq 14.48.148|<tuple|14.61|750|Topology.tm>>
-    <associate|eq 14.49.147|<tuple|14.71|757|Topology.tm>>
-    <associate|eq 14.49.148|<tuple|14.62|750|Topology.tm>>
-    <associate|eq 14.5.146|<tuple|14.10|703|Topology.tm>>
-    <associate|eq 14.5.400|<tuple|14.5|697|Topology.tm>>
-    <associate|eq 14.50.1|<tuple|14.53|739|Topology.tm>>
-    <associate|eq 14.50.147|<tuple|14.72|758|Topology.tm>>
-    <associate|eq 14.51.1|<tuple|14.54|739|Topology.tm>>
-    <associate|eq 14.51.147|<tuple|14.73|758|Topology.tm>>
-    <associate|eq 14.52.1|<tuple|14.55|739|Topology.tm>>
-    <associate|eq 14.52.147|<tuple|14.74|758|Topology.tm>>
-    <associate|eq 14.53.153|<tuple|14.63|751|Topology.tm>>
-    <associate|eq 14.54.153|<tuple|14.64|751|Topology.tm>>
-    <associate|eq 14.56.148|<tuple|14.75|762|Topology.tm>>
-    <associate|eq 14.57.148|<tuple|14.76|763|Topology.tm>>
-    <associate|eq 14.58.148|<tuple|14.77|763|Topology.tm>>
-    <associate|eq 14.59.148|<tuple|14.78|764|Topology.tm>>
-    <associate|eq 14.6.146|<tuple|14.11|703|Topology.tm>>
-    <associate|eq 14.6.400|<tuple|14.6|697|Topology.tm>>
-    <associate|eq 14.60.148|<tuple|14.79|764|Topology.tm>>
-    <associate|eq 14.61.148|<tuple|14.80|764|Topology.tm>>
-    <associate|eq 14.62.148|<tuple|14.81|764|Topology.tm>>
-    <associate|eq 14.63.148|<tuple|14.82|765|Topology.tm>>
-    <associate|eq 14.64.148|<tuple|14.108|777|Topology.tm>>
-    <associate|eq 14.65.148|<tuple|14.109|777|Topology.tm>>
-    <associate|eq 14.65.7|<tuple|14.65|755|Topology.tm>>
-    <associate|eq 14.66.148|<tuple|14.110|777|Topology.tm>>
-    <associate|eq 14.66.7|<tuple|14.66|755|Topology.tm>>
-    <associate|eq 14.67.148|<tuple|14.111|778|Topology.tm>>
-    <associate|eq 14.67.7|<tuple|14.67|756|Topology.tm>>
-    <associate|eq 14.68.148|<tuple|14.112|779|Topology.tm>>
-    <associate|eq 14.69.148|<tuple|14.113|780|Topology.tm>>
-    <associate|eq 14.7.146|<tuple|14.14|704|Topology.tm>>
-    <associate|eq 14.7.400|<tuple|14.7|697|Topology.tm>>
-    <associate|eq 14.70.148|<tuple|14.114|781|Topology.tm>>
-    <associate|eq 14.71.148|<tuple|14.115|781|Topology.tm>>
-    <associate|eq 14.72.148|<tuple|14.116|781|Topology.tm>>
-    <associate|eq 14.73.148|<tuple|14.117|781|Topology.tm>>
-    <associate|eq 14.74.148|<tuple|14.118|781|Topology.tm>>
-    <associate|eq 14.75.149|<tuple|14.119|784|Topology.tm>>
-    <associate|eq 14.76.149|<tuple|14.120|784|Topology.tm>>
-    <associate|eq 14.77.149|<tuple|14.121|784|Topology.tm>>
-    <associate|eq 14.78.149|<tuple|14.122|784|Topology.tm>>
-    <associate|eq 14.79.149|<tuple|14.123|784|Topology.tm>>
-    <associate|eq 14.8.146|<tuple|14.15|704|Topology.tm>>
-    <associate|eq 14.8.163|<tuple|14.12|703|Topology.tm>>
-    <associate|eq 14.80.149|<tuple|14.124|784|Topology.tm>>
-    <associate|eq 14.81.150|<tuple|14.125|784|Topology.tm>>
-    <associate|eq 14.82.149|<tuple|14.126|785|Topology.tm>>
-    <associate|eq 14.83.150|<tuple|14.127|785|Topology.tm>>
-    <associate|eq 14.84.149|<tuple|14.128|785|Topology.tm>>
-    <associate|eq 14.85.150|<tuple|14.129|785|Topology.tm>>
-    <associate|eq 14.86.150|<tuple|14.130|785|Topology.tm>>
-    <associate|eq 14.87.150|<tuple|14.131|785|Topology.tm>>
-    <associate|eq 14.88.150|<tuple|14.132|786|Topology.tm>>
-    <associate|eq 14.89.150|<tuple|14.133|786|Topology.tm>>
-    <associate|eq 14.9.146|<tuple|14.16|704|Topology.tm>>
-    <associate|eq 14.9.164|<tuple|14.13|703|Topology.tm>>
-    <associate|eq 14.90.150|<tuple|14.134|786|Topology.tm>>
-    <associate|eq 14.91.150|<tuple|14.136|787|Topology.tm>>
-    <associate|eq 14.92.150|<tuple|14.137|788|Topology.tm>>
-    <associate|eq 14.93.150|<tuple|14.138|788|Topology.tm>>
-    <associate|eq 14.94.150|<tuple|14.139|788|Topology.tm>>
-    <associate|eq 14.94.183|<tuple|14.135|786|Topology.tm>>
-    <associate|eq 14.95.150|<tuple|14.140|788|Topology.tm>>
-    <associate|eq 14.96.150|<tuple|14.141|789|Topology.tm>>
-    <associate|eq 14.97.150|<tuple|14.142|789|Topology.tm>>
-    <associate|eq 14.98.150|<tuple|14.143|789|Topology.tm>>
-    <associate|eq 14.99.150|<tuple|14.144|789|Topology.tm>>
-    <associate|eq 15.1.175|<tuple|15.1|902|IntegrationBanach.tm>>
-    <associate|eq 15.10.175|<tuple|15.7|907|IntegrationBanach.tm>>
-    <associate|eq 15.10.176|<tuple|15.10|908|IntegrationBanach.tm>>
-    <associate|eq 15.11.175|<tuple|15.8|907|IntegrationBanach.tm>>
-    <associate|eq 15.11.176|<tuple|15.11|908|IntegrationBanach.tm>>
-    <associate|eq 15.12.175|<tuple|15.9|907|IntegrationBanach.tm>>
-    <associate|eq 15.12.176|<tuple|15.12|908|IntegrationBanach.tm>>
-    <associate|eq 15.13.175|<tuple|15.13|908|IntegrationBanach.tm>>
-    <associate|eq 15.15.175|<tuple|15.15|908|IntegrationBanach.tm>>
-    <associate|eq 15.16.175|<tuple|15.16|909|IntegrationBanach.tm>>
-    <associate|eq 15.17.175|<tuple|15.17|909|IntegrationBanach.tm>>
-    <associate|eq 15.18.176|<tuple|15.18|909|IntegrationBanach.tm>>
-    <associate|eq 15.19.176|<tuple|15.19|909|IntegrationBanach.tm>>
-    <associate|eq 15.2.175|<tuple|15.2|903|IntegrationBanach.tm>>
-    <associate|eq 15.20.177|<tuple|15.20|910|IntegrationBanach.tm>>
-    <associate|eq 15.20.177.1|<tuple|15.21|912|IntegrationBanach.tm>>
-    <associate|eq 15.21.177|<tuple|15.22|913|IntegrationBanach.tm>>
-    <associate|eq 15.22.177|<tuple|15.23|913|IntegrationBanach.tm>>
-    <associate|eq 15.24.177|<tuple|15.24|916|IntegrationBanach.tm>>
-    <associate|eq 15.25.177|<tuple|15.25|916|IntegrationBanach.tm>>
-    <associate|eq 15.26.177|<tuple|15.27|917|IntegrationBanach.tm>>
-    <associate|eq 15.27.177|<tuple|15.26|916|IntegrationBanach.tm>>
-    <associate|eq 15.28.177|<tuple|15.28|917|IntegrationBanach.tm>>
-    <associate|eq 15.29.177|<tuple|15.29|918|IntegrationBanach.tm>>
-    <associate|eq 15.3.175|<tuple|15.3|904|IntegrationBanach.tm>>
-    <associate|eq 15.30.177|<tuple|15.30|919|IntegrationBanach.tm>>
-    <associate|eq 15.31.177|<tuple|15.31|919|IntegrationBanach.tm>>
-    <associate|eq 15.32.177|<tuple|15.32|919|IntegrationBanach.tm>>
-    <associate|eq 15.33.177|<tuple|15.33|920|IntegrationBanach.tm>>
-    <associate|eq 15.34.177|<tuple|15.34|920|IntegrationBanach.tm>>
-    <associate|eq 15.35.177|<tuple|15.35|920|IntegrationBanach.tm>>
-    <associate|eq 15.36.17|<tuple|15.36|921|IntegrationBanach.tm>>
-    <associate|eq 15.37.177|<tuple|15.37|921|IntegrationBanach.tm>>
-    <associate|eq 15.38.177|<tuple|15.38|921|IntegrationBanach.tm>>
-    <associate|eq 15.39.177|<tuple|15.39|923|IntegrationBanach.tm>>
-    <associate|eq 15.4.175|<tuple|15.4|904|IntegrationBanach.tm>>
-    <associate|eq 15.40.177|<tuple|15.40|923|IntegrationBanach.tm>>
-    <associate|eq 15.41.177|<tuple|15.41|924|IntegrationBanach.tm>>
-    <associate|eq 15.5.175|<tuple|15.5|905|IntegrationBanach.tm>>
-    <associate|eq 15.6.175|<tuple|15.6|905|IntegrationBanach.tm>>
-    <associate|eq 15.81.439|<tuple|21.344|1597|Measure.tm>>
-    <associate|eq 16.1.177|<tuple|16.20|954|Differentiation.tm>>
-    <associate|eq 16.1.2|<tuple|16.1|926|Differentiation.tm>>
-    <associate|eq 16.10.178|<tuple|16.29|960|Differentiation.tm>>
-    <associate|eq 16.10.4|<tuple|16.19|947|Differentiation.tm>>
-    <associate|eq 16.10.5|<tuple|16.10|942|Differentiation.tm>>
-    <associate|eq 16.100|<tuple|16.102|1007|Differentiation.tm>>
-    <associate|eq 16.100.6|<tuple|16.59|976|Differentiation.tm>>
-    <associate|eq 16.100.7|<tuple|16.111|1011|Differentiation.tm>>
-    <associate|eq 16.101|<tuple|16.103|1007|Differentiation.tm>>
-    <associate|eq 16.101.1|<tuple|16.101|1007|Differentiation.tm>>
-    <associate|eq 16.102|<tuple|16.106|1007|Differentiation.tm>>
-    <associate|eq 16.102.6|<tuple|16.60|976|Differentiation.tm>>
-    <associate|eq 16.102.8|<tuple|16.112|1011|Differentiation.tm>>
-    <associate|eq 16.102.9|<tuple|16.113|1012|Differentiation.tm>>
-    <associate|eq 16.103.9|<tuple|16.114|1012|Differentiation.tm>>
-    <associate|eq 16.104.1|<tuple|16.104|1007|Differentiation.tm>>
-    <associate|eq 16.104.10|<tuple|16.115|1013|Differentiation.tm>>
-    <associate|eq 16.105.1|<tuple|16.105|1007|Differentiation.tm>>
-    <associate|eq 16.105.10|<tuple|16.116|1013|Differentiation.tm>>
-    <associate|eq 16.107|<tuple|16.107|1008|Differentiation.tm>>
-    <associate|eq 16.108.10|<tuple|16.121|1016|Differentiation.tm>>
-    <associate|eq 16.109.10|<tuple|16.122|1017|Differentiation.tm>>
-    <associate|eq 16.11.178|<tuple|16.30|960|Differentiation.tm>>
-    <associate|eq 16.11.5|<tuple|16.11|942|Differentiation.tm>>
-    <associate|eq 16.110.10|<tuple|16.124|1017|Differentiation.tm>>
-    <associate|eq 16.110.11|<tuple|16.123|1017|Differentiation.tm>>
-    <associate|eq 16.113.11.1|<tuple|16.131|1020|Differentiation.tm>>
-    <associate|eq 16.114.11.1|<tuple|16.132|1020|Differentiation.tm>>
-    <associate|eq 16.115.11.1|<tuple|16.133|1020|Differentiation.tm>>
-    <associate|eq 16.116.11.1|<tuple|16.134|1020|Differentiation.tm>>
-    <associate|eq 16.116.313|<tuple|16.71|982|Differentiation.tm>>
-    <associate|eq 16.117.11.1|<tuple|16.135|1020|Differentiation.tm>>
-    <associate|eq 16.118.11.1|<tuple|16.136|1020|Differentiation.tm>>
-    <associate|eq 16.119.1|<tuple|16.125|1018|Differentiation.tm>>
-    <associate|eq 16.119\<point\>11.1|<tuple|16.137|1021|Differentiation.tm>>
-    <associate|eq 16.12.178|<tuple|16.31|960|Differentiation.tm>>
-    <associate|eq 16.12.5|<tuple|16.12|942|Differentiation.tm>>
-    <associate|eq 16.120.1|<tuple|16.126|1018|Differentiation.tm>>
-    <associate|eq 16.121.1|<tuple|16.127|1019|Differentiation.tm>>
-    <associate|eq 16.121.6|<tuple|16.79|984|Differentiation.tm>>
-    <associate|eq 16.122.1|<tuple|16.128|1019|Differentiation.tm>>
-    <associate|eq 16.122.12|<tuple|16.147|1026|Differentiation.tm>>
-    <associate|eq 16.122.194|<tuple|16.318|1091|Differentiation.tm>>
-    <associate|eq 16.123.1|<tuple|16.129|1019|Differentiation.tm>>
-    <associate|eq 16.123.12|<tuple|16.148|1026|Differentiation.tm>>
-    <associate|eq 16.123.194|<tuple|16.319|1091|Differentiation.tm>>
-    <associate|eq 16.123.195|<tuple|16.236|1058|Differentiation.tm>>
-    <associate|eq 16.124.1|<tuple|16.130|1019|Differentiation.tm>>
-    <associate|eq 16.124.11|<tuple|16.140|1023|Differentiation.tm>>
-    <associate|eq 16.124.12|<tuple|16.149|1026|Differentiation.tm>>
-    <associate|eq 16.124.194|<tuple|16.320|1091|Differentiation.tm>>
-    <associate|eq 16.124.195|<tuple|16.237|1058|Differentiation.tm>>
-    <associate|eq 16.125.11|<tuple|16.141|1023|Differentiation.tm>>
-    <associate|eq 16.125.12|<tuple|16.150|1026|Differentiation.tm>>
-    <associate|eq 16.125.194|<tuple|16.321|1091|Differentiation.tm>>
-    <associate|eq 16.125.195|<tuple|16.238|1059|Differentiation.tm>>
-    <associate|eq 16.126.11|<tuple|16.142|1023|Differentiation.tm>>
-    <associate|eq 16.126.195|<tuple|16.239|1059|Differentiation.tm>>
-    <associate|eq 16.126\<point\>12|<tuple|16.151|1026|Differentiation.tm>>
-    <associate|eq 16.127.11|<tuple|16.143|1023|Differentiation.tm>>
-    <associate|eq 16.127.12|<tuple|16.152|1026|Differentiation.tm>>
-    <associate|eq 16.127.195|<tuple|16.240|1059|Differentiation.tm>>
-    <associate|eq 16.128.11|<tuple|16.144|1024|Differentiation.tm>>
-    <associate|eq 16.128.12|<tuple|16.153|1027|Differentiation.tm>>
-    <associate|eq 16.128.195|<tuple|16.241|1059|Differentiation.tm>>
-    <associate|eq 16.129.11|<tuple|16.145|1024|Differentiation.tm>>
-    <associate|eq 16.129.12|<tuple|16.154|1028|Differentiation.tm>>
-    <associate|eq 16.129.195|<tuple|16.242|1060|Differentiation.tm>>
-    <associate|eq 16.13.178|<tuple|16.32|960|Differentiation.tm>>
-    <associate|eq 16.130.12|<tuple|16.164|1031|Differentiation.tm>>
-    <associate|eq 16.130.195|<tuple|16.243|1060|Differentiation.tm>>
-    <associate|eq 16.130\<point\>11|<tuple|16.146|1024|Differentiation.tm>>
-    <associate|eq 16.131.11|<tuple|16.95|1000|Differentiation.tm>>
-    <associate|eq 16.131.12|<tuple|16.165|1032|Differentiation.tm>>
-    <associate|eq 16.131.195|<tuple|16.247|1062|Differentiation.tm>>
-    <associate|eq 16.133.12|<tuple|16.168|1035|Differentiation.tm>>
-    <associate|eq 16.13412|<tuple|16.169|1036|Differentiation.tm>>
-    <associate|eq 16.137.13|<tuple|16.172|1037|Differentiation.tm>>
-    <associate|eq 16.138|<tuple|16.138|1022|Differentiation.tm>>
-    <associate|eq 16.138.13|<tuple|16.173|1037|Differentiation.tm>>
-    <associate|eq 16.139|<tuple|16.139|1022|Differentiation.tm>>
-    <associate|eq 16.139.13|<tuple|16.174|1038|Differentiation.tm>>
-    <associate|eq 16.14.178|<tuple|16.33|961|Differentiation.tm>>
-    <associate|eq 16.140.13|<tuple|16.175|1038|Differentiation.tm>>
-    <associate|eq 16.141.13|<tuple|16.177|1038|Differentiation.tm>>
-    <associate|eq 16.142.13|<tuple|16.179|1039|Differentiation.tm>>
-    <associate|eq 16.142.13.1|<tuple|16.178|1039|Differentiation.tm>>
-    <associate|eq 16.143.13|<tuple|16.180|1039|Differentiation.tm>>
-    <associate|eq 16.145.13|<tuple|16.181|1039|Differentiation.tm>>
-    <associate|eq 16.145.17|<tuple|16.176|1038|Differentiation.tm>>
-    <associate|eq 16.146.13|<tuple|16.182|1039|Differentiation.tm>>
-    <associate|eq 16.147.13|<tuple|16.183|1039|Differentiation.tm>>
-    <associate|eq 16.148.13|<tuple|16.185|1040|Differentiation.tm>>
-    <associate|eq 16.15.178|<tuple|16.34|961|Differentiation.tm>>
-    <associate|eq 16.150.152|<tuple|16.248|1064|Differentiation.tm>>
-    <associate|eq 16.150.7|<tuple|16.108|1010|Differentiation.tm>>
-    <associate|eq 16.151.152|<tuple|16.249|1065|Differentiation.tm>>
-    <associate|eq 16.152.15|<tuple|16.184|1039|Differentiation.tm>>
-    <associate|eq 16.154.16|<tuple|16.186|1041|Differentiation.tm>>
-    <associate|eq 16.155|<tuple|16.155|1029|Differentiation.tm>>
-    <associate|eq 16.156|<tuple|16.156|1029|Differentiation.tm>>
-    <associate|eq 16.156.315|<tuple|16.187|1041|Differentiation.tm>>
-    <associate|eq 16.157|<tuple|16.157|1029|Differentiation.tm>>
-    <associate|eq 16.157.15|<tuple|16.188|1042|Differentiation.tm>>
-    <associate|eq 16.158|<tuple|16.158|1029|Differentiation.tm>>
-    <associate|eq 16.158.15|<tuple|16.189|1042|Differentiation.tm>>
-    <associate|eq 16.158.29|<tuple|16.167|1034|Differentiation.tm>>
-    <associate|eq 16.159|<tuple|16.159|1029|Differentiation.tm>>
-    <associate|eq 16.159.15|<tuple|16.190|1042|Differentiation.tm>>
-    <associate|eq 16.159.16|<tuple|16.191|1042|Differentiation.tm>>
-    <associate|eq 16.16.180|<tuple|16.64|980|Differentiation.tm>>
-    <associate|eq 16.160|<tuple|16.160|1029|Differentiation.tm>>
-    <associate|eq 16.160.15|<tuple|16.192|1042|Differentiation.tm>>
-    <associate|eq 16.161|<tuple|16.161|1030|Differentiation.tm>>
-    <associate|eq 16.161.16|<tuple|16.194|1043|Differentiation.tm>>
-    <associate|eq 16.162|<tuple|16.162|1030|Differentiation.tm>>
-    <associate|eq 16.162.16|<tuple|16.195|1044|Differentiation.tm>>
-    <associate|eq 16.163|<tuple|16.162|1030|Differentiation.tm>>
-    <associate|eq 16.163.16|<tuple|16.196|1044|Differentiation.tm>>
-    <associate|eq 16.164|<tuple|16.163|1030|Differentiation.tm>>
-    <associate|eq 16.164.16|<tuple|16.197|1044|Differentiation.tm>>
-    <associate|eq 16.165.16|<tuple|16.198|1045|Differentiation.tm>>
-    <associate|eq 16.166.16|<tuple|16.199|1045|Differentiation.tm>>
-    <associate|eq 16.167.16|<tuple|16.200|1045|Differentiation.tm>>
-    <associate|eq 16.168.16|<tuple|16.201|1045|Differentiation.tm>>
-    <associate|eq 16.169.16|<tuple|16.202|1045|Differentiation.tm>>
-    <associate|eq 16.17.180|<tuple|16.65|980|Differentiation.tm>>
-    <associate|eq 16.170.16|<tuple|16.203|1045|Differentiation.tm>>
-    <associate|eq 16.171.16|<tuple|16.204|1046|Differentiation.tm>>
-    <associate|eq 16.173.16|<tuple|16.205|1046|Differentiation.tm>>
-    <associate|eq 16.174.16|<tuple|16.206|1046|Differentiation.tm>>
-    <associate|eq 16.175.16|<tuple|16.207|1046|Differentiation.tm>>
-    <associate|eq 16.176.211|<tuple|16.277|1098|Differentiation.tm>>
-    <associate|eq 16.177.16|<tuple|16.208|1047|Differentiation.tm>>
-    <associate|eq 16.178.16|<tuple|16.209|1047|Differentiation.tm>>
-    <associate|eq 16.179.16|<tuple|16.210|1047|Differentiation.tm>>
-    <associate|eq 16.179.200|<tuple|16.260|1070|Differentiation.tm>>
-    <associate|eq 16.18.179|<tuple|16.41|970|Differentiation.tm>>
-    <associate|eq 16.18.180|<tuple|16.66|980|Differentiation.tm>>
-    <associate|eq 16.18.5|<tuple|16.22|955|Differentiation.tm>>
-    <associate|eq 16.180.16|<tuple|16.211|1047|Differentiation.tm>>
-    <associate|eq 16.180.200|<tuple|16.261|1070|Differentiation.tm>>
-    <associate|eq 16.181.16|<tuple|16.212|1047|Differentiation.tm>>
-    <associate|eq 16.181.200|<tuple|16.262|1070|Differentiation.tm>>
-    <associate|eq 16.182.16|<tuple|16.213|1047|Differentiation.tm>>
-    <associate|eq 16.183\<point\>16|<tuple|16.214|1048|Differentiation.tm>>
-    <associate|eq 16.184.16|<tuple|16.215|1048|Differentiation.tm>>
-    <associate|eq 16.185.16|<tuple|16.216|1049|Differentiation.tm>>
-    <associate|eq 16.186.16|<tuple|16.217|1049|Differentiation.tm>>
-    <associate|eq 16.187.16|<tuple|16.218|1049|Differentiation.tm>>
-    <associate|eq 16.187.200|<tuple|16.270|1073|Differentiation.tm>>
-    <associate|eq 16.188.16|<tuple|16.219|1049|Differentiation.tm>>
-    <associate|eq 16.189.16|<tuple|16.220|1050|Differentiation.tm>>
-    <associate|eq 16.19.179|<tuple|16.42|970|Differentiation.tm>>
-    <associate|eq 16.19.180|<tuple|16.67|980|Differentiation.tm>>
-    <associate|eq 16.190.16|<tuple|16.221|1050|Differentiation.tm>>
-    <associate|eq 16.191.16|<tuple|16.222|1050|Differentiation.tm>>
-    <associate|eq 16.192.16|<tuple|16.223|1050|Differentiation.tm>>
-    <associate|eq 16.193|<tuple|16.193|1043|Differentiation.tm>>
-    <associate|eq 16.193.16|<tuple|16.224|1050|Differentiation.tm>>
-    <associate|eq 16.194.16|<tuple|16.225|1051|Differentiation.tm>>
-    <associate|eq 16.194.201|<tuple|16.280|1078|Differentiation.tm>>
-    <associate|eq 16.195.201|<tuple|16.281|1078|Differentiation.tm>>
-    <associate|eq 16.2.177|<tuple|16.21|954|Differentiation.tm>>
-    <associate|eq 16.2.2|<tuple|16.2|926|Differentiation.tm>>
-    <associate|eq 16.20.178|<tuple|16.57|974|Differentiation.tm>>
-    <associate|eq 16.20.181|<tuple|16.68|981|Differentiation.tm>>
-    <associate|eq 16.20317|<tuple|16.352|1113|Differentiation.tm>>
-    <associate|eq 16.21.5|<tuple|16.25|959|Differentiation.tm>>
-    <associate|eq 16.211.1|<tuple|16.226|1055|Differentiation.tm>>
-    <associate|eq 16.212.1|<tuple|16.228|1056|Differentiation.tm>>
-    <associate|eq 16.212.2|<tuple|16.227|1055|Differentiation.tm>>
-    <associate|eq 16.212.203|<tuple|16.298|1084|Differentiation.tm>>
-    <associate|eq 16.213.1|<tuple|16.229|1056|Differentiation.tm>>
-    <associate|eq 16.213.203|<tuple|16.299|1085|Differentiation.tm>>
-    <associate|eq 16.214.1|<tuple|16.230|1056|Differentiation.tm>>
-    <associate|eq 16.214.203|<tuple|16.300|1085|Differentiation.tm>>
-    <associate|eq 16.215.1|<tuple|16.231|1057|Differentiation.tm>>
-    <associate|eq 16.215.17|<tuple|16.257|1068|Differentiation.tm>>
-    <associate|eq 16.215.203|<tuple|16.301|1085|Differentiation.tm>>
-    <associate|eq 16.216.1|<tuple|16.232|1057|Differentiation.tm>>
-    <associate|eq 16.216.203|<tuple|16.302|1085|Differentiation.tm>>
-    <associate|eq 16.217.1|<tuple|16.233|1057|Differentiation.tm>>
-    <associate|eq 16.217.203|<tuple|16.304|1085|Differentiation.tm>>
-    <associate|eq 16.217.204|<tuple|16.303|1085|Differentiation.tm>>
-    <associate|eq 16.218.1|<tuple|16.234|1058|Differentiation.tm>>
-    <associate|eq 16.218.203|<tuple|16.305|1086|Differentiation.tm>>
-    <associate|eq 16.219.1|<tuple|16.235|1058|Differentiation.tm>>
-    <associate|eq 16.219.203|<tuple|16.306|1086|Differentiation.tm>>
-    <associate|eq 16.220.203|<tuple|16.307|1086|Differentiation.tm>>
-    <associate|eq 16.221.203|<tuple|16.308|1086|Differentiation.tm>>
-    <associate|eq 16.223.204|<tuple|16.309|1086|Differentiation.tm>>
-    <associate|eq 16.224.17|<tuple|16.266|1073|Differentiation.tm>>
-    <associate|eq 16.224.204|<tuple|16.310|1087|Differentiation.tm>>
-    <associate|eq 16.225.17|<tuple|16.267|1073|Differentiation.tm>>
-    <associate|eq 16.225.204|<tuple|16.312|1087|Differentiation.tm>>
-    <associate|eq 16.225.205|<tuple|16.311|1087|Differentiation.tm>>
-    <associate|eq 16.226.141|<tuple|16.317|1091|Differentiation.tm>>
-    <associate|eq 16.226.17|<tuple|16.268|1073|Differentiation.tm>>
-    <associate|eq 16.226.204|<tuple|16.313|1087|Differentiation.tm>>
-    <associate|eq 16.227.17|<tuple|16.269|1073|Differentiation.tm>>
-    <associate|eq 16.227.204|<tuple|16.314|1087|Differentiation.tm>>
-    <associate|eq 16.228.204|<tuple|16.315|1088|Differentiation.tm>>
-    <associate|eq 16.229.17|<tuple|16.271|1074|Differentiation.tm>>
-    <associate|eq 16.23.178|<tuple|16.61|978|Differentiation.tm>>
-    <associate|eq 16.230.17|<tuple|16.272|1074|Differentiation.tm>>
-    <associate|eq 16.230.206|<tuple|16.316|1090|Differentiation.tm>>
-    <associate|eq 16.231.17|<tuple|16.273|1074|Differentiation.tm>>
-    <associate|eq 16.232.141|<tuple|16.323|1093|Differentiation.tm>>
-    <associate|eq 16.232.17|<tuple|16.274|1074|Differentiation.tm>>
-    <associate|eq 16.233.17|<tuple|16.275|1075|Differentiation.tm>>
-    <associate|eq 16.234.17|<tuple|16.276|1075|Differentiation.tm>>
-    <associate|eq 16.235.17|<tuple|16.277|1075|Differentiation.tm>>
-    <associate|eq 16.236.17|<tuple|16.278|1075|Differentiation.tm>>
-    <associate|eq 16.236.210|<tuple|16.322|1092|Differentiation.tm>>
-    <associate|eq 16.237.17|<tuple|16.279|1075|Differentiation.tm>>
-    <associate|eq 16.237.210|<tuple|16.324|1093|Differentiation.tm>>
-    <associate|eq 16.238.210|<tuple|16.325|1093|Differentiation.tm>>
-    <associate|eq 16.239.141|<tuple|16.330|1095|Differentiation.tm>>
-    <associate|eq 16.24.178|<tuple|16.62|978|Differentiation.tm>>
-    <associate|eq 16.242.310|<tuple|16.250|1066|Differentiation.tm>>
-    <associate|eq 16.243.310|<tuple|16.251|1066|Differentiation.tm>>
-    <associate|eq 16.244.310|<tuple|16.252|1066|Differentiation.tm>>
-    <associate|eq 16.245.210|<tuple|16.326|1093|Differentiation.tm>>
-    <associate|eq 16.245.310|<tuple|16.255|1067|Differentiation.tm>>
-    <associate|eq 16.245.310.1|<tuple|16.253|1066|Differentiation.tm>>
-    <associate|eq 16.246.210|<tuple|16.327|1094|Differentiation.tm>>
-    <associate|eq 16.246.310|<tuple|16.256|1067|Differentiation.tm>>
-    <associate|eq 16.246.310.1|<tuple|16.254|1067|Differentiation.tm>>
-    <associate|eq 16.247.210|<tuple|16.328|1095|Differentiation.tm>>
-    <associate|eq 16.248.210|<tuple|16.329|1095|Differentiation.tm>>
-    <associate|eq 16.249.210|<tuple|16.331|1095|Differentiation.tm>>
-    <associate|eq 16.25.178|<tuple|16.63|978|Differentiation.tm>>
-    <associate|eq 16.25.4|<tuple|16.35|966|Differentiation.tm>>
-    <associate|eq 16.250.210|<tuple|16.332|1099|Differentiation.tm>>
-    <associate|eq 16.250.23|<tuple|16.284|1079|Differentiation.tm>>
-    <associate|eq 16.251.210|<tuple|16.333|1101|Differentiation.tm>>
-    <associate|eq 16.252.210|<tuple|16.334|1103|Differentiation.tm>>
-    <associate|eq 16.253.210|<tuple|16.335|1104|Differentiation.tm>>
-    <associate|eq 16.254.210|<tuple|16.336|1104|Differentiation.tm>>
-    <associate|eq 16.255.210|<tuple|16.337|1104|Differentiation.tm>>
-    <associate|eq 16.255.312|<tuple|16.263|1071|Differentiation.tm>>
-    <associate|eq 16.256.210|<tuple|16.338|1104|Differentiation.tm>>
-    <associate|eq 16.256.312|<tuple|16.264|1071|Differentiation.tm>>
-    <associate|eq 16.257.210|<tuple|16.339|1106|Differentiation.tm>>
-    <associate|eq 16.257.312|<tuple|16.265|1071|Differentiation.tm>>
-    <associate|eq 16.258.210|<tuple|16.340|1106|Differentiation.tm>>
-    <associate|eq 16.259.210|<tuple|16.341|1106|Differentiation.tm>>
-    <associate|eq 16.26.4|<tuple|16.36|966|Differentiation.tm>>
-    <associate|eq 16.262.12|<tuple|16.244|1062|Differentiation.tm>>
-    <associate|eq 16.263.12|<tuple|16.245|1062|Differentiation.tm>>
-    <associate|eq 16.264.12|<tuple|16.246|1062|Differentiation.tm>>
-    <associate|eq 16.27.4|<tuple|16.37|966|Differentiation.tm>>
-    <associate|eq 16.272.12|<tuple|16.258|1068|Differentiation.tm>>
-    <associate|eq 16.273.12|<tuple|16.259|1068|Differentiation.tm>>
-    <associate|eq 16.275.142|<tuple|16.382|1122|Differentiation.tm>>
-    <associate|eq 16.279.124|<tuple|16.342|1111|Differentiation.tm>>
-    <associate|eq 16.28.4|<tuple|16.38|967|Differentiation.tm>>
-    <associate|eq 16.280.124|<tuple|16.343|1111|Differentiation.tm>>
-    <associate|eq 16.281.124|<tuple|16.344|1111|Differentiation.tm>>
-    <associate|eq 16.282.124|<tuple|16.345|1111|Differentiation.tm>>
-    <associate|eq 16.282.125|<tuple|<with|mode|<quote|math>|k\<in\><around*|{|i+1,\<ldots\>,n|}>>|1119|Differentiation.tm>>
-    <associate|eq 16.283.124|<tuple|16.346|1112|Differentiation.tm>>
-    <associate|eq 16.284.124|<tuple|16.347|1112|Differentiation.tm>>
-    <associate|eq 16.284.126|<tuple|16.383|1122|Differentiation.tm>>
-    <associate|eq 16.285.124|<tuple|16.348|1112|Differentiation.tm>>
-    <associate|eq 16.285.126|<tuple|16.384|1122|Differentiation.tm>>
-    <associate|eq 16.286.124|<tuple|16.349|1112|Differentiation.tm>>
-    <associate|eq 16.286.126|<tuple|16.385|1123|Differentiation.tm>>
-    <associate|eq 16.287.126|<tuple|16.387|1123|Differentiation.tm>>
-    <associate|eq 16.288.126|<tuple|16.388|1123|Differentiation.tm>>
-    <associate|eq 16.289.126|<tuple|16.389|1123|Differentiation.tm>>
-    <associate|eq 16.29.4|<tuple|16.40|968|Differentiation.tm>>
-    <associate|eq 16.290.126|<tuple|16.390|1123|Differentiation.tm>>
-    <associate|eq 16.291.126|<tuple|16.391|1123|Differentiation.tm>>
-    <associate|eq 16.292.126|<tuple|16.392|1123|Differentiation.tm>>
-    <associate|eq 16.292.17|<tuple|16.350|1113|Differentiation.tm>>
-    <associate|eq 16.293.126|<tuple|16.393|1123|Differentiation.tm>>
-    <associate|eq 16.293.128|<tuple|16.394|1123|Differentiation.tm>>
-    <associate|eq 16.293.18|<tuple|16.351|1113|Differentiation.tm>>
-    <associate|eq 16.294.17|<tuple|16.353|1113|Differentiation.tm>>
-    <associate|eq 16.295.128|<tuple|16.395|1124|Differentiation.tm>>
-    <associate|eq 16.295.17|<tuple|16.354|1113|Differentiation.tm>>
-    <associate|eq 16.296.17|<tuple|16.355|1114|Differentiation.tm>>
-    <associate|eq 16.297.126|<tuple|16.396|1124|Differentiation.tm>>
-    <associate|eq 16.297.17|<tuple|16.356|1114|Differentiation.tm>>
-    <associate|eq 16.298.126|<tuple|16.397|1124|Differentiation.tm>>
-    <associate|eq 16.298.17|<tuple|16.357|1114|Differentiation.tm>>
-    <associate|eq 16.299.126|<tuple|16.398|1124|Differentiation.tm>>
-    <associate|eq 16.299.17|<tuple|16.358|1114|Differentiation.tm>>
-    <associate|eq 16.3.177|<tuple|16.23|956|Differentiation.tm>>
-    <associate|eq 16.3.2|<tuple|16.3|926|Differentiation.tm>>
-    <associate|eq 16.300.126|<tuple|16.399|1124|Differentiation.tm>>
-    <associate|eq 16.300.127|<tuple|16.400|1125|Differentiation.tm>>
-    <associate|eq 16.300.142|<tuple|16.540|1183|Differentiation.tm>>
-    <associate|eq 16.300.17|<tuple|16.359|1114|Differentiation.tm>>
-    <associate|eq 16.301.127|<tuple|16.401|1125|Differentiation.tm>>
-    <associate|eq 16.301.144|<tuple|16.454|1150|Differentiation.tm>>
-    <associate|eq 16.301.144.1|<tuple|16.453|1150|Differentiation.tm>>
-    <associate|eq 16.302.144|<tuple|16.455|1150|Differentiation.tm>>
-    <associate|eq 16.302.18|<tuple|16.360|1114|Differentiation.tm>>
-    <associate|eq 16.303.144|<tuple|16.456|1151|Differentiation.tm>>
-    <associate|eq 16.303.18|<tuple|16.361|1114|Differentiation.tm>>
-    <associate|eq 16.304.18|<tuple|16.362|1115|Differentiation.tm>>
-    <associate|eq 16.305.144|<tuple|16.457|1151|Differentiation.tm>>
-    <associate|eq 16.305.302|<tuple|16.282|1079|Differentiation.tm>>
-    <associate|eq 16.306.302|<tuple|16.283|1079|Differentiation.tm>>
-    <associate|eq 16.307.18|<tuple|16.365|1115|Differentiation.tm>>
-    <associate|eq 16.307.302|<tuple|16.285|1079|Differentiation.tm>>
-    <associate|eq 16.308.127|<tuple|16.459|1156|Differentiation.tm>>
-    <associate|eq 16.308.128|<tuple|16.458|1153|Differentiation.tm>>
-    <associate|eq 16.308.18|<tuple|16.366|1115|Differentiation.tm>>
-    <associate|eq 16.308.302|<tuple|16.286|1080|Differentiation.tm>>
-    <associate|eq 16.309.127|<tuple|16.460|1156|Differentiation.tm>>
-    <associate|eq 16.309.302|<tuple|16.287|1080|Differentiation.tm>>
-    <associate|eq 16.310.127|<tuple|16.462|1156|Differentiation.tm>>
-    <associate|eq 16.310.128|<tuple|16.461|1156|Differentiation.tm>>
-    <associate|eq 16.310.302|<tuple|16.288|1080|Differentiation.tm>>
-    <associate|eq 16.311.127|<tuple|16.463|1156|Differentiation.tm>>
-    <associate|eq 16.311.302|<tuple|16.289|1080|Differentiation.tm>>
-    <associate|eq 16.312.127|<tuple|16.464|1158|Differentiation.tm>>
-    <associate|eq 16.312.301|<tuple|16.290|1080|Differentiation.tm>>
-    <associate|eq 16.313.302|<tuple|16.291|1081|Differentiation.tm>>
-    <associate|eq 16.314.128|<tuple|16.465|1159|Differentiation.tm>>
-    <associate|eq 16.314.302|<tuple|16.292|1081|Differentiation.tm>>
-    <associate|eq 16.315.128|<tuple|16.466|1159|Differentiation.tm>>
-    <associate|eq 16.315.302|<tuple|16.293|1081|Differentiation.tm>>
-    <associate|eq 16.316.302|<tuple|16.295|1081|Differentiation.tm>>
-    <associate|eq 16.316.303|<tuple|16.294|1081|Differentiation.tm>>
-    <associate|eq 16.317.128|<tuple|16.467|1160|Differentiation.tm>>
-    <associate|eq 16.317.19|<tuple|16.375|1120|Differentiation.tm>>
-    <associate|eq 16.317.302|<tuple|16.296|1082|Differentiation.tm>>
-    <associate|eq 16.318.128|<tuple|16.469|1161|Differentiation.tm>>
-    <associate|eq 16.318.129|<tuple|16.468|1161|Differentiation.tm>>
-    <associate|eq 16.318.302|<tuple|16.297|1082|Differentiation.tm>>
-    <associate|eq 16.319.128|<tuple|16.470|1161|Differentiation.tm>>
-    <associate|eq 16.319.129|<tuple|16.469|1161|Differentiation.tm>>
-    <associate|eq 16.320.128|<tuple|16.471|1161|Differentiation.tm>>
-    <associate|eq 16.321.128|<tuple|16.472|1162|Differentiation.tm>>
-    <associate|eq 16.322.128|<tuple|16.473|1162|Differentiation.tm>>
-    <associate|eq 16.325.129|<tuple|16.475|1162|Differentiation.tm>>
-    <associate|eq 16.325.131|<tuple|16.474|1162|Differentiation.tm>>
-    <associate|eq 16.327.130|<tuple|16.476|1162|Differentiation.tm>>
-    <associate|eq 16.327.134|<tuple|16.477|1163|Differentiation.tm>>
-    <associate|eq 16.329.131|<tuple|16.478|1163|Differentiation.tm>>
-    <associate|eq 16.329.133|<tuple|16.479|1163|Differentiation.tm>>
-    <associate|eq 16.33.181|<tuple|16.69|981|Differentiation.tm>>
-    <associate|eq 16.330.130|<tuple|16.480|1164|Differentiation.tm>>
-    <associate|eq 16.330.131|<tuple|16.481|1164|Differentiation.tm>>
-    <associate|eq 16.331.131|<tuple|16.482|1164|Differentiation.tm>>
-    <associate|eq 16.334.133|<tuple|16.483|1164|Differentiation.tm>>
-    <associate|eq 16.335.133|<tuple|16.484|1164|Differentiation.tm>>
-    <associate|eq 16.336.133|<tuple|16.486|1165|Differentiation.tm>>
-    <associate|eq 16.336.134|<tuple|16.485|1165|Differentiation.tm>>
-    <associate|eq 16.337.133|<tuple|16.487|1166|Differentiation.tm>>
-    <associate|eq 16.338.133|<tuple|16.488|1166|Differentiation.tm>>
-    <associate|eq 16.34.181|<tuple|16.70|981|Differentiation.tm>>
-    <associate|eq 16.340.133|<tuple|16.490|1167|Differentiation.tm>>
-    <associate|eq 16.340.134|<tuple|16.489|1167|Differentiation.tm>>
-    <associate|eq 16.341.133|<tuple|16.491|1167|Differentiation.tm>>
-    <associate|eq 16.342.133|<tuple|16.492|1167|Differentiation.tm>>
-    <associate|eq 16.343.133|<tuple|16.493|1167|Differentiation.tm>>
-    <associate|eq 16.344.133|<tuple|16.494|1168|Differentiation.tm>>
-    <associate|eq 16.346.134|<tuple|16.498|1174|Differentiation.tm>>
-    <associate|eq 16.346.134.1|<tuple|16.495|1168|Differentiation.tm>>
-    <associate|eq 16.346.18|<tuple|16.404|1129|Differentiation.tm>>
-    <associate|eq 16.347.134|<tuple|16.501|1175|Differentiation.tm>>
-    <associate|eq 16.347.135|<tuple|16.500|1175|Differentiation.tm>>
-    <associate|eq 16.347.136|<tuple|16.499|1174|Differentiation.tm>>
-    <associate|eq 16.348.134|<tuple|16.502|1175|Differentiation.tm>>
-    <associate|eq 16.348.18|<tuple|16.406|1131|Differentiation.tm>>
-    <associate|eq 16.349.134|<tuple|16.503|1175|Differentiation.tm>>
-    <associate|eq 16.349.18|<tuple|16.407|1131|Differentiation.tm>>
-    <associate|eq 16.350.18|<tuple|16.408|1131|Differentiation.tm>>
-    <associate|eq 16.351.134|<tuple|16.506|1175|Differentiation.tm>>
-    <associate|eq 16.352.18|<tuple|16.410|1131|Differentiation.tm>>
-    <associate|eq 16.354.136|<tuple|16.509|1176|Differentiation.tm>>
-    <associate|eq 16.355.18|<tuple|16.413|1133|Differentiation.tm>>
-    <associate|eq 16.356.136|<tuple|16.510|1176|Differentiation.tm>>
-    <associate|eq 16.356.18|<tuple|16.414|1133|Differentiation.tm>>
-    <associate|eq 16.357.137|<tuple|16.511|1176|Differentiation.tm>>
-    <associate|eq 16.357.18|<tuple|16.415|1133|Differentiation.tm>>
-    <associate|eq 16.358.136|<tuple|16.512|1176|Differentiation.tm>>
-    <associate|eq 16.358.18|<tuple|16.416|1133|Differentiation.tm>>
-    <associate|eq 16.359.136|<tuple|16.514|1176|Differentiation.tm>>
-    <associate|eq 16.359.18|<tuple|16.417|1133|Differentiation.tm>>
-    <associate|eq 16.36.182|<tuple|16.73|982|Differentiation.tm>>
-    <associate|eq 16.36.20|<tuple|16.39|967|Differentiation.tm>>
-    <associate|eq 16.360.136|<tuple|16.515|1176|Differentiation.tm>>
-    <associate|eq 16.360.18|<tuple|16.418|1134|Differentiation.tm>>
-    <associate|eq 16.361.136|<tuple|16.516|1177|Differentiation.tm>>
-    <associate|eq 16.362.136|<tuple|16.517|1178|Differentiation.tm>>
-    <associate|eq 16.362.310|<tuple|16.369|1120|Differentiation.tm>>
-    <associate|eq 16.363.136|<tuple|16.518|1178|Differentiation.tm>>
-    <associate|eq 16.363.310|<tuple|16.370|1120|Differentiation.tm>>
-    <associate|eq 16.364.136|<tuple|16.519|1178|Differentiation.tm>>
-    <associate|eq 16.364.310|<tuple|16.371|1120|Differentiation.tm>>
-    <associate|eq 16.365.310|<tuple|16.372|1120|Differentiation.tm>>
-    <associate|eq 16.366.137|<tuple|16.521|1178|Differentiation.tm>>
-    <associate|eq 16.366.138|<tuple|16.520|1178|Differentiation.tm>>
-    <associate|eq 16.366.310|<tuple|16.373|1120|Differentiation.tm>>
-    <associate|eq 16.367.137|<tuple|16.522|1179|Differentiation.tm>>
-    <associate|eq 16.367.310|<tuple|16.374|1120|Differentiation.tm>>
-    <associate|eq 16.368.137|<tuple|16.523|1179|Differentiation.tm>>
-    <associate|eq 16.368.310|<tuple|16.376|1120|Differentiation.tm>>
-    <associate|eq 16.369.137|<tuple|16.524|1179|Differentiation.tm>>
-    <associate|eq 16.369.310|<tuple|16.377|1120|Differentiation.tm>>
-    <associate|eq 16.37.182|<tuple|16.74|982|Differentiation.tm>>
-    <associate|eq 16.370.137|<tuple|16.525|1179|Differentiation.tm>>
-    <associate|eq 16.371.137|<tuple|16.526|1179|Differentiation.tm>>
-    <associate|eq 16.372.137|<tuple|16.529|1179|Differentiation.tm>>
-    <associate|eq 16.372.310|<tuple|16.378|1120|Differentiation.tm>>
-    <associate|eq 16.373.300|<tuple|16.381|1122|Differentiation.tm>>
-    <associate|eq 16.373.310|<tuple|16.379|1121|Differentiation.tm>>
-    <associate|eq 16.374.138|<tuple|16.531|1181|Differentiation.tm>>
-    <associate|eq 16.374.310|<tuple|16.380|1121|Differentiation.tm>>
-    <associate|eq 16.375\<point\>139|<tuple|16.533|1181|Differentiation.tm>>
-    <associate|eq 16.376.138|<tuple|16.534|1182|Differentiation.tm>>
-    <associate|eq 16.377.138|<tuple|16.535|1182|Differentiation.tm>>
-    <associate|eq 16.378.138|<tuple|16.536|1182|Differentiation.tm>>
-    <associate|eq 16.379.138|<tuple|16.537|1182|Differentiation.tm>>
-    <associate|eq 16.38.182|<tuple|16.75|983|Differentiation.tm>>
-    <associate|eq 16.380.138|<tuple|16.538|1182|Differentiation.tm>>
-    <associate|eq 16.380.310|<tuple|16.386|1123|Differentiation.tm>>
-    <associate|eq 16.381.138|<tuple|16.539|1182|Differentiation.tm>>
-    <associate|eq 16.382.145|<tuple|16.543|1183|Differentiation.tm>>
-    <associate|eq 16.382.21|<tuple|16.431|1140|Differentiation.tm>>
-    <associate|eq 16.383.21|<tuple|16.432|1140|Differentiation.tm>>
-    <associate|eq 16.384.21|<tuple|16.433|1140|Differentiation.tm>>
-    <associate|eq 16.385.21|<tuple|16.434|1141|Differentiation.tm>>
-    <associate|eq 16.386.21|<tuple|16.435|1141|Differentiation.tm>>
-    <associate|eq 16.387.21|<tuple|16.436|1141|Differentiation.tm>>
-    <associate|eq 16.388.21|<tuple|16.437|1142|Differentiation.tm>>
-    <associate|eq 16.389.21|<tuple|16.438|1144|Differentiation.tm>>
-    <associate|eq 16.389.320|<tuple|16.402|1127|Differentiation.tm>>
-    <associate|eq 16.39.182|<tuple|16.76|983|Differentiation.tm>>
-    <associate|eq 16.390.21|<tuple|16.439|1144|Differentiation.tm>>
-    <associate|eq 16.390.320|<tuple|16.403|1128|Differentiation.tm>>
-    <associate|eq 16.391.142|<tuple|16.541|1183|Differentiation.tm>>
-    <associate|eq 16.391.21|<tuple|16.440|1144|Differentiation.tm>>
-    <associate|eq 16.391.320|<tuple|16.405|1130|Differentiation.tm>>
-    <associate|eq 16.392.142|<tuple|16.542|1183|Differentiation.tm>>
-    <associate|eq 16.392.21|<tuple|16.441|1144|Differentiation.tm>>
-    <associate|eq 16.392.320|<tuple|16.409|1131|Differentiation.tm>>
-    <associate|eq 16.393.142|<tuple|16.544|1184|Differentiation.tm>>
-    <associate|eq 16.393.21|<tuple|16.442|1144|Differentiation.tm>>
-    <associate|eq 16.393.321|<tuple|16.411|1131|Differentiation.tm>>
-    <associate|eq 16.394.142|<tuple|16.545|1184|Differentiation.tm>>
-    <associate|eq 16.394.21|<tuple|16.443|1144|Differentiation.tm>>
-    <associate|eq 16.394.321|<tuple|16.412|1132|Differentiation.tm>>
-    <associate|eq 16.395.142|<tuple|16.546|1184|Differentiation.tm>>
-    <associate|eq 16.395.21|<tuple|16.444|1145|Differentiation.tm>>
-    <associate|eq 16.396.142|<tuple|16.547|1184|Differentiation.tm>>
-    <associate|eq 16.396.21|<tuple|16.445|1145|Differentiation.tm>>
-    <associate|eq 16.397.142|<tuple|16.548|1184|Differentiation.tm>>
-    <associate|eq 16.397.21|<tuple|16.446|1145|Differentiation.tm>>
-    <associate|eq 16.398.142|<tuple|16.549|1184|Differentiation.tm>>
-    <associate|eq 16.398.21|<tuple|16.447|1145|Differentiation.tm>>
-    <associate|eq 16.399.142|<tuple|16.550|1184|Differentiation.tm>>
-    <associate|eq 16.399.21|<tuple|16.448|1145|Differentiation.tm>>
-    <associate|eq 16.4.1|<tuple|16.4|926|Differentiation.tm>>
-    <associate|eq 16.4.177|<tuple|16.24|956|Differentiation.tm>>
-    <associate|eq 16.400.142|<tuple|16.551|1184|Differentiation.tm>>
-    <associate|eq 16.400.21|<tuple|16.449|1145|Differentiation.tm>>
-    <associate|eq 16.401.142|<tuple|16.552|1184|Differentiation.tm>>
-    <associate|eq 16.401.21|<tuple|16.450|1146|Differentiation.tm>>
-    <associate|eq 16.402.142|<tuple|16.553|1185|Differentiation.tm>>
-    <associate|eq 16.402.143|<tuple|16.561|1187|Differentiation.tm>>
-    <associate|eq 16.402.21|<tuple|16.451|1149|Differentiation.tm>>
-    <associate|eq 16.403.142|<tuple|16.554|1185|Differentiation.tm>>
-    <associate|eq 16.403.143|<tuple|16.562|1190|Differentiation.tm>>
-    <associate|eq 16.403.21|<tuple|16.452|1149|Differentiation.tm>>
-    <associate|eq 16.404.142|<tuple|16.555|1185|Differentiation.tm>>
-    <associate|eq 16.404.143|<tuple|16.563|1190|Differentiation.tm>>
-    <associate|eq 16.405.142|<tuple|16.556|1185|Differentiation.tm>>
-    <associate|eq 16.405.143|<tuple|16.564|1190|Differentiation.tm>>
-    <associate|eq 16.406.142|<tuple|16.557|1185|Differentiation.tm>>
-    <associate|eq 16.406.143|<tuple|16.565|1190|Differentiation.tm>>
-    <associate|eq 16.407.142|<tuple|16.558|1185|Differentiation.tm>>
-    <associate|eq 16.407.143|<tuple|16.566|1190|Differentiation.tm>>
-    <associate|eq 16.408.142|<tuple|16.559|1185|Differentiation.tm>>
-    <associate|eq 16.408.143|<tuple|16.567|1190|Differentiation.tm>>
-    <associate|eq 16.409.142|<tuple|16.560|1185|Differentiation.tm>>
-    <associate|eq 16.409.143|<tuple|16.568|1191|Differentiation.tm>>
-    <associate|eq 16.41.182|<tuple|16.78|984|Differentiation.tm>>
-    <associate|eq 16.410.143|<tuple|16.569|1191|Differentiation.tm>>
-    <associate|eq 16.413.143|<tuple|16.573|1191|Differentiation.tm>>
-    <associate|eq 16.414.144|<tuple|16.574|1191|Differentiation.tm>>
-    <associate|eq 16.415.143|<tuple|16.577|1191|Differentiation.tm>>
-    <associate|eq 16.415.144|<tuple|16.575|1191|Differentiation.tm>>
-    <associate|eq 16.417.143|<tuple|16.580|1192|Differentiation.tm>>
-    <associate|eq 16.417.145|<tuple|16.579|1192|Differentiation.tm>>
-    <associate|eq 16.418.143|<tuple|16.581|1192|Differentiation.tm>>
-    <associate|eq 16.419|<tuple|16.419|1135|Differentiation.tm>>
-    <associate|eq 16.419\<point\>143|<tuple|16.582|1192|Differentiation.tm>>
-    <associate|eq 16.42.187|<tuple|16.81|990|Differentiation.tm>>
-    <associate|eq 16.420|<tuple|16.420|1135|Differentiation.tm>>
-    <associate|eq 16.421|<tuple|16.421|1136|Differentiation.tm>>
-    <associate|eq 16.422|<tuple|16.422|1136|Differentiation.tm>>
-    <associate|eq 16.422.143|<tuple|16.585|1192|Differentiation.tm>>
-    <associate|eq 16.422.143.1|<tuple|16.583|1192|Differentiation.tm>>
-    <associate|eq 16.422.145|<tuple|16.584|1192|Differentiation.tm>>
-    <associate|eq 16.423|<tuple|16.423|1136|Differentiation.tm>>
-    <associate|eq 16.423.143|<tuple|16.586|1192|Differentiation.tm>>
-    <associate|eq 16.424|<tuple|16.424|1136|Differentiation.tm>>
-    <associate|eq 16.424.143|<tuple|16.587|1192|Differentiation.tm>>
-    <associate|eq 16.425|<tuple|16.425|1136|Differentiation.tm>>
-    <associate|eq 16.426|<tuple|16.426|1136|Differentiation.tm>>
-    <associate|eq 16.427|<tuple|16.427|1136|Differentiation.tm>>
-    <associate|eq 16.427.144|<tuple|16.588|1193|Differentiation.tm>>
-    <associate|eq 16.428|<tuple|16.428|1136|Differentiation.tm>>
-    <associate|eq 16.428.144|<tuple|16.589|1193|Differentiation.tm>>
-    <associate|eq 16.429|<tuple|16.429|1136|Differentiation.tm>>
-    <associate|eq 16.43.187|<tuple|16.82|992|Differentiation.tm>>
-    <associate|eq 16.43.21|<tuple|16.46|972|Differentiation.tm>>
-    <associate|eq 16.430|<tuple|16.430|1136|Differentiation.tm>>
-    <associate|eq 16.430.144|<tuple|16.590|1193|Differentiation.tm>>
-    <associate|eq 16.430.144.1|<tuple|16.591|1193|Differentiation.tm>>
-    <associate|eq 16.431.144|<tuple|16.592|1194|Differentiation.tm>>
-    <associate|eq 16.432.144|<tuple|16.593|1194|Differentiation.tm>>
-    <associate|eq 16.433.144|<tuple|16.594|1195|Differentiation.tm>>
-    <associate|eq 16.434.144|<tuple|16.595|1195|Differentiation.tm>>
-    <associate|eq 16.435.144|<tuple|16.596|1195|Differentiation.tm>>
-    <associate|eq 16.436.144|<tuple|16.597|1196|Differentiation.tm>>
-    <associate|eq 16.438.145|<tuple|16.599|1196|Differentiation.tm>>
-    <associate|eq 16.439.145|<tuple|16.600|1196|Differentiation.tm>>
-    <associate|eq 16.44.188|<tuple|16.83|993|Differentiation.tm>>
-    <associate|eq 16.44.21|<tuple|16.47|972|Differentiation.tm>>
-    <associate|eq 16.440.145|<tuple|16.601|1196|Differentiation.tm>>
-    <associate|eq 16.442.145|<tuple|16.603|1196|Differentiation.tm>>
-    <associate|eq 16.443.145|<tuple|16.604|1197|Differentiation.tm>>
-    <associate|eq 16.444.145|<tuple|16.605|1197|Differentiation.tm>>
-    <associate|eq 16.445.145|<tuple|16.606|1197|Differentiation.tm>>
-    <associate|eq 16.446.145|<tuple|16.607|1197|Differentiation.tm>>
-    <associate|eq 16.45.153|<tuple|16.80|985|Differentiation.tm>>
-    <associate|eq 16.45.188|<tuple|16.84|994|Differentiation.tm>>
-    <associate|eq 16.45.21|<tuple|16.48|972|Differentiation.tm>>
-    <associate|eq 16.454.300|<tuple|16.504|1175|Differentiation.tm>>
-    <associate|eq 16.455.300|<tuple|16.505|1175|Differentiation.tm>>
-    <associate|eq 16.457.300|<tuple|16.507|1175|Differentiation.tm>>
-    <associate|eq 16.46.188|<tuple|16.85|994|Differentiation.tm>>
-    <associate|eq 16.46.21|<tuple|16.49|972|Differentiation.tm>>
-    <associate|eq 16.462.311|<tuple|16.508|1175|Differentiation.tm>>
-    <associate|eq 16.462\<point\>300|<tuple|16.513|1176|Differentiation.tm>>
-    <associate|eq 16.466\<point\>1|<tuple|16.496|1172|Differentiation.tm>>
-    <associate|eq 16.467.1|<tuple|16.497|1173|Differentiation.tm>>
-    <associate|eq 16.47.188|<tuple|16.86|994|Differentiation.tm>>
-    <associate|eq 16.47.21|<tuple|16.50|973|Differentiation.tm>>
-    <associate|eq 16.476.22|<tuple|16.527|1179|Differentiation.tm>>
-    <associate|eq 16.477.22|<tuple|16.528|1179|Differentiation.tm>>
-    <associate|eq 16.478.300|<tuple|16.532|1181|Differentiation.tm>>
-    <associate|eq 16.48.188|<tuple|16.87|994|Differentiation.tm>>
-    <associate|eq 16.48.21|<tuple|16.51|973|Differentiation.tm>>
-    <associate|eq 16.482.311|<tuple|16.530|1180|Differentiation.tm>>
-    <associate|eq 16.49.189|<tuple|16.88|995|Differentiation.tm>>
-    <associate|eq 16.49.21|<tuple|16.52|973|Differentiation.tm>>
-    <associate|eq 16.5.1|<tuple|16.5|927|Differentiation.tm>>
-    <associate|eq 16.50.189|<tuple|16.89|996|Differentiation.tm>>
-    <associate|eq 16.50.21|<tuple|16.53|973|Differentiation.tm>>
-    <associate|eq 16.51.21|<tuple|16.54|973|Differentiation.tm>>
-    <associate|eq 16.51\<point\>189|<tuple|16.90|996|Differentiation.tm>>
-    <associate|eq 16.52.190|<tuple|16.119|1016|Differentiation.tm>>
-    <associate|eq 16.521.22|<tuple|16.572|1191|Differentiation.tm>>
-    <associate|eq 16.525.22|<tuple|16.576|1191|Differentiation.tm>>
-    <associate|eq 16.527.22|<tuple|16.578|1191|Differentiation.tm>>
-    <associate|eq 16.569.318|<tuple|16.628|1210|Differentiation.tm>>
-    <associate|eq 16.570.311|<tuple|16.643|1216|Differentiation.tm>>
-    <associate|eq 16.571.311|<tuple|16.644|1217|Differentiation.tm>>
-    <associate|eq 16.572.22|<tuple|16.608|1198|Differentiation.tm>>
-    <associate|eq 16.572.311|<tuple|16.645|1217|Differentiation.tm>>
-    <associate|eq 16.573.22|<tuple|16.609|1198|Differentiation.tm>>
-    <associate|eq 16.573.311|<tuple|16.646|1217|Differentiation.tm>>
-    <associate|eq 16.573.316|<tuple|16.634|1214|Differentiation.tm>>
-    <associate|eq 16.574.22|<tuple|16.610|1199|Differentiation.tm>>
-    <associate|eq 16.574.311|<tuple|16.647|1217|Differentiation.tm>>
-    <associate|eq 16.574.315|<tuple|16.620|1207|Differentiation.tm>>
-    <associate|eq 16.574.316|<tuple|16.635|1214|Differentiation.tm>>
-    <associate|eq 16.575.311|<tuple|16.648|1218|Differentiation.tm>>
-    <associate|eq 16.575.315|<tuple|16.621|1207|Differentiation.tm>>
-    <associate|eq 16.575.316|<tuple|16.636|1214|Differentiation.tm>>
-    <associate|eq 16.576.311|<tuple|16.649|1218|Differentiation.tm>>
-    <associate|eq 16.576.315|<tuple|16.622|1208|Differentiation.tm>>
-    <associate|eq 16.576.316|<tuple|16.637|1214|Differentiation.tm>>
-    <associate|eq 16.577.311|<tuple|16.650|1218|Differentiation.tm>>
-    <associate|eq 16.577.315|<tuple|16.623|1208|Differentiation.tm>>
-    <associate|eq 16.577.316|<tuple|16.638|1214|Differentiation.tm>>
-    <associate|eq 16.578.315|<tuple|16.624|1208|Differentiation.tm>>
-    <associate|eq 16.578.316|<tuple|16.640|1214|Differentiation.tm>>
-    <associate|eq 16.579.315|<tuple|16.625|1208|Differentiation.tm>>
-    <associate|eq 16.579.316|<tuple|16.641|1215|Differentiation.tm>>
-    <associate|eq 16.580.315|<tuple|16.626|1208|Differentiation.tm>>
-    <associate|eq 16.580.316|<tuple|16.642|1215|Differentiation.tm>>
-    <associate|eq 16.581.315|<tuple|16.627|1209|Differentiation.tm>>
-    <associate|eq 16.582.313|<tuple|16.678|1228|Differentiation.tm>>
-    <associate|eq 16.582.315|<tuple|16.629|1211|Differentiation.tm>>
-    <associate|eq 16.583.315|<tuple|16.630|1212|Differentiation.tm>>
-    <associate|eq 16.584.315.1|<tuple|16.631|1212|Differentiation.tm>>
-    <associate|eq 16.585.313|<tuple|16.685|1231|Differentiation.tm>>
-    <associate|eq 16.585.315|<tuple|16.632|1212|Differentiation.tm>>
-    <associate|eq 16.589.316|<tuple|16.651|1219|Differentiation.tm>>
-    <associate|eq 16.590.316|<tuple|16.652|1219|Differentiation.tm>>
-    <associate|eq 16.592.505|<tuple|16.611|1199|Differentiation.tm>>
-    <associate|eq 16.593.505|<tuple|16.612|1199|Differentiation.tm>>
-    <associate|eq 16.594.305|<tuple|16.613|1199|Differentiation.tm>>
-    <associate|eq 16.596.505|<tuple|16.614|1200|Differentiation.tm>>
-    <associate|eq 16.597.505|<tuple|16.615|1200|Differentiation.tm>>
-    <associate|eq 16.598.23|<tuple|16.633|1214|Differentiation.tm>>
-    <associate|eq 16.598.505|<tuple|16.616|1201|Differentiation.tm>>
-    <associate|eq 16.599.305|<tuple|16.617|1201|Differentiation.tm>>
-    <associate|eq 16.6.301|<tuple|16.6|933|Differentiation.tm>>
-    <associate|eq 16.600.505|<tuple|16.618|1201|Differentiation.tm>>
-    <associate|eq 16.602.317|<tuple|16.672|1224|Differentiation.tm>>
-    <associate|eq 16.603.317|<tuple|16.673|1224|Differentiation.tm>>
-    <associate|eq 16.604.23|<tuple|16.639|1214|Differentiation.tm>>
-    <associate|eq 16.604.317|<tuple|16.674|1224|Differentiation.tm>>
-    <associate|eq 16.605.307|<tuple|16.619|1203|Differentiation.tm>>
-    <associate|eq 16.605.317|<tuple|16.675|1224|Differentiation.tm>>
-    <associate|eq 16.606.317|<tuple|16.676|1225|Differentiation.tm>>
-    <associate|eq 16.614.318|<tuple|16.677|1228|Differentiation.tm>>
-    <associate|eq 16.618.23|<tuple|16.653|1220|Differentiation.tm>>
-    <associate|eq 16.619.23|<tuple|16.654|1220|Differentiation.tm>>
-    <associate|eq 16.62.400|<tuple|14.68|756|Topology.tm>>
-    <associate|eq 16.620.23|<tuple|16.655|1220|Differentiation.tm>>
-    <associate|eq 16.621.16.621.23|<tuple|16.656|1221|Differentiation.tm>>
-    <associate|eq 16.622.23|<tuple|16.657|1221|Differentiation.tm>>
-    <associate|eq 16.623.23|<tuple|16.658|1221|Differentiation.tm>>
-    <associate|eq 16.624.23|<tuple|16.659|1221|Differentiation.tm>>
-    <associate|eq 16.625.23|<tuple|16.660|1221|Differentiation.tm>>
-    <associate|eq 16.626.23|<tuple|16.661|1221|Differentiation.tm>>
-    <associate|eq 16.627.23|<tuple|16.662|1221|Differentiation.tm>>
-    <associate|eq 16.628.23|<tuple|16.663|1221|Differentiation.tm>>
-    <associate|eq 16.629.23|<tuple|16.664|1222|Differentiation.tm>>
-    <associate|eq 16.630.23|<tuple|16.665|1222|Differentiation.tm>>
-    <associate|eq 16.631.23|<tuple|16.666|1222|Differentiation.tm>>
-    <associate|eq 16.632.23|<tuple|16.667|1222|Differentiation.tm>>
-    <associate|eq 16.633.23|<tuple|16.668|1222|Differentiation.tm>>
-    <associate|eq 16.634.23|<tuple|16.669|1222|Differentiation.tm>>
-    <associate|eq 16.635.23|<tuple|16.670|1222|Differentiation.tm>>
-    <associate|eq 16.636.23|<tuple|16.671|1223|Differentiation.tm>>
-    <associate|eq 16.644.23|<tuple|16.117|1015|Differentiation.tm>>
-    <associate|eq 16.645.23|<tuple|16.118|1015|Differentiation.tm>>
-    <associate|eq 16.646.23|<tuple|16.679|1229|Differentiation.tm>>
-    <associate|eq 16.647.23|<tuple|16.680|1230|Differentiation.tm>>
-    <associate|eq 16.648.23|<tuple|16.681|1230|Differentiation.tm>>
-    <associate|eq 16.649.23|<tuple|16.682|1230|Differentiation.tm>>
-    <associate|eq 16.650.23|<tuple|16.683|1230|Differentiation.tm>>
-    <associate|eq 16.651.23|<tuple|16.684|1230|Differentiation.tm>>
-    <associate|eq 16.653.23|<tuple|16.686|1233|Differentiation.tm>>
-    <associate|eq 16.67.140|<tuple|16.120|1016|Differentiation.tm>>
-    <associate|eq 16.7.178|<tuple|16.26|959|Differentiation.tm>>
-    <associate|eq 16.7.301|<tuple|16.7|934|Differentiation.tm>>
-    <associate|eq 16.73.3|<tuple|16.43|971|Differentiation.tm>>
-    <associate|eq 16.74.3|<tuple|16.44|971|Differentiation.tm>>
-    <associate|eq 16.75.3|<tuple|16.45|971|Differentiation.tm>>
-    <associate|eq 16.78.3|<tuple|16.55|974|Differentiation.tm>>
-    <associate|eq 16.79.3|<tuple|16.56|974|Differentiation.tm>>
-    <associate|eq 16.79.5|<tuple|16.91|999|Differentiation.tm>>
-    <associate|eq 16.8.178|<tuple|16.27|959|Differentiation.tm>>
-    <associate|eq 16.8.4|<tuple|16.17|947|Differentiation.tm>>
-    <associate|eq 16.8.5|<tuple|16.8|942|Differentiation.tm>>
-    <associate|eq 16.80.5|<tuple|16.92|999|Differentiation.tm>>
-    <associate|eq 16.81.5|<tuple|16.93|999|Differentiation.tm>>
-    <associate|eq 16.82.193|<tuple|16.166|1033|Differentiation.tm>>
-    <associate|eq 16.82.5|<tuple|16.94|999|Differentiation.tm>>
-    <associate|eq 16.83|<tuple|16.170|1036|Differentiation.tm>>
-    <associate|eq 16.83.12|<tuple|16.96|1001|Differentiation.tm>>
-    <associate|eq 16.84.12|<tuple|16.97|1002|Differentiation.tm>>
-    <associate|eq 16.84.193|<tuple|16.171|1036|Differentiation.tm>>
-    <associate|eq 16.9.178|<tuple|16.28|959|Differentiation.tm>>
-    <associate|eq 16.9.4|<tuple|16.18|947|Differentiation.tm>>
-    <associate|eq 16.9.5|<tuple|16.9|942|Differentiation.tm>>
-    <associate|eq 16.98|<tuple|16.98|1006|Differentiation.tm>>
-    <associate|eq 16.98.6|<tuple|16.58|976|Differentiation.tm>>
-    <associate|eq 16.98.8.1|<tuple|16.109|1011|Differentiation.tm>>
-    <associate|eq 16.99|<tuple|16.100|1006|Differentiation.tm>>
-    <associate|eq 16.99.1|<tuple|16.99|1006|Differentiation.tm>>
-    <associate|eq 16.99.4|<tuple|16.72|982|Differentiation.tm>>
-    <associate|eq 16.99.6|<tuple|16.110|1011|Differentiation.tm>>
-    <associate|eq 17.1.145|<tuple|17.2|1238|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.1.154|<tuple|17.1|1235|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.10.135|<tuple|17.11|1244|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.11.136|<tuple|17.15|1250|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.11.139|<tuple|17.12|1246|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.12.136|<tuple|17.16|1250|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.12.139|<tuple|17.13|1246|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.13.136|<tuple|17.17|1251|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.13.139|<tuple|17.14|1246|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.14.136|<tuple|17.18|1251|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.16.136|<tuple|17.20|1253|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.2|<tuple|17.3|1241|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.21.154|<tuple|17.21|1253|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.22.154|<tuple|17.22|1254|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.23.154|<tuple|17.23|1254|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.24.154|<tuple|17.24|1254|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.25.154|<tuple|17.25|1254|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.26.154|<tuple|17.26|1254|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.27.154|<tuple|17.27|1255|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.28.154|<tuple|17.28|1255|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.29.154|<tuple|17.29|1255|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.3.135|<tuple|17.4|1242|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.30.154|<tuple|17.30|1255|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.31.154|<tuple|17.31|1256|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.32.154|<tuple|17.32|1256|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.33.154|<tuple|17.33|1257|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.34.154|<tuple|17.34|1258|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.35.154|<tuple|17.35|1258|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.36.154|<tuple|17.36|1258|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.37.151|<tuple|17.37|1259|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.38.154|<tuple|17.38|1260|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.39.154|<tuple|17.40|1260|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.39.155|<tuple|17.39|1260|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.4.135|<tuple|17.5|1242|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.40.154|<tuple|17.41|1260|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.41.154|<tuple|17.42|1261|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.43.138|<tuple|17.43|1262|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.44.138|<tuple|17.44|1263|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.45.138|<tuple|17.45|1264|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.46.138|<tuple|17.46|1264|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.47.138|<tuple|17.47|1264|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.48.138|<tuple|17.48|1264|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.49.138|<tuple|17.49|1264|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.5.135|<tuple|17.6|1243|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.50.138|<tuple|17.50|1264|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.51.138|<tuple|17.51|1264|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.52.138|<tuple|17.52|1264|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.53.138|<tuple|17.53|1265|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.54.138|<tuple|17.54|1265|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.55.138|<tuple|17.55|1265|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.56.138|<tuple|17.56|1265|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.6.135|<tuple|17.7|1243|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.60.138|<tuple|17.57|1265|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.61.139|<tuple|17.58|1265|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.62.139|<tuple|17.59|1266|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.63.139|<tuple|17.60|1266|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.64.139|<tuple|17.61|1266|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.65.139|<tuple|17.62|1266|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.66.139|<tuple|17.63|1266|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.67.139|<tuple|17.64|1268|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.68.139|<tuple|17.65|1268|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.69.139|<tuple|17.66|1268|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.7.135|<tuple|17.8|1243|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.70.139|<tuple|17.67|1268|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.71.139|<tuple|17.68|1269|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.72.139|<tuple|17.69|1269|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.73.139|<tuple|17.70|1269|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.74.139|<tuple|17.71|1269|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.75.139|<tuple|17.72|1270|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.76.139|<tuple|17.73|1270|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.77.139|<tuple|17.74|1271|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.78.139|<tuple|17.75|1271|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.78.156|<tuple|17.78|1273|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.79.139|<tuple|17.76|1273|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.8.135|<tuple|17.9|1243|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.80.139|<tuple|17.77|1273|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.81.139|<tuple|17.79|1274|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.82.139|<tuple|17.80|1274|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.83.139|<tuple|17.81|1274|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.84.139|<tuple|17.82|1275|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.84.139.1|<tuple|17.83|1275|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.86.139|<tuple|17.84|1275|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 17.9.135|<tuple|17.10|1243|FundamentalTheoremOfAlgebra.tm>>
-    <associate|eq 18.1.146|<tuple|18.1|1281|InnerProductSpaces.tm>>
-    <associate|eq 18.10.021|<tuple|21.37|1494|Measure.tm>>
-    <associate|eq 18.10.146|<tuple|18.10|1303|InnerProductSpaces.tm>>
-    <associate|eq 18.11.021|<tuple|21.38|1494|Measure.tm>>
-    <associate|eq 18.11.146|<tuple|18.11|1303|InnerProductSpaces.tm>>
-    <associate|eq 18.12.021|<tuple|21.39|1495|Measure.tm>>
-    <associate|eq 18.12.146|<tuple|18.12|1304|InnerProductSpaces.tm>>
-    <associate|eq 18.13.021|<tuple|21.40|1495|Measure.tm>>
-    <associate|eq 18.13.146|<tuple|18.13|1305|InnerProductSpaces.tm>>
-    <associate|eq 18.130.148|<tuple|18.33|1326|InnerProductSpaces.tm>>
-    <associate|eq 18.14.021|<tuple|21.41|1495|Measure.tm>>
-    <associate|eq 18.14.146|<tuple|18.17|1309|InnerProductSpaces.tm>>
-    <associate|eq 18.14.150|<tuple|18.14|1307|InnerProductSpaces.tm>>
-    <associate|eq 18.15.021|<tuple|21.42|1495|Measure.tm>>
-    <associate|eq 18.15.146|<tuple|18.18|1311|InnerProductSpaces.tm>>
-    <associate|eq 18.15.150|<tuple|18.15|1307|InnerProductSpaces.tm>>
-    <associate|eq 18.16.021|<tuple|21.43|1495|Measure.tm>>
-    <associate|eq 18.16.146|<tuple|18.19|1311|InnerProductSpaces.tm>>
-    <associate|eq 18.16.150|<tuple|18.16|1308|InnerProductSpaces.tm>>
-    <associate|eq 18.17.021|<tuple|21.44|1496|Measure.tm>>
-    <associate|eq 18.17.146|<tuple|18.20|1311|InnerProductSpaces.tm>>
-    <associate|eq 18.18.021|<tuple|21.45|1496|Measure.tm>>
-    <associate|eq 18.18.146|<tuple|18.21|1311|InnerProductSpaces.tm>>
-    <associate|eq 18.19.021|<tuple|21.46|1496|Measure.tm>>
-    <associate|eq 18.19.146|<tuple|18.22|1311|InnerProductSpaces.tm>>
-    <associate|eq 18.2.146|<tuple|18.3|1291|InnerProductSpaces.tm>>
-    <associate|eq 18.2.146.1|<tuple|18.2|1291|InnerProductSpaces.tm>>
-    <associate|eq 18.20.021|<tuple|21.47|1496|Measure.tm>>
-    <associate|eq 18.20.147|<tuple|18.23|1315|InnerProductSpaces.tm>>
-    <associate|eq 18.21.021|<tuple|21.48|1497|Measure.tm>>
-    <associate|eq 18.22.021|<tuple|21.49|1497|Measure.tm>>
-    <associate|eq 18.22.147|<tuple|18.24|1318|InnerProductSpaces.tm>>
-    <associate|eq 18.23.148|<tuple|18.26|1322|InnerProductSpaces.tm>>
-    <associate|eq 18.23.149|<tuple|18.25|1320|InnerProductSpaces.tm>>
-    <associate|eq 18.24.148|<tuple|18.27|1324|InnerProductSpaces.tm>>
-    <associate|eq 18.25.148|<tuple|18.28|1324|InnerProductSpaces.tm>>
-    <associate|eq 18.26.148|<tuple|18.29|1324|InnerProductSpaces.tm>>
-    <associate|eq 18.27.148|<tuple|18.30|1325|InnerProductSpaces.tm>>
-    <associate|eq 18.28.148|<tuple|18.31|1325|InnerProductSpaces.tm>>
-    <associate|eq 18.29.148|<tuple|18.32|1326|InnerProductSpaces.tm>>
-    <associate|eq 18.3.146|<tuple|18.4|1291|InnerProductSpaces.tm>>
-    <associate|eq 18.31.148|<tuple|18.34|1327|InnerProductSpaces.tm>>
-    <associate|eq 18.32.148|<tuple|18.35|1327|InnerProductSpaces.tm>>
-    <associate|eq 18.33.148|<tuple|18.36|1328|InnerProductSpaces.tm>>
-    <associate|eq 18.34.148|<tuple|18.37|1328|InnerProductSpaces.tm>>
-    <associate|eq 18.35.148|<tuple|18.38|1328|InnerProductSpaces.tm>>
-    <associate|eq 18.36.148|<tuple|18.39|1329|InnerProductSpaces.tm>>
-    <associate|eq 18.37.148|<tuple|18.40|1329|InnerProductSpaces.tm>>
-    <associate|eq 18.39.022|<tuple|21.85|1509|Measure.tm>>
-    <associate|eq 18.39.149|<tuple|18.41|1334|InnerProductSpaces.tm>>
-    <associate|eq 18.4.146|<tuple|18.6|1292|InnerProductSpaces.tm>>
-    <associate|eq 18.40.022|<tuple|21.86|1509|Measure.tm>>
-    <associate|eq 18.40.149|<tuple|18.42|1334|InnerProductSpaces.tm>>
-    <associate|eq 18.41.022|<tuple|21.87|1510|Measure.tm>>
-    <associate|eq 18.42.022|<tuple|21.88|1510|Measure.tm>>
-    <associate|eq 18.43.022|<tuple|21.89|1510|Measure.tm>>
-    <associate|eq 18.5.146|<tuple|18.7|1292|InnerProductSpaces.tm>>
-    <associate|eq 18.5.146.2|<tuple|18.5|1292|InnerProductSpaces.tm>>
-    <associate|eq 18.8.020|<tuple|21.35|1494|Measure.tm>>
-    <associate|eq 18.8.146|<tuple|18.8|1297|InnerProductSpaces.tm>>
-    <associate|eq 18.9.020|<tuple|21.36|1494|Measure.tm>>
-    <associate|eq 18.9.146|<tuple|18.9|1301|InnerProductSpaces.tm>>
-    <associate|eq 19.1.150|<tuple|19.1|1338|Exponential.tm>>
-    <associate|eq 19.10.039|<tuple|21.12|1477|Measure.tm>>
-    <associate|eq 19.10.150|<tuple|19.12|1345|Exponential.tm>>
-    <associate|eq 19.11.039|<tuple|21.13|1477|Measure.tm>>
-    <associate|eq 19.11.150|<tuple|19.13|1345|Exponential.tm>>
-    <associate|eq 19.12.150|<tuple|19.14|1345|Exponential.tm>>
-    <associate|eq 19.13.150|<tuple|19.15|1346|Exponential.tm>>
-    <associate|eq 19.16.151|<tuple|19.16|1348|Exponential.tm>>
-    <associate|eq 19.17.151|<tuple|19.17|1348|Exponential.tm>>
-    <associate|eq 19.18.151|<tuple|19.18|1349|Exponential.tm>>
-    <associate|eq 19.19.151|<tuple|19.19|1351|Exponential.tm>>
-    <associate|eq 19.2.150|<tuple|19.2|1338|Exponential.tm>>
-    <associate|eq 19.20.151|<tuple|19.20|1352|Exponential.tm>>
-    <associate|eq 19.21.151|<tuple|19.21|1355|Exponential.tm>>
-    <associate|eq 19.22.151|<tuple|19.22|1356|Exponential.tm>>
-    <associate|eq 19.23.151|<tuple|19.23|1356|Exponential.tm>>
-    <associate|eq 19.24.151|<tuple|19.24|1356|Exponential.tm>>
-    <associate|eq 19.25.151|<tuple|19.25|1356|Exponential.tm>>
-    <associate|eq 19.26.151|<tuple|19.26|1356|Exponential.tm>>
-    <associate|eq 19.27.151|<tuple|19.27|1356|Exponential.tm>>
-    <associate|eq 19.28.151|<tuple|19.28|1357|Exponential.tm>>
-    <associate|eq 19.29.1|<tuple|19.29|1359|Exponential.tm>>
-    <associate|eq 19.29.151|<tuple|19.31|1361|Exponential.tm>>
-    <associate|eq 19.3.150|<tuple|19.3|1340|Exponential.tm>>
-    <associate|eq 19.30.1|<tuple|19.30|1359|Exponential.tm>>
-    <associate|eq 19.30.151|<tuple|19.32|1361|Exponential.tm>>
-    <associate|eq 19.31.151|<tuple|19.33|1361|Exponential.tm>>
-    <associate|eq 19.32.151|<tuple|19.34|1362|Exponential.tm>>
-    <associate|eq 19.33.151|<tuple|19.35|1370|Exponential.tm>>
-    <associate|eq 19.34.151|<tuple|19.36|1370|Exponential.tm>>
-    <associate|eq 19.35.151|<tuple|19.37|1370|Exponential.tm>>
-    <associate|eq 19.36.151|<tuple|19.38|1370|Exponential.tm>>
-    <associate|eq 19.37.152|<tuple|19.39|1371|Exponential.tm>>
-    <associate|eq 19.38.152|<tuple|19.40|1372|Exponential.tm>>
-    <associate|eq 19.39.152|<tuple|19.41|1378|Exponential.tm>>
-    <associate|eq 19.4.150|<tuple|19.4|1343|Exponential.tm>>
-    <associate|eq 19.40.152|<tuple|19.42|1379|Exponential.tm>>
-    <associate|eq 19.41.152|<tuple|19.43|1379|Exponential.tm>>
-    <associate|eq 19.42.152|<tuple|19.44|1379|Exponential.tm>>
-    <associate|eq 19.43.152|<tuple|19.45|1379|Exponential.tm>>
-    <associate|eq 19.44.152|<tuple|19.46|1379|Exponential.tm>>
-    <associate|eq 19.45.152|<tuple|19.47|1379|Exponential.tm>>
-    <associate|eq 19.46\<point\>152|<tuple|19.48|1380|Exponential.tm>>
-    <associate|eq 19.47.152|<tuple|19.49|1381|Exponential.tm>>
-    <associate|eq 19.48.152|<tuple|19.50|1383|Exponential.tm>>
-    <associate|eq 19.49.152|<tuple|19.51|1383|Exponential.tm>>
-    <associate|eq 19.5.150|<tuple|19.5|1343|Exponential.tm>>
-    <associate|eq 19.50.152|<tuple|19.52|1383|Exponential.tm>>
-    <associate|eq 19.51.152|<tuple|19.53|1383|Exponential.tm>>
-    <associate|eq 19.52.153|<tuple|19.54|1388|Exponential.tm>>
-    <associate|eq 19.53.153|<tuple|19.55|1389|Exponential.tm>>
-    <associate|eq 19.6.150|<tuple|19.8|1344|Exponential.tm>>
-    <associate|eq 19.6.151|<tuple|19.6|1344|Exponential.tm>>
-    <associate|eq 19.60.152|<tuple|19.69|1380|Exponential.tm>>
-    <associate|eq 19.7.150|<tuple|19.9|1345|Exponential.tm>>
-    <associate|eq 19.7.151|<tuple|19.7|1344|Exponential.tm>>
-    <associate|eq 19.759.043|<tuple|21.916|1827|Measure.tm>>
-    <associate|eq 19.8.150|<tuple|19.10|1345|Exponential.tm>>
-    <associate|eq 19.9.150|<tuple|19.11|1345|Exponential.tm>>
+    <associate|eq 11.081.94|<tuple|11.119|480|LinearAlgebra.tm>>
+    <associate|eq 11.1.054|<tuple|11.1|358|LinearAlgebra.tm>>
+    <associate|eq 11.10.054|<tuple|11.15|394|LinearAlgebra.tm>>
+    <associate|eq 11.10.064|<tuple|11.14|378|LinearAlgebra.tm>>
+    <associate|eq 11.100.095|<tuple|11.146|500|LinearAlgebra.tm>>
+    <associate|eq 11.101.097|<tuple|11.139|490|LinearAlgebra.tm>>
+    <associate|eq 11.102.097|<tuple|11.140|491|LinearAlgebra.tm>>
+    <associate|eq 11.103.097|<tuple|11.141|491|LinearAlgebra.tm>>
+    <associate|eq 11.104.097|<tuple|11.143|492|LinearAlgebra.tm>>
+    <associate|eq 11.104.294|<tuple|11.105|461|LinearAlgebra.tm>>
+    <associate|eq 11.105.097|<tuple|11.144|493|LinearAlgebra.tm>>
+    <associate|eq 11.105.294|<tuple|11.106|461|LinearAlgebra.tm>>
+    <associate|eq 11.106.097|<tuple|11.145|493|LinearAlgebra.tm>>
+    <associate|eq 11.108.206|<tuple|11.114|472|LinearAlgebra.tm>>
+    <associate|eq 11.109.206|<tuple|11.115|473|LinearAlgebra.tm>>
+    <associate|eq 11.11.054|<tuple|11.17|396|LinearAlgebra.tm>>
+    <associate|eq 11.11.055|<tuple|11.16|395|LinearAlgebra.tm>>
+    <associate|eq 11.11.143|<tuple|11.11|374|LinearAlgebra.tm>>
+    <associate|eq 11.110.206|<tuple|11.116|474|LinearAlgebra.tm>>
+    <associate|eq 11.113.101|<tuple|11.147|502|LinearAlgebra.tm>>
+    <associate|eq 11.115.101|<tuple|11.149|503|LinearAlgebra.tm>>
+    <associate|eq 11.116.100|<tuple|11.156|510|LinearAlgebra.tm>>
+    <associate|eq 11.116.101|<tuple|11.150|503|LinearAlgebra.tm>>
+    <associate|eq 11.117.100|<tuple|11.157|511|LinearAlgebra.tm>>
+    <associate|eq 11.117.101|<tuple|11.151|503|LinearAlgebra.tm>>
+    <associate|eq 11.117.121|<tuple|11.138|490|LinearAlgebra.tm>>
+    <associate|eq 11.118.101|<tuple|11.152|503|LinearAlgebra.tm>>
+    <associate|eq 11.119.101|<tuple|11.153|504|LinearAlgebra.tm>>
+    <associate|eq 11.12.224|<tuple|11.12|376|LinearAlgebra.tm>>
+    <associate|eq 11.120.104|<tuple|11.154|508|LinearAlgebra.tm>>
+    <associate|eq 11.121.104|<tuple|11.155|508|LinearAlgebra.tm>>
+    <associate|eq 11.121.121|<tuple|11.142|492|LinearAlgebra.tm>>
+    <associate|eq 11.126.101|<tuple|11.163|514|LinearAlgebra.tm>>
+    <associate|eq 11.127.121|<tuple|11.148|503|LinearAlgebra.tm>>
+    <associate|eq 11.128.102|<tuple|11.165|517|LinearAlgebra.tm>>
+    <associate|eq 11.129.0|<tuple|11.166|517|LinearAlgebra.tm>>
+    <associate|eq 11.13.055|<tuple|11.18|397|LinearAlgebra.tm>>
+    <associate|eq 11.13.224|<tuple|11.13|376|LinearAlgebra.tm>>
+    <associate|eq 11.130.102|<tuple|11.167|518|LinearAlgebra.tm>>
+    <associate|eq 11.131.102|<tuple|11.168|518|LinearAlgebra.tm>>
+    <associate|eq 11.135.102|<tuple|11.170|519|LinearAlgebra.tm>>
+    <associate|eq 11.136.103|<tuple|11.173|522|LinearAlgebra.tm>>
+    <associate|eq 11.137.103|<tuple|11.174|524|LinearAlgebra.tm>>
+    <associate|eq 11.137.121|<tuple|11.158|511|LinearAlgebra.tm>>
+    <associate|eq 11.138.103|<tuple|11.175|526|LinearAlgebra.tm>>
+    <associate|eq 11.138.121|<tuple|11.159|512|LinearAlgebra.tm>>
+    <associate|eq 11.139.103|<tuple|11.176|527|LinearAlgebra.tm>>
+    <associate|eq 11.139.122|<tuple|11.160|512|LinearAlgebra.tm>>
+    <associate|eq 11.140.103|<tuple|11.177|527|LinearAlgebra.tm>>
+    <associate|eq 11.140.122|<tuple|11.161|512|LinearAlgebra.tm>>
+    <associate|eq 11.141.103|<tuple|11.178|527|LinearAlgebra.tm>>
+    <associate|eq 11.141.121|<tuple|11.162|513|LinearAlgebra.tm>>
+    <associate|eq 11.142.103|<tuple|11.179|527|LinearAlgebra.tm>>
+    <associate|eq 11.143.103|<tuple|11.180|527|LinearAlgebra.tm>>
+    <associate|eq 11.144.103|<tuple|11.181|528|LinearAlgebra.tm>>
+    <associate|eq 11.145.103|<tuple|11.182|528|LinearAlgebra.tm>>
+    <associate|eq 11.146.103|<tuple|11.183|528|LinearAlgebra.tm>>
+    <associate|eq 11.147.103|<tuple|11.184|529|LinearAlgebra.tm>>
+    <associate|eq 11.148.103|<tuple|11.185|529|LinearAlgebra.tm>>
+    <associate|eq 11.149.103|<tuple|11.186|529|LinearAlgebra.tm>>
+    <associate|eq 11.150.103|<tuple|11.187|530|LinearAlgebra.tm>>
+    <associate|eq 11.151.103|<tuple|11.188|530|LinearAlgebra.tm>>
+    <associate|eq 11.151.122|<tuple|11.169|519|LinearAlgebra.tm>>
+    <associate|eq 11.152.103|<tuple|11.189|531|LinearAlgebra.tm>>
+    <associate|eq 11.152.121|<tuple|11.171|520|LinearAlgebra.tm>>
+    <associate|eq 11.153.103|<tuple|11.190|531|LinearAlgebra.tm>>
+    <associate|eq 11.153.121|<tuple|11.172|520|LinearAlgebra.tm>>
+    <associate|eq 11.154.103|<tuple|11.191|531|LinearAlgebra.tm>>
+    <associate|eq 11.155.103|<tuple|11.192|532|LinearAlgebra.tm>>
+    <associate|eq 11.156.103|<tuple|11.193|533|LinearAlgebra.tm>>
+    <associate|eq 11.157.103|<tuple|11.194|533|LinearAlgebra.tm>>
+    <associate|eq 11.158.103|<tuple|11.195|533|LinearAlgebra.tm>>
+    <associate|eq 11.159.103|<tuple|11.196|533|LinearAlgebra.tm>>
+    <associate|eq 11.16.111|<tuple|11.19|400|LinearAlgebra.tm>>
+    <associate|eq 11.160.103|<tuple|11.197|533|LinearAlgebra.tm>>
+    <associate|eq 11.161.103|<tuple|11.198|533|LinearAlgebra.tm>>
+    <associate|eq 11.162.103|<tuple|11.199|534|LinearAlgebra.tm>>
+    <associate|eq 11.163.103|<tuple|11.200|534|LinearAlgebra.tm>>
+    <associate|eq 11.164.103|<tuple|11.201|535|LinearAlgebra.tm>>
+    <associate|eq 11.166.103|<tuple|11.204|541|LinearAlgebra.tm>>
+    <associate|eq 11.168.103|<tuple|11.206|543|LinearAlgebra.tm>>
+    <associate|eq 11.169.103|<tuple|11.207|543|LinearAlgebra.tm>>
+    <associate|eq 11.17.121|<tuple|11.24|402|LinearAlgebra.tm>>
+    <associate|eq 11.17.123|<tuple|11.20|401|LinearAlgebra.tm>>
+    <associate|eq 11.174.105|<tuple|11.217|556|LinearAlgebra.tm>>
+    <associate|eq 11.175.105|<tuple|11.218|556|LinearAlgebra.tm>>
+    <associate|eq 11.176.105|<tuple|11.219|556|LinearAlgebra.tm>>
+    <associate|eq 11.178.105|<tuple|11.220|564|LinearAlgebra.tm>>
+    <associate|eq 11.179.105|<tuple|11.221|565|LinearAlgebra.tm>>
+    <associate|eq 11.18.121|<tuple|11.25|402|LinearAlgebra.tm>>
+    <associate|eq 11.18.123|<tuple|11.21|401|LinearAlgebra.tm>>
+    <associate|eq 11.180.105|<tuple|11.222|565|LinearAlgebra.tm>>
+    <associate|eq 11.181.106|<tuple|11.223|565|LinearAlgebra.tm>>
+    <associate|eq 11.182.106|<tuple|11.224|565|LinearAlgebra.tm>>
+    <associate|eq 11.185.108|<tuple|11.225|569|LinearAlgebra.tm>>
+    <associate|eq 11.185.122|<tuple|11.202|536|LinearAlgebra.tm>>
+    <associate|eq 11.186.108|<tuple|11.226|569|LinearAlgebra.tm>>
+    <associate|eq 11.186.122|<tuple|11.203|536|LinearAlgebra.tm>>
+    <associate|eq 11.187.107|<tuple|11.227|569|LinearAlgebra.tm>>
+    <associate|eq 11.188.107|<tuple|11.228|569|LinearAlgebra.tm>>
+    <associate|eq 11.188.122|<tuple|11.205|541|LinearAlgebra.tm>>
+    <associate|eq 11.189.107|<tuple|11.229|569|LinearAlgebra.tm>>
+    <associate|eq 11.19.090|<tuple|11.34|407|LinearAlgebra.tm>>
+    <associate|eq 11.19.121|<tuple|11.26|402|LinearAlgebra.tm>>
+    <associate|eq 11.19.123|<tuple|11.22|401|LinearAlgebra.tm>>
+    <associate|eq 11.190.107|<tuple|11.230|571|LinearAlgebra.tm>>
+    <associate|eq 11.191.107|<tuple|11.231|571|LinearAlgebra.tm>>
+    <associate|eq 11.191.122|<tuple|11.208|545|LinearAlgebra.tm>>
+    <associate|eq 11.192.107|<tuple|11.232|571|LinearAlgebra.tm>>
+    <associate|eq 11.192.122|<tuple|11.209|545|LinearAlgebra.tm>>
+    <associate|eq 11.193.107|<tuple|11.233|574|LinearAlgebra.tm>>
+    <associate|eq 11.193.122|<tuple|11.210|545|LinearAlgebra.tm>>
+    <associate|eq 11.194.108|<tuple|11.235|580|LinearAlgebra.tm>>
+    <associate|eq 11.194.122|<tuple|11.211|546|LinearAlgebra.tm>>
+    <associate|eq 11.195.108|<tuple|11.236|580|LinearAlgebra.tm>>
+    <associate|eq 11.195.122|<tuple|11.213|547|LinearAlgebra.tm>>
+    <associate|eq 11.195.123|<tuple|11.212|546|LinearAlgebra.tm>>
+    <associate|eq 11.196.108|<tuple|11.237|581|LinearAlgebra.tm>>
+    <associate|eq 11.196.122|<tuple|11.214|550|LinearAlgebra.tm>>
+    <associate|eq 11.197.108|<tuple|11.238|581|LinearAlgebra.tm>>
+    <associate|eq 11.197.122|<tuple|11.215|551|LinearAlgebra.tm>>
+    <associate|eq 11.198.108|<tuple|11.239|582|LinearAlgebra.tm>>
+    <associate|eq 11.199.108|<tuple|11.240|582|LinearAlgebra.tm>>
+    <associate|eq 11.199.123|<tuple|11.216|554|LinearAlgebra.tm>>
+    <associate|eq 11.2.053|<tuple|11.2|361|LinearAlgebra.tm>>
+    <associate|eq 11.20.090|<tuple|11.35|407|LinearAlgebra.tm>>
+    <associate|eq 11.20.121|<tuple|11.27|402|LinearAlgebra.tm>>
+    <associate|eq 11.20.123|<tuple|11.23|401|LinearAlgebra.tm>>
+    <associate|eq 11.200.108|<tuple|11.241|582|LinearAlgebra.tm>>
+    <associate|eq 11.201.108|<tuple|11.242|583|LinearAlgebra.tm>>
+    <associate|eq 11.202.108|<tuple|11.243|583|LinearAlgebra.tm>>
+    <associate|eq 11.204.108|<tuple|11.249|592|LinearAlgebra.tm>>
+    <associate|eq 11.204.109|<tuple|11.248|591|LinearAlgebra.tm>>
+    <associate|eq 11.205.108|<tuple|11.250|592|LinearAlgebra.tm>>
+    <associate|eq 11.206.108|<tuple|11.251|592|LinearAlgebra.tm>>
+    <associate|eq 11.208.109|<tuple|11.252|593|LinearAlgebra.tm>>
+    <associate|eq 11.209.109|<tuple|11.253|593|LinearAlgebra.tm>>
+    <associate|eq 11.21.090|<tuple|11.36|407|LinearAlgebra.tm>>
+    <associate|eq 11.21.121|<tuple|11.28|402|LinearAlgebra.tm>>
+    <associate|eq 11.210.0109|<tuple|11.254|594|LinearAlgebra.tm>>
+    <associate|eq 11.211.109|<tuple|11.255|594|LinearAlgebra.tm>>
+    <associate|eq 11.212.109|<tuple|11.256|595|LinearAlgebra.tm>>
+    <associate|eq 11.213.109|<tuple|11.257|596|LinearAlgebra.tm>>
+    <associate|eq 11.214.109|<tuple|11.258|596|LinearAlgebra.tm>>
+    <associate|eq 11.215.110|<tuple|11.259|596|LinearAlgebra.tm>>
+    <associate|eq 11.215\<point\>109|<tuple|11.260|596|LinearAlgebra.tm>>
+    <associate|eq 11.216.109|<tuple|11.261|596|LinearAlgebra.tm>>
+    <associate|eq 11.217.109|<tuple|11.262|597|LinearAlgebra.tm>>
+    <associate|eq 11.219.109|<tuple|11.263|599|LinearAlgebra.tm>>
+    <associate|eq 11.22.090|<tuple|11.37|407|LinearAlgebra.tm>>
+    <associate|eq 11.22.111|<tuple|11.38|415|LinearAlgebra.tm>>
+    <associate|eq 11.22.121|<tuple|11.29|403|LinearAlgebra.tm>>
+    <associate|eq 11.220.109|<tuple|11.264|599|LinearAlgebra.tm>>
+    <associate|eq 11.221.109|<tuple|11.265|600|LinearAlgebra.tm>>
+    <associate|eq 11.221.123|<tuple|11.234|580|LinearAlgebra.tm>>
+    <associate|eq 11.222.109|<tuple|11.266|600|LinearAlgebra.tm>>
+    <associate|eq 11.223.109|<tuple|11.267|601|LinearAlgebra.tm>>
+    <associate|eq 11.224.109|<tuple|11.269|603|LinearAlgebra.tm>>
+    <associate|eq 11.225.109|<tuple|11.270|603|LinearAlgebra.tm>>
+    <associate|eq 11.226.109|<tuple|11.271|604|LinearAlgebra.tm>>
+    <associate|eq 11.227.109|<tuple|11.272|605|LinearAlgebra.tm>>
+    <associate|eq 11.228.109|<tuple|11.273|605|LinearAlgebra.tm>>
+    <associate|eq 11.229.109|<tuple|11.274|605|LinearAlgebra.tm>>
+    <associate|eq 11.23.111|<tuple|11.39|415|LinearAlgebra.tm>>
+    <associate|eq 11.23.121|<tuple|11.30|403|LinearAlgebra.tm>>
+    <associate|eq 11.230.109|<tuple|11.275|620|LinearAlgebra.tm>>
+    <associate|eq 11.231.109|<tuple|11.276|620|LinearAlgebra.tm>>
+    <associate|eq 11.231.123|<tuple|11.244|584|LinearAlgebra.tm>>
+    <associate|eq 11.232.109|<tuple|11.277|621|LinearAlgebra.tm>>
+    <associate|eq 11.232.123|<tuple|11.245|589|LinearAlgebra.tm>>
+    <associate|eq 11.233.109|<tuple|11.278|621|LinearAlgebra.tm>>
+    <associate|eq 11.233.123|<tuple|11.246|590|LinearAlgebra.tm>>
+    <associate|eq 11.234.109|<tuple|11.279|622|LinearAlgebra.tm>>
+    <associate|eq 11.234.123|<tuple|11.247|590|LinearAlgebra.tm>>
+    <associate|eq 11.235.109|<tuple|11.280|622|LinearAlgebra.tm>>
+    <associate|eq 11.236.109|<tuple|11.281|622|LinearAlgebra.tm>>
+    <associate|eq 11.237.109|<tuple|11.282|623|LinearAlgebra.tm>>
+    <associate|eq 11.238.109|<tuple|11.283|623|LinearAlgebra.tm>>
+    <associate|eq 11.239.109|<tuple|11.284|623|LinearAlgebra.tm>>
+    <associate|eq 11.24.111|<tuple|11.40|415|LinearAlgebra.tm>>
+    <associate|eq 11.24.121|<tuple|11.31|403|LinearAlgebra.tm>>
+    <associate|eq 11.240.109|<tuple|11.285|623|LinearAlgebra.tm>>
+    <associate|eq 11.241.109|<tuple|11.286|623|LinearAlgebra.tm>>
+    <associate|eq 11.242.109|<tuple|11.287|623|LinearAlgebra.tm>>
+    <associate|eq 11.243.109|<tuple|11.288|623|LinearAlgebra.tm>>
+    <associate|eq 11.244.109|<tuple|11.289|623|LinearAlgebra.tm>>
+    <associate|eq 11.245.109|<tuple|11.290|623|LinearAlgebra.tm>>
+    <associate|eq 11.246.109|<tuple|11.291|623|LinearAlgebra.tm>>
+    <associate|eq 11.247.109|<tuple|11.292|624|LinearAlgebra.tm>>
+    <associate|eq 11.248.109|<tuple|11.293|624|LinearAlgebra.tm>>
+    <associate|eq 11.249.109|<tuple|11.294|625|LinearAlgebra.tm>>
+    <associate|eq 11.25.111|<tuple|11.41|415|LinearAlgebra.tm>>
+    <associate|eq 11.250.109|<tuple|11.295|625|LinearAlgebra.tm>>
+    <associate|eq 11.251.109|<tuple|11.296|626|LinearAlgebra.tm>>
+    <associate|eq 11.252.109|<tuple|11.297|626|LinearAlgebra.tm>>
+    <associate|eq 11.255.123|<tuple|11.268|603|LinearAlgebra.tm>>
+    <associate|eq 11.26.111|<tuple|11.42|415|LinearAlgebra.tm>>
+    <associate|eq 11.27.102|<tuple|11.164|516|LinearAlgebra.tm>>
+    <associate|eq 11.27.111|<tuple|11.43|415|LinearAlgebra.tm>>
+    <associate|eq 11.28.111|<tuple|11.44|415|LinearAlgebra.tm>>
+    <associate|eq 11.29.086|<tuple|11.62|430|LinearAlgebra.tm>>
+    <associate|eq 11.29.111|<tuple|11.45|415|LinearAlgebra.tm>>
+    <associate|eq 11.29.123|<tuple|11.32|403|LinearAlgebra.tm>>
+    <associate|eq 11.3.053|<tuple|11.3|366|LinearAlgebra.tm>>
+    <associate|eq 11.30.111|<tuple|11.46|416|LinearAlgebra.tm>>
+    <associate|eq 11.30.123|<tuple|11.33|404|LinearAlgebra.tm>>
+    <associate|eq 11.31.111|<tuple|11.47|416|LinearAlgebra.tm>>
+    <associate|eq 11.32.111|<tuple|11.48|416|LinearAlgebra.tm>>
+    <associate|eq 11.33.111|<tuple|11.49|416|LinearAlgebra.tm>>
+    <associate|eq 11.34.111|<tuple|11.50|417|LinearAlgebra.tm>>
+    <associate|eq 11.35.111|<tuple|11.51|417|LinearAlgebra.tm>>
+    <associate|eq 11.36.111|<tuple|11.52|417|LinearAlgebra.tm>>
+    <associate|eq 11.38.120|<tuple|11.53|418|LinearAlgebra.tm>>
+    <associate|eq 11.4.053|<tuple|11.4|366|LinearAlgebra.tm>>
+    <associate|eq 11.47.121|<tuple|11.54|428|LinearAlgebra.tm>>
+    <associate|eq 11.48.121|<tuple|11.55|429|LinearAlgebra.tm>>
+    <associate|eq 11.49.121|<tuple|11.56|429|LinearAlgebra.tm>>
+    <associate|eq 11.5.053|<tuple|11.5|366|LinearAlgebra.tm>>
+    <associate|eq 11.50.090|<tuple|11.67|431|LinearAlgebra.tm>>
+    <associate|eq 11.51.090|<tuple|11.68|431|LinearAlgebra.tm>>
+    <associate|eq 11.52.090|<tuple|11.69|431|LinearAlgebra.tm>>
+    <associate|eq 11.53.120|<tuple|11.71|437|LinearAlgebra.tm>>
+    <associate|eq 11.54.086|<tuple|11.57|429|LinearAlgebra.tm>>
+    <associate|eq 11.54.092|<tuple|11.73|445|LinearAlgebra.tm>>
+    <associate|eq 11.54.120|<tuple|11.72|438|LinearAlgebra.tm>>
+    <associate|eq 11.55.086|<tuple|11.58|429|LinearAlgebra.tm>>
+    <associate|eq 11.55.092|<tuple|11.74|445|LinearAlgebra.tm>>
+    <associate|eq 11.55.120|<tuple|11.103|460|LinearAlgebra.tm>>
+    <associate|eq 11.56.086|<tuple|11.59|429|LinearAlgebra.tm>>
+    <associate|eq 11.56.092|<tuple|11.75|445|LinearAlgebra.tm>>
+    <associate|eq 11.56.120|<tuple|11.104|460|LinearAlgebra.tm>>
+    <associate|eq 11.57.086|<tuple|11.60|430|LinearAlgebra.tm>>
+    <associate|eq 11.57.093|<tuple|11.76|450|LinearAlgebra.tm>>
+    <associate|eq 11.58.086|<tuple|11.61|430|LinearAlgebra.tm>>
+    <associate|eq 11.58.093|<tuple|11.77|450|LinearAlgebra.tm>>
+    <associate|eq 11.59.093|<tuple|11.78|450|LinearAlgebra.tm>>
+    <associate|eq 11.6.053|<tuple|11.7|370|LinearAlgebra.tm>>
+    <associate|eq 11.6.110|<tuple|11.6|367|LinearAlgebra.tm>>
+    <associate|eq 11.60.093|<tuple|11.79|451|LinearAlgebra.tm>>
+    <associate|eq 11.61.086|<tuple|11.64|430|LinearAlgebra.tm>>
+    <associate|eq 11.61.093|<tuple|11.80|451|LinearAlgebra.tm>>
+    <associate|eq 11.62.086|<tuple|11.65|431|LinearAlgebra.tm>>
+    <associate|eq 11.62.093|<tuple|11.81|451|LinearAlgebra.tm>>
+    <associate|eq 11.63.086|<tuple|11.66|431|LinearAlgebra.tm>>
+    <associate|eq 11.63.093|<tuple|11.83|453|LinearAlgebra.tm>>
+    <associate|eq 11.64.093|<tuple|11.84|453|LinearAlgebra.tm>>
+    <associate|eq 11.65.086|<tuple|11.70|431|LinearAlgebra.tm>>
+    <associate|eq 11.65.093|<tuple|11.85|453|LinearAlgebra.tm>>
+    <associate|eq 11.66.093|<tuple|11.86|453|LinearAlgebra.tm>>
+    <associate|eq 11.67.093|<tuple|11.87|454|LinearAlgebra.tm>>
+    <associate|eq 11.68.093|<tuple|11.88|454|LinearAlgebra.tm>>
+    <associate|eq 11.69.093|<tuple|11.89|454|LinearAlgebra.tm>>
+    <associate|eq 11.7.053|<tuple|11.8|371|LinearAlgebra.tm>>
+    <associate|eq 11.7.053.1|<tuple|11.9|372|LinearAlgebra.tm>>
+    <associate|eq 11.70.093|<tuple|11.91|455|LinearAlgebra.tm>>
+    <associate|eq 11.70.094|<tuple|11.90|455|LinearAlgebra.tm>>
+    <associate|eq 11.71.093|<tuple|11.92|455|LinearAlgebra.tm>>
+    <associate|eq 11.72.093|<tuple|11.93|456|LinearAlgebra.tm>>
+    <associate|eq 11.73.093|<tuple|11.95|456|LinearAlgebra.tm>>
+    <associate|eq 11.74.093|<tuple|11.96|456|LinearAlgebra.tm>>
+    <associate|eq 11.75.093|<tuple|11.97|457|LinearAlgebra.tm>>
+    <associate|eq 11.77.094|<tuple|11.112|472|LinearAlgebra.tm>>
+    <associate|eq 11.78.094|<tuple|11.113|472|LinearAlgebra.tm>>
+    <associate|eq 11.78.098|<tuple|11.108|465|LinearAlgebra.tm>>
+    <associate|eq 11.78.100|<tuple|11.107|464|LinearAlgebra.tm>>
+    <associate|eq 11.79.094|<tuple|11.117|477|LinearAlgebra.tm>>
+    <associate|eq 11.79.098|<tuple|11.110|466|LinearAlgebra.tm>>
+    <associate|eq 11.79.099|<tuple|11.109|466|LinearAlgebra.tm>>
+    <associate|eq 11.81.099|<tuple|11.111|467|LinearAlgebra.tm>>
+    <associate|eq 11.82.094|<tuple|11.120|480|LinearAlgebra.tm>>
+    <associate|eq 11.82.10|<tuple|11.82|452|LinearAlgebra.tm>>
+    <associate|eq 11.83.094|<tuple|11.121|481|LinearAlgebra.tm>>
+    <associate|eq 11.83.121|<tuple|11.94|456|LinearAlgebra.tm>>
+    <associate|eq 11.84.094|<tuple|11.122|481|LinearAlgebra.tm>>
+    <associate|eq 11.85.094|<tuple|11.123|481|LinearAlgebra.tm>>
+    <associate|eq 11.86.094|<tuple|11.124|482|LinearAlgebra.tm>>
+    <associate|eq 11.87.094|<tuple|11.125|482|LinearAlgebra.tm>>
+    <associate|eq 11.88.094|<tuple|11.126|482|LinearAlgebra.tm>>
+    <associate|eq 11.89.094|<tuple|11.127|483|LinearAlgebra.tm>>
+    <associate|eq 11.9.053|<tuple|11.10|373|LinearAlgebra.tm>>
+    <associate|eq 11.90.094|<tuple|11.128|483|LinearAlgebra.tm>>
+    <associate|eq 11.91.094|<tuple|11.129|483|LinearAlgebra.tm>>
+    <associate|eq 11.92.094|<tuple|11.130|484|LinearAlgebra.tm>>
+    <associate|eq 11.93.094|<tuple|11.131|484|LinearAlgebra.tm>>
+    <associate|eq 11.94.094|<tuple|11.132|484|LinearAlgebra.tm>>
+    <associate|eq 11.95.094|<tuple|11.133|485|LinearAlgebra.tm>>
+    <associate|eq 11.95.125|<tuple|11.100|459|LinearAlgebra.tm>>
+    <associate|eq 11.95.126|<tuple|11.99|459|LinearAlgebra.tm>>
+    <associate|eq 11.95.127|<tuple|11.98|458|LinearAlgebra.tm>>
+    <associate|eq 11.96.094|<tuple|11.134|485|LinearAlgebra.tm>>
+    <associate|eq 11.96.125|<tuple|11.101|459|LinearAlgebra.tm>>
+    <associate|eq 11.97.094|<tuple|11.135|485|LinearAlgebra.tm>>
+    <associate|eq 11.97.121|<tuple|11.118|478|LinearAlgebra.tm>>
+    <associate|eq 11.97.125|<tuple|11.102|459|LinearAlgebra.tm>>
+    <associate|eq 11.98.094|<tuple|11.136|486|LinearAlgebra.tm>>
+    <associate|eq 11.99.094|<tuple|11.137|486|LinearAlgebra.tm>>
+    <associate|eq 12.1.1224|<tuple|12.1|630|DirectSum.tm>>
+    <associate|eq 12.10.132|<tuple|12.11|638|DirectSum.tm>>
+    <associate|eq 12.11.132|<tuple|12.12|638|DirectSum.tm>>
+    <associate|eq 12.12.127|<tuple|12.27|641|DirectSum.tm>>
+    <associate|eq 12.12.132|<tuple|12.13|638|DirectSum.tm>>
+    <associate|eq 12.13.132|<tuple|12.14|638|DirectSum.tm>>
+    <associate|eq 12.14.132|<tuple|12.15|638|DirectSum.tm>>
+    <associate|eq 12.15.132|<tuple|12.16|638|DirectSum.tm>>
+    <associate|eq 12.16.132|<tuple|12.17|638|DirectSum.tm>>
+    <associate|eq 12.17.132|<tuple|12.18|638|DirectSum.tm>>
+    <associate|eq 12.18.132|<tuple|12.19|639|DirectSum.tm>>
+    <associate|eq 12.19.132|<tuple|12.20|639|DirectSum.tm>>
+    <associate|eq 12.2.124|<tuple|12.2|630|DirectSum.tm>>
+    <associate|eq 12.20.132|<tuple|12.21|639|DirectSum.tm>>
+    <associate|eq 12.21.132|<tuple|12.22|639|DirectSum.tm>>
+    <associate|eq 12.3.124|<tuple|12.4|631|DirectSum.tm>>
+    <associate|eq 12.3.125|<tuple|12.3|630|DirectSum.tm>>
+    <associate|eq 12.5.125|<tuple|12.23|640|DirectSum.tm>>
+    <associate|eq 12.5.132|<tuple|12.6|636|DirectSum.tm>>
+    <associate|eq 12.5.133|<tuple|12.5|636|DirectSum.tm>>
+    <associate|eq 12.6.125|<tuple|12.24|640|DirectSum.tm>>
+    <associate|eq 12.6.132|<tuple|12.7|636|DirectSum.tm>>
+    <associate|eq 12.7.125|<tuple|12.25|640|DirectSum.tm>>
+    <associate|eq 12.7.132|<tuple|12.8|636|DirectSum.tm>>
+    <associate|eq 12.8.132|<tuple|12.9|636|DirectSum.tm>>
+    <associate|eq 12.9.132|<tuple|12.10|638|DirectSum.tm>>
+    <associate|eq 13.1.127|<tuple|13.11|653|TensorProduct.tm>>
+    <associate|eq 13.1.129|<tuple|13.1|643|TensorProduct.tm>>
+    <associate|eq 13.10.127|<tuple|13.4|650|TensorProduct.tm>>
+    <associate|eq 13.11.127|<tuple|13.5|650|TensorProduct.tm>>
+    <associate|eq 13.110.144|<tuple|13.110|686|TensorProduct.tm>>
+    <associate|eq 13.111.144|<tuple|13.111|688|TensorProduct.tm>>
+    <associate|eq 13.112.144|<tuple|13.112|689|TensorProduct.tm>>
+    <associate|eq 13.12.127|<tuple|13.6|651|TensorProduct.tm>>
+    <associate|eq 13.13.128|<tuple|13.7|651|TensorProduct.tm>>
+    <associate|eq 13.14.127|<tuple|13.8|652|TensorProduct.tm>>
+    <associate|eq 13.15.128|<tuple|13.9|652|TensorProduct.tm>>
+    <associate|eq 13.16.128|<tuple|13.10|653|TensorProduct.tm>>
+    <associate|eq 13.19.135|<tuple|13.19|656|TensorProduct.tm>>
+    <associate|eq 13.19129|<tuple|13.32|658|TensorProduct.tm>>
+    <associate|eq 13.2.127|<tuple|13.12|653|TensorProduct.tm>>
+    <associate|eq 13.2.129|<tuple|13.2|643|TensorProduct.tm>>
+    <associate|eq 13.20.129|<tuple|13.33|658|TensorProduct.tm>>
+    <associate|eq 13.20.135|<tuple|13.20|656|TensorProduct.tm>>
+    <associate|eq 13.21.129|<tuple|13.34|659|TensorProduct.tm>>
+    <associate|eq 13.21.135|<tuple|13.21|656|TensorProduct.tm>>
+    <associate|eq 13.22.129|<tuple|13.47|666|TensorProduct.tm>>
+    <associate|eq 13.22.137|<tuple|13.23|656|TensorProduct.tm>>
+    <associate|eq 13.22.139|<tuple|13.22|656|TensorProduct.tm>>
+    <associate|eq 13.23.129|<tuple|13.48|666|TensorProduct.tm>>
+    <associate|eq 13.23.137|<tuple|13.24|657|TensorProduct.tm>>
+    <associate|eq 13.24.129|<tuple|13.49|666|TensorProduct.tm>>
+    <associate|eq 13.24.137|<tuple|13.25|657|TensorProduct.tm>>
+    <associate|eq 13.25.129|<tuple|13.50|667|TensorProduct.tm>>
+    <associate|eq 13.25.137|<tuple|13.27|657|TensorProduct.tm>>
+    <associate|eq 13.25.138|<tuple|13.26|657|TensorProduct.tm>>
+    <associate|eq 13.26.129|<tuple|13.51|667|TensorProduct.tm>>
+    <associate|eq 13.26.137|<tuple|13.29|657|TensorProduct.tm>>
+    <associate|eq 13.27.129|<tuple|13.52|667|TensorProduct.tm>>
+    <associate|eq 13.27.137|<tuple|13.30|657|TensorProduct.tm>>
+    <associate|eq 13.28.129|<tuple|13.53|667|TensorProduct.tm>>
+    <associate|eq 13.29.129|<tuple|13.54|667|TensorProduct.tm>>
+    <associate|eq 13.3.127|<tuple|13.13|654|TensorProduct.tm>>
+    <associate|eq 13.30.129|<tuple|13.55|667|TensorProduct.tm>>
+    <associate|eq 13.30.138|<tuple|13.31|657|TensorProduct.tm>>
+    <associate|eq 13.31.129|<tuple|13.56|667|TensorProduct.tm>>
+    <associate|eq 13.32.129|<tuple|13.57|668|TensorProduct.tm>>
+    <associate|eq 13.33.129|<tuple|13.58|668|TensorProduct.tm>>
+    <associate|eq 13.34.129|<tuple|13.59|668|TensorProduct.tm>>
+    <associate|eq 13.35.129|<tuple|13.60|668|TensorProduct.tm>>
+    <associate|eq 13.35.140|<tuple|13.36|664|TensorProduct.tm>>
+    <associate|eq 13.35.143|<tuple|13.35|664|TensorProduct.tm>>
+    <associate|eq 13.36.129|<tuple|13.61|669|TensorProduct.tm>>
+    <associate|eq 13.36.140|<tuple|13.41|665|TensorProduct.tm>>
+    <associate|eq 13.36.141|<tuple|13.40|665|TensorProduct.tm>>
+    <associate|eq 13.36.142|<tuple|13.37|664|TensorProduct.tm>>
+    <associate|eq 13.37.129|<tuple|13.62|669|TensorProduct.tm>>
+    <associate|eq 13.37.140|<tuple|13.42|666|TensorProduct.tm>>
+    <associate|eq 13.38.129|<tuple|13.63|669|TensorProduct.tm>>
+    <associate|eq 13.38.140|<tuple|13.44|666|TensorProduct.tm>>
+    <associate|eq 13.38.143|<tuple|13.38|665|TensorProduct.tm>>
+    <associate|eq 13.39.129|<tuple|13.64|669|TensorProduct.tm>>
+    <associate|eq 13.39.140|<tuple|13.45|666|TensorProduct.tm>>
+    <associate|eq 13.39.143|<tuple|13.39|665|TensorProduct.tm>>
+    <associate|eq 13.4.127|<tuple|13.14|654|TensorProduct.tm>>
+    <associate|eq 13.40.129|<tuple|13.65|669|TensorProduct.tm>>
+    <associate|eq 13.41.129|<tuple|13.66|670|TensorProduct.tm>>
+    <associate|eq 13.41.140|<tuple|13.46|666|TensorProduct.tm>>
+    <associate|eq 13.42.129|<tuple|13.67|670|TensorProduct.tm>>
+    <associate|eq 13.43.129|<tuple|13.68|670|TensorProduct.tm>>
+    <associate|eq 13.43.144|<tuple|13.43|666|TensorProduct.tm>>
+    <associate|eq 13.44.129|<tuple|13.69|670|TensorProduct.tm>>
+    <associate|eq 13.45.129|<tuple|13.70|670|TensorProduct.tm>>
+    <associate|eq 13.46.129|<tuple|13.71|671|TensorProduct.tm>>
+    <associate|eq 13.47.129|<tuple|13.72|671|TensorProduct.tm>>
+    <associate|eq 13.48.129|<tuple|13.73|671|TensorProduct.tm>>
+    <associate|eq 13.49.129|<tuple|13.74|671|TensorProduct.tm>>
+    <associate|eq 13.5.127|<tuple|13.15|654|TensorProduct.tm>>
+    <associate|eq 13.50.129|<tuple|13.75|672|TensorProduct.tm>>
+    <associate|eq 13.51.129|<tuple|13.76|673|TensorProduct.tm>>
+    <associate|eq 13.52.130|<tuple|13.77|674|TensorProduct.tm>>
+    <associate|eq 13.53.129|<tuple|13.78|676|TensorProduct.tm>>
+    <associate|eq 13.54.129|<tuple|13.79|676|TensorProduct.tm>>
+    <associate|eq 13.55.130|<tuple|13.80|676|TensorProduct.tm>>
+    <associate|eq 13.56.130|<tuple|13.81|676|TensorProduct.tm>>
+    <associate|eq 13.56.133|<tuple|13.90|680|TensorProduct.tm>>
+    <associate|eq 13.57.130|<tuple|13.82|676|TensorProduct.tm>>
+    <associate|eq 13.58.130|<tuple|13.83|677|TensorProduct.tm>>
+    <associate|eq 13.59.130|<tuple|13.84|677|TensorProduct.tm>>
+    <associate|eq 13.6.127|<tuple|13.16|654|TensorProduct.tm>>
+    <associate|eq 13.60.130|<tuple|13.85|677|TensorProduct.tm>>
+    <associate|eq 13.61.130|<tuple|13.86|678|TensorProduct.tm>>
+    <associate|eq 13.62.130|<tuple|13.87|678|TensorProduct.tm>>
+    <associate|eq 13.63.130|<tuple|13.88|678|TensorProduct.tm>>
+    <associate|eq 13.64.130|<tuple|13.89|679|TensorProduct.tm>>
+    <associate|eq 13.65.130|<tuple|13.96|682|TensorProduct.tm>>
+    <associate|eq 13.66.130|<tuple|13.97|682|TensorProduct.tm>>
+    <associate|eq 13.66.133|<tuple|13.91|680|TensorProduct.tm>>
+    <associate|eq 13.67\<point\>133|<tuple|13.92|680|TensorProduct.tm>>
+    <associate|eq 13.68.133|<tuple|13.93|680|TensorProduct.tm>>
+    <associate|eq 13.69.133|<tuple|13.94|680|TensorProduct.tm>>
+    <associate|eq 13.7.127|<tuple|13.17|655|TensorProduct.tm>>
+    <associate|eq 13.70\<point\>133|<tuple|13.95|680|TensorProduct.tm>>
+    <associate|eq 13.73.133|<tuple|13.98|682|TensorProduct.tm>>
+    <associate|eq 13.74.133|<tuple|13.99|682|TensorProduct.tm>>
+    <associate|eq 13.75.133|<tuple|13.100|682|TensorProduct.tm>>
+    <associate|eq 13.76.133|<tuple|13.101|683|TensorProduct.tm>>
+    <associate|eq 13.77.133|<tuple|13.102|683|TensorProduct.tm>>
+    <associate|eq 13.78.133|<tuple|13.103|683|TensorProduct.tm>>
+    <associate|eq 13.8.127|<tuple|13.18|655|TensorProduct.tm>>
+    <associate|eq 13.9.127|<tuple|13.3|647|TensorProduct.tm>>
+    <associate|eq 13.92.138|<tuple|13.104|685|TensorProduct.tm>>
+    <associate|eq 13.93.138|<tuple|13.105|685|TensorProduct.tm>>
+    <associate|eq 13.94.138|<tuple|13.106|685|TensorProduct.tm>>
+    <associate|eq 13.95.138|<tuple|13.107|685|TensorProduct.tm>>
+    <associate|eq 13.96.138|<tuple|13.108|685|TensorProduct.tm>>
+    <associate|eq 13.97.138|<tuple|13.109|686|TensorProduct.tm>>
+    <associate|eq 14.1.145|<tuple|14.3|698|Topology.tm>>
+    <associate|eq 14.1.162|<tuple|14.2|695|Topology.tm>>
+    <associate|eq 14.1.167|<tuple|14.1|695|Topology.tm>>
+    <associate|eq 14.10.146|<tuple|14.17|706|Topology.tm>>
+    <associate|eq 14.100.150|<tuple|14.145|792|Topology.tm>>
+    <associate|eq 14.101.150|<tuple|14.146|792|Topology.tm>>
+    <associate|eq 14.102.150|<tuple|14.147|792|Topology.tm>>
+    <associate|eq 14.103.150|<tuple|14.148|792|Topology.tm>>
+    <associate|eq 14.104.150|<tuple|14.149|792|Topology.tm>>
+    <associate|eq 14.105.150|<tuple|14.150|792|Topology.tm>>
+    <associate|eq 14.106.150|<tuple|14.151|793|Topology.tm>>
+    <associate|eq 14.107.150|<tuple|14.153|794|Topology.tm>>
+    <associate|eq 14.109.150|<tuple|14.156|802|Topology.tm>>
+    <associate|eq 14.11.146|<tuple|14.18|707|Topology.tm>>
+    <associate|eq 14.111.169|<tuple|14.154|795|Topology.tm>>
+    <associate|eq 14.111.183|<tuple|14.152|793|Topology.tm>>
+    <associate|eq 14.112.152|<tuple|14.161|804|Topology.tm>>
+    <associate|eq 14.112.169|<tuple|14.155|795|Topology.tm>>
+    <associate|eq 14.113.152|<tuple|14.162|805|Topology.tm>>
+    <associate|eq 14.114.151|<tuple|14.159|804|Topology.tm>>
+    <associate|eq 14.114.152|<tuple|14.163|806|Topology.tm>>
+    <associate|eq 14.115.151|<tuple|14.160|804|Topology.tm>>
+    <associate|eq 14.115.152|<tuple|14.165|807|Topology.tm>>
+    <associate|eq 14.115.154|<tuple|14.164|806|Topology.tm>>
+    <associate|eq 14.116.152|<tuple|14.166|807|Topology.tm>>
+    <associate|eq 14.117.152|<tuple|14.167|807|Topology.tm>>
+    <associate|eq 14.118.152|<tuple|14.182|811|Topology.tm>>
+    <associate|eq 14.119.152|<tuple|14.183|811|Topology.tm>>
+    <associate|eq 14.12.146|<tuple|14.19|707|Topology.tm>>
+    <associate|eq 14.120.152|<tuple|14.184|811|Topology.tm>>
+    <associate|eq 14.121.152|<tuple|14.185|815|Topology.tm>>
+    <associate|eq 14.122.152|<tuple|14.186|815|Topology.tm>>
+    <associate|eq 14.123.152|<tuple|14.187|815|Topology.tm>>
+    <associate|eq 14.123.170|<tuple|14.168|807|Topology.tm>>
+    <associate|eq 14.124.152|<tuple|14.189|816|Topology.tm>>
+    <associate|eq 14.124.153|<tuple|14.188|816|Topology.tm>>
+    <associate|eq 14.124.176|<tuple|14.170|807|Topology.tm>>
+    <associate|eq 14.125.152|<tuple|14.190|816|Topology.tm>>
+    <associate|eq 14.125.176|<tuple|14.171|808|Topology.tm>>
+    <associate|eq 14.126.176|<tuple|14.172|808|Topology.tm>>
+    <associate|eq 14.127.153|<tuple|14.191|817|Topology.tm>>
+    <associate|eq 14.127.176|<tuple|14.173|808|Topology.tm>>
+    <associate|eq 14.128.153|<tuple|14.192|817|Topology.tm>>
+    <associate|eq 14.129.153|<tuple|14.193|817|Topology.tm>>
+    <associate|eq 14.13.146|<tuple|14.20|713|Topology.tm>>
+    <associate|eq 14.130.153|<tuple|14.194|817|Topology.tm>>
+    <associate|eq 14.131.153|<tuple|14.195|818|Topology.tm>>
+    <associate|eq 14.132.153|<tuple|14.197|820|Topology.tm>>
+    <associate|eq 14.133.153|<tuple|14.198|820|Topology.tm>>
+    <associate|eq 14.134.153|<tuple|14.199|820|Topology.tm>>
+    <associate|eq 14.135.153|<tuple|14.200|821|Topology.tm>>
+    <associate|eq 14.136.153|<tuple|14.201|821|Topology.tm>>
+    <associate|eq 14.137.153|<tuple|14.202|822|Topology.tm>>
+    <associate|eq 14.138.153|<tuple|14.203|822|Topology.tm>>
+    <associate|eq 14.138.170|<tuple|14.196|820|Topology.tm>>
+    <associate|eq 14.139.153|<tuple|14.204|822|Topology.tm>>
+    <associate|eq 14.14.146|<tuple|14.21|713|Topology.tm>>
+    <associate|eq 14.140.153|<tuple|14.205|824|Topology.tm>>
+    <associate|eq 14.141.153|<tuple|14.206|824|Topology.tm>>
+    <associate|eq 14.142.153|<tuple|14.207|824|Topology.tm>>
+    <associate|eq 14.143.153|<tuple|14.208|824|Topology.tm>>
+    <associate|eq 14.144.153|<tuple|14.209|824|Topology.tm>>
+    <associate|eq 14.145.153|<tuple|14.210|825|Topology.tm>>
+    <associate|eq 14.146.153|<tuple|14.211|825|Topology.tm>>
+    <associate|eq 14.147.153|<tuple|14.213|826|Topology.tm>>
+    <associate|eq 14.148.153|<tuple|14.214|826|Topology.tm>>
+    <associate|eq 14.149\<point\>153|<tuple|14.247|854|Topology.tm>>
+    <associate|eq 14.15.146|<tuple|14.22|715|Topology.tm>>
+    <associate|eq 14.150.153|<tuple|14.248|854|Topology.tm>>
+    <associate|eq 14.150.154|<tuple|14.234|848|Topology.tm>>
+    <associate|eq 14.150.155|<tuple|14.229|842|Topology.tm>>
+    <associate|eq 14.150.158|<tuple|14.224|841|Topology.tm>>
+    <associate|eq 14.151.153|<tuple|14.249|854|Topology.tm>>
+    <associate|eq 14.151.154|<tuple|14.238|849|Topology.tm>>
+    <associate|eq 14.151.155|<tuple|14.236|848|Topology.tm>>
+    <associate|eq 14.151.156|<tuple|14.230|842|Topology.tm>>
+    <associate|eq 14.151.158|<tuple|14.225|841|Topology.tm>>
+    <associate|eq 14.152.153|<tuple|14.250|854|Topology.tm>>
+    <associate|eq 14.152.155|<tuple|14.237|848|Topology.tm>>
+    <associate|eq 14.152.156|<tuple|14.231|843|Topology.tm>>
+    <associate|eq 14.152.158|<tuple|14.226|841|Topology.tm>>
+    <associate|eq 14.153.155|<tuple|14.232|843|Topology.tm>>
+    <associate|eq 14.153.158|<tuple|14.227|842|Topology.tm>>
+    <associate|eq 14.154.155|<tuple|14.239|849|Topology.tm>>
+    <associate|eq 14.154.156|<tuple|14.233|848|Topology.tm>>
+    <associate|eq 14.154.158|<tuple|14.228|842|Topology.tm>>
+    <associate|eq 14.154.400|<tuple|14.157|803|Topology.tm>>
+    <associate|eq 14.155.155|<tuple|14.240|849|Topology.tm>>
+    <associate|eq 14.155.400|<tuple|14.158|803|Topology.tm>>
+    <associate|eq 14.156.155|<tuple|14.241|850|Topology.tm>>
+    <associate|eq 14.156.170|<tuple|14.215|826|Topology.tm>>
+    <associate|eq 14.157.155|<tuple|14.242|850|Topology.tm>>
+    <associate|eq 14.158.155|<tuple|14.243|850|Topology.tm>>
+    <associate|eq 14.159.155|<tuple|14.244|851|Topology.tm>>
+    <associate|eq 14.16.146|<tuple|14.23|715|Topology.tm>>
+    <associate|eq 14.160.155|<tuple|14.245|851|Topology.tm>>
+    <associate|eq 14.161.155|<tuple|14.246|851|Topology.tm>>
+    <associate|eq 14.163.155|<tuple|14.212|825|Topology.tm>>
+    <associate|eq 14.17.146|<tuple|14.24|715|Topology.tm>>
+    <associate|eq 14.171.156|<tuple|14.251|861|Topology.tm>>
+    <associate|eq 14.171.193|<tuple|14.219|833|Topology.tm>>
+    <associate|eq 14.171.402|<tuple|14.174|809|Topology.tm>>
+    <associate|eq 14.172.156|<tuple|14.252|861|Topology.tm>>
+    <associate|eq 14.172.293|<tuple|14.220|833|Topology.tm>>
+    <associate|eq 14.172.402|<tuple|14.175|809|Topology.tm>>
+    <associate|eq 14.173.156|<tuple|14.253|861|Topology.tm>>
+    <associate|eq 14.173.293|<tuple|14.221|833|Topology.tm>>
+    <associate|eq 14.173.402|<tuple|14.176|809|Topology.tm>>
+    <associate|eq 14.174.156|<tuple|14.254|863|Topology.tm>>
+    <associate|eq 14.174.402|<tuple|14.177|809|Topology.tm>>
+    <associate|eq 14.175.156|<tuple|14.255|863|Topology.tm>>
+    <associate|eq 14.175.402|<tuple|14.178|809|Topology.tm>>
+    <associate|eq 14.176.156|<tuple|14.257|866|Topology.tm>>
+    <associate|eq 14.176.402|<tuple|14.179|809|Topology.tm>>
+    <associate|eq 14.177.156|<tuple|14.258|867|Topology.tm>>
+    <associate|eq 14.177.402|<tuple|14.180|809|Topology.tm>>
+    <associate|eq 14.178.156|<tuple|14.259|868|Topology.tm>>
+    <associate|eq 14.178.402|<tuple|14.181|810|Topology.tm>>
+    <associate|eq 14.179.156|<tuple|14.260|868|Topology.tm>>
+    <associate|eq 14.18.146|<tuple|14.25|717|Topology.tm>>
+    <associate|eq 14.180.156|<tuple|14.261|868|Topology.tm>>
+    <associate|eq 14.181.156|<tuple|14.262|868|Topology.tm>>
+    <associate|eq 14.182.156|<tuple|14.263|868|Topology.tm>>
+    <associate|eq 14.183.156|<tuple|14.264|868|Topology.tm>>
+    <associate|eq 14.184.156|<tuple|14.265|869|Topology.tm>>
+    <associate|eq 14.185.156|<tuple|14.266|869|Topology.tm>>
+    <associate|eq 14.186.156|<tuple|14.267|869|Topology.tm>>
+    <associate|eq 14.187.156|<tuple|14.268|870|Topology.tm>>
+    <associate|eq 14.188.156|<tuple|14.269|870|Topology.tm>>
+    <associate|eq 14.188.170|<tuple|14.256|866|Topology.tm>>
+    <associate|eq 14.189.156|<tuple|14.270|870|Topology.tm>>
+    <associate|eq 14.19.146|<tuple|14.26|717|Topology.tm>>
+    <associate|eq 14.190.156|<tuple|14.271|870|Topology.tm>>
+    <associate|eq 14.191.156|<tuple|14.272|870|Topology.tm>>
+    <associate|eq 14.192.156|<tuple|14.273|871|Topology.tm>>
+    <associate|eq 14.193.156|<tuple|14.274|872|Topology.tm>>
+    <associate|eq 14.196.198|<tuple|14.216|829|Topology.tm>>
+    <associate|eq 14.199.156|<tuple|14.280|876|Topology.tm>>
+    <associate|eq 14.199.157|<tuple|14.279|876|Topology.tm>>
+    <associate|eq 14.2.145|<tuple|14.4|698|Topology.tm>>
+    <associate|eq 14.20.146|<tuple|14.27|718|Topology.tm>>
+    <associate|eq 14.200.1|<tuple|14.217|831|Topology.tm>>
+    <associate|eq 14.200.156|<tuple|14.281|876|Topology.tm>>
+    <associate|eq 14.201.1|<tuple|14.218|831|Topology.tm>>
+    <associate|eq 14.201.156|<tuple|14.282|876|Topology.tm>>
+    <associate|eq 14.203.158|<tuple|14.283|877|Topology.tm>>
+    <associate|eq 14.204.158|<tuple|14.284|877|Topology.tm>>
+    <associate|eq 14.205.158|<tuple|14.285|877|Topology.tm>>
+    <associate|eq 14.206.158|<tuple|14.286|877|Topology.tm>>
+    <associate|eq 14.207.158|<tuple|14.287|877|Topology.tm>>
+    <associate|eq 14.207.172|<tuple|14.275|874|Topology.tm>>
+    <associate|eq 14.208.158|<tuple|14.288|878|Topology.tm>>
+    <associate|eq 14.208.172|<tuple|14.276|874|Topology.tm>>
+    <associate|eq 14.209.172|<tuple|14.277|874|Topology.tm>>
+    <associate|eq 14.209.528|<tuple|14.289|878|Topology.tm>>
+    <associate|eq 14.21.146|<tuple|14.28|719|Topology.tm>>
+    <associate|eq 14.210.158|<tuple|14.290|878|Topology.tm>>
+    <associate|eq 14.210.172|<tuple|14.278|875|Topology.tm>>
+    <associate|eq 14.214.1|<tuple|14.235|848|Topology.tm>>
+    <associate|eq 14.219.23|<tuple|14.222|837|Topology.tm>>
+    <associate|eq 14.22.146|<tuple|14.33|724|Topology.tm>>
+    <associate|eq 14.220.23|<tuple|14.223|837|Topology.tm>>
+    <associate|eq 14.228.171|<tuple|14.300|884|Topology.tm>>
+    <associate|eq 14.229.171|<tuple|14.301|884|Topology.tm>>
+    <associate|eq 14.23.146|<tuple|14.34|725|Topology.tm>>
+    <associate|eq 14.230.171|<tuple|14.302|884|Topology.tm>>
+    <associate|eq 14.234.164|<tuple|14.291|879|Topology.tm>>
+    <associate|eq 14.235.164|<tuple|14.292|880|Topology.tm>>
+    <associate|eq 14.236.164|<tuple|14.293|881|Topology.tm>>
+    <associate|eq 14.237.164|<tuple|14.294|881|Topology.tm>>
+    <associate|eq 14.238.164|<tuple|14.295|881|Topology.tm>>
+    <associate|eq 14.239.164|<tuple|14.297|882|Topology.tm>>
+    <associate|eq 14.239.165|<tuple|14.296|882|Topology.tm>>
+    <associate|eq 14.24.146|<tuple|14.35|726|Topology.tm>>
+    <associate|eq 14.240.164|<tuple|14.299|883|Topology.tm>>
+    <associate|eq 14.245.166|<tuple|14.303|885|Topology.tm>>
+    <associate|eq 14.246.166|<tuple|14.304|885|Topology.tm>>
+    <associate|eq 14.247.166|<tuple|14.305|885|Topology.tm>>
+    <associate|eq 14.248.166|<tuple|14.306|886|Topology.tm>>
+    <associate|eq 14.249.166|<tuple|14.307|886|Topology.tm>>
+    <associate|eq 14.25.146|<tuple|14.36|728|Topology.tm>>
+    <associate|eq 14.250.166|<tuple|14.308|887|Topology.tm>>
+    <associate|eq 14.251.166|<tuple|14.309|887|Topology.tm>>
+    <associate|eq 14.251.173|<tuple|14.321|892|Topology.tm>>
+    <associate|eq 14.252.166|<tuple|14.310|887|Topology.tm>>
+    <associate|eq 14.253.166|<tuple|14.311|888|Topology.tm>>
+    <associate|eq 14.254.166|<tuple|14.314|891|Topology.tm>>
+    <associate|eq 14.255.166|<tuple|14.315|891|Topology.tm>>
+    <associate|eq 14.256.166|<tuple|14.316|892|Topology.tm>>
+    <associate|eq 14.257.166|<tuple|14.317|892|Topology.tm>>
+    <associate|eq 14.259.167|<tuple|14.318|892|Topology.tm>>
+    <associate|eq 14.26.146|<tuple|14.37|729|Topology.tm>>
+    <associate|eq 14.26.246|<tuple|14.29|719|Topology.tm>>
+    <associate|eq 14.260.167|<tuple|14.319|892|Topology.tm>>
+    <associate|eq 14.261.167|<tuple|14.320|892|Topology.tm>>
+    <associate|eq 14.262.167|<tuple|14.322|893|Topology.tm>>
+    <associate|eq 14.263.167|<tuple|14.323|893|Topology.tm>>
+    <associate|eq 14.264.167|<tuple|14.324|893|Topology.tm>>
+    <associate|eq 14.265.167|<tuple|14.325|893|Topology.tm>>
+    <associate|eq 14.266.167|<tuple|14.326|893|Topology.tm>>
+    <associate|eq 14.267.167|<tuple|14.327|893|Topology.tm>>
+    <associate|eq 14.268.167|<tuple|14.328|893|Topology.tm>>
+    <associate|eq 14.269.167|<tuple|14.329|893|Topology.tm>>
+    <associate|eq 14.27.146|<tuple|14.38|729|Topology.tm>>
+    <associate|eq 14.27.246|<tuple|14.30|719|Topology.tm>>
+    <associate|eq 14.277.294|<tuple|14.83|770|Topology.tm>>
+    <associate|eq 14.278.294|<tuple|14.84|770|Topology.tm>>
+    <associate|eq 14.279.294|<tuple|14.85|771|Topology.tm>>
+    <associate|eq 14.28.147|<tuple|14.39|729|Topology.tm>>
+    <associate|eq 14.28.246|<tuple|14.31|719|Topology.tm>>
+    <associate|eq 14.280.294|<tuple|14.86|771|Topology.tm>>
+    <associate|eq 14.281.294|<tuple|14.87|771|Topology.tm>>
+    <associate|eq 14.282.294|<tuple|14.88|771|Topology.tm>>
+    <associate|eq 14.283.294|<tuple|14.89|771|Topology.tm>>
+    <associate|eq 14.284.294|<tuple|14.90|771|Topology.tm>>
+    <associate|eq 14.285.294|<tuple|14.91|771|Topology.tm>>
+    <associate|eq 14.286.294|<tuple|14.92|772|Topology.tm>>
+    <associate|eq 14.288.294|<tuple|14.93|772|Topology.tm>>
+    <associate|eq 14.289.294|<tuple|14.94|772|Topology.tm>>
+    <associate|eq 14.29.146|<tuple|14.41|730|Topology.tm>>
+    <associate|eq 14.29.147|<tuple|14.40|730|Topology.tm>>
+    <associate|eq 14.29.246|<tuple|14.32|719|Topology.tm>>
+    <associate|eq 14.290.294|<tuple|14.95|773|Topology.tm>>
+    <associate|eq 14.291.294|<tuple|14.96|773|Topology.tm>>
+    <associate|eq 14.292.294|<tuple|14.97|773|Topology.tm>>
+    <associate|eq 14.293.291|<tuple|14.98|773|Topology.tm>>
+    <associate|eq 14.294.294|<tuple|14.99|774|Topology.tm>>
+    <associate|eq 14.295.294|<tuple|14.100|774|Topology.tm>>
+    <associate|eq 14.296.294|<tuple|14.101|774|Topology.tm>>
+    <associate|eq 14.297.294|<tuple|14.102|774|Topology.tm>>
+    <associate|eq 14.298.294|<tuple|14.103|774|Topology.tm>>
+    <associate|eq 14.299.294|<tuple|14.104|774|Topology.tm>>
+    <associate|eq 14.299.401|<tuple|14.312|890|Topology.tm>>
+    <associate|eq 14.3.146|<tuple|14.8|705|Topology.tm>>
+    <associate|eq 14.30.146|<tuple|14.42|731|Topology.tm>>
+    <associate|eq 14.300.294|<tuple|14.105|774|Topology.tm>>
+    <associate|eq 14.300.401|<tuple|14.313|891|Topology.tm>>
+    <associate|eq 14.301.294|<tuple|14.106|775|Topology.tm>>
+    <associate|eq 14.302.294|<tuple|14.107|775|Topology.tm>>
+    <associate|eq 14.31.146|<tuple|14.43|731|Topology.tm>>
+    <associate|eq 14.317.401|<tuple|14.330|897|Topology.tm>>
+    <associate|eq 14.318.401|<tuple|14.331|897|Topology.tm>>
+    <associate|eq 14.32.146|<tuple|14.44|731|Topology.tm>>
+    <associate|eq 14.320.401|<tuple|14.333|898|Topology.tm>>
+    <associate|eq 14.321.401|<tuple|14.334|898|Topology.tm>>
+    <associate|eq 14.322.401|<tuple|14.335|898|Topology.tm>>
+    <associate|eq 14.323.401|<tuple|14.336|901|Topology.tm>>
+    <associate|eq 14.324.401|<tuple|14.337|901|Topology.tm>>
+    <associate|eq 14.325.401|<tuple|14.338|901|Topology.tm>>
+    <associate|eq 14.326.401|<tuple|14.339|901|Topology.tm>>
+    <associate|eq 14.327.401|<tuple|14.340|901|Topology.tm>>
+    <associate|eq 14.328.401|<tuple|14.341|902|Topology.tm>>
+    <associate|eq 14.329.401|<tuple|14.342|902|Topology.tm>>
+    <associate|eq 14.33.146|<tuple|14.45|731|Topology.tm>>
+    <associate|eq 14.330.401|<tuple|14.343|902|Topology.tm>>
+    <associate|eq 14.331.401|<tuple|14.344|902|Topology.tm>>
+    <associate|eq 14.332.401|<tuple|14.345|902|Topology.tm>>
+    <associate|eq 14.35.147|<tuple|14.46|732|Topology.tm>>
+    <associate|eq 14.36.147|<tuple|14.47|734|Topology.tm>>
+    <associate|eq 14.37.147|<tuple|14.48|735|Topology.tm>>
+    <associate|eq 14.38.147|<tuple|14.49|735|Topology.tm>>
+    <associate|eq 14.39.147|<tuple|14.50|735|Topology.tm>>
+    <associate|eq 14.4.146|<tuple|14.9|705|Topology.tm>>
+    <associate|eq 14.41.147|<tuple|14.52|736|Topology.tm>>
+    <associate|eq 14.411.143|<tuple|16.569|1193|Differentiation.tm>>
+    <associate|eq 14.43.147|<tuple|14.56|745|Topology.tm>>
+    <associate|eq 14.44.147|<tuple|14.57|748|Topology.tm>>
+    <associate|eq 14.45.147|<tuple|14.58|749|Topology.tm>>
+    <associate|eq 14.46.147|<tuple|14.59|749|Topology.tm>>
+    <associate|eq 14.47.147|<tuple|14.69|758|Topology.tm>>
+    <associate|eq 14.47.148|<tuple|14.60|752|Topology.tm>>
+    <associate|eq 14.48.147|<tuple|14.70|758|Topology.tm>>
+    <associate|eq 14.48.148|<tuple|14.61|752|Topology.tm>>
+    <associate|eq 14.49.147|<tuple|14.71|759|Topology.tm>>
+    <associate|eq 14.49.148|<tuple|14.62|752|Topology.tm>>
+    <associate|eq 14.5.146|<tuple|14.10|705|Topology.tm>>
+    <associate|eq 14.5.400|<tuple|14.5|699|Topology.tm>>
+    <associate|eq 14.50.1|<tuple|14.53|741|Topology.tm>>
+    <associate|eq 14.50.147|<tuple|14.72|760|Topology.tm>>
+    <associate|eq 14.51.1|<tuple|14.54|741|Topology.tm>>
+    <associate|eq 14.51.147|<tuple|14.73|760|Topology.tm>>
+    <associate|eq 14.52.1|<tuple|14.55|741|Topology.tm>>
+    <associate|eq 14.52.147|<tuple|14.74|760|Topology.tm>>
+    <associate|eq 14.53.153|<tuple|14.63|753|Topology.tm>>
+    <associate|eq 14.54.153|<tuple|14.64|753|Topology.tm>>
+    <associate|eq 14.56.148|<tuple|14.75|764|Topology.tm>>
+    <associate|eq 14.57.148|<tuple|14.76|765|Topology.tm>>
+    <associate|eq 14.58.148|<tuple|14.77|765|Topology.tm>>
+    <associate|eq 14.59.148|<tuple|14.78|766|Topology.tm>>
+    <associate|eq 14.6.146|<tuple|14.11|705|Topology.tm>>
+    <associate|eq 14.6.400|<tuple|14.6|699|Topology.tm>>
+    <associate|eq 14.60.148|<tuple|14.79|766|Topology.tm>>
+    <associate|eq 14.61.148|<tuple|14.80|766|Topology.tm>>
+    <associate|eq 14.62.148|<tuple|14.81|766|Topology.tm>>
+    <associate|eq 14.63.148|<tuple|14.82|767|Topology.tm>>
+    <associate|eq 14.64.148|<tuple|14.108|779|Topology.tm>>
+    <associate|eq 14.65.148|<tuple|14.109|779|Topology.tm>>
+    <associate|eq 14.65.7|<tuple|14.65|757|Topology.tm>>
+    <associate|eq 14.66.148|<tuple|14.110|779|Topology.tm>>
+    <associate|eq 14.66.7|<tuple|14.66|757|Topology.tm>>
+    <associate|eq 14.67.148|<tuple|14.111|780|Topology.tm>>
+    <associate|eq 14.67.7|<tuple|14.67|758|Topology.tm>>
+    <associate|eq 14.68.148|<tuple|14.112|781|Topology.tm>>
+    <associate|eq 14.69.148|<tuple|14.113|782|Topology.tm>>
+    <associate|eq 14.7.146|<tuple|14.14|706|Topology.tm>>
+    <associate|eq 14.7.400|<tuple|14.7|699|Topology.tm>>
+    <associate|eq 14.70.148|<tuple|14.114|783|Topology.tm>>
+    <associate|eq 14.71.148|<tuple|14.115|783|Topology.tm>>
+    <associate|eq 14.72.148|<tuple|14.116|783|Topology.tm>>
+    <associate|eq 14.73.148|<tuple|14.117|783|Topology.tm>>
+    <associate|eq 14.74.148|<tuple|14.118|783|Topology.tm>>
+    <associate|eq 14.75.149|<tuple|14.119|786|Topology.tm>>
+    <associate|eq 14.76.149|<tuple|14.120|786|Topology.tm>>
+    <associate|eq 14.77.149|<tuple|14.121|786|Topology.tm>>
+    <associate|eq 14.78.149|<tuple|14.122|786|Topology.tm>>
+    <associate|eq 14.79.149|<tuple|14.123|786|Topology.tm>>
+    <associate|eq 14.8.146|<tuple|14.15|706|Topology.tm>>
+    <associate|eq 14.8.163|<tuple|14.12|705|Topology.tm>>
+    <associate|eq 14.80.149|<tuple|14.124|786|Topology.tm>>
+    <associate|eq 14.81.150|<tuple|14.125|786|Topology.tm>>
+    <associate|eq 14.82.149|<tuple|14.126|787|Topology.tm>>
+    <associate|eq 14.83.150|<tuple|14.127|787|Topology.tm>>
+    <associate|eq 14.84.149|<tuple|14.128|787|Topology.tm>>
+    <associate|eq 14.85.150|<tuple|14.129|787|Topology.tm>>
+    <associate|eq 14.86.150|<tuple|14.130|787|Topology.tm>>
+    <associate|eq 14.87.150|<tuple|14.131|787|Topology.tm>>
+    <associate|eq 14.88.150|<tuple|14.132|788|Topology.tm>>
+    <associate|eq 14.89.150|<tuple|14.133|788|Topology.tm>>
+    <associate|eq 14.9.146|<tuple|14.16|706|Topology.tm>>
+    <associate|eq 14.9.164|<tuple|14.13|705|Topology.tm>>
+    <associate|eq 14.90.150|<tuple|14.134|788|Topology.tm>>
+    <associate|eq 14.91.150|<tuple|14.136|789|Topology.tm>>
+    <associate|eq 14.92.150|<tuple|14.137|790|Topology.tm>>
+    <associate|eq 14.93.150|<tuple|14.138|790|Topology.tm>>
+    <associate|eq 14.94.150|<tuple|14.139|790|Topology.tm>>
+    <associate|eq 14.94.183|<tuple|14.135|788|Topology.tm>>
+    <associate|eq 14.95.150|<tuple|14.140|790|Topology.tm>>
+    <associate|eq 14.96.150|<tuple|14.141|791|Topology.tm>>
+    <associate|eq 14.97.150|<tuple|14.142|791|Topology.tm>>
+    <associate|eq 14.98.150|<tuple|14.143|791|Topology.tm>>
+    <associate|eq 14.99.150|<tuple|14.144|791|Topology.tm>>
+    <associate|eq 15.1.175|<tuple|15.1|904|IntegrationBanach.tm>>
+    <associate|eq 15.10.175|<tuple|15.7|909|IntegrationBanach.tm>>
+    <associate|eq 15.10.176|<tuple|15.10|910|IntegrationBanach.tm>>
+    <associate|eq 15.11.175|<tuple|15.8|909|IntegrationBanach.tm>>
+    <associate|eq 15.11.176|<tuple|15.11|910|IntegrationBanach.tm>>
+    <associate|eq 15.12.175|<tuple|15.9|909|IntegrationBanach.tm>>
+    <associate|eq 15.12.176|<tuple|15.12|910|IntegrationBanach.tm>>
+    <associate|eq 15.13.175|<tuple|15.13|910|IntegrationBanach.tm>>
+    <associate|eq 15.15.175|<tuple|15.15|910|IntegrationBanach.tm>>
+    <associate|eq 15.16.175|<tuple|15.16|911|IntegrationBanach.tm>>
+    <associate|eq 15.17.175|<tuple|15.17|911|IntegrationBanach.tm>>
+    <associate|eq 15.18.176|<tuple|15.18|911|IntegrationBanach.tm>>
+    <associate|eq 15.19.176|<tuple|15.19|911|IntegrationBanach.tm>>
+    <associate|eq 15.2.175|<tuple|15.2|905|IntegrationBanach.tm>>
+    <associate|eq 15.20.177|<tuple|15.20|912|IntegrationBanach.tm>>
+    <associate|eq 15.20.177.1|<tuple|15.21|914|IntegrationBanach.tm>>
+    <associate|eq 15.21.177|<tuple|15.22|915|IntegrationBanach.tm>>
+    <associate|eq 15.22.177|<tuple|15.23|915|IntegrationBanach.tm>>
+    <associate|eq 15.24.177|<tuple|15.24|918|IntegrationBanach.tm>>
+    <associate|eq 15.25.177|<tuple|15.25|918|IntegrationBanach.tm>>
+    <associate|eq 15.26.177|<tuple|15.27|919|IntegrationBanach.tm>>
+    <associate|eq 15.27.177|<tuple|15.26|918|IntegrationBanach.tm>>
+    <associate|eq 15.28.177|<tuple|15.28|919|IntegrationBanach.tm>>
+    <associate|eq 15.29.177|<tuple|15.29|920|IntegrationBanach.tm>>
+    <associate|eq 15.3.175|<tuple|15.3|906|IntegrationBanach.tm>>
+    <associate|eq 15.30.177|<tuple|15.30|921|IntegrationBanach.tm>>
+    <associate|eq 15.31.177|<tuple|15.31|921|IntegrationBanach.tm>>
+    <associate|eq 15.32.177|<tuple|15.32|921|IntegrationBanach.tm>>
+    <associate|eq 15.33.177|<tuple|15.33|922|IntegrationBanach.tm>>
+    <associate|eq 15.34.177|<tuple|15.34|922|IntegrationBanach.tm>>
+    <associate|eq 15.35.177|<tuple|15.35|922|IntegrationBanach.tm>>
+    <associate|eq 15.36.17|<tuple|15.36|923|IntegrationBanach.tm>>
+    <associate|eq 15.37.177|<tuple|15.37|923|IntegrationBanach.tm>>
+    <associate|eq 15.38.177|<tuple|15.38|923|IntegrationBanach.tm>>
+    <associate|eq 15.39.177|<tuple|15.39|925|IntegrationBanach.tm>>
+    <associate|eq 15.4.175|<tuple|15.4|906|IntegrationBanach.tm>>
+    <associate|eq 15.40.177|<tuple|15.40|925|IntegrationBanach.tm>>
+    <associate|eq 15.41.177|<tuple|15.41|926|IntegrationBanach.tm>>
+    <associate|eq 15.5.175|<tuple|15.5|907|IntegrationBanach.tm>>
+    <associate|eq 15.6.175|<tuple|15.6|907|IntegrationBanach.tm>>
+    <associate|eq 15.81.439|<tuple|21.344|1600|Measure.tm>>
+    <associate|eq 16.1.177|<tuple|16.20|956|Differentiation.tm>>
+    <associate|eq 16.1.2|<tuple|16.1|928|Differentiation.tm>>
+    <associate|eq 16.10.178|<tuple|16.29|962|Differentiation.tm>>
+    <associate|eq 16.10.4|<tuple|16.19|949|Differentiation.tm>>
+    <associate|eq 16.10.5|<tuple|16.10|944|Differentiation.tm>>
+    <associate|eq 16.100|<tuple|16.102|1010|Differentiation.tm>>
+    <associate|eq 16.100.6|<tuple|16.59|979|Differentiation.tm>>
+    <associate|eq 16.100.7|<tuple|16.111|1014|Differentiation.tm>>
+    <associate|eq 16.101|<tuple|16.103|1010|Differentiation.tm>>
+    <associate|eq 16.101.1|<tuple|16.101|1009|Differentiation.tm>>
+    <associate|eq 16.102|<tuple|16.106|1010|Differentiation.tm>>
+    <associate|eq 16.102.6|<tuple|16.60|979|Differentiation.tm>>
+    <associate|eq 16.102.8|<tuple|16.112|1014|Differentiation.tm>>
+    <associate|eq 16.102.9|<tuple|16.113|1014|Differentiation.tm>>
+    <associate|eq 16.103.9|<tuple|16.114|1014|Differentiation.tm>>
+    <associate|eq 16.104.1|<tuple|16.104|1010|Differentiation.tm>>
+    <associate|eq 16.104.10|<tuple|16.115|1016|Differentiation.tm>>
+    <associate|eq 16.105.1|<tuple|16.105|1010|Differentiation.tm>>
+    <associate|eq 16.105.10|<tuple|16.116|1016|Differentiation.tm>>
+    <associate|eq 16.107|<tuple|16.107|1011|Differentiation.tm>>
+    <associate|eq 16.108.10|<tuple|16.121|1019|Differentiation.tm>>
+    <associate|eq 16.109.10|<tuple|16.122|1019|Differentiation.tm>>
+    <associate|eq 16.11.178|<tuple|16.30|962|Differentiation.tm>>
+    <associate|eq 16.11.5|<tuple|16.11|944|Differentiation.tm>>
+    <associate|eq 16.110.10|<tuple|16.124|1020|Differentiation.tm>>
+    <associate|eq 16.110.11|<tuple|16.123|1019|Differentiation.tm>>
+    <associate|eq 16.113.11.1|<tuple|16.131|1023|Differentiation.tm>>
+    <associate|eq 16.114.11.1|<tuple|16.132|1023|Differentiation.tm>>
+    <associate|eq 16.115.11.1|<tuple|16.133|1023|Differentiation.tm>>
+    <associate|eq 16.116.11.1|<tuple|16.134|1023|Differentiation.tm>>
+    <associate|eq 16.116.313|<tuple|16.71|984|Differentiation.tm>>
+    <associate|eq 16.117.11.1|<tuple|16.135|1023|Differentiation.tm>>
+    <associate|eq 16.118.11.1|<tuple|16.136|1023|Differentiation.tm>>
+    <associate|eq 16.119.1|<tuple|16.125|1021|Differentiation.tm>>
+    <associate|eq 16.119\<point\>11.1|<tuple|16.137|1024|Differentiation.tm>>
+    <associate|eq 16.12.178|<tuple|16.31|962|Differentiation.tm>>
+    <associate|eq 16.12.5|<tuple|16.12|944|Differentiation.tm>>
+    <associate|eq 16.120.1|<tuple|16.126|1021|Differentiation.tm>>
+    <associate|eq 16.121.1|<tuple|16.127|1022|Differentiation.tm>>
+    <associate|eq 16.121.6|<tuple|16.79|987|Differentiation.tm>>
+    <associate|eq 16.122.1|<tuple|16.128|1022|Differentiation.tm>>
+    <associate|eq 16.122.12|<tuple|16.147|1029|Differentiation.tm>>
+    <associate|eq 16.122.194|<tuple|16.318|1094|Differentiation.tm>>
+    <associate|eq 16.123.1|<tuple|16.129|1022|Differentiation.tm>>
+    <associate|eq 16.123.12|<tuple|16.148|1029|Differentiation.tm>>
+    <associate|eq 16.123.194|<tuple|16.319|1094|Differentiation.tm>>
+    <associate|eq 16.123.195|<tuple|16.236|1061|Differentiation.tm>>
+    <associate|eq 16.124.1|<tuple|16.130|1022|Differentiation.tm>>
+    <associate|eq 16.124.11|<tuple|16.140|1026|Differentiation.tm>>
+    <associate|eq 16.124.12|<tuple|16.149|1029|Differentiation.tm>>
+    <associate|eq 16.124.194|<tuple|16.320|1094|Differentiation.tm>>
+    <associate|eq 16.124.195|<tuple|16.237|1061|Differentiation.tm>>
+    <associate|eq 16.125.11|<tuple|16.141|1026|Differentiation.tm>>
+    <associate|eq 16.125.12|<tuple|16.150|1029|Differentiation.tm>>
+    <associate|eq 16.125.194|<tuple|16.321|1094|Differentiation.tm>>
+    <associate|eq 16.125.195|<tuple|16.238|1062|Differentiation.tm>>
+    <associate|eq 16.126.11|<tuple|16.142|1026|Differentiation.tm>>
+    <associate|eq 16.126.195|<tuple|16.239|1062|Differentiation.tm>>
+    <associate|eq 16.126\<point\>12|<tuple|16.151|1029|Differentiation.tm>>
+    <associate|eq 16.127.11|<tuple|16.143|1026|Differentiation.tm>>
+    <associate|eq 16.127.12|<tuple|16.152|1029|Differentiation.tm>>
+    <associate|eq 16.127.195|<tuple|16.240|1062|Differentiation.tm>>
+    <associate|eq 16.128.11|<tuple|16.144|1027|Differentiation.tm>>
+    <associate|eq 16.128.12|<tuple|16.153|1030|Differentiation.tm>>
+    <associate|eq 16.128.195|<tuple|16.241|1062|Differentiation.tm>>
+    <associate|eq 16.129.11|<tuple|16.145|1027|Differentiation.tm>>
+    <associate|eq 16.129.12|<tuple|16.154|1031|Differentiation.tm>>
+    <associate|eq 16.129.195|<tuple|16.242|1063|Differentiation.tm>>
+    <associate|eq 16.13.178|<tuple|16.32|963|Differentiation.tm>>
+    <associate|eq 16.130.12|<tuple|16.164|1034|Differentiation.tm>>
+    <associate|eq 16.130.195|<tuple|16.243|1063|Differentiation.tm>>
+    <associate|eq 16.130\<point\>11|<tuple|16.146|1027|Differentiation.tm>>
+    <associate|eq 16.131.11|<tuple|16.95|1003|Differentiation.tm>>
+    <associate|eq 16.131.12|<tuple|16.165|1035|Differentiation.tm>>
+    <associate|eq 16.131.195|<tuple|16.247|1065|Differentiation.tm>>
+    <associate|eq 16.133.12|<tuple|16.168|1038|Differentiation.tm>>
+    <associate|eq 16.13412|<tuple|16.169|1039|Differentiation.tm>>
+    <associate|eq 16.137.13|<tuple|16.172|1040|Differentiation.tm>>
+    <associate|eq 16.138|<tuple|16.138|1025|Differentiation.tm>>
+    <associate|eq 16.138.13|<tuple|16.173|1040|Differentiation.tm>>
+    <associate|eq 16.139|<tuple|16.139|1025|Differentiation.tm>>
+    <associate|eq 16.139.13|<tuple|16.174|1041|Differentiation.tm>>
+    <associate|eq 16.14.178|<tuple|16.33|963|Differentiation.tm>>
+    <associate|eq 16.140.13|<tuple|16.175|1041|Differentiation.tm>>
+    <associate|eq 16.141.13|<tuple|16.177|1041|Differentiation.tm>>
+    <associate|eq 16.142.13|<tuple|16.179|1042|Differentiation.tm>>
+    <associate|eq 16.142.13.1|<tuple|16.178|1042|Differentiation.tm>>
+    <associate|eq 16.143.13|<tuple|16.180|1042|Differentiation.tm>>
+    <associate|eq 16.145.13|<tuple|16.181|1042|Differentiation.tm>>
+    <associate|eq 16.145.17|<tuple|16.176|1041|Differentiation.tm>>
+    <associate|eq 16.146.13|<tuple|16.182|1042|Differentiation.tm>>
+    <associate|eq 16.147.13|<tuple|16.183|1042|Differentiation.tm>>
+    <associate|eq 16.148.13|<tuple|16.185|1043|Differentiation.tm>>
+    <associate|eq 16.15.178|<tuple|16.34|963|Differentiation.tm>>
+    <associate|eq 16.150.152|<tuple|16.248|1067|Differentiation.tm>>
+    <associate|eq 16.150.7|<tuple|16.108|1013|Differentiation.tm>>
+    <associate|eq 16.151.152|<tuple|16.249|1068|Differentiation.tm>>
+    <associate|eq 16.152.15|<tuple|16.184|1042|Differentiation.tm>>
+    <associate|eq 16.154.16|<tuple|16.186|1044|Differentiation.tm>>
+    <associate|eq 16.155|<tuple|16.155|1032|Differentiation.tm>>
+    <associate|eq 16.156|<tuple|16.156|1032|Differentiation.tm>>
+    <associate|eq 16.156.315|<tuple|16.187|1044|Differentiation.tm>>
+    <associate|eq 16.157|<tuple|16.157|1032|Differentiation.tm>>
+    <associate|eq 16.157.15|<tuple|16.188|1045|Differentiation.tm>>
+    <associate|eq 16.158|<tuple|16.158|1032|Differentiation.tm>>
+    <associate|eq 16.158.15|<tuple|16.189|1045|Differentiation.tm>>
+    <associate|eq 16.158.29|<tuple|16.167|1037|Differentiation.tm>>
+    <associate|eq 16.159|<tuple|16.159|1032|Differentiation.tm>>
+    <associate|eq 16.159.15|<tuple|16.190|1045|Differentiation.tm>>
+    <associate|eq 16.159.16|<tuple|16.191|1045|Differentiation.tm>>
+    <associate|eq 16.16.180|<tuple|16.64|982|Differentiation.tm>>
+    <associate|eq 16.160|<tuple|16.160|1032|Differentiation.tm>>
+    <associate|eq 16.160.15|<tuple|16.192|1045|Differentiation.tm>>
+    <associate|eq 16.161|<tuple|16.161|1033|Differentiation.tm>>
+    <associate|eq 16.161.16|<tuple|16.194|1046|Differentiation.tm>>
+    <associate|eq 16.162|<tuple|16.162|1033|Differentiation.tm>>
+    <associate|eq 16.162.16|<tuple|16.195|1047|Differentiation.tm>>
+    <associate|eq 16.163|<tuple|16.162|1033|Differentiation.tm>>
+    <associate|eq 16.163.16|<tuple|16.196|1047|Differentiation.tm>>
+    <associate|eq 16.164|<tuple|16.163|1033|Differentiation.tm>>
+    <associate|eq 16.164.16|<tuple|16.197|1047|Differentiation.tm>>
+    <associate|eq 16.165.16|<tuple|16.198|1048|Differentiation.tm>>
+    <associate|eq 16.166.16|<tuple|16.199|1048|Differentiation.tm>>
+    <associate|eq 16.167.16|<tuple|16.200|1048|Differentiation.tm>>
+    <associate|eq 16.168.16|<tuple|16.201|1048|Differentiation.tm>>
+    <associate|eq 16.169.16|<tuple|16.202|1048|Differentiation.tm>>
+    <associate|eq 16.17.180|<tuple|16.65|982|Differentiation.tm>>
+    <associate|eq 16.170.16|<tuple|16.203|1048|Differentiation.tm>>
+    <associate|eq 16.171.16|<tuple|16.204|1049|Differentiation.tm>>
+    <associate|eq 16.173.16|<tuple|16.205|1049|Differentiation.tm>>
+    <associate|eq 16.174.16|<tuple|16.206|1049|Differentiation.tm>>
+    <associate|eq 16.175.16|<tuple|16.207|1049|Differentiation.tm>>
+    <associate|eq 16.176.211|<tuple|16.277|1101|Differentiation.tm>>
+    <associate|eq 16.177.16|<tuple|16.208|1050|Differentiation.tm>>
+    <associate|eq 16.178.16|<tuple|16.209|1050|Differentiation.tm>>
+    <associate|eq 16.179.16|<tuple|16.210|1050|Differentiation.tm>>
+    <associate|eq 16.179.200|<tuple|16.260|1073|Differentiation.tm>>
+    <associate|eq 16.18.179|<tuple|16.41|972|Differentiation.tm>>
+    <associate|eq 16.18.180|<tuple|16.66|983|Differentiation.tm>>
+    <associate|eq 16.18.5|<tuple|16.22|957|Differentiation.tm>>
+    <associate|eq 16.180.16|<tuple|16.211|1050|Differentiation.tm>>
+    <associate|eq 16.180.200|<tuple|16.261|1073|Differentiation.tm>>
+    <associate|eq 16.181.16|<tuple|16.212|1050|Differentiation.tm>>
+    <associate|eq 16.181.200|<tuple|16.262|1073|Differentiation.tm>>
+    <associate|eq 16.182.16|<tuple|16.213|1050|Differentiation.tm>>
+    <associate|eq 16.183\<point\>16|<tuple|16.214|1051|Differentiation.tm>>
+    <associate|eq 16.184.16|<tuple|16.215|1051|Differentiation.tm>>
+    <associate|eq 16.185.16|<tuple|16.216|1052|Differentiation.tm>>
+    <associate|eq 16.186.16|<tuple|16.217|1052|Differentiation.tm>>
+    <associate|eq 16.187.16|<tuple|16.218|1052|Differentiation.tm>>
+    <associate|eq 16.187.200|<tuple|16.270|1076|Differentiation.tm>>
+    <associate|eq 16.188.16|<tuple|16.219|1052|Differentiation.tm>>
+    <associate|eq 16.189.16|<tuple|16.220|1053|Differentiation.tm>>
+    <associate|eq 16.19.179|<tuple|16.42|972|Differentiation.tm>>
+    <associate|eq 16.19.180|<tuple|16.67|983|Differentiation.tm>>
+    <associate|eq 16.190.16|<tuple|16.221|1053|Differentiation.tm>>
+    <associate|eq 16.191.16|<tuple|16.222|1053|Differentiation.tm>>
+    <associate|eq 16.192.16|<tuple|16.223|1053|Differentiation.tm>>
+    <associate|eq 16.193|<tuple|16.193|1046|Differentiation.tm>>
+    <associate|eq 16.193.16|<tuple|16.224|1053|Differentiation.tm>>
+    <associate|eq 16.194.16|<tuple|16.225|1054|Differentiation.tm>>
+    <associate|eq 16.194.201|<tuple|16.280|1081|Differentiation.tm>>
+    <associate|eq 16.195.201|<tuple|16.281|1081|Differentiation.tm>>
+    <associate|eq 16.2.177|<tuple|16.21|956|Differentiation.tm>>
+    <associate|eq 16.2.2|<tuple|16.2|928|Differentiation.tm>>
+    <associate|eq 16.20.178|<tuple|16.57|977|Differentiation.tm>>
+    <associate|eq 16.20.181|<tuple|16.68|984|Differentiation.tm>>
+    <associate|eq 16.20317|<tuple|16.352|1116|Differentiation.tm>>
+    <associate|eq 16.21.5|<tuple|16.25|961|Differentiation.tm>>
+    <associate|eq 16.211.1|<tuple|16.226|1058|Differentiation.tm>>
+    <associate|eq 16.212.1|<tuple|16.228|1059|Differentiation.tm>>
+    <associate|eq 16.212.2|<tuple|16.227|1058|Differentiation.tm>>
+    <associate|eq 16.212.203|<tuple|16.298|1087|Differentiation.tm>>
+    <associate|eq 16.213.1|<tuple|16.229|1059|Differentiation.tm>>
+    <associate|eq 16.213.203|<tuple|16.299|1088|Differentiation.tm>>
+    <associate|eq 16.214.1|<tuple|16.230|1059|Differentiation.tm>>
+    <associate|eq 16.214.203|<tuple|16.300|1088|Differentiation.tm>>
+    <associate|eq 16.215.1|<tuple|16.231|1060|Differentiation.tm>>
+    <associate|eq 16.215.17|<tuple|16.257|1071|Differentiation.tm>>
+    <associate|eq 16.215.203|<tuple|16.301|1088|Differentiation.tm>>
+    <associate|eq 16.216.1|<tuple|16.232|1060|Differentiation.tm>>
+    <associate|eq 16.216.203|<tuple|16.302|1088|Differentiation.tm>>
+    <associate|eq 16.217.1|<tuple|16.233|1060|Differentiation.tm>>
+    <associate|eq 16.217.203|<tuple|16.304|1088|Differentiation.tm>>
+    <associate|eq 16.217.204|<tuple|16.303|1088|Differentiation.tm>>
+    <associate|eq 16.218.1|<tuple|16.234|1061|Differentiation.tm>>
+    <associate|eq 16.218.203|<tuple|16.305|1089|Differentiation.tm>>
+    <associate|eq 16.219.1|<tuple|16.235|1061|Differentiation.tm>>
+    <associate|eq 16.219.203|<tuple|16.306|1089|Differentiation.tm>>
+    <associate|eq 16.220.203|<tuple|16.307|1089|Differentiation.tm>>
+    <associate|eq 16.221.203|<tuple|16.308|1089|Differentiation.tm>>
+    <associate|eq 16.223.204|<tuple|16.309|1089|Differentiation.tm>>
+    <associate|eq 16.224.17|<tuple|16.266|1076|Differentiation.tm>>
+    <associate|eq 16.224.204|<tuple|16.310|1090|Differentiation.tm>>
+    <associate|eq 16.225.17|<tuple|16.267|1076|Differentiation.tm>>
+    <associate|eq 16.225.204|<tuple|16.312|1090|Differentiation.tm>>
+    <associate|eq 16.225.205|<tuple|16.311|1090|Differentiation.tm>>
+    <associate|eq 16.226.141|<tuple|16.317|1094|Differentiation.tm>>
+    <associate|eq 16.226.17|<tuple|16.268|1076|Differentiation.tm>>
+    <associate|eq 16.226.204|<tuple|16.313|1090|Differentiation.tm>>
+    <associate|eq 16.227.17|<tuple|16.269|1076|Differentiation.tm>>
+    <associate|eq 16.227.204|<tuple|16.314|1090|Differentiation.tm>>
+    <associate|eq 16.228.204|<tuple|16.315|1091|Differentiation.tm>>
+    <associate|eq 16.229.17|<tuple|16.271|1077|Differentiation.tm>>
+    <associate|eq 16.23.178|<tuple|16.61|981|Differentiation.tm>>
+    <associate|eq 16.230.17|<tuple|16.272|1077|Differentiation.tm>>
+    <associate|eq 16.230.206|<tuple|16.316|1093|Differentiation.tm>>
+    <associate|eq 16.231.17|<tuple|16.273|1077|Differentiation.tm>>
+    <associate|eq 16.232.141|<tuple|16.323|1096|Differentiation.tm>>
+    <associate|eq 16.232.17|<tuple|16.274|1077|Differentiation.tm>>
+    <associate|eq 16.233.17|<tuple|16.275|1078|Differentiation.tm>>
+    <associate|eq 16.234.17|<tuple|16.276|1078|Differentiation.tm>>
+    <associate|eq 16.235.17|<tuple|16.277|1078|Differentiation.tm>>
+    <associate|eq 16.236.17|<tuple|16.278|1078|Differentiation.tm>>
+    <associate|eq 16.236.210|<tuple|16.322|1095|Differentiation.tm>>
+    <associate|eq 16.237.17|<tuple|16.279|1078|Differentiation.tm>>
+    <associate|eq 16.237.210|<tuple|16.324|1096|Differentiation.tm>>
+    <associate|eq 16.238.210|<tuple|16.325|1096|Differentiation.tm>>
+    <associate|eq 16.239.141|<tuple|16.330|1098|Differentiation.tm>>
+    <associate|eq 16.24.178|<tuple|16.62|981|Differentiation.tm>>
+    <associate|eq 16.242.310|<tuple|16.250|1069|Differentiation.tm>>
+    <associate|eq 16.243.310|<tuple|16.251|1069|Differentiation.tm>>
+    <associate|eq 16.244.310|<tuple|16.252|1069|Differentiation.tm>>
+    <associate|eq 16.245.210|<tuple|16.326|1096|Differentiation.tm>>
+    <associate|eq 16.245.310|<tuple|16.255|1070|Differentiation.tm>>
+    <associate|eq 16.245.310.1|<tuple|16.253|1069|Differentiation.tm>>
+    <associate|eq 16.246.210|<tuple|16.327|1097|Differentiation.tm>>
+    <associate|eq 16.246.310|<tuple|16.256|1070|Differentiation.tm>>
+    <associate|eq 16.246.310.1|<tuple|16.254|1070|Differentiation.tm>>
+    <associate|eq 16.247.210|<tuple|16.328|1098|Differentiation.tm>>
+    <associate|eq 16.248.210|<tuple|16.329|1098|Differentiation.tm>>
+    <associate|eq 16.249.210|<tuple|16.331|1098|Differentiation.tm>>
+    <associate|eq 16.25.178|<tuple|16.63|981|Differentiation.tm>>
+    <associate|eq 16.25.4|<tuple|16.35|969|Differentiation.tm>>
+    <associate|eq 16.250.210|<tuple|16.332|1102|Differentiation.tm>>
+    <associate|eq 16.250.23|<tuple|16.284|1082|Differentiation.tm>>
+    <associate|eq 16.251.210|<tuple|16.333|1104|Differentiation.tm>>
+    <associate|eq 16.252.210|<tuple|16.334|1106|Differentiation.tm>>
+    <associate|eq 16.253.210|<tuple|16.335|1107|Differentiation.tm>>
+    <associate|eq 16.254.210|<tuple|16.336|1107|Differentiation.tm>>
+    <associate|eq 16.255.210|<tuple|16.337|1107|Differentiation.tm>>
+    <associate|eq 16.255.312|<tuple|16.263|1074|Differentiation.tm>>
+    <associate|eq 16.256.210|<tuple|16.338|1107|Differentiation.tm>>
+    <associate|eq 16.256.312|<tuple|16.264|1074|Differentiation.tm>>
+    <associate|eq 16.257.210|<tuple|16.339|1109|Differentiation.tm>>
+    <associate|eq 16.257.312|<tuple|16.265|1074|Differentiation.tm>>
+    <associate|eq 16.258.210|<tuple|16.340|1109|Differentiation.tm>>
+    <associate|eq 16.259.210|<tuple|16.341|1109|Differentiation.tm>>
+    <associate|eq 16.26.4|<tuple|16.36|969|Differentiation.tm>>
+    <associate|eq 16.262.12|<tuple|16.244|1065|Differentiation.tm>>
+    <associate|eq 16.263.12|<tuple|16.245|1065|Differentiation.tm>>
+    <associate|eq 16.264.12|<tuple|16.246|1065|Differentiation.tm>>
+    <associate|eq 16.27.4|<tuple|16.37|969|Differentiation.tm>>
+    <associate|eq 16.272.12|<tuple|16.258|1071|Differentiation.tm>>
+    <associate|eq 16.273.12|<tuple|16.259|1071|Differentiation.tm>>
+    <associate|eq 16.275.142|<tuple|16.382|1125|Differentiation.tm>>
+    <associate|eq 16.279.124|<tuple|16.342|1114|Differentiation.tm>>
+    <associate|eq 16.28.4|<tuple|16.38|969|Differentiation.tm>>
+    <associate|eq 16.280.124|<tuple|16.343|1114|Differentiation.tm>>
+    <associate|eq 16.281.124|<tuple|16.344|1114|Differentiation.tm>>
+    <associate|eq 16.282.124|<tuple|16.345|1114|Differentiation.tm>>
+    <associate|eq 16.282.125|<tuple|<with|mode|<quote|math>|k\<in\><around*|{|i+1,\<ldots\>,n|}>>|1122|Differentiation.tm>>
+    <associate|eq 16.283.124|<tuple|16.346|1115|Differentiation.tm>>
+    <associate|eq 16.284.124|<tuple|16.347|1115|Differentiation.tm>>
+    <associate|eq 16.284.126|<tuple|16.383|1125|Differentiation.tm>>
+    <associate|eq 16.285.124|<tuple|16.348|1115|Differentiation.tm>>
+    <associate|eq 16.285.126|<tuple|16.384|1125|Differentiation.tm>>
+    <associate|eq 16.286.124|<tuple|16.349|1115|Differentiation.tm>>
+    <associate|eq 16.286.126|<tuple|16.385|1126|Differentiation.tm>>
+    <associate|eq 16.287.126|<tuple|16.387|1126|Differentiation.tm>>
+    <associate|eq 16.288.126|<tuple|16.388|1126|Differentiation.tm>>
+    <associate|eq 16.289.126|<tuple|16.389|1126|Differentiation.tm>>
+    <associate|eq 16.29.4|<tuple|16.40|970|Differentiation.tm>>
+    <associate|eq 16.290.126|<tuple|16.390|1126|Differentiation.tm>>
+    <associate|eq 16.291.126|<tuple|16.391|1126|Differentiation.tm>>
+    <associate|eq 16.292.126|<tuple|16.392|1126|Differentiation.tm>>
+    <associate|eq 16.292.17|<tuple|16.350|1116|Differentiation.tm>>
+    <associate|eq 16.293.126|<tuple|16.393|1126|Differentiation.tm>>
+    <associate|eq 16.293.128|<tuple|16.394|1126|Differentiation.tm>>
+    <associate|eq 16.293.18|<tuple|16.351|1116|Differentiation.tm>>
+    <associate|eq 16.294.17|<tuple|16.353|1116|Differentiation.tm>>
+    <associate|eq 16.295.128|<tuple|16.395|1127|Differentiation.tm>>
+    <associate|eq 16.295.17|<tuple|16.354|1116|Differentiation.tm>>
+    <associate|eq 16.296.17|<tuple|16.355|1117|Differentiation.tm>>
+    <associate|eq 16.297.126|<tuple|16.396|1127|Differentiation.tm>>
+    <associate|eq 16.297.17|<tuple|16.356|1117|Differentiation.tm>>
+    <associate|eq 16.298.126|<tuple|16.397|1127|Differentiation.tm>>
+    <associate|eq 16.298.17|<tuple|16.357|1117|Differentiation.tm>>
+    <associate|eq 16.299.126|<tuple|16.398|1127|Differentiation.tm>>
+    <associate|eq 16.299.17|<tuple|16.358|1117|Differentiation.tm>>
+    <associate|eq 16.3.177|<tuple|16.23|958|Differentiation.tm>>
+    <associate|eq 16.3.2|<tuple|16.3|928|Differentiation.tm>>
+    <associate|eq 16.300.126|<tuple|16.399|1127|Differentiation.tm>>
+    <associate|eq 16.300.127|<tuple|16.400|1128|Differentiation.tm>>
+    <associate|eq 16.300.142|<tuple|16.539|1185|Differentiation.tm>>
+    <associate|eq 16.300.17|<tuple|16.359|1117|Differentiation.tm>>
+    <associate|eq 16.301.127|<tuple|16.401|1128|Differentiation.tm>>
+    <associate|eq 16.301.144|<tuple|16.453|1153|Differentiation.tm>>
+    <associate|eq 16.301.144.1|<tuple|16.452|1153|Differentiation.tm>>
+    <associate|eq 16.302.144|<tuple|16.454|1153|Differentiation.tm>>
+    <associate|eq 16.302.18|<tuple|16.360|1117|Differentiation.tm>>
+    <associate|eq 16.303.144|<tuple|16.455|1154|Differentiation.tm>>
+    <associate|eq 16.303.18|<tuple|16.361|1117|Differentiation.tm>>
+    <associate|eq 16.304.18|<tuple|16.362|1118|Differentiation.tm>>
+    <associate|eq 16.305.144|<tuple|16.456|1154|Differentiation.tm>>
+    <associate|eq 16.305.302|<tuple|16.282|1082|Differentiation.tm>>
+    <associate|eq 16.306.302|<tuple|16.283|1082|Differentiation.tm>>
+    <associate|eq 16.307.18|<tuple|16.365|1118|Differentiation.tm>>
+    <associate|eq 16.307.302|<tuple|16.285|1082|Differentiation.tm>>
+    <associate|eq 16.308.127|<tuple|16.458|1159|Differentiation.tm>>
+    <associate|eq 16.308.128|<tuple|16.457|1156|Differentiation.tm>>
+    <associate|eq 16.308.18|<tuple|16.366|1118|Differentiation.tm>>
+    <associate|eq 16.308.302|<tuple|16.286|1082|Differentiation.tm>>
+    <associate|eq 16.309.127|<tuple|16.459|1159|Differentiation.tm>>
+    <associate|eq 16.309.302|<tuple|16.287|1083|Differentiation.tm>>
+    <associate|eq 16.310.127|<tuple|16.461|1159|Differentiation.tm>>
+    <associate|eq 16.310.128|<tuple|16.460|1159|Differentiation.tm>>
+    <associate|eq 16.310.302|<tuple|16.288|1083|Differentiation.tm>>
+    <associate|eq 16.311.127|<tuple|16.462|1159|Differentiation.tm>>
+    <associate|eq 16.311.302|<tuple|16.289|1083|Differentiation.tm>>
+    <associate|eq 16.312.127|<tuple|16.463|1161|Differentiation.tm>>
+    <associate|eq 16.312.301|<tuple|16.290|1083|Differentiation.tm>>
+    <associate|eq 16.313.302|<tuple|16.291|1084|Differentiation.tm>>
+    <associate|eq 16.314.128|<tuple|16.464|1162|Differentiation.tm>>
+    <associate|eq 16.314.302|<tuple|16.292|1084|Differentiation.tm>>
+    <associate|eq 16.315.128|<tuple|16.465|1162|Differentiation.tm>>
+    <associate|eq 16.315.302|<tuple|16.293|1084|Differentiation.tm>>
+    <associate|eq 16.316.302|<tuple|16.295|1084|Differentiation.tm>>
+    <associate|eq 16.316.303|<tuple|16.294|1084|Differentiation.tm>>
+    <associate|eq 16.317.128|<tuple|16.466|1163|Differentiation.tm>>
+    <associate|eq 16.317.19|<tuple|16.375|1123|Differentiation.tm>>
+    <associate|eq 16.317.302|<tuple|16.296|1085|Differentiation.tm>>
+    <associate|eq 16.318.128|<tuple|16.468|1164|Differentiation.tm>>
+    <associate|eq 16.318.129|<tuple|16.467|1164|Differentiation.tm>>
+    <associate|eq 16.318.302|<tuple|16.297|1085|Differentiation.tm>>
+    <associate|eq 16.319.128|<tuple|16.469|1164|Differentiation.tm>>
+    <associate|eq 16.319.129|<tuple|16.468|1164|Differentiation.tm>>
+    <associate|eq 16.320.128|<tuple|16.470|1164|Differentiation.tm>>
+    <associate|eq 16.321.128|<tuple|16.471|1164|Differentiation.tm>>
+    <associate|eq 16.322.128|<tuple|16.472|1165|Differentiation.tm>>
+    <associate|eq 16.325.129|<tuple|16.474|1165|Differentiation.tm>>
+    <associate|eq 16.325.131|<tuple|16.473|1165|Differentiation.tm>>
+    <associate|eq 16.327.130|<tuple|16.475|1165|Differentiation.tm>>
+    <associate|eq 16.327.134|<tuple|16.476|1166|Differentiation.tm>>
+    <associate|eq 16.329.131|<tuple|16.477|1166|Differentiation.tm>>
+    <associate|eq 16.329.133|<tuple|16.478|1166|Differentiation.tm>>
+    <associate|eq 16.33.181|<tuple|16.69|984|Differentiation.tm>>
+    <associate|eq 16.330.130|<tuple|16.479|1166|Differentiation.tm>>
+    <associate|eq 16.330.131|<tuple|16.480|1166|Differentiation.tm>>
+    <associate|eq 16.331.131|<tuple|16.481|1166|Differentiation.tm>>
+    <associate|eq 16.334.133|<tuple|16.482|1167|Differentiation.tm>>
+    <associate|eq 16.335.133|<tuple|16.483|1167|Differentiation.tm>>
+    <associate|eq 16.336.133|<tuple|16.485|1168|Differentiation.tm>>
+    <associate|eq 16.336.134|<tuple|16.484|1167|Differentiation.tm>>
+    <associate|eq 16.337.133|<tuple|16.486|1169|Differentiation.tm>>
+    <associate|eq 16.338.133|<tuple|16.487|1169|Differentiation.tm>>
+    <associate|eq 16.34.181|<tuple|16.70|984|Differentiation.tm>>
+    <associate|eq 16.340.133|<tuple|16.489|1170|Differentiation.tm>>
+    <associate|eq 16.340.134|<tuple|16.488|1169|Differentiation.tm>>
+    <associate|eq 16.341.133|<tuple|16.490|1170|Differentiation.tm>>
+    <associate|eq 16.342.133|<tuple|16.491|1170|Differentiation.tm>>
+    <associate|eq 16.343.133|<tuple|16.492|1170|Differentiation.tm>>
+    <associate|eq 16.344.133|<tuple|16.493|1171|Differentiation.tm>>
+    <associate|eq 16.346.134|<tuple|16.497|1177|Differentiation.tm>>
+    <associate|eq 16.346.134.1|<tuple|16.494|1171|Differentiation.tm>>
+    <associate|eq 16.346.18|<tuple|16.404|1132|Differentiation.tm>>
+    <associate|eq 16.347.134|<tuple|16.500|1177|Differentiation.tm>>
+    <associate|eq 16.347.135|<tuple|16.499|1177|Differentiation.tm>>
+    <associate|eq 16.347.136|<tuple|16.498|1177|Differentiation.tm>>
+    <associate|eq 16.348.134|<tuple|16.501|1177|Differentiation.tm>>
+    <associate|eq 16.348.18|<tuple|16.406|1134|Differentiation.tm>>
+    <associate|eq 16.349.134|<tuple|16.502|1177|Differentiation.tm>>
+    <associate|eq 16.349.18|<tuple|16.407|1134|Differentiation.tm>>
+    <associate|eq 16.350.18|<tuple|16.408|1134|Differentiation.tm>>
+    <associate|eq 16.351.134|<tuple|16.505|1177|Differentiation.tm>>
+    <associate|eq 16.352.18|<tuple|16.410|1134|Differentiation.tm>>
+    <associate|eq 16.354.136|<tuple|16.508|1178|Differentiation.tm>>
+    <associate|eq 16.355.18|<tuple|16.413|1136|Differentiation.tm>>
+    <associate|eq 16.356.136|<tuple|16.509|1178|Differentiation.tm>>
+    <associate|eq 16.356.18|<tuple|16.414|1136|Differentiation.tm>>
+    <associate|eq 16.357.137|<tuple|16.510|1178|Differentiation.tm>>
+    <associate|eq 16.357.18|<tuple|16.415|1136|Differentiation.tm>>
+    <associate|eq 16.358.136|<tuple|16.511|1178|Differentiation.tm>>
+    <associate|eq 16.358.18|<tuple|16.416|1136|Differentiation.tm>>
+    <associate|eq 16.359.136|<tuple|16.513|1179|Differentiation.tm>>
+    <associate|eq 16.359.18|<tuple|16.417|1136|Differentiation.tm>>
+    <associate|eq 16.36.182|<tuple|16.73|985|Differentiation.tm>>
+    <associate|eq 16.36.20|<tuple|16.39|970|Differentiation.tm>>
+    <associate|eq 16.360.136|<tuple|16.514|1179|Differentiation.tm>>
+    <associate|eq 16.360.18|<tuple|16.418|1137|Differentiation.tm>>
+    <associate|eq 16.361.136|<tuple|16.515|1179|Differentiation.tm>>
+    <associate|eq 16.362.136|<tuple|16.516|1180|Differentiation.tm>>
+    <associate|eq 16.362.310|<tuple|16.369|1123|Differentiation.tm>>
+    <associate|eq 16.363.136|<tuple|16.517|1180|Differentiation.tm>>
+    <associate|eq 16.363.310|<tuple|16.370|1123|Differentiation.tm>>
+    <associate|eq 16.364.136|<tuple|16.518|1180|Differentiation.tm>>
+    <associate|eq 16.364.310|<tuple|16.371|1123|Differentiation.tm>>
+    <associate|eq 16.365.310|<tuple|16.372|1123|Differentiation.tm>>
+    <associate|eq 16.366.137|<tuple|16.520|1180|Differentiation.tm>>
+    <associate|eq 16.366.138|<tuple|16.519|1180|Differentiation.tm>>
+    <associate|eq 16.366.310|<tuple|16.373|1123|Differentiation.tm>>
+    <associate|eq 16.367.137|<tuple|16.521|1181|Differentiation.tm>>
+    <associate|eq 16.367.310|<tuple|16.374|1123|Differentiation.tm>>
+    <associate|eq 16.368.137|<tuple|16.522|1181|Differentiation.tm>>
+    <associate|eq 16.368.310|<tuple|16.376|1123|Differentiation.tm>>
+    <associate|eq 16.369.137|<tuple|16.523|1181|Differentiation.tm>>
+    <associate|eq 16.369.310|<tuple|16.377|1123|Differentiation.tm>>
+    <associate|eq 16.37.182|<tuple|16.74|985|Differentiation.tm>>
+    <associate|eq 16.370.137|<tuple|16.524|1181|Differentiation.tm>>
+    <associate|eq 16.371.137|<tuple|16.525|1181|Differentiation.tm>>
+    <associate|eq 16.372.137|<tuple|16.528|1182|Differentiation.tm>>
+    <associate|eq 16.372.310|<tuple|16.378|1124|Differentiation.tm>>
+    <associate|eq 16.373.300|<tuple|16.381|1125|Differentiation.tm>>
+    <associate|eq 16.373.310|<tuple|16.379|1124|Differentiation.tm>>
+    <associate|eq 16.374.138|<tuple|16.530|1183|Differentiation.tm>>
+    <associate|eq 16.374.310|<tuple|16.380|1124|Differentiation.tm>>
+    <associate|eq 16.375\<point\>139|<tuple|16.532|1183|Differentiation.tm>>
+    <associate|eq 16.376.138|<tuple|16.533|1184|Differentiation.tm>>
+    <associate|eq 16.377.138|<tuple|16.534|1184|Differentiation.tm>>
+    <associate|eq 16.378.138|<tuple|16.535|1184|Differentiation.tm>>
+    <associate|eq 16.379.138|<tuple|16.536|1184|Differentiation.tm>>
+    <associate|eq 16.38.182|<tuple|16.75|985|Differentiation.tm>>
+    <associate|eq 16.380.138|<tuple|16.537|1184|Differentiation.tm>>
+    <associate|eq 16.380.310|<tuple|16.386|1126|Differentiation.tm>>
+    <associate|eq 16.381.138|<tuple|16.538|1184|Differentiation.tm>>
+    <associate|eq 16.382.145|<tuple|16.542|1185|Differentiation.tm>>
+    <associate|eq 16.382.21|<tuple|16.430|1143|Differentiation.tm>>
+    <associate|eq 16.383.21|<tuple|16.431|1143|Differentiation.tm>>
+    <associate|eq 16.384.21|<tuple|16.432|1143|Differentiation.tm>>
+    <associate|eq 16.385.21|<tuple|16.433|1144|Differentiation.tm>>
+    <associate|eq 16.386.21|<tuple|16.434|1144|Differentiation.tm>>
+    <associate|eq 16.387.21|<tuple|16.435|1144|Differentiation.tm>>
+    <associate|eq 16.388.21|<tuple|16.436|1145|Differentiation.tm>>
+    <associate|eq 16.389.21|<tuple|16.437|1147|Differentiation.tm>>
+    <associate|eq 16.389.320|<tuple|16.402|1130|Differentiation.tm>>
+    <associate|eq 16.39.182|<tuple|16.76|985|Differentiation.tm>>
+    <associate|eq 16.390.21|<tuple|16.438|1147|Differentiation.tm>>
+    <associate|eq 16.390.320|<tuple|16.403|1131|Differentiation.tm>>
+    <associate|eq 16.391.142|<tuple|16.540|1185|Differentiation.tm>>
+    <associate|eq 16.391.21|<tuple|16.439|1147|Differentiation.tm>>
+    <associate|eq 16.391.320|<tuple|16.405|1133|Differentiation.tm>>
+    <associate|eq 16.392.142|<tuple|16.541|1185|Differentiation.tm>>
+    <associate|eq 16.392.21|<tuple|16.440|1147|Differentiation.tm>>
+    <associate|eq 16.392.320|<tuple|16.409|1134|Differentiation.tm>>
+    <associate|eq 16.393.142|<tuple|16.543|1186|Differentiation.tm>>
+    <associate|eq 16.393.21|<tuple|16.441|1147|Differentiation.tm>>
+    <associate|eq 16.393.321|<tuple|16.411|1134|Differentiation.tm>>
+    <associate|eq 16.394.142|<tuple|16.544|1186|Differentiation.tm>>
+    <associate|eq 16.394.21|<tuple|16.442|1147|Differentiation.tm>>
+    <associate|eq 16.394.321|<tuple|16.412|1135|Differentiation.tm>>
+    <associate|eq 16.395.142|<tuple|16.545|1186|Differentiation.tm>>
+    <associate|eq 16.395.21|<tuple|16.443|1148|Differentiation.tm>>
+    <associate|eq 16.396.142|<tuple|16.546|1186|Differentiation.tm>>
+    <associate|eq 16.396.21|<tuple|16.444|1148|Differentiation.tm>>
+    <associate|eq 16.397.142|<tuple|16.547|1186|Differentiation.tm>>
+    <associate|eq 16.397.21|<tuple|16.445|1148|Differentiation.tm>>
+    <associate|eq 16.398.142|<tuple|16.548|1186|Differentiation.tm>>
+    <associate|eq 16.398.21|<tuple|16.446|1148|Differentiation.tm>>
+    <associate|eq 16.399.142|<tuple|16.549|1186|Differentiation.tm>>
+    <associate|eq 16.399.21|<tuple|16.447|1148|Differentiation.tm>>
+    <associate|eq 16.4.1|<tuple|16.4|928|Differentiation.tm>>
+    <associate|eq 16.4.177|<tuple|16.24|958|Differentiation.tm>>
+    <associate|eq 16.400.142|<tuple|16.550|1186|Differentiation.tm>>
+    <associate|eq 16.400.21|<tuple|16.448|1148|Differentiation.tm>>
+    <associate|eq 16.401.142|<tuple|16.551|1186|Differentiation.tm>>
+    <associate|eq 16.401.21|<tuple|16.449|1149|Differentiation.tm>>
+    <associate|eq 16.402.142|<tuple|16.552|1187|Differentiation.tm>>
+    <associate|eq 16.402.143|<tuple|16.560|1189|Differentiation.tm>>
+    <associate|eq 16.402.21|<tuple|16.450|1152|Differentiation.tm>>
+    <associate|eq 16.403.142|<tuple|16.553|1187|Differentiation.tm>>
+    <associate|eq 16.403.143|<tuple|16.561|1192|Differentiation.tm>>
+    <associate|eq 16.403.21|<tuple|16.451|1152|Differentiation.tm>>
+    <associate|eq 16.404.142|<tuple|16.554|1187|Differentiation.tm>>
+    <associate|eq 16.404.143|<tuple|16.562|1192|Differentiation.tm>>
+    <associate|eq 16.405.142|<tuple|16.555|1187|Differentiation.tm>>
+    <associate|eq 16.405.143|<tuple|16.563|1192|Differentiation.tm>>
+    <associate|eq 16.406.142|<tuple|16.556|1187|Differentiation.tm>>
+    <associate|eq 16.406.143|<tuple|16.564|1192|Differentiation.tm>>
+    <associate|eq 16.407.142|<tuple|16.557|1187|Differentiation.tm>>
+    <associate|eq 16.407.143|<tuple|16.565|1192|Differentiation.tm>>
+    <associate|eq 16.408.142|<tuple|16.558|1187|Differentiation.tm>>
+    <associate|eq 16.408.143|<tuple|16.566|1192|Differentiation.tm>>
+    <associate|eq 16.409.142|<tuple|16.559|1187|Differentiation.tm>>
+    <associate|eq 16.409.143|<tuple|16.567|1193|Differentiation.tm>>
+    <associate|eq 16.41.182|<tuple|16.78|987|Differentiation.tm>>
+    <associate|eq 16.410.143|<tuple|16.568|1193|Differentiation.tm>>
+    <associate|eq 16.413.143|<tuple|16.572|1193|Differentiation.tm>>
+    <associate|eq 16.414.144|<tuple|16.573|1193|Differentiation.tm>>
+    <associate|eq 16.415.143|<tuple|16.576|1193|Differentiation.tm>>
+    <associate|eq 16.415.144|<tuple|16.574|1193|Differentiation.tm>>
+    <associate|eq 16.417.143|<tuple|16.579|1194|Differentiation.tm>>
+    <associate|eq 16.417.145|<tuple|16.578|1194|Differentiation.tm>>
+    <associate|eq 16.418.143|<tuple|16.580|1194|Differentiation.tm>>
+    <associate|eq 16.419|<tuple|16.419|1138|Differentiation.tm>>
+    <associate|eq 16.419\<point\>143|<tuple|16.581|1194|Differentiation.tm>>
+    <associate|eq 16.42.187|<tuple|16.81|993|Differentiation.tm>>
+    <associate|eq 16.420|<tuple|16.420|1138|Differentiation.tm>>
+    <associate|eq 16.421|<tuple|16.421|1139|Differentiation.tm>>
+    <associate|eq 16.422|<tuple|16.422|1139|Differentiation.tm>>
+    <associate|eq 16.422.143|<tuple|16.584|1194|Differentiation.tm>>
+    <associate|eq 16.422.143.1|<tuple|16.582|1194|Differentiation.tm>>
+    <associate|eq 16.422.145|<tuple|16.583|1194|Differentiation.tm>>
+    <associate|eq 16.423|<tuple|16.423|1139|Differentiation.tm>>
+    <associate|eq 16.423.143|<tuple|16.585|1194|Differentiation.tm>>
+    <associate|eq 16.424|<tuple|16.424|1139|Differentiation.tm>>
+    <associate|eq 16.424.143|<tuple|16.586|1194|Differentiation.tm>>
+    <associate|eq 16.425|<tuple|16.425|1139|Differentiation.tm>>
+    <associate|eq 16.426|<tuple|16.426|1139|Differentiation.tm>>
+    <associate|eq 16.427|<tuple|16.427|1139|Differentiation.tm>>
+    <associate|eq 16.427.144|<tuple|16.587|1195|Differentiation.tm>>
+    <associate|eq 16.428|<tuple|16.428|1139|Differentiation.tm>>
+    <associate|eq 16.428.144|<tuple|16.588|1195|Differentiation.tm>>
+    <associate|eq 16.43.187|<tuple|16.82|995|Differentiation.tm>>
+    <associate|eq 16.43.21|<tuple|16.46|975|Differentiation.tm>>
+    <associate|eq 16.430|<tuple|16.429|1139|Differentiation.tm>>
+    <associate|eq 16.430.144|<tuple|16.589|1195|Differentiation.tm>>
+    <associate|eq 16.430.144.1|<tuple|16.590|1195|Differentiation.tm>>
+    <associate|eq 16.431.144|<tuple|16.591|1196|Differentiation.tm>>
+    <associate|eq 16.432.144|<tuple|16.592|1196|Differentiation.tm>>
+    <associate|eq 16.433.144|<tuple|16.593|1197|Differentiation.tm>>
+    <associate|eq 16.434.144|<tuple|16.594|1197|Differentiation.tm>>
+    <associate|eq 16.435.144|<tuple|16.595|1197|Differentiation.tm>>
+    <associate|eq 16.436.144|<tuple|16.596|1198|Differentiation.tm>>
+    <associate|eq 16.438.145|<tuple|16.598|1198|Differentiation.tm>>
+    <associate|eq 16.439.145|<tuple|16.599|1198|Differentiation.tm>>
+    <associate|eq 16.44.188|<tuple|16.83|996|Differentiation.tm>>
+    <associate|eq 16.44.21|<tuple|16.47|975|Differentiation.tm>>
+    <associate|eq 16.440.145|<tuple|16.600|1198|Differentiation.tm>>
+    <associate|eq 16.442.145|<tuple|16.602|1198|Differentiation.tm>>
+    <associate|eq 16.443.145|<tuple|16.603|1199|Differentiation.tm>>
+    <associate|eq 16.444.145|<tuple|16.604|1199|Differentiation.tm>>
+    <associate|eq 16.445.145|<tuple|16.605|1199|Differentiation.tm>>
+    <associate|eq 16.446.145|<tuple|16.606|1199|Differentiation.tm>>
+    <associate|eq 16.45.153|<tuple|16.80|988|Differentiation.tm>>
+    <associate|eq 16.45.188|<tuple|16.84|997|Differentiation.tm>>
+    <associate|eq 16.45.21|<tuple|16.48|975|Differentiation.tm>>
+    <associate|eq 16.454.300|<tuple|16.503|1177|Differentiation.tm>>
+    <associate|eq 16.455.300|<tuple|16.504|1177|Differentiation.tm>>
+    <associate|eq 16.457.300|<tuple|16.506|1177|Differentiation.tm>>
+    <associate|eq 16.46.188|<tuple|16.85|997|Differentiation.tm>>
+    <associate|eq 16.46.21|<tuple|16.49|975|Differentiation.tm>>
+    <associate|eq 16.462.311|<tuple|16.507|1178|Differentiation.tm>>
+    <associate|eq 16.462\<point\>300|<tuple|16.512|1178|Differentiation.tm>>
+    <associate|eq 16.466\<point\>1|<tuple|16.495|1175|Differentiation.tm>>
+    <associate|eq 16.467.1|<tuple|16.496|1175|Differentiation.tm>>
+    <associate|eq 16.47.188|<tuple|16.86|997|Differentiation.tm>>
+    <associate|eq 16.47.21|<tuple|16.50|975|Differentiation.tm>>
+    <associate|eq 16.476.22|<tuple|16.526|1181|Differentiation.tm>>
+    <associate|eq 16.477.22|<tuple|16.527|1181|Differentiation.tm>>
+    <associate|eq 16.478.300|<tuple|16.531|1183|Differentiation.tm>>
+    <associate|eq 16.48.188|<tuple|16.87|997|Differentiation.tm>>
+    <associate|eq 16.48.21|<tuple|16.51|975|Differentiation.tm>>
+    <associate|eq 16.482.311|<tuple|16.529|1182|Differentiation.tm>>
+    <associate|eq 16.49.189|<tuple|16.88|998|Differentiation.tm>>
+    <associate|eq 16.49.21|<tuple|16.52|975|Differentiation.tm>>
+    <associate|eq 16.5.1|<tuple|16.5|929|Differentiation.tm>>
+    <associate|eq 16.50.189|<tuple|16.89|999|Differentiation.tm>>
+    <associate|eq 16.50.21|<tuple|16.53|975|Differentiation.tm>>
+    <associate|eq 16.51.21|<tuple|16.54|975|Differentiation.tm>>
+    <associate|eq 16.51\<point\>189|<tuple|16.90|999|Differentiation.tm>>
+    <associate|eq 16.52.190|<tuple|16.119|1019|Differentiation.tm>>
+    <associate|eq 16.521.22|<tuple|16.571|1193|Differentiation.tm>>
+    <associate|eq 16.525.22|<tuple|16.575|1193|Differentiation.tm>>
+    <associate|eq 16.527.22|<tuple|16.577|1193|Differentiation.tm>>
+    <associate|eq 16.569.318|<tuple|16.627|1212|Differentiation.tm>>
+    <associate|eq 16.570.311|<tuple|16.642|1218|Differentiation.tm>>
+    <associate|eq 16.571.311|<tuple|16.643|1219|Differentiation.tm>>
+    <associate|eq 16.572.22|<tuple|16.607|1200|Differentiation.tm>>
+    <associate|eq 16.572.311|<tuple|16.644|1219|Differentiation.tm>>
+    <associate|eq 16.573.22|<tuple|16.608|1200|Differentiation.tm>>
+    <associate|eq 16.573.311|<tuple|16.645|1219|Differentiation.tm>>
+    <associate|eq 16.573.316|<tuple|16.633|1216|Differentiation.tm>>
+    <associate|eq 16.574.22|<tuple|16.609|1201|Differentiation.tm>>
+    <associate|eq 16.574.311|<tuple|16.646|1219|Differentiation.tm>>
+    <associate|eq 16.574.315|<tuple|16.619|1209|Differentiation.tm>>
+    <associate|eq 16.574.316|<tuple|16.634|1216|Differentiation.tm>>
+    <associate|eq 16.575.311|<tuple|16.647|1220|Differentiation.tm>>
+    <associate|eq 16.575.315|<tuple|16.620|1209|Differentiation.tm>>
+    <associate|eq 16.575.316|<tuple|16.635|1216|Differentiation.tm>>
+    <associate|eq 16.576.311|<tuple|16.648|1220|Differentiation.tm>>
+    <associate|eq 16.576.315|<tuple|16.621|1210|Differentiation.tm>>
+    <associate|eq 16.576.316|<tuple|16.636|1216|Differentiation.tm>>
+    <associate|eq 16.577.311|<tuple|16.649|1220|Differentiation.tm>>
+    <associate|eq 16.577.315|<tuple|16.622|1210|Differentiation.tm>>
+    <associate|eq 16.577.316|<tuple|16.637|1216|Differentiation.tm>>
+    <associate|eq 16.578.315|<tuple|16.623|1210|Differentiation.tm>>
+    <associate|eq 16.578.316|<tuple|16.639|1216|Differentiation.tm>>
+    <associate|eq 16.579.315|<tuple|16.624|1210|Differentiation.tm>>
+    <associate|eq 16.579.316|<tuple|16.640|1216|Differentiation.tm>>
+    <associate|eq 16.580.315|<tuple|16.625|1210|Differentiation.tm>>
+    <associate|eq 16.580.316|<tuple|16.641|1217|Differentiation.tm>>
+    <associate|eq 16.581.315|<tuple|16.626|1211|Differentiation.tm>>
+    <associate|eq 16.582.313|<tuple|16.677|1230|Differentiation.tm>>
+    <associate|eq 16.582.315|<tuple|16.628|1213|Differentiation.tm>>
+    <associate|eq 16.583.315|<tuple|16.629|1214|Differentiation.tm>>
+    <associate|eq 16.584.315.1|<tuple|16.630|1214|Differentiation.tm>>
+    <associate|eq 16.585.313|<tuple|16.684|1233|Differentiation.tm>>
+    <associate|eq 16.585.315|<tuple|16.631|1214|Differentiation.tm>>
+    <associate|eq 16.589.316|<tuple|16.650|1221|Differentiation.tm>>
+    <associate|eq 16.590.316|<tuple|16.651|1221|Differentiation.tm>>
+    <associate|eq 16.592.505|<tuple|16.610|1201|Differentiation.tm>>
+    <associate|eq 16.593.505|<tuple|16.611|1201|Differentiation.tm>>
+    <associate|eq 16.594.305|<tuple|16.612|1201|Differentiation.tm>>
+    <associate|eq 16.596.505|<tuple|16.613|1202|Differentiation.tm>>
+    <associate|eq 16.597.505|<tuple|16.614|1202|Differentiation.tm>>
+    <associate|eq 16.598.23|<tuple|16.632|1215|Differentiation.tm>>
+    <associate|eq 16.598.505|<tuple|16.615|1203|Differentiation.tm>>
+    <associate|eq 16.599.305|<tuple|16.616|1203|Differentiation.tm>>
+    <associate|eq 16.6.301|<tuple|16.6|935|Differentiation.tm>>
+    <associate|eq 16.600.505|<tuple|16.617|1203|Differentiation.tm>>
+    <associate|eq 16.602.317|<tuple|16.671|1226|Differentiation.tm>>
+    <associate|eq 16.603.317|<tuple|16.672|1226|Differentiation.tm>>
+    <associate|eq 16.604.23|<tuple|16.638|1216|Differentiation.tm>>
+    <associate|eq 16.604.317|<tuple|16.673|1226|Differentiation.tm>>
+    <associate|eq 16.605.307|<tuple|16.618|1205|Differentiation.tm>>
+    <associate|eq 16.605.317|<tuple|16.674|1226|Differentiation.tm>>
+    <associate|eq 16.606.317|<tuple|16.675|1227|Differentiation.tm>>
+    <associate|eq 16.614.318|<tuple|16.676|1230|Differentiation.tm>>
+    <associate|eq 16.618.23|<tuple|16.652|1222|Differentiation.tm>>
+    <associate|eq 16.619.23|<tuple|16.653|1222|Differentiation.tm>>
+    <associate|eq 16.62.400|<tuple|14.68|758|Topology.tm>>
+    <associate|eq 16.620.23|<tuple|16.654|1222|Differentiation.tm>>
+    <associate|eq 16.621.16.621.23|<tuple|16.655|1223|Differentiation.tm>>
+    <associate|eq 16.622.23|<tuple|16.656|1223|Differentiation.tm>>
+    <associate|eq 16.623.23|<tuple|16.657|1223|Differentiation.tm>>
+    <associate|eq 16.624.23|<tuple|16.658|1223|Differentiation.tm>>
+    <associate|eq 16.625.23|<tuple|16.659|1223|Differentiation.tm>>
+    <associate|eq 16.626.23|<tuple|16.660|1223|Differentiation.tm>>
+    <associate|eq 16.627.23|<tuple|16.661|1223|Differentiation.tm>>
+    <associate|eq 16.628.23|<tuple|16.662|1223|Differentiation.tm>>
+    <associate|eq 16.629.23|<tuple|16.663|1224|Differentiation.tm>>
+    <associate|eq 16.630.23|<tuple|16.664|1224|Differentiation.tm>>
+    <associate|eq 16.631.23|<tuple|16.665|1224|Differentiation.tm>>
+    <associate|eq 16.632.23|<tuple|16.666|1224|Differentiation.tm>>
+    <associate|eq 16.633.23|<tuple|16.667|1224|Differentiation.tm>>
+    <associate|eq 16.634.23|<tuple|16.668|1224|Differentiation.tm>>
+    <associate|eq 16.635.23|<tuple|16.669|1224|Differentiation.tm>>
+    <associate|eq 16.636.23|<tuple|16.670|1225|Differentiation.tm>>
+    <associate|eq 16.644.23|<tuple|16.117|1017|Differentiation.tm>>
+    <associate|eq 16.645.23|<tuple|16.118|1018|Differentiation.tm>>
+    <associate|eq 16.646.23|<tuple|16.678|1231|Differentiation.tm>>
+    <associate|eq 16.647.23|<tuple|16.679|1232|Differentiation.tm>>
+    <associate|eq 16.648.23|<tuple|16.680|1232|Differentiation.tm>>
+    <associate|eq 16.649.23|<tuple|16.681|1232|Differentiation.tm>>
+    <associate|eq 16.650.23|<tuple|16.682|1232|Differentiation.tm>>
+    <associate|eq 16.651.23|<tuple|16.683|1232|Differentiation.tm>>
+    <associate|eq 16.653.23|<tuple|16.685|1235|Differentiation.tm>>
+    <associate|eq 16.67.140|<tuple|16.120|1019|Differentiation.tm>>
+    <associate|eq 16.7.178|<tuple|16.26|961|Differentiation.tm>>
+    <associate|eq 16.7.301|<tuple|16.7|936|Differentiation.tm>>
+    <associate|eq 16.73.3|<tuple|16.43|973|Differentiation.tm>>
+    <associate|eq 16.74.3|<tuple|16.44|973|Differentiation.tm>>
+    <associate|eq 16.75.3|<tuple|16.45|973|Differentiation.tm>>
+    <associate|eq 16.78.3|<tuple|16.55|976|Differentiation.tm>>
+    <associate|eq 16.79.3|<tuple|16.56|976|Differentiation.tm>>
+    <associate|eq 16.79.5|<tuple|16.91|1002|Differentiation.tm>>
+    <associate|eq 16.8.178|<tuple|16.27|961|Differentiation.tm>>
+    <associate|eq 16.8.4|<tuple|16.17|949|Differentiation.tm>>
+    <associate|eq 16.8.5|<tuple|16.8|944|Differentiation.tm>>
+    <associate|eq 16.80.5|<tuple|16.92|1002|Differentiation.tm>>
+    <associate|eq 16.81.5|<tuple|16.93|1002|Differentiation.tm>>
+    <associate|eq 16.82.193|<tuple|16.166|1036|Differentiation.tm>>
+    <associate|eq 16.82.5|<tuple|16.94|1002|Differentiation.tm>>
+    <associate|eq 16.83|<tuple|16.170|1039|Differentiation.tm>>
+    <associate|eq 16.83.12|<tuple|16.96|1004|Differentiation.tm>>
+    <associate|eq 16.84.12|<tuple|16.97|1005|Differentiation.tm>>
+    <associate|eq 16.84.193|<tuple|16.171|1039|Differentiation.tm>>
+    <associate|eq 16.9.178|<tuple|16.28|962|Differentiation.tm>>
+    <associate|eq 16.9.4|<tuple|16.18|949|Differentiation.tm>>
+    <associate|eq 16.9.5|<tuple|16.9|944|Differentiation.tm>>
+    <associate|eq 16.98|<tuple|16.98|1009|Differentiation.tm>>
+    <associate|eq 16.98.6|<tuple|16.58|979|Differentiation.tm>>
+    <associate|eq 16.98.8.1|<tuple|16.109|1014|Differentiation.tm>>
+    <associate|eq 16.99|<tuple|16.100|1009|Differentiation.tm>>
+    <associate|eq 16.99.1|<tuple|16.99|1009|Differentiation.tm>>
+    <associate|eq 16.99.4|<tuple|16.72|985|Differentiation.tm>>
+    <associate|eq 16.99.6|<tuple|16.110|1014|Differentiation.tm>>
+    <associate|eq 17.1.145|<tuple|17.2|1240|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.1.154|<tuple|17.1|1237|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.10.135|<tuple|17.11|1246|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.11.136|<tuple|17.15|1251|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.11.139|<tuple|17.12|1248|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.12.136|<tuple|17.16|1252|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.12.139|<tuple|17.13|1248|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.13.136|<tuple|17.17|1252|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.13.139|<tuple|17.14|1248|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.14.136|<tuple|17.18|1253|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.16.136|<tuple|17.20|1255|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.2|<tuple|17.3|1243|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.21.154|<tuple|17.21|1255|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.22.154|<tuple|17.22|1255|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.23.154|<tuple|17.23|1255|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.24.154|<tuple|17.24|1256|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.25.154|<tuple|17.25|1256|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.26.154|<tuple|17.26|1256|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.27.154|<tuple|17.27|1256|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.28.154|<tuple|17.28|1257|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.29.154|<tuple|17.29|1257|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.3.135|<tuple|17.4|1244|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.30.154|<tuple|17.30|1257|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.31.154|<tuple|17.31|1258|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.32.154|<tuple|17.32|1258|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.33.154|<tuple|17.33|1259|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.34.154|<tuple|17.34|1259|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.35.154|<tuple|17.35|1260|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.36.154|<tuple|17.36|1260|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.37.151|<tuple|17.37|1261|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.38.154|<tuple|17.38|1262|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.39.154|<tuple|17.40|1262|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.39.155|<tuple|17.39|1262|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.4.135|<tuple|17.5|1244|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.40.154|<tuple|17.41|1262|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.41.154|<tuple|17.42|1263|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.43.138|<tuple|17.43|1264|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.44.138|<tuple|17.44|1265|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.45.138|<tuple|17.45|1266|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.46.138|<tuple|17.46|1266|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.47.138|<tuple|17.47|1266|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.48.138|<tuple|17.48|1266|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.49.138|<tuple|17.49|1266|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.5.135|<tuple|17.6|1244|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.50.138|<tuple|17.50|1266|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.51.138|<tuple|17.51|1266|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.52.138|<tuple|17.52|1266|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.53.138|<tuple|17.53|1267|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.54.138|<tuple|17.54|1267|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.55.138|<tuple|17.55|1267|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.56.138|<tuple|17.56|1267|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.6.135|<tuple|17.7|1244|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.60.138|<tuple|17.57|1267|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.61.139|<tuple|17.58|1268|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.62.139|<tuple|17.59|1268|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.63.139|<tuple|17.60|1268|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.64.139|<tuple|17.61|1268|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.65.139|<tuple|17.62|1268|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.66.139|<tuple|17.63|1268|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.67.139|<tuple|17.64|1270|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.68.139|<tuple|17.65|1270|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.69.139|<tuple|17.66|1270|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.7.135|<tuple|17.8|1245|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.70.139|<tuple|17.67|1270|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.71.139|<tuple|17.68|1271|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.72.139|<tuple|17.69|1271|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.73.139|<tuple|17.70|1271|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.74.139|<tuple|17.71|1271|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.75.139|<tuple|17.72|1272|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.76.139|<tuple|17.73|1272|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.77.139|<tuple|17.74|1273|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.78.139|<tuple|17.75|1273|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.78.156|<tuple|17.78|1275|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.79.139|<tuple|17.76|1275|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.8.135|<tuple|17.9|1245|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.80.139|<tuple|17.77|1275|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.81.139|<tuple|17.79|1276|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.82.139|<tuple|17.80|1276|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.83.139|<tuple|17.81|1276|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.84.139|<tuple|17.82|1277|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.84.139.1|<tuple|17.83|1277|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.86.139|<tuple|17.84|1277|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 17.9.135|<tuple|17.10|1245|FundamentalTheoremOfAlgebra.tm>>
+    <associate|eq 18.1.146|<tuple|18.1|1283|InnerProductSpaces.tm>>
+    <associate|eq 18.10.021|<tuple|21.37|1496|Measure.tm>>
+    <associate|eq 18.10.146|<tuple|18.10|1305|InnerProductSpaces.tm>>
+    <associate|eq 18.11.021|<tuple|21.38|1496|Measure.tm>>
+    <associate|eq 18.11.146|<tuple|18.11|1305|InnerProductSpaces.tm>>
+    <associate|eq 18.12.021|<tuple|21.39|1497|Measure.tm>>
+    <associate|eq 18.12.146|<tuple|18.12|1305|InnerProductSpaces.tm>>
+    <associate|eq 18.13.021|<tuple|21.40|1497|Measure.tm>>
+    <associate|eq 18.13.146|<tuple|18.13|1306|InnerProductSpaces.tm>>
+    <associate|eq 18.130.148|<tuple|18.33|1327|InnerProductSpaces.tm>>
+    <associate|eq 18.14.021|<tuple|21.41|1497|Measure.tm>>
+    <associate|eq 18.14.146|<tuple|18.17|1311|InnerProductSpaces.tm>>
+    <associate|eq 18.14.150|<tuple|18.14|1309|InnerProductSpaces.tm>>
+    <associate|eq 18.15.021|<tuple|21.42|1497|Measure.tm>>
+    <associate|eq 18.15.146|<tuple|18.18|1312|InnerProductSpaces.tm>>
+    <associate|eq 18.15.150|<tuple|18.15|1309|InnerProductSpaces.tm>>
+    <associate|eq 18.16.021|<tuple|21.43|1497|Measure.tm>>
+    <associate|eq 18.16.146|<tuple|18.19|1312|InnerProductSpaces.tm>>
+    <associate|eq 18.16.150|<tuple|18.16|1309|InnerProductSpaces.tm>>
+    <associate|eq 18.17.021|<tuple|21.44|1498|Measure.tm>>
+    <associate|eq 18.17.146|<tuple|18.20|1312|InnerProductSpaces.tm>>
+    <associate|eq 18.18.021|<tuple|21.45|1498|Measure.tm>>
+    <associate|eq 18.18.146|<tuple|18.21|1313|InnerProductSpaces.tm>>
+    <associate|eq 18.19.021|<tuple|21.46|1498|Measure.tm>>
+    <associate|eq 18.19.146|<tuple|18.22|1313|InnerProductSpaces.tm>>
+    <associate|eq 18.2.146|<tuple|18.3|1293|InnerProductSpaces.tm>>
+    <associate|eq 18.2.146.1|<tuple|18.2|1293|InnerProductSpaces.tm>>
+    <associate|eq 18.20.021|<tuple|21.47|1498|Measure.tm>>
+    <associate|eq 18.20.147|<tuple|18.23|1316|InnerProductSpaces.tm>>
+    <associate|eq 18.21.021|<tuple|21.48|1499|Measure.tm>>
+    <associate|eq 18.22.021|<tuple|21.49|1499|Measure.tm>>
+    <associate|eq 18.22.147|<tuple|18.24|1320|InnerProductSpaces.tm>>
+    <associate|eq 18.23.148|<tuple|18.26|1324|InnerProductSpaces.tm>>
+    <associate|eq 18.23.149|<tuple|18.25|1321|InnerProductSpaces.tm>>
+    <associate|eq 18.24.148|<tuple|18.27|1325|InnerProductSpaces.tm>>
+    <associate|eq 18.25.148|<tuple|18.28|1325|InnerProductSpaces.tm>>
+    <associate|eq 18.26.148|<tuple|18.29|1326|InnerProductSpaces.tm>>
+    <associate|eq 18.27.148|<tuple|18.30|1326|InnerProductSpaces.tm>>
+    <associate|eq 18.28.148|<tuple|18.31|1327|InnerProductSpaces.tm>>
+    <associate|eq 18.29.148|<tuple|18.32|1327|InnerProductSpaces.tm>>
+    <associate|eq 18.3.146|<tuple|18.4|1293|InnerProductSpaces.tm>>
+    <associate|eq 18.31.148|<tuple|18.34|1328|InnerProductSpaces.tm>>
+    <associate|eq 18.32.148|<tuple|18.35|1329|InnerProductSpaces.tm>>
+    <associate|eq 18.33.148|<tuple|18.36|1329|InnerProductSpaces.tm>>
+    <associate|eq 18.34.148|<tuple|18.37|1329|InnerProductSpaces.tm>>
+    <associate|eq 18.35.148|<tuple|18.38|1330|InnerProductSpaces.tm>>
+    <associate|eq 18.36.148|<tuple|18.39|1330|InnerProductSpaces.tm>>
+    <associate|eq 18.37.148|<tuple|18.40|1331|InnerProductSpaces.tm>>
+    <associate|eq 18.39.022|<tuple|21.85|1511|Measure.tm>>
+    <associate|eq 18.39.149|<tuple|18.41|1336|InnerProductSpaces.tm>>
+    <associate|eq 18.4.146|<tuple|18.6|1294|InnerProductSpaces.tm>>
+    <associate|eq 18.40.022|<tuple|21.86|1511|Measure.tm>>
+    <associate|eq 18.40.149|<tuple|18.42|1336|InnerProductSpaces.tm>>
+    <associate|eq 18.41.022|<tuple|21.87|1512|Measure.tm>>
+    <associate|eq 18.42.022|<tuple|21.88|1512|Measure.tm>>
+    <associate|eq 18.43.022|<tuple|21.89|1512|Measure.tm>>
+    <associate|eq 18.5.146|<tuple|18.7|1294|InnerProductSpaces.tm>>
+    <associate|eq 18.5.146.2|<tuple|18.5|1294|InnerProductSpaces.tm>>
+    <associate|eq 18.8.020|<tuple|21.35|1496|Measure.tm>>
+    <associate|eq 18.8.146|<tuple|18.8|1298|InnerProductSpaces.tm>>
+    <associate|eq 18.9.020|<tuple|21.36|1496|Measure.tm>>
+    <associate|eq 18.9.146|<tuple|18.9|1303|InnerProductSpaces.tm>>
+    <associate|eq 19.1.150|<tuple|19.1|1340|Exponential.tm>>
+    <associate|eq 19.10.039|<tuple|21.12|1479|Measure.tm>>
+    <associate|eq 19.10.150|<tuple|19.12|1348|Exponential.tm>>
+    <associate|eq 19.11.039|<tuple|21.13|1479|Measure.tm>>
+    <associate|eq 19.11.150|<tuple|19.13|1348|Exponential.tm>>
+    <associate|eq 19.12.150|<tuple|19.14|1348|Exponential.tm>>
+    <associate|eq 19.13.150|<tuple|19.15|1348|Exponential.tm>>
+    <associate|eq 19.16.151|<tuple|19.16|1351|Exponential.tm>>
+    <associate|eq 19.17.151|<tuple|19.17|1351|Exponential.tm>>
+    <associate|eq 19.18.151|<tuple|19.18|1351|Exponential.tm>>
+    <associate|eq 19.19.151|<tuple|19.19|1354|Exponential.tm>>
+    <associate|eq 19.2.150|<tuple|19.2|1340|Exponential.tm>>
+    <associate|eq 19.20.151|<tuple|19.20|1355|Exponential.tm>>
+    <associate|eq 19.21.151|<tuple|19.21|1358|Exponential.tm>>
+    <associate|eq 19.22.151|<tuple|19.22|1359|Exponential.tm>>
+    <associate|eq 19.23.151|<tuple|19.23|1359|Exponential.tm>>
+    <associate|eq 19.24.151|<tuple|19.24|1359|Exponential.tm>>
+    <associate|eq 19.25.151|<tuple|19.25|1359|Exponential.tm>>
+    <associate|eq 19.26.151|<tuple|19.26|1359|Exponential.tm>>
+    <associate|eq 19.27.151|<tuple|19.27|1359|Exponential.tm>>
+    <associate|eq 19.28.151|<tuple|19.28|1359|Exponential.tm>>
+    <associate|eq 19.29.1|<tuple|19.29|1362|Exponential.tm>>
+    <associate|eq 19.29.151|<tuple|19.31|1364|Exponential.tm>>
+    <associate|eq 19.3.150|<tuple|19.3|1342|Exponential.tm>>
+    <associate|eq 19.30.1|<tuple|19.30|1362|Exponential.tm>>
+    <associate|eq 19.30.151|<tuple|19.32|1364|Exponential.tm>>
+    <associate|eq 19.31.151|<tuple|19.33|1364|Exponential.tm>>
+    <associate|eq 19.32.151|<tuple|19.34|1365|Exponential.tm>>
+    <associate|eq 19.33.151|<tuple|19.35|1373|Exponential.tm>>
+    <associate|eq 19.34.151|<tuple|19.36|1373|Exponential.tm>>
+    <associate|eq 19.35.151|<tuple|19.37|1373|Exponential.tm>>
+    <associate|eq 19.36.151|<tuple|19.38|1373|Exponential.tm>>
+    <associate|eq 19.37.152|<tuple|19.39|1374|Exponential.tm>>
+    <associate|eq 19.38.152|<tuple|19.40|1375|Exponential.tm>>
+    <associate|eq 19.39.152|<tuple|19.41|1381|Exponential.tm>>
+    <associate|eq 19.4.150|<tuple|19.4|1346|Exponential.tm>>
+    <associate|eq 19.40.152|<tuple|19.42|1382|Exponential.tm>>
+    <associate|eq 19.41.152|<tuple|19.43|1382|Exponential.tm>>
+    <associate|eq 19.42.152|<tuple|19.44|1382|Exponential.tm>>
+    <associate|eq 19.43.152|<tuple|19.45|1382|Exponential.tm>>
+    <associate|eq 19.44.152|<tuple|19.46|1382|Exponential.tm>>
+    <associate|eq 19.45.152|<tuple|19.47|1382|Exponential.tm>>
+    <associate|eq 19.46\<point\>152|<tuple|19.48|1383|Exponential.tm>>
+    <associate|eq 19.47.152|<tuple|19.49|1384|Exponential.tm>>
+    <associate|eq 19.48.152|<tuple|19.50|1386|Exponential.tm>>
+    <associate|eq 19.49.152|<tuple|19.51|1386|Exponential.tm>>
+    <associate|eq 19.5.150|<tuple|19.5|1346|Exponential.tm>>
+    <associate|eq 19.50.152|<tuple|19.52|1386|Exponential.tm>>
+    <associate|eq 19.51.152|<tuple|19.53|1386|Exponential.tm>>
+    <associate|eq 19.52.153|<tuple|19.54|1391|Exponential.tm>>
+    <associate|eq 19.53.153|<tuple|19.55|1392|Exponential.tm>>
+    <associate|eq 19.6.150|<tuple|19.8|1347|Exponential.tm>>
+    <associate|eq 19.6.151|<tuple|19.6|1346|Exponential.tm>>
+    <associate|eq 19.60.152|<tuple|19.69|1383|Exponential.tm>>
+    <associate|eq 19.7.150|<tuple|19.9|1347|Exponential.tm>>
+    <associate|eq 19.7.151|<tuple|19.7|1346|Exponential.tm>>
+    <associate|eq 19.759.043|<tuple|21.916|1831|Measure.tm>>
+    <associate|eq 19.8.150|<tuple|19.10|1347|Exponential.tm>>
+    <associate|eq 19.9.150|<tuple|19.11|1348|Exponential.tm>>
     <associate|eq 2.1.001|<tuple|2.2|33|Sets.tm>>
     <associate|eq 2.1.001.1|<tuple|2.1|33|Sets.tm>>
     <associate|eq 2.10.001|<tuple|2.10|37|Sets.tm>>
@@ -6118,8 +6176,8 @@
     <associate|eq 2.31.010|<tuple|2.45|71|Sets.tm>>
     <associate|eq 2.31.400|<tuple|2.32|59|Sets.tm>>
     <associate|eq 2.32.004|<tuple|2.49|76|Sets.tm>>
-    <associate|eq 2.34.005|<tuple|2.50|76|Sets.tm>>
-    <associate|eq 2.35.005|<tuple|2.51|76|Sets.tm>>
+    <associate|eq 2.34.005|<tuple|2.50|77|Sets.tm>>
+    <associate|eq 2.35.005|<tuple|2.51|77|Sets.tm>>
     <associate|eq 2.38.006|<tuple|2.52|77|Sets.tm>>
     <associate|eq 2.39.006|<tuple|2.53|77|Sets.tm>>
     <associate|eq 2.40.006|<tuple|2.55|77|Sets.tm>>
@@ -6128,7 +6186,7 @@
     <associate|eq 2.42.006|<tuple|2.57|77|Sets.tm>>
     <associate|eq 2.43.006|<tuple|2.59|78|Sets.tm>>
     <associate|eq 2.44.006|<tuple|2.60|78|Sets.tm>>
-    <associate|eq 2.44.007|<tuple|2.58|77|Sets.tm>>
+    <associate|eq 2.44.007|<tuple|2.58|78|Sets.tm>>
     <associate|eq 2.45.006|<tuple|2.61|78|Sets.tm>>
     <associate|eq 2.48.007|<tuple|2.65|80|Sets.tm>>
     <associate|eq 2.48.008|<tuple|2.62|79|Sets.tm>>
@@ -6138,1301 +6196,1424 @@
     <associate|eq 2.51.007|<tuple|2.72|82|Sets.tm>>
     <associate|eq 2.51.010|<tuple|2.63|79|Sets.tm>>
     <associate|eq 2.57.146|<tuple|2.64|79|Sets.tm>>
-    <associate|eq 2.59.018|<tuple|2.70|81|Sets.tm>>
-    <associate|eq 2.59.022|<tuple|2.68|80|Sets.tm>>
+    <associate|eq 2.59.018|<tuple|2.70|82|Sets.tm>>
+    <associate|eq 2.59.022|<tuple|2.68|81|Sets.tm>>
     <associate|eq 2.6.001|<tuple|2.6|34|Sets.tm>>
-    <associate|eq 2.60.018|<tuple|2.71|81|Sets.tm>>
+    <associate|eq 2.60.018|<tuple|2.71|82|Sets.tm>>
     <associate|eq 2.60.022|<tuple|2.69|81|Sets.tm>>
     <associate|eq 2.7.001|<tuple|2.7|34|Sets.tm>>
     <associate|eq 2.8.001|<tuple|2.8|34|Sets.tm>>
     <associate|eq 2.9.001|<tuple|2.9|34|Sets.tm>>
-    <associate|eq 20.1.155|<tuple|20.1|1415|ExtendedRealNumbers.tm>>
-    <associate|eq 20.10.155|<tuple|20.10|1426|ExtendedRealNumbers.tm>>
-    <associate|eq 20.100.200|<tuple|21.97|1512|Measure.tm>>
-    <associate|eq 20.101.200|<tuple|21.98|1512|Measure.tm>>
-    <associate|eq 20.1010.281|<tuple|21.1024|1859|Measure.tm>>
-    <associate|eq 20.1011.281|<tuple|21.1025|1859|Measure.tm>>
-    <associate|eq 20.1014.281|<tuple|21.1028|1859|Measure.tm>>
-    <associate|eq 20.1015.281|<tuple|21.1029|1859|Measure.tm>>
-    <associate|eq 20.1015.285|<tuple|21.1026|1859|Measure.tm>>
-    <associate|eq 20.1016.281|<tuple|21.1030|1859|Measure.tm>>
-    <associate|eq 20.1017.281|<tuple|21.1031|1859|Measure.tm>>
-    <associate|eq 20.1018.281|<tuple|21.1032|1859|Measure.tm>>
-    <associate|eq 20.1019.281|<tuple|21.1033|1859|Measure.tm>>
-    <associate|eq 20.102.200|<tuple|21.99|1512|Measure.tm>>
-    <associate|eq 20.1020.281|<tuple|21.1034|1860|Measure.tm>>
-    <associate|eq 20.1021.281|<tuple|21.1035|1860|Measure.tm>>
-    <associate|eq 20.1022.281|<tuple|21.1036|1860|Measure.tm>>
-    <associate|eq 20.1023.281|<tuple|21.1037|1860|Measure.tm>>
-    <associate|eq 20.1024.281|<tuple|21.1038|1860|Measure.tm>>
-    <associate|eq 20.1025.281|<tuple|21.1039|1860|Measure.tm>>
-    <associate|eq 20.1026.281|<tuple|21.1040|1861|Measure.tm>>
-    <associate|eq 20.1027.281|<tuple|21.1041|1861|Measure.tm>>
-    <associate|eq 20.1028.281|<tuple|21.1042|1861|Measure.tm>>
-    <associate|eq 20.1029.281|<tuple|21.1043|1861|Measure.tm>>
-    <associate|eq 20.103.200|<tuple|21.100|1512|Measure.tm>>
-    <associate|eq 20.1033.283|<tuple|21.1044|1861|Measure.tm>>
-    <associate|eq 20.1034.284|<tuple|21.1045|1861|Measure.tm>>
-    <associate|eq 20.1035.284|<tuple|21.1046|1861|Measure.tm>>
-    <associate|eq 20.1036.284|<tuple|21.1047|1861|Measure.tm>>
-    <associate|eq 20.1037.284|<tuple|21.1048|1861|Measure.tm>>
-    <associate|eq 20.1038.284|<tuple|21.1049|1861|Measure.tm>>
-    <associate|eq 20.1039.284|<tuple|21.1050|1861|Measure.tm>>
-    <associate|eq 20.104.200|<tuple|21.101|1513|Measure.tm>>
-    <associate|eq 20.1040.284|<tuple|21.1051|1862|Measure.tm>>
-    <associate|eq 20.1041.285|<tuple|21.1052|1862|Measure.tm>>
-    <associate|eq 20.1042.285|<tuple|21.1053|1862|Measure.tm>>
-    <associate|eq 20.105.200|<tuple|21.102|1513|Measure.tm>>
-    <associate|eq 20.106.200|<tuple|21.103|1513|Measure.tm>>
-    <associate|eq 20.107.200|<tuple|21.104|1514|Measure.tm>>
-    <associate|eq 20.108.200|<tuple|21.105|1514|Measure.tm>>
-    <associate|eq 20.109.227|<tuple|21.62|1500|Measure.tm>>
-    <associate|eq 20.11.155|<tuple|20.11|1426|ExtendedRealNumbers.tm>>
-    <associate|eq 20.110.227|<tuple|21.63|1500|Measure.tm>>
-    <associate|eq 20.111.227|<tuple|21.64|1500|Measure.tm>>
-    <associate|eq 20.112.201|<tuple|21.1|1471|Measure.tm>>
-    <associate|eq 20.112.227|<tuple|21.65|1501|Measure.tm>>
-    <associate|eq 20.113.201|<tuple|21.108|1519|Measure.tm>>
-    <associate|eq 20.113.227|<tuple|21.66|1502|Measure.tm>>
-    <associate|eq 20.114.201|<tuple|21.110|1523|Measure.tm>>
-    <associate|eq 20.114.227|<tuple|21.67|1502|Measure.tm>>
-    <associate|eq 20.115.201|<tuple|21.111|1524|Measure.tm>>
-    <associate|eq 20.115.227|<tuple|21.68|1502|Measure.tm>>
-    <associate|eq 20.116.201|<tuple|21.112|1524|Measure.tm>>
-    <associate|eq 20.116.227|<tuple|21.69|1502|Measure.tm>>
-    <associate|eq 20.117.201|<tuple|21.113|1524|Measure.tm>>
-    <associate|eq 20.117.227|<tuple|21.70|1502|Measure.tm>>
-    <associate|eq 20.118.118.201|<tuple|21.114|1524|Measure.tm>>
-    <associate|eq 20.118.227|<tuple|21.71|1502|Measure.tm>>
-    <associate|eq 20.119.201|<tuple|21.115|1524|Measure.tm>>
-    <associate|eq 20.119.227|<tuple|21.72|1502|Measure.tm>>
-    <associate|eq 20.12.155|<tuple|20.12|1426|ExtendedRealNumbers.tm>>
-    <associate|eq 20.120.201|<tuple|21.116|1524|Measure.tm>>
-    <associate|eq 20.120.227|<tuple|21.73|1502|Measure.tm>>
-    <associate|eq 20.121.201|<tuple|21.117|1525|Measure.tm>>
-    <associate|eq 20.121.227|<tuple|21.74|1502|Measure.tm>>
-    <associate|eq 20.122.201|<tuple|21.118|1525|Measure.tm>>
-    <associate|eq 20.122.227|<tuple|21.75|1503|Measure.tm>>
-    <associate|eq 20.123.201|<tuple|21.119|1525|Measure.tm>>
-    <associate|eq 20.123.227|<tuple|21.76|1503|Measure.tm>>
-    <associate|eq 20.124.201|<tuple|21.120|1525|Measure.tm>>
-    <associate|eq 20.124.227|<tuple|21.77|1503|Measure.tm>>
-    <associate|eq 20.125.227|<tuple|21.78|1503|Measure.tm>>
-    <associate|eq 20.126.201.1|<tuple|21.121|1525|Measure.tm>>
-    <associate|eq 20.126.201.2|<tuple|21.122|1525|Measure.tm>>
-    <associate|eq 20.126.227|<tuple|21.79|1503|Measure.tm>>
-    <associate|eq 20.127.201.1|<tuple|21.123|1526|Measure.tm>>
-    <associate|eq 20.127.227|<tuple|21.80|1503|Measure.tm>>
-    <associate|eq 20.128.227|<tuple|21.81|1503|Measure.tm>>
-    <associate|eq 20.129.227|<tuple|21.82|1503|Measure.tm>>
-    <associate|eq 20.13.155|<tuple|20.14|1427|ExtendedRealNumbers.tm>>
-    <associate|eq 20.13.156|<tuple|20.13|1427|ExtendedRealNumbers.tm>>
-    <associate|eq 20.130.227|<tuple|21.83|1503|Measure.tm>>
-    <associate|eq 20.131.202|<tuple|21.124|1526|Measure.tm>>
-    <associate|eq 20.132.202|<tuple|21.125|1526|Measure.tm>>
-    <associate|eq 20.133.202|<tuple|21.140|1535|Measure.tm>>
-    <associate|eq 20.134.202|<tuple|21.141|1535|Measure.tm>>
-    <associate|eq 20.135.202|<tuple|21.142|1535|Measure.tm>>
-    <associate|eq 20.136.202|<tuple|21.143|1535|Measure.tm>>
-    <associate|eq 20.137.202|<tuple|21.144|1535|Measure.tm>>
-    <associate|eq 20.138.202|<tuple|21.145|1535|Measure.tm>>
-    <associate|eq 20.139.202|<tuple|21.146|1535|Measure.tm>>
-    <associate|eq 20.14.155|<tuple|20.15|1428|ExtendedRealNumbers.tm>>
-    <associate|eq 20.140.202|<tuple|21.147|1536|Measure.tm>>
-    <associate|eq 20.140.210.1|<tuple|21.126|1527|Measure.tm>>
-    <associate|eq 20.141.202|<tuple|21.148|1536|Measure.tm>>
-    <associate|eq 20.141.210.2|<tuple|21.127|1527|Measure.tm>>
-    <associate|eq 20.142.202|<tuple|21.149|1536|Measure.tm>>
-    <associate|eq 20.142.210.3|<tuple|21.128|1527|Measure.tm>>
-    <associate|eq 20.143.202|<tuple|21.150|1536|Measure.tm>>
-    <associate|eq 20.144.202|<tuple|21.151|1536|Measure.tm>>
-    <associate|eq 20.145.202|<tuple|21.152|1537|Measure.tm>>
-    <associate|eq 20.146.202|<tuple|21.153|1537|Measure.tm>>
-    <associate|eq 20.147.202|<tuple|21.154|1537|Measure.tm>>
-    <associate|eq 20.148.202|<tuple|21.155|1537|Measure.tm>>
-    <associate|eq 20.149.202|<tuple|21.156|1537|Measure.tm>>
-    <associate|eq 20.150.202|<tuple|21.157|1537|Measure.tm>>
-    <associate|eq 20.151.202|<tuple|21.158|1538|Measure.tm>>
-    <associate|eq 20.152.202|<tuple|21.159|1538|Measure.tm>>
-    <associate|eq 20.152.241|<tuple|21.106|1515|Measure.tm>>
-    <associate|eq 20.153.202|<tuple|21.160|1538|Measure.tm>>
-    <associate|eq 20.153.241|<tuple|21.107|1515|Measure.tm>>
-    <associate|eq 20.154.202|<tuple|21.161|1538|Measure.tm>>
-    <associate|eq 20.155.202|<tuple|21.163|1538|Measure.tm>>
-    <associate|eq 20.156.202|<tuple|21.164|1538|Measure.tm>>
-    <associate|eq 20.157.202|<tuple|21.165|1539|Measure.tm>>
-    <associate|eq 20.158.202|<tuple|21.166|1539|Measure.tm>>
-    <associate|eq 20.159.202|<tuple|21.167|1540|Measure.tm>>
-    <associate|eq 20.16.156|<tuple|20.16|1429|ExtendedRealNumbers.tm>>
-    <associate|eq 20.160.202|<tuple|21.168|1540|Measure.tm>>
-    <associate|eq 20.161.202|<tuple|21.169|1541|Measure.tm>>
-    <associate|eq 20.163\<point\>202|<tuple|21.129|1529|Measure.tm>>
-    <associate|eq 20.164.202|<tuple|21.130|1529|Measure.tm>>
-    <associate|eq 20.165.202|<tuple|21.131|1530|Measure.tm>>
-    <associate|eq 20.165.204|<tuple|21.181|1545|Measure.tm>>
-    <associate|eq 20.166.202|<tuple|21.132|1530|Measure.tm>>
-    <associate|eq 20.167.202|<tuple|21.133|1530|Measure.tm>>
-    <associate|eq 20.168.202|<tuple|21.134|1530|Measure.tm>>
-    <associate|eq 20.169.202|<tuple|21.135|1530|Measure.tm>>
-    <associate|eq 20.17.156|<tuple|20.17|1429|ExtendedRealNumbers.tm>>
-    <associate|eq 20.170.202|<tuple|21.136|1531|Measure.tm>>
-    <associate|eq 20.171.202|<tuple|21.137|1531|Measure.tm>>
-    <associate|eq 20.172.202|<tuple|21.138|1532|Measure.tm>>
-    <associate|eq 20.173.1|<tuple|21.162|1538|Measure.tm>>
-    <associate|eq 20.173.202|<tuple|21.139|1532|Measure.tm>>
-    <associate|eq 20.177.204|<tuple|21.170|1541|Measure.tm>>
-    <associate|eq 20.18.156|<tuple|20.18|1430|ExtendedRealNumbers.tm>>
-    <associate|eq 20.188.217|<tuple|21.171|1542|Measure.tm>>
-    <associate|eq 20.189.217|<tuple|21.172|1542|Measure.tm>>
-    <associate|eq 20.19.156|<tuple|20.19|1432|ExtendedRealNumbers.tm>>
-    <associate|eq 20.190.210|<tuple|21.185|1547|Measure.tm>>
-    <associate|eq 20.190.217|<tuple|21.173|1542|Measure.tm>>
-    <associate|eq 20.191.210|<tuple|21.186|1547|Measure.tm>>
-    <associate|eq 20.191.217|<tuple|21.174|1542|Measure.tm>>
-    <associate|eq 20.191.217.1|<tuple|21.174|1542|Measure.tm>>
-    <associate|eq 20.192.210|<tuple|21.187|1547|Measure.tm>>
-    <associate|eq 20.192.217|<tuple|21.176|1542|Measure.tm>>
-    <associate|eq 20.193.210|<tuple|21.188|1547|Measure.tm>>
-    <associate|eq 20.193.217|<tuple|21.177|1543|Measure.tm>>
-    <associate|eq 20.194.210|<tuple|21.189|1547|Measure.tm>>
-    <associate|eq 20.195.210|<tuple|21.190|1548|Measure.tm>>
-    <associate|eq 20.195.217|<tuple|21.178|1543|Measure.tm>>
-    <associate|eq 20.196.210|<tuple|21.191|1548|Measure.tm>>
-    <associate|eq 20.196.217|<tuple|21.179|1544|Measure.tm>>
-    <associate|eq 20.197.210|<tuple|21.192|1548|Measure.tm>>
-    <associate|eq 20.197.217|<tuple|21.180|1544|Measure.tm>>
-    <associate|eq 20.198.210|<tuple|21.193|1549|Measure.tm>>
-    <associate|eq 20.199.210|<tuple|21.194|1549|Measure.tm>>
-    <associate|eq 20.2.155|<tuple|20.2|1415|ExtendedRealNumbers.tm>>
-    <associate|eq 20.20.156|<tuple|20.20|1432|ExtendedRealNumbers.tm>>
-    <associate|eq 20.200.210|<tuple|21.195|1549|Measure.tm>>
-    <associate|eq 20.201.210|<tuple|21.196|1550|Measure.tm>>
-    <associate|eq 20.202.204|<tuple|21.252|1569|Measure.tm>>
-    <associate|eq 20.202.210|<tuple|21.197|1550|Measure.tm>>
-    <associate|eq 20.203.204|<tuple|21.253|1569|Measure.tm>>
-    <associate|eq 20.203.218|<tuple|21.182|1545|Measure.tm>>
-    <associate|eq 20.204.204|<tuple|21.254|1569|Measure.tm>>
-    <associate|eq 20.204.218|<tuple|21.183|1545|Measure.tm>>
-    <associate|eq 20.205.204|<tuple|21.255|1569|Measure.tm>>
-    <associate|eq 20.205.218|<tuple|21.184|1545|Measure.tm>>
-    <associate|eq 20.206.204|<tuple|21.256|1569|Measure.tm>>
-    <associate|eq 20.206.210|<tuple|21.205|1554|Measure.tm>>
-    <associate|eq 20.206.211|<tuple|21.198|1552|Measure.tm>>
-    <associate|eq 20.207.204|<tuple|21.257|1570|Measure.tm>>
-    <associate|eq 20.207.210|<tuple|21.206|1554|Measure.tm>>
-    <associate|eq 20.207.211|<tuple|21.199|1552|Measure.tm>>
-    <associate|eq 20.208.210|<tuple|21.207|1554|Measure.tm>>
-    <associate|eq 20.208.211|<tuple|21.200|1552|Measure.tm>>
-    <associate|eq 20.209.210|<tuple|21.208|1554|Measure.tm>>
-    <associate|eq 20.209.211|<tuple|21.201|1552|Measure.tm>>
-    <associate|eq 20.21.156|<tuple|20.21|1432|ExtendedRealNumbers.tm>>
-    <associate|eq 20.210.210|<tuple|21.209|1554|Measure.tm>>
-    <associate|eq 20.210.211|<tuple|21.202|1553|Measure.tm>>
-    <associate|eq 20.211.210|<tuple|21.210|1555|Measure.tm>>
-    <associate|eq 20.211.211|<tuple|21.203|1553|Measure.tm>>
-    <associate|eq 20.212.210|<tuple|21.211|1555|Measure.tm>>
-    <associate|eq 20.213.210|<tuple|21.212|1555|Measure.tm>>
-    <associate|eq 20.215.205|<tuple|21.260|1572|Measure.tm>>
-    <associate|eq 20.216.205|<tuple|21.261|1572|Measure.tm>>
-    <associate|eq 20.217.205|<tuple|21.263|1573|Measure.tm>>
-    <associate|eq 20.217.206|<tuple|21.262|1573|Measure.tm>>
-    <associate|eq 20.218.205|<tuple|21.264|1573|Measure.tm>>
-    <associate|eq 20.219.205|<tuple|21.265|1573|Measure.tm>>
-    <associate|eq 20.22.156|<tuple|20.22|1433|ExtendedRealNumbers.tm>>
-    <associate|eq 20.220.205|<tuple|21.266|1573|Measure.tm>>
-    <associate|eq 20.220.212|<tuple|21.214|1555|Measure.tm>>
-    <associate|eq 20.220.212.1|<tuple|21.213|1555|Measure.tm>>
-    <associate|eq 20.221.205|<tuple|21.267|1573|Measure.tm>>
-    <associate|eq 20.221.212|<tuple|21.215|1555|Measure.tm>>
-    <associate|eq 20.222.205|<tuple|21.268|1573|Measure.tm>>
-    <associate|eq 20.222.212|<tuple|21.216|1555|Measure.tm>>
-    <associate|eq 20.223.203|<tuple|21.269|1573|Measure.tm>>
-    <associate|eq 20.223.212|<tuple|21.217|1555|Measure.tm>>
-    <associate|eq 20.224.205|<tuple|21.270|1573|Measure.tm>>
-    <associate|eq 20.225.205|<tuple|21.271|1573|Measure.tm>>
-    <associate|eq 20.225.212|<tuple|21.218|1556|Measure.tm>>
-    <associate|eq 20.225.219|<tuple|21.204|1553|Measure.tm>>
-    <associate|eq 20.226.205|<tuple|21.272|1573|Measure.tm>>
-    <associate|eq 20.226.212|<tuple|21.219|1556|Measure.tm>>
-    <associate|eq 20.227.212|<tuple|21.220|1557|Measure.tm>>
-    <associate|eq 20.228.212|<tuple|21.221|1557|Measure.tm>>
-    <associate|eq 20.229.212|<tuple|21.222|1557|Measure.tm>>
-    <associate|eq 20.23.156|<tuple|20.23|1433|ExtendedRealNumbers.tm>>
-    <associate|eq 20.230.212|<tuple|21.223|1557|Measure.tm>>
-    <associate|eq 20.231.212|<tuple|21.224|1558|Measure.tm>>
-    <associate|eq 20.232.212|<tuple|21.225|1558|Measure.tm>>
-    <associate|eq 20.233.212|<tuple|21.226|1558|Measure.tm>>
-    <associate|eq 20.248.220|<tuple|21.227|1559|Measure.tm>>
-    <associate|eq 20.249.220|<tuple|21.228|1559|Measure.tm>>
-    <associate|eq 20.24\<point\>156|<tuple|20.24|1433|ExtendedRealNumbers.tm>>
-    <associate|eq 20.25.156|<tuple|20.25|1433|ExtendedRealNumbers.tm>>
-    <associate|eq 20.250.220|<tuple|21.229|1560|Measure.tm>>
-    <associate|eq 20.251.220|<tuple|21.230|1560|Measure.tm>>
-    <associate|eq 20.252.220|<tuple|21.231|1560|Measure.tm>>
-    <associate|eq 20.253.220|<tuple|21.232|1561|Measure.tm>>
-    <associate|eq 20.257.216|<tuple|21.236|1563|Measure.tm>>
-    <associate|eq 20.258.216|<tuple|21.237|1563|Measure.tm>>
-    <associate|eq 20.259.216|<tuple|21.238|1564|Measure.tm>>
-    <associate|eq 20.259.220|<tuple|21.233|1562|Measure.tm>>
-    <associate|eq 20.26.156|<tuple|20.26|1435|ExtendedRealNumbers.tm>>
-    <associate|eq 20.260.216|<tuple|21.239|1564|Measure.tm>>
-    <associate|eq 20.260.220|<tuple|21.234|1562|Measure.tm>>
-    <associate|eq 20.261.216|<tuple|21.240|1564|Measure.tm>>
-    <associate|eq 20.261.220|<tuple|21.235|1562|Measure.tm>>
-    <associate|eq 20.262.216|<tuple|21.241|1564|Measure.tm>>
-    <associate|eq 20.263.216|<tuple|21.243|1565|Measure.tm>>
-    <associate|eq 20.264.216|<tuple|21.244|1565|Measure.tm>>
-    <associate|eq 20.265.216|<tuple|21.245|1565|Measure.tm>>
-    <associate|eq 20.266.216|<tuple|21.246|1565|Measure.tm>>
-    <associate|eq 20.267.216|<tuple|21.247|1565|Measure.tm>>
-    <associate|eq 20.268.216|<tuple|21.248|1566|Measure.tm>>
-    <associate|eq 20.269.216|<tuple|21.250|1567|Measure.tm>>
-    <associate|eq 20.27.156|<tuple|20.27|1436|ExtendedRealNumbers.tm>>
-    <associate|eq 20.273.220|<tuple|21.242|1565|Measure.tm>>
-    <associate|eq 20.273.226|<tuple|21.348|1599|Measure.tm>>
-    <associate|eq 20.274.220|<tuple|21.249|1566|Measure.tm>>
-    <associate|eq 20.275.220|<tuple|21.251|1567|Measure.tm>>
-    <associate|eq 20.28.156|<tuple|20.28|1446|ExtendedRealNumbers.tm>>
-    <associate|eq 20.284.221|<tuple|21.258|1571|Measure.tm>>
-    <associate|eq 20.29.156|<tuple|20.29|1446|ExtendedRealNumbers.tm>>
-    <associate|eq 20.290.279|<tuple|21.925|1834|Measure.tm>>
-    <associate|eq 20.294.279|<tuple|21.929|1836|Measure.tm>>
-    <associate|eq 20.295.220|<tuple|21.273|1574|Measure.tm>>
-    <associate|eq 20.296.220|<tuple|21.274|1574|Measure.tm>>
-    <associate|eq 20.297.220|<tuple|21.277|1575|Measure.tm>>
-    <associate|eq 20.298.220|<tuple|21.276|1574|Measure.tm>>
-    <associate|eq 20.299.220|<tuple|21.275|1574|Measure.tm>>
-    <associate|eq 20.3.155|<tuple|20.3|1415|ExtendedRealNumbers.tm>>
-    <associate|eq 20.30.156|<tuple|20.30|1446|ExtendedRealNumbers.tm>>
-    <associate|eq 20.300.220|<tuple|21.278|1575|Measure.tm>>
-    <associate|eq 20.301.221|<tuple|21.277|1574|Measure.tm>>
-    <associate|eq 20.304.221|<tuple|21.285|1580|Measure.tm>>
-    <associate|eq 20.305.221|<tuple|21.286|1580|Measure.tm>>
-    <associate|eq 20.306.221|<tuple|21.287|1580|Measure.tm>>
-    <associate|eq 20.307.221|<tuple|21.288|1580|Measure.tm>>
-    <associate|eq 20.308.221|<tuple|21.289|1580|Measure.tm>>
-    <associate|eq 20.309.221|<tuple|21.290|1580|Measure.tm>>
-    <associate|eq 20.31.156|<tuple|20.31|1446|ExtendedRealNumbers.tm>>
-    <associate|eq 20.310.221|<tuple|21.291|1580|Measure.tm>>
-    <associate|eq 20.311.221|<tuple|21.279|1577|Measure.tm>>
-    <associate|eq 20.312.221|<tuple|21.280|1577|Measure.tm>>
-    <associate|eq 20.313.221|<tuple|21.281|1578|Measure.tm>>
-    <associate|eq 20.314.221|<tuple|21.282|1578|Measure.tm>>
-    <associate|eq 20.315.221|<tuple|21.283|1578|Measure.tm>>
-    <associate|eq 20.316.221|<tuple|21.284|1580|Measure.tm>>
-    <associate|eq 20.317.222|<tuple|21.292|1581|Measure.tm>>
-    <associate|eq 20.318.222|<tuple|21.293|1581|Measure.tm>>
-    <associate|eq 20.319.222|<tuple|21.294|1582|Measure.tm>>
-    <associate|eq 20.32.156|<tuple|20.32|1451|ExtendedRealNumbers.tm>>
-    <associate|eq 20.32.156.1|<tuple|20.33|1451|ExtendedRealNumbers.tm>>
-    <associate|eq 20.320.224|<tuple|21.296|1584|Measure.tm>>
-    <associate|eq 20.320.226|<tuple|21.295|1583|Measure.tm>>
-    <associate|eq 20.321.224|<tuple|21.297|1584|Measure.tm>>
-    <associate|eq 20.322.224|<tuple|21.298|1584|Measure.tm>>
-    <associate|eq 20.323.224|<tuple|21.299|1585|Measure.tm>>
-    <associate|eq 20.325.226|<tuple|21.300|1585|Measure.tm>>
-    <associate|eq 20.327.224|<tuple|21.301|1587|Measure.tm>>
-    <associate|eq 20.328.224|<tuple|21.302|1588|Measure.tm>>
-    <associate|eq 20.329.224|<tuple|21.303|1588|Measure.tm>>
-    <associate|eq 20.330.224|<tuple|21.304|1588|Measure.tm>>
-    <associate|eq 20.331.224|<tuple|21.305|1588|Measure.tm>>
-    <associate|eq 20.332.224|<tuple|21.306|1588|Measure.tm>>
-    <associate|eq 20.333.224|<tuple|21.307|1588|Measure.tm>>
-    <associate|eq 20.334.224|<tuple|21.308|1588|Measure.tm>>
-    <associate|eq 20.335.224|<tuple|21.309|1588|Measure.tm>>
-    <associate|eq 20.336.224|<tuple|21.310|1589|Measure.tm>>
-    <associate|eq 20.337.224|<tuple|21.311|1589|Measure.tm>>
-    <associate|eq 20.338.224|<tuple|21.312|1589|Measure.tm>>
-    <associate|eq 20.34.156|<tuple|20.34|1451|ExtendedRealNumbers.tm>>
-    <associate|eq 20.343.224|<tuple|21.314|1590|Measure.tm>>
-    <associate|eq 20.344.224|<tuple|21.315|1590|Measure.tm>>
-    <associate|eq 20.345.224|<tuple|21.316|1590|Measure.tm>>
-    <associate|eq 20.345.225|<tuple|21.319|1592|Measure.tm>>
-    <associate|eq 20.346.225|<tuple|21.320|1592|Measure.tm>>
-    <associate|eq 20.3463224|<tuple|21.317|1590|Measure.tm>>
-    <associate|eq 20.347.224|<tuple|21.318|1591|Measure.tm>>
-    <associate|eq 20.347.225|<tuple|21.321|1592|Measure.tm>>
-    <associate|eq 20.348.225|<tuple|21.322|1593|Measure.tm>>
-    <associate|eq 20.349.225|<tuple|21.323|1593|Measure.tm>>
-    <associate|eq 20.35.156|<tuple|20.35|1452|ExtendedRealNumbers.tm>>
-    <associate|eq 20.350.225|<tuple|21.324|1593|Measure.tm>>
-    <associate|eq 20.351.225|<tuple|21.325|1593|Measure.tm>>
-    <associate|eq 20.352.225|<tuple|21.326|1593|Measure.tm>>
-    <associate|eq 20.353.225|<tuple|21.327|1593|Measure.tm>>
-    <associate|eq 20.354.225|<tuple|21.328|1593|Measure.tm>>
-    <associate|eq 20.355.225|<tuple|21.329|1593|Measure.tm>>
-    <associate|eq 20.356.225|<tuple|21.330|1593|Measure.tm>>
-    <associate|eq 20.357.225|<tuple|21.331|1593|Measure.tm>>
-    <associate|eq 20.358.225|<tuple|21.332|1593|Measure.tm>>
-    <associate|eq 20.359.225|<tuple|21.333|1593|Measure.tm>>
-    <associate|eq 20.36.156|<tuple|20.36|1452|ExtendedRealNumbers.tm>>
-    <associate|eq 20.360.225|<tuple|21.334|1594|Measure.tm>>
-    <associate|eq 20.361.225|<tuple|21.335|1594|Measure.tm>>
-    <associate|eq 20.361.226|<tuple|21.337|1595|Measure.tm>>
-    <associate|eq 20.362.225|<tuple|21.336|1594|Measure.tm>>
-    <associate|eq 20.362.226|<tuple|21.338|1595|Measure.tm>>
-    <associate|eq 20.363.226|<tuple|21.339|1595|Measure.tm>>
-    <associate|eq 20.364.226|<tuple|21.340|1596|Measure.tm>>
-    <associate|eq 20.365.226|<tuple|21.341|1596|Measure.tm>>
-    <associate|eq 20.366.226|<tuple|21.342|1596|Measure.tm>>
-    <associate|eq 20.367.226|<tuple|21.343|1596|Measure.tm>>
-    <associate|eq 20.369.226|<tuple|21.345|1597|Measure.tm>>
-    <associate|eq 20.37.156|<tuple|20.37|1452|ExtendedRealNumbers.tm>>
-    <associate|eq 20.371.226|<tuple|21.346|1599|Measure.tm>>
-    <associate|eq 20.372.226|<tuple|21.347|1599|Measure.tm>>
-    <associate|eq 20.374.226|<tuple|21.355|1604|Measure.tm>>
-    <associate|eq 20.375.226|<tuple|21.356|1604|Measure.tm>>
-    <associate|eq 20.376.226|<tuple|21.357|1604|Measure.tm>>
-    <associate|eq 20.377.226|<tuple|21.358|1604|Measure.tm>>
-    <associate|eq 20.378.226|<tuple|21.359|1604|Measure.tm>>
-    <associate|eq 20.379.226|<tuple|21.360|1604|Measure.tm>>
-    <associate|eq 20.38.156|<tuple|20.38|1455|ExtendedRealNumbers.tm>>
-    <associate|eq 20.380.226|<tuple|21.361|1604|Measure.tm>>
-    <associate|eq 20.381.226|<tuple|21.362|1605|Measure.tm>>
-    <associate|eq 20.382.226|<tuple|21.363|1605|Measure.tm>>
-    <associate|eq 20.383.226|<tuple|21.364|1605|Measure.tm>>
-    <associate|eq 20.384.226|<tuple|21.365|1605|Measure.tm>>
-    <associate|eq 20.385.226|<tuple|21.366|1605|Measure.tm>>
-    <associate|eq 20.386.226|<tuple|21.367|1605|Measure.tm>>
-    <associate|eq 20.387.226|<tuple|21.368|1605|Measure.tm>>
-    <associate|eq 20.388.226|<tuple|21.369|1605|Measure.tm>>
-    <associate|eq 20.389.226|<tuple|21.370|1606|Measure.tm>>
-    <associate|eq 20.39.156|<tuple|20.40|1457|ExtendedRealNumbers.tm>>
-    <associate|eq 20.39.201|<tuple|20.39|1456|ExtendedRealNumbers.tm>>
-    <associate|eq 20.390.226|<tuple|21.371|1606|Measure.tm>>
-    <associate|eq 20.4.155|<tuple|20.4|1421|ExtendedRealNumbers.tm>>
-    <associate|eq 20.40.156|<tuple|20.41|1458|ExtendedRealNumbers.tm>>
-    <associate|eq 20.41.156|<tuple|20.42|1458|ExtendedRealNumbers.tm>>
-    <associate|eq 20.413.227|<tuple|21.372|1607|Measure.tm>>
-    <associate|eq 20.414.227|<tuple|21.373|1607|Measure.tm>>
-    <associate|eq 20.415.227|<tuple|21.374|1607|Measure.tm>>
-    <associate|eq 20.416.227|<tuple|21.375|1607|Measure.tm>>
-    <associate|eq 20.417.227|<tuple|21.379|1613|Measure.tm>>
-    <associate|eq 20.418.227|<tuple|21.380|1613|Measure.tm>>
-    <associate|eq 20.419.227|<tuple|21.381|1615|Measure.tm>>
-    <associate|eq 20.42.156|<tuple|20.43|1460|ExtendedRealNumbers.tm>>
-    <associate|eq 20.422.228|<tuple|21.383|1617|Measure.tm>>
-    <associate|eq 20.424.228|<tuple|21.384|1619|Measure.tm>>
-    <associate|eq 20.428.228|<tuple|21.390|1623|Measure.tm>>
-    <associate|eq 20.429.228|<tuple|21.391|1623|Measure.tm>>
-    <associate|eq 20.43.156|<tuple|20.44|1461|ExtendedRealNumbers.tm>>
-    <associate|eq 20.430.228|<tuple|21.392|1623|Measure.tm>>
-    <associate|eq 20.431.228|<tuple|21.393|1623|Measure.tm>>
-    <associate|eq 20.432.228|<tuple|21.394|1624|Measure.tm>>
-    <associate|eq 20.433.228|<tuple|21.395|1624|Measure.tm>>
-    <associate|eq 20.434.228|<tuple|21.396|1624|Measure.tm>>
-    <associate|eq 20.435.228|<tuple|21.397|1625|Measure.tm>>
-    <associate|eq 20.44.156|<tuple|20.45|1461|ExtendedRealNumbers.tm>>
-    <associate|eq 20.440.229|<tuple|21.416|1636|Measure.tm>>
-    <associate|eq 20.440.249|<tuple|21.399|1627|Measure.tm>>
-    <associate|eq 20.441.229|<tuple|21.417|1636|Measure.tm>>
-    <associate|eq 20.441.249|<tuple|21.400|1628|Measure.tm>>
-    <associate|eq 20.442.229|<tuple|21.418|1636|Measure.tm>>
-    <associate|eq 20.443.229|<tuple|21.419|1641|Measure.tm>>
-    <associate|eq 20.444.229|<tuple|21.420|1641|Measure.tm>>
-    <associate|eq 20.445.229|<tuple|21.421|1641|Measure.tm>>
-    <associate|eq 20.447.229|<tuple|21.423|1641|Measure.tm>>
-    <associate|eq 20.448.229|<tuple|21.424|1642|Measure.tm>>
-    <associate|eq 20.449.229|<tuple|21.425|1645|Measure.tm>>
-    <associate|eq 20.45.156|<tuple|20.46|1463|ExtendedRealNumbers.tm>>
-    <associate|eq 20.451.229|<tuple|21.427|1645|Measure.tm>>
-    <associate|eq 20.452.229|<tuple|21.428|1645|Measure.tm>>
-    <associate|eq 20.453.229|<tuple|21.429|1645|Measure.tm>>
-    <associate|eq 20.454.229|<tuple|21.430|1645|Measure.tm>>
-    <associate|eq 20.455.229|<tuple|21.431|1645|Measure.tm>>
-    <associate|eq 20.456\<point\>229|<tuple|21.432|1647|Measure.tm>>
-    <associate|eq 20.457.229|<tuple|21.433|1648|Measure.tm>>
-    <associate|eq 20.458.229|<tuple|21.434|1648|Measure.tm>>
-    <associate|eq 20.459.229|<tuple|21.435|1648|Measure.tm>>
-    <associate|eq 20.46.156|<tuple|20.47|1464|ExtendedRealNumbers.tm>>
-    <associate|eq 20.460.229|<tuple|21.436|1648|Measure.tm>>
-    <associate|eq 20.461.229|<tuple|21.437|1648|Measure.tm>>
-    <associate|eq 20.462.229|<tuple|21.438|1648|Measure.tm>>
-    <associate|eq 20.463.229|<tuple|21.439|1650|Measure.tm>>
-    <associate|eq 20.464.229|<tuple|21.440|1650|Measure.tm>>
-    <associate|eq 20.465\<point\>229|<tuple|21.441|1651|Measure.tm>>
-    <associate|eq 20.466.229|<tuple|21.442|1652|Measure.tm>>
-    <associate|eq 20.467.229|<tuple|21.443|1654|Measure.tm>>
-    <associate|eq 20.468.229|<tuple|21.444|1654|Measure.tm>>
-    <associate|eq 20.469.229|<tuple|21.445|1654|Measure.tm>>
-    <associate|eq 20.47.156|<tuple|20.48|1464|ExtendedRealNumbers.tm>>
-    <associate|eq 20.470.229|<tuple|21.446|1654|Measure.tm>>
-    <associate|eq 20.471.229|<tuple|21.447|1654|Measure.tm>>
-    <associate|eq 20.472.229|<tuple|21.449|1655|Measure.tm>>
-    <associate|eq 20.472.231|<tuple|21.448|1655|Measure.tm>>
-    <associate|eq 20.473.229|<tuple|21.450|1655|Measure.tm>>
-    <associate|eq 20.476.229|<tuple|21.451|1655|Measure.tm>>
-    <associate|eq 20.477.229|<tuple|21.452|1655|Measure.tm>>
-    <associate|eq 20.478.229|<tuple|21.453|1655|Measure.tm>>
-    <associate|eq 20.479.229|<tuple|21.454|1656|Measure.tm>>
-    <associate|eq 20.48.156|<tuple|20.49|1465|ExtendedRealNumbers.tm>>
-    <associate|eq 20.480.229|<tuple|21.455|1656|Measure.tm>>
-    <associate|eq 20.481.229|<tuple|21.456|1656|Measure.tm>>
-    <associate|eq 20.482.229|<tuple|21.457|1656|Measure.tm>>
-    <associate|eq 20.482.230|<tuple|21.459|1656|Measure.tm>>
-    <associate|eq 20.483.229|<tuple|21.458|1656|Measure.tm>>
-    <associate|eq 20.484.229|<tuple|21.460|1656|Measure.tm>>
-    <associate|eq 20.484.230|<tuple|21.461|1657|Measure.tm>>
-    <associate|eq 20.485.230|<tuple|21.462|1657|Measure.tm>>
-    <associate|eq 20.487.231|<tuple|21.463|1658|Measure.tm>>
-    <associate|eq 20.488.231|<tuple|21.495|1669|Measure.tm>>
-    <associate|eq 20.489.231|<tuple|21.496|1669|Measure.tm>>
-    <associate|eq 20.49.156|<tuple|20.50|1465|ExtendedRealNumbers.tm>>
-    <associate|eq 20.490.231|<tuple|21.497|1669|Measure.tm>>
-    <associate|eq 20.490.249|<tuple|21.477|1664|Measure.tm>>
-    <associate|eq 20.492.231|<tuple|21.499|1669|Measure.tm>>
-    <associate|eq 20.493.231|<tuple|21.500|1669|Measure.tm>>
-    <associate|eq 20.494.231|<tuple|21.501|1669|Measure.tm>>
-    <associate|eq 20.495.231|<tuple|21.502|1670|Measure.tm>>
-    <associate|eq 20.496.231|<tuple|21.503|1670|Measure.tm>>
-    <associate|eq 20.497.231|<tuple|21.504|1670|Measure.tm>>
-    <associate|eq 20.498.231|<tuple|21.505|1670|Measure.tm>>
-    <associate|eq 20.498.263|<tuple|21.466|1660|Measure.tm>>
-    <associate|eq 20.499.231|<tuple|21.506|1670|Measure.tm>>
-    <associate|eq 20.499.263|<tuple|21.467|1660|Measure.tm>>
-    <associate|eq 20.5.155|<tuple|20.5|1421|ExtendedRealNumbers.tm>>
-    <associate|eq 20.50.156|<tuple|20.51|1465|ExtendedRealNumbers.tm>>
-    <associate|eq 20.500.231|<tuple|21.478|1665|Measure.tm>>
-    <associate|eq 20.500.232|<tuple|21.492|1667|Measure.tm>>
-    <associate|eq 20.501.231|<tuple|21.479|1665|Measure.tm>>
-    <associate|eq 20.501.232|<tuple|21.493|1667|Measure.tm>>
-    <associate|eq 20.502.231|<tuple|21.480|1665|Measure.tm>>
-    <associate|eq 20.502.232|<tuple|21.494|1667|Measure.tm>>
-    <associate|eq 20.503.231|<tuple|21.481|1665|Measure.tm>>
-    <associate|eq 20.503.261|<tuple|21.484|1665|Measure.tm>>
-    <associate|eq 20.504.231|<tuple|21.482|1665|Measure.tm>>
-    <associate|eq 20.504.261|<tuple|21.485|1665|Measure.tm>>
-    <associate|eq 20.504.263|<tuple|21.472|1661|Measure.tm>>
-    <associate|eq 20.505.231|<tuple|21.483|1665|Measure.tm>>
-    <associate|eq 20.506.231|<tuple|21.487|1666|Measure.tm>>
-    <associate|eq 20.506.263|<tuple|21.474|1661|Measure.tm>>
-    <associate|eq 20.507.231|<tuple|21.486|1665|Measure.tm>>
-    <associate|eq 20.508.231|<tuple|21.488|1666|Measure.tm>>
-    <associate|eq 20.509.231|<tuple|21.489|1666|Measure.tm>>
-    <associate|eq 20.51.156|<tuple|20.52|1466|ExtendedRealNumbers.tm>>
-    <associate|eq 20.510.231|<tuple|21.490|1666|Measure.tm>>
-    <associate|eq 20.511.231|<tuple|21.491|1666|Measure.tm>>
-    <associate|eq 20.515.232|<tuple|21.507|1672|Measure.tm>>
-    <associate|eq 20.515.233|<tuple|21.508|1674|Measure.tm>>
-    <associate|eq 20.516.232|<tuple|21.513|1675|Measure.tm>>
-    <associate|eq 20.516.233|<tuple|21.509|1674|Measure.tm>>
-    <associate|eq 20.517.233|<tuple|21.510|1674|Measure.tm>>
-    <associate|eq 20.518.233|<tuple|21.511|1675|Measure.tm>>
-    <associate|eq 20.519.232|<tuple|21.535|1693|Measure.tm>>
-    <associate|eq 20.519.233|<tuple|21.512|1675|Measure.tm>>
-    <associate|eq 20.52.200|<tuple|21.28|1492|Measure.tm>>
-    <associate|eq 20.52.200.1|<tuple|21.21|1486|Measure.tm>>
-    <associate|eq 20.520.232|<tuple|21.536|1693|Measure.tm>>
-    <associate|eq 20.521.232|<tuple|21.537|1693|Measure.tm>>
-    <associate|eq 20.522.232|<tuple|21.538|1693|Measure.tm>>
-    <associate|eq 20.523.232|<tuple|21.539|1693|Measure.tm>>
-    <associate|eq 20.524.232|<tuple|21.547|1695|Measure.tm>>
-    <associate|eq 20.525.232|<tuple|21.551|1696|Measure.tm>>
-    <associate|eq 20.525.232.1|<tuple|21.548|1695|Measure.tm>>
-    <associate|eq 20.526.232|<tuple|21.549|1695|Measure.tm>>
-    <associate|eq 20.527.232|<tuple|21.550|1695|Measure.tm>>
-    <associate|eq 20.529.232|<tuple|21.552|1696|Measure.tm>>
-    <associate|eq 20.53.200|<tuple|21.29|1492|Measure.tm>>
-    <associate|eq 20.53.200.1|<tuple|21.22|1486|Measure.tm>>
-    <associate|eq 20.530.232|<tuple|21.553|1696|Measure.tm>>
-    <associate|eq 20.531.232|<tuple|21.554|1697|Measure.tm>>
-    <associate|eq 20.532.232|<tuple|21.555|1697|Measure.tm>>
-    <associate|eq 20.533.232|<tuple|21.556|1697|Measure.tm>>
-    <associate|eq 20.54.200|<tuple|21.30|1492|Measure.tm>>
-    <associate|eq 20.54.200.1|<tuple|21.23|1487|Measure.tm>>
-    <associate|eq 20.54.202|<tuple|21.2|1472|Measure.tm>>
-    <associate|eq 20.541.234|<tuple|21.659|1741|Measure.tm>>
-    <associate|eq 20.542.234|<tuple|21.660|1741|Measure.tm>>
-    <associate|eq 20.546.234|<tuple|21.577|1706|Measure.tm>>
-    <associate|eq 20.547.234|<tuple|21.578|1706|Measure.tm>>
-    <associate|eq 20.548.234|<tuple|21.579|1707|Measure.tm>>
-    <associate|eq 20.549.240|<tuple|21.581|1708|Measure.tm>>
-    <associate|eq 20.55.200|<tuple|21.31|1493|Measure.tm>>
-    <associate|eq 20.55.200.1|<tuple|21.24|1487|Measure.tm>>
-    <associate|eq 20.55.202|<tuple|21.3|1472|Measure.tm>>
-    <associate|eq 20.550.240|<tuple|21.582|1708|Measure.tm>>
-    <associate|eq 20.550.263|<tuple|21.517|1690|Measure.tm>>
-    <associate|eq 20.551.240|<tuple|21.583|1708|Measure.tm>>
-    <associate|eq 20.551.263|<tuple|21.518|1690|Measure.tm>>
-    <associate|eq 20.552.240|<tuple|21.584|1708|Measure.tm>>
-    <associate|eq 20.552.263|<tuple|21.519|1690|Measure.tm>>
-    <associate|eq 20.553.240|<tuple|21.585|1708|Measure.tm>>
-    <associate|eq 20.553.263|<tuple|21.520|1690|Measure.tm>>
-    <associate|eq 20.554.240|<tuple|21.586|1708|Measure.tm>>
-    <associate|eq 20.554.263|<tuple|21.521|1690|Measure.tm>>
-    <associate|eq 20.555.240|<tuple|21.587|1708|Measure.tm>>
-    <associate|eq 20.555.263|<tuple|21.522|1690|Measure.tm>>
-    <associate|eq 20.556.240|<tuple|21.588|1708|Measure.tm>>
-    <associate|eq 20.556.263|<tuple|21.523|1690|Measure.tm>>
-    <associate|eq 20.557.240|<tuple|21.589|1708|Measure.tm>>
-    <associate|eq 20.557.263|<tuple|21.524|1690|Measure.tm>>
-    <associate|eq 20.558.240|<tuple|21.590|1708|Measure.tm>>
-    <associate|eq 20.558.263|<tuple|21.525|1690|Measure.tm>>
-    <associate|eq 20.559.240|<tuple|21.591|1709|Measure.tm>>
-    <associate|eq 20.56.200|<tuple|21.32|1493|Measure.tm>>
-    <associate|eq 20.56.202|<tuple|21.4|1472|Measure.tm>>
-    <associate|eq 20.560.240|<tuple|21.595|1709|Measure.tm>>
-    <associate|eq 20.561.240|<tuple|21.596|1710|Measure.tm>>
-    <associate|eq 20.562.240|<tuple|21.597|1711|Measure.tm>>
-    <associate|eq 20.563.240|<tuple|21.598|1711|Measure.tm>>
-    <associate|eq 20.564.240|<tuple|21.599|1712|Measure.tm>>
-    <associate|eq 20.565.240|<tuple|21.601|1714|Measure.tm>>
-    <associate|eq 20.566.240|<tuple|21.602|1714|Measure.tm>>
-    <associate|eq 20.567.240|<tuple|21.603|1714|Measure.tm>>
-    <associate|eq 20.57.200|<tuple|21.33|1493|Measure.tm>>
-    <associate|eq 20.57.203|<tuple|21.14|1478|Measure.tm>>
-    <associate|eq 20.57.212|<tuple|21.5|1474|Measure.tm>>
-    <associate|eq 20.58.200|<tuple|21.34|1493|Measure.tm>>
-    <associate|eq 20.58.203|<tuple|21.15|1478|Measure.tm>>
-    <associate|eq 20.58.212|<tuple|21.6|1474|Measure.tm>>
-    <associate|eq 20.59.203|<tuple|21.16|1479|Measure.tm>>
-    <associate|eq 20.59.212|<tuple|21.7|1475|Measure.tm>>
-    <associate|eq 20.590.241|<tuple|21.641|1725|Measure.tm>>
-    <associate|eq 20.591.241|<tuple|21.642|1725|Measure.tm>>
-    <associate|eq 20.592.241|<tuple|21.643|1729|Measure.tm>>
-    <associate|eq 20.594.244|<tuple|21.644|1730|Measure.tm>>
-    <associate|eq 20.595.244|<tuple|21.645|1730|Measure.tm>>
-    <associate|eq 20.596.244|<tuple|21.646|1731|Measure.tm>>
-    <associate|eq 20.597.245|<tuple|21.647|1732|Measure.tm>>
-    <associate|eq 20.598.245|<tuple|21.648|1733|Measure.tm>>
-    <associate|eq 20.598.249|<tuple|21.464|1660|Measure.tm>>
-    <associate|eq 20.599.245|<tuple|21.651|1735|Measure.tm>>
-    <associate|eq 20.599.249|<tuple|21.465|1660|Measure.tm>>
-    <associate|eq 20.6.155|<tuple|20.6|1422|ExtendedRealNumbers.tm>>
-    <associate|eq 20.60.203|<tuple|21.17|1479|Measure.tm>>
-    <associate|eq 20.60.218|<tuple|21.8|1476|Measure.tm>>
-    <associate|eq 20.600.245|<tuple|21.652|1735|Measure.tm>>
-    <associate|eq 20.601.245|<tuple|21.653|1735|Measure.tm>>
-    <associate|eq 20.602.245|<tuple|21.654|1736|Measure.tm>>
-    <associate|eq 20.603.245|<tuple|21.655|1736|Measure.tm>>
-    <associate|eq 20.603.249|<tuple|21.468|1660|Measure.tm>>
-    <associate|eq 20.604.245|<tuple|21.656|1736|Measure.tm>>
-    <associate|eq 20.604.249|<tuple|21.469|1661|Measure.tm>>
-    <associate|eq 20.605.246|<tuple|21.657|1740|Measure.tm>>
-    <associate|eq 20.605.249|<tuple|21.470|1661|Measure.tm>>
-    <associate|eq 20.606.246|<tuple|21.658|1740|Measure.tm>>
-    <associate|eq 20.606.249|<tuple|21.471|1661|Measure.tm>>
-    <associate|eq 20.607.246|<tuple|21.663|1741|Measure.tm>>
-    <associate|eq 20.607.249|<tuple|21.473|1661|Measure.tm>>
-    <associate|eq 20.607.250|<tuple|21.515|1690|Measure.tm>>
-    <associate|eq 20.608.246|<tuple|21.664|1742|Measure.tm>>
-    <associate|eq 20.608.249|<tuple|21.475|1661|Measure.tm>>
-    <associate|eq 20.608.250|<tuple|21.516|1690|Measure.tm>>
-    <associate|eq 20.609.246|<tuple|21.665|1742|Measure.tm>>
-    <associate|eq 20.609.249|<tuple|21.476|1662|Measure.tm>>
-    <associate|eq 20.61.204|<tuple|21.18|1479|Measure.tm>>
-    <associate|eq 20.61.218|<tuple|21.9|1476|Measure.tm>>
-    <associate|eq 20.610.246|<tuple|21.666|1742|Measure.tm>>
-    <associate|eq 20.611.246|<tuple|21.667|1742|Measure.tm>>
-    <associate|eq 20.612.246|<tuple|21.668|1742|Measure.tm>>
-    <associate|eq 20.613.246|<tuple|21.670|1742|Measure.tm>>
-    <associate|eq 20.614.246|<tuple|21.671|1743|Measure.tm>>
-    <associate|eq 20.615.246|<tuple|21.672|1743|Measure.tm>>
-    <associate|eq 20.616.246|<tuple|21.673|1743|Measure.tm>>
-    <associate|eq 20.617.247|<tuple|21.674|1743|Measure.tm>>
-    <associate|eq 20.617.250|<tuple|21.526|1691|Measure.tm>>
-    <associate|eq 20.618.247|<tuple|21.675|1744|Measure.tm>>
-    <associate|eq 20.618.250|<tuple|21.527|1691|Measure.tm>>
-    <associate|eq 20.619.246|<tuple|21.676|1745|Measure.tm>>
-    <associate|eq 20.619.250|<tuple|21.528|1691|Measure.tm>>
-    <associate|eq 20.62.204|<tuple|21.19|1479|Measure.tm>>
-    <associate|eq 20.62.218|<tuple|21.10|1477|Measure.tm>>
-    <associate|eq 20.620.246|<tuple|21.677|1745|Measure.tm>>
-    <associate|eq 20.620.250|<tuple|21.529|1691|Measure.tm>>
-    <associate|eq 20.621.246|<tuple|21.679|1746|Measure.tm>>
-    <associate|eq 20.621.250|<tuple|21.530|1691|Measure.tm>>
-    <associate|eq 20.622.246|<tuple|21.680|1746|Measure.tm>>
-    <associate|eq 20.622.250|<tuple|21.531|1691|Measure.tm>>
-    <associate|eq 20.623.246|<tuple|21.681|1746|Measure.tm>>
-    <associate|eq 20.623.250|<tuple|21.532|1691|Measure.tm>>
-    <associate|eq 20.624.246|<tuple|21.682|1746|Measure.tm>>
-    <associate|eq 20.624.250|<tuple|21.533|1692|Measure.tm>>
-    <associate|eq 20.625.246|<tuple|21.683|1746|Measure.tm>>
-    <associate|eq 20.625.250|<tuple|21.534|1692|Measure.tm>>
-    <associate|eq 20.626.246|<tuple|21.684|1748|Measure.tm>>
-    <associate|eq 20.627.246|<tuple|21.685|1748|Measure.tm>>
-    <associate|eq 20.628.246|<tuple|21.686|1749|Measure.tm>>
-    <associate|eq 20.629.246|<tuple|21.687|1749|Measure.tm>>
-    <associate|eq 20.63.204|<tuple|21.20|1479|Measure.tm>>
-    <associate|eq 20.63.218|<tuple|21.11|1477|Measure.tm>>
-    <associate|eq 20.630.249|<tuple|21.688|1749|Measure.tm>>
-    <associate|eq 20.631.246|<tuple|21.689|1749|Measure.tm>>
-    <associate|eq 20.632.246|<tuple|21.690|1750|Measure.tm>>
-    <associate|eq 20.633.246|<tuple|21.692|1751|Measure.tm>>
-    <associate|eq 20.634.246|<tuple|21.694|1752|Measure.tm>>
-    <associate|eq 20.635.246|<tuple|21.695|1752|Measure.tm>>
-    <associate|eq 20.636.246|<tuple|21.696|1752|Measure.tm>>
-    <associate|eq 20.637.247|<tuple|21.697|1752|Measure.tm>>
-    <associate|eq 20.638.246|<tuple|21.698|1753|Measure.tm>>
-    <associate|eq 20.639.246|<tuple|21.699|1753|Measure.tm>>
-    <associate|eq 20.640.246|<tuple|21.700|1753|Measure.tm>>
-    <associate|eq 20.641.246|<tuple|21.701|1753|Measure.tm>>
-    <associate|eq 20.642.246|<tuple|21.702|1754|Measure.tm>>
-    <associate|eq 20.643.246|<tuple|21.703|1754|Measure.tm>>
-    <associate|eq 20.644.246|<tuple|21.704|1754|Measure.tm>>
-    <associate|eq 20.645.246|<tuple|21.705|1754|Measure.tm>>
-    <associate|eq 20.646.246|<tuple|21.706|1754|Measure.tm>>
-    <associate|eq 20.647.246|<tuple|21.707|1754|Measure.tm>>
-    <associate|eq 20.648\<point\>246|<tuple|21.708|1754|Measure.tm>>
-    <associate|eq 20.649.246|<tuple|21.709|1755|Measure.tm>>
-    <associate|eq 20.660.265|<tuple|21.669|1742|Measure.tm>>
-    <associate|eq 20.669.265|<tuple|21.678|1746|Measure.tm>>
-    <associate|eq 20.678.247|<tuple|21.739|1761|Measure.tm>>
-    <associate|eq 20.679.247|<tuple|21.740|1761|Measure.tm>>
-    <associate|eq 20.680.247|<tuple|21.742|1761|Measure.tm>>
-    <associate|eq 20.680.247.1|<tuple|21.741|1761|Measure.tm>>
-    <associate|eq 20.681.247|<tuple|21.743|1761|Measure.tm>>
-    <associate|eq 20.682.247|<tuple|21.744|1762|Measure.tm>>
-    <associate|eq 20.682.265|<tuple|21.691|1750|Measure.tm>>
-    <associate|eq 20.683.247|<tuple|21.745|1762|Measure.tm>>
-    <associate|eq 20.685.248|<tuple|21.746|1762|Measure.tm>>
-    <associate|eq 20.686.248|<tuple|21.747|1763|Measure.tm>>
-    <associate|eq 20.687.248|<tuple|21.748|1763|Measure.tm>>
-    <associate|eq 20.688.248|<tuple|21.749|1763|Measure.tm>>
-    <associate|eq 20.689.248|<tuple|21.750|1763|Measure.tm>>
-    <associate|eq 20.690.248|<tuple|21.751|1763|Measure.tm>>
-    <associate|eq 20.691.248|<tuple|21.752|1763|Measure.tm>>
-    <associate|eq 20.692.248|<tuple|21.753|1769|Measure.tm>>
-    <associate|eq 20.693.248|<tuple|21.754|1769|Measure.tm>>
-    <associate|eq 20.694.248|<tuple|21.755|1769|Measure.tm>>
-    <associate|eq 20.695.248|<tuple|21.756|1770|Measure.tm>>
-    <associate|eq 20.696.248|<tuple|21.757|1771|Measure.tm>>
-    <associate|eq 20.698.248|<tuple|21.759|1772|Measure.tm>>
-    <associate|eq 20.699.248|<tuple|21.760|1772|Measure.tm>>
-    <associate|eq 20.7.155|<tuple|20.7|1422|ExtendedRealNumbers.tm>>
-    <associate|eq 20.700.248|<tuple|21.761|1772|Measure.tm>>
-    <associate|eq 20.701.248|<tuple|21.762|1773|Measure.tm>>
-    <associate|eq 20.702.248|<tuple|21.763|1773|Measure.tm>>
-    <associate|eq 20.703.248|<tuple|21.764|1773|Measure.tm>>
-    <associate|eq 20.704.248|<tuple|21.765|1774|Measure.tm>>
-    <associate|eq 20.705.248|<tuple|21.766|1775|Measure.tm>>
-    <associate|eq 20.706.248|<tuple|21.767|1775|Measure.tm>>
-    <associate|eq 20.707.248|<tuple|21.768|1775|Measure.tm>>
-    <associate|eq 20.708.248|<tuple|21.769|1775|Measure.tm>>
-    <associate|eq 20.709.248|<tuple|21.770|1775|Measure.tm>>
-    <associate|eq 20.710.248|<tuple|21.771|1776|Measure.tm>>
-    <associate|eq 20.711.248|<tuple|21.772|1776|Measure.tm>>
-    <associate|eq 20.712.248|<tuple|21.773|1776|Measure.tm>>
-    <associate|eq 20.713.248|<tuple|21.774|1776|Measure.tm>>
-    <associate|eq 20.714.248|<tuple|21.775|1776|Measure.tm>>
-    <associate|eq 20.715.248|<tuple|21.776|1776|Measure.tm>>
-    <associate|eq 20.716.248|<tuple|21.777|1777|Measure.tm>>
-    <associate|eq 20.717.248|<tuple|21.778|1778|Measure.tm>>
-    <associate|eq 20.718.248|<tuple|21.779|1778|Measure.tm>>
-    <associate|eq 20.719.248|<tuple|21.780|1778|Measure.tm>>
-    <associate|eq 20.720.248|<tuple|21.781|1778|Measure.tm>>
-    <associate|eq 20.721.248|<tuple|21.782|1781|Measure.tm>>
-    <associate|eq 20.723.248|<tuple|21.786|1782|Measure.tm>>
-    <associate|eq 20.724.148|<tuple|21.787|1782|Measure.tm>>
-    <associate|eq 20.725.248|<tuple|21.788|1782|Measure.tm>>
-    <associate|eq 20.726.248|<tuple|21.789|1782|Measure.tm>>
-    <associate|eq 20.727.248|<tuple|21.790|1782|Measure.tm>>
-    <associate|eq 20.728.248|<tuple|21.791|1782|Measure.tm>>
-    <associate|eq 20.729.248|<tuple|21.792|1783|Measure.tm>>
-    <associate|eq 20.730.248|<tuple|21.793|1784|Measure.tm>>
-    <associate|eq 20.731.248|<tuple|21.794|1784|Measure.tm>>
-    <associate|eq 20.732.248|<tuple|21.795|1784|Measure.tm>>
-    <associate|eq 20.733.248|<tuple|21.796|1784|Measure.tm>>
-    <associate|eq 20.734.248|<tuple|21.797|1784|Measure.tm>>
-    <associate|eq 20.735.248|<tuple|21.798|1785|Measure.tm>>
-    <associate|eq 20.736.248|<tuple|21.799|1785|Measure.tm>>
-    <associate|eq 20.737.248|<tuple|21.800|1785|Measure.tm>>
-    <associate|eq 20.738.248|<tuple|21.801|1785|Measure.tm>>
-    <associate|eq 20.739.248|<tuple|21.802|1785|Measure.tm>>
-    <associate|eq 20.740.248|<tuple|21.803|1785|Measure.tm>>
-    <associate|eq 20.741.248|<tuple|21.804|1785|Measure.tm>>
-    <associate|eq 20.742.248|<tuple|21.805|1785|Measure.tm>>
-    <associate|eq 20.743.248|<tuple|21.806|1786|Measure.tm>>
-    <associate|eq 20.744.248|<tuple|21.807|1786|Measure.tm>>
-    <associate|eq 20.745.248|<tuple|21.808|1787|Measure.tm>>
-    <associate|eq 20.746.248|<tuple|21.809|1787|Measure.tm>>
-    <associate|eq 20.747.248|<tuple|21.810|1787|Measure.tm>>
-    <associate|eq 20.748.248|<tuple|21.811|1787|Measure.tm>>
-    <associate|eq 20.749.248|<tuple|21.812|1787|Measure.tm>>
-    <associate|eq 20.751.248|<tuple|21.814|1788|Measure.tm>>
-    <associate|eq 20.752.248|<tuple|21.815|1788|Measure.tm>>
-    <associate|eq 20.753.248|<tuple|21.816|1788|Measure.tm>>
-    <associate|eq 20.754.248|<tuple|21.817|1788|Measure.tm>>
-    <associate|eq 20.755.243|<tuple|21.818|1788|Measure.tm>>
-    <associate|eq 20.756.248|<tuple|21.819|1788|Measure.tm>>
-    <associate|eq 20.757.248|<tuple|21.820|1790|Measure.tm>>
-    <associate|eq 20.758.248|<tuple|21.821|1790|Measure.tm>>
-    <associate|eq 20.759.248|<tuple|21.822|1790|Measure.tm>>
-    <associate|eq 20.76.200|<tuple|21.50|1497|Measure.tm>>
-    <associate|eq 20.760.248|<tuple|21.823|1790|Measure.tm>>
-    <associate|eq 20.768.248|<tuple|21.824|1793|Measure.tm>>
-    <associate|eq 20.769.248|<tuple|21.825|1793|Measure.tm>>
-    <associate|eq 20.77.200|<tuple|21.51|1497|Measure.tm>>
-    <associate|eq 20.770.248|<tuple|21.826|1794|Measure.tm>>
-    <associate|eq 20.771.248|<tuple|21.827|1796|Measure.tm>>
-    <associate|eq 20.772.248|<tuple|21.828|1796|Measure.tm>>
-    <associate|eq 20.773.248|<tuple|21.829|1796|Measure.tm>>
-    <associate|eq 20.774.248|<tuple|21.830|1797|Measure.tm>>
-    <associate|eq 20.775.248|<tuple|21.831|1797|Measure.tm>>
-    <associate|eq 20.775.265|<tuple|21.783|1782|Measure.tm>>
-    <associate|eq 20.776.248|<tuple|21.832|1797|Measure.tm>>
-    <associate|eq 20.776.265|<tuple|21.784|1782|Measure.tm>>
-    <associate|eq 20.777.248|<tuple|21.833|1797|Measure.tm>>
-    <associate|eq 20.777.265|<tuple|21.785|1782|Measure.tm>>
-    <associate|eq 20.778.248|<tuple|21.834|1798|Measure.tm>>
-    <associate|eq 20.779.248|<tuple|21.835|1799|Measure.tm>>
-    <associate|eq 20.78.200|<tuple|21.52|1498|Measure.tm>>
-    <associate|eq 20.780.248|<tuple|21.836|1800|Measure.tm>>
-    <associate|eq 20.781.248|<tuple|21.837|1801|Measure.tm>>
-    <associate|eq 20.782.248|<tuple|21.838|1801|Measure.tm>>
-    <associate|eq 20.783.248|<tuple|21.839|1801|Measure.tm>>
-    <associate|eq 20.784.248|<tuple|21.840|1801|Measure.tm>>
-    <associate|eq 20.785.248|<tuple|21.841|1801|Measure.tm>>
-    <associate|eq 20.786.248|<tuple|21.842|1801|Measure.tm>>
-    <associate|eq 20.787.248|<tuple|21.843|1802|Measure.tm>>
-    <associate|eq 20.788.248|<tuple|21.844|1803|Measure.tm>>
-    <associate|eq 20.789.248|<tuple|21.845|1803|Measure.tm>>
-    <associate|eq 20.79.200|<tuple|21.53|1498|Measure.tm>>
-    <associate|eq 20.790.248|<tuple|21.846|1803|Measure.tm>>
-    <associate|eq 20.791.231|<tuple|21.498|1669|Measure.tm>>
-    <associate|eq 20.791.248|<tuple|21.847|1803|Measure.tm>>
-    <associate|eq 20.792.248|<tuple|21.848|1803|Measure.tm>>
-    <associate|eq 20.793.248|<tuple|21.849|1804|Measure.tm>>
-    <associate|eq 20.794.248|<tuple|21.850|1804|Measure.tm>>
-    <associate|eq 20.795.248|<tuple|21.851|1804|Measure.tm>>
-    <associate|eq 20.796.248|<tuple|21.852|1804|Measure.tm>>
-    <associate|eq 20.797.248|<tuple|21.853|1805|Measure.tm>>
-    <associate|eq 20.798.248|<tuple|21.854|1805|Measure.tm>>
-    <associate|eq 20.799.248|<tuple|21.855|1805|Measure.tm>>
-    <associate|eq 20.8.155|<tuple|20.8|1424|ExtendedRealNumbers.tm>>
-    <associate|eq 20.80.200|<tuple|21.54|1498|Measure.tm>>
-    <associate|eq 20.800.248|<tuple|21.856|1806|Measure.tm>>
-    <associate|eq 20.801.248|<tuple|21.857|1806|Measure.tm>>
-    <associate|eq 20.802.248|<tuple|21.858|1806|Measure.tm>>
-    <associate|eq 20.803.248|<tuple|21.859|1806|Measure.tm>>
-    <associate|eq 20.804.248|<tuple|21.860|1806|Measure.tm>>
-    <associate|eq 20.805.248|<tuple|21.861|1807|Measure.tm>>
-    <associate|eq 20.806.248|<tuple|21.862|1807|Measure.tm>>
-    <associate|eq 20.807.248|<tuple|21.863|1807|Measure.tm>>
-    <associate|eq 20.808.248|<tuple|21.864|1807|Measure.tm>>
-    <associate|eq 20.81.200|<tuple|21.55|1498|Measure.tm>>
-    <associate|eq 20.810.248|<tuple|21.866|1808|Measure.tm>>
-    <associate|eq 20.811.248|<tuple|21.867|1808|Measure.tm>>
-    <associate|eq 20.813.248|<tuple|21.868|1810|Measure.tm>>
-    <associate|eq 20.814.248|<tuple|21.869|1810|Measure.tm>>
-    <associate|eq 20.815.248|<tuple|21.870|1810|Measure.tm>>
-    <associate|eq 20.816.248|<tuple|21.871|1811|Measure.tm>>
-    <associate|eq 20.817.249|<tuple|21.872|1814|Measure.tm>>
-    <associate|eq 20.818.249|<tuple|21.873|1814|Measure.tm>>
-    <associate|eq 20.819.249|<tuple|21.874|1814|Measure.tm>>
-    <associate|eq 20.82.200|<tuple|21.56|1498|Measure.tm>>
-    <associate|eq 20.820.249|<tuple|21.875|1815|Measure.tm>>
-    <associate|eq 20.821.249|<tuple|21.876|1815|Measure.tm>>
-    <associate|eq 20.822.249|<tuple|21.877|1816|Measure.tm>>
-    <associate|eq 20.83.200|<tuple|21.57|1498|Measure.tm>>
-    <associate|eq 20.84.200|<tuple|21.58|1499|Measure.tm>>
-    <associate|eq 20.85.200|<tuple|21.59|1499|Measure.tm>>
-    <associate|eq 20.86.200|<tuple|21.60|1499|Measure.tm>>
-    <associate|eq 20.87.200|<tuple|21.61|1499|Measure.tm>>
-    <associate|eq 20.870.265|<tuple|21.878|1816|Measure.tm>>
-    <associate|eq 20.871.265|<tuple|21.881|1817|Measure.tm>>
-    <associate|eq 20.871.266|<tuple|21.879|1816|Measure.tm>>
-    <associate|eq 20.872.266|<tuple|21.880|1817|Measure.tm>>
-    <associate|eq 20.874.265|<tuple|21.882|1817|Measure.tm>>
-    <associate|eq 20.875.265|<tuple|21.883|1818|Measure.tm>>
-    <associate|eq 20.876.265|<tuple|21.884|1819|Measure.tm>>
-    <associate|eq 20.877.265|<tuple|21.885|1819|Measure.tm>>
-    <associate|eq 20.879.265|<tuple|21.886|1819|Measure.tm>>
-    <associate|eq 20.880.265|<tuple|21.887|1819|Measure.tm>>
-    <associate|eq 20.880.266|<tuple|21.896|1821|Measure.tm>>
-    <associate|eq 20.881.265|<tuple|21.888|1820|Measure.tm>>
-    <associate|eq 20.882.265|<tuple|21.889|1820|Measure.tm>>
-    <associate|eq 20.884.265|<tuple|21.890|1820|Measure.tm>>
-    <associate|eq 20.885.266|<tuple|21.891|1820|Measure.tm>>
-    <associate|eq 20.886.265|<tuple|21.893|1820|Measure.tm>>
-    <associate|eq 20.886.266|<tuple|21.892|1820|Measure.tm>>
-    <associate|eq 20.888.266|<tuple|21.895|1821|Measure.tm>>
-    <associate|eq 20.888.268|<tuple|21.894|1820|Measure.tm>>
-    <associate|eq 20.890.266|<tuple|21.897|1821|Measure.tm>>
-    <associate|eq 20.891.269|<tuple|21.898|1821|Measure.tm>>
-    <associate|eq 20.892.266|<tuple|21.899|1821|Measure.tm>>
-    <associate|eq 20.893.266|<tuple|21.900|1821|Measure.tm>>
-    <associate|eq 20.894.266|<tuple|21.901|1821|Measure.tm>>
-    <associate|eq 20.896.267|<tuple|21.902|1822|Measure.tm>>
-    <associate|eq 20.897.268|<tuple|21.903|1822|Measure.tm>>
-    <associate|eq 20.898.268|<tuple|21.904|1822|Measure.tm>>
-    <associate|eq 20.9.155|<tuple|20.9|1424|ExtendedRealNumbers.tm>>
-    <associate|eq 20.900.269|<tuple|21.905|1823|Measure.tm>>
-    <associate|eq 20.901.269|<tuple|21.906|1823|Measure.tm>>
-    <associate|eq 20.902.269|<tuple|21.907|1823|Measure.tm>>
-    <associate|eq 20.903.269|<tuple|21.910|1824|Measure.tm>>
-    <associate|eq 20.903.270|<tuple|21.908|1824|Measure.tm>>
-    <associate|eq 20.904.269|<tuple|21.911|1824|Measure.tm>>
-    <associate|eq 20.904.271|<tuple|21.909|1824|Measure.tm>>
-    <associate|eq 20.905.269|<tuple|21.912|1825|Measure.tm>>
-    <associate|eq 20.907.270|<tuple|21.913|1825|Measure.tm>>
-    <associate|eq 20.909.271|<tuple|21.914|1825|Measure.tm>>
-    <associate|eq 20.910.271|<tuple|21.915|1827|Measure.tm>>
-    <associate|eq 20.913.271|<tuple|21.918|1828|Measure.tm>>
-    <associate|eq 20.914.271|<tuple|21.919|1828|Measure.tm>>
-    <associate|eq 20.915.271|<tuple|21.920|1830|Measure.tm>>
-    <associate|eq 20.916.271|<tuple|21.921|1830|Measure.tm>>
-    <associate|eq 20.918.249|<tuple|21.923|1833|Measure.tm>>
-    <associate|eq 20.919.279|<tuple|21.924|1834|Measure.tm>>
-    <associate|eq 20.921.279|<tuple|21.926|1834|Measure.tm>>
-    <associate|eq 20.922.279|<tuple|21.927|1835|Measure.tm>>
-    <associate|eq 20.923.279|<tuple|21.928|1836|Measure.tm>>
-    <associate|eq 20.925.279|<tuple|21.930|1836|Measure.tm>>
-    <associate|eq 20.926.279|<tuple|21.931|1837|Measure.tm>>
-    <associate|eq 20.927.279|<tuple|21.932|1837|Measure.tm>>
-    <associate|eq 20.928.279|<tuple|21.933|1837|Measure.tm>>
-    <associate|eq 20.929.279|<tuple|21.934|1837|Measure.tm>>
-    <associate|eq 20.93.200|<tuple|21.90|1511|Measure.tm>>
-    <associate|eq 20.930.279|<tuple|21.935|1837|Measure.tm>>
-    <associate|eq 20.931.279|<tuple|21.936|1837|Measure.tm>>
-    <associate|eq 20.932.279|<tuple|21.937|1841|Measure.tm>>
-    <associate|eq 20.933.279|<tuple|21.938|1841|Measure.tm>>
-    <associate|eq 20.934.279|<tuple|21.939|1841|Measure.tm>>
-    <associate|eq 20.935.279|<tuple|21.940|1841|Measure.tm>>
-    <associate|eq 20.936.279|<tuple|21.941|1841|Measure.tm>>
-    <associate|eq 20.937.279|<tuple|21.942|1841|Measure.tm>>
-    <associate|eq 20.938.279|<tuple|21.943|1841|Measure.tm>>
-    <associate|eq 20.939.279|<tuple|21.944|1842|Measure.tm>>
-    <associate|eq 20.94.200|<tuple|21.91|1511|Measure.tm>>
-    <associate|eq 20.940.279|<tuple|21.945|1842|Measure.tm>>
-    <associate|eq 20.941.279|<tuple|21.946|1842|Measure.tm>>
-    <associate|eq 20.942.279|<tuple|21.947|1842|Measure.tm>>
-    <associate|eq 20.943.279|<tuple|21.948|1842|Measure.tm>>
-    <associate|eq 20.944.279|<tuple|21.949|1843|Measure.tm>>
-    <associate|eq 20.945.279|<tuple|21.950|1843|Measure.tm>>
-    <associate|eq 20.946.279|<tuple|21.951|1843|Measure.tm>>
-    <associate|eq 20.947.279|<tuple|21.952|1843|Measure.tm>>
-    <associate|eq 20.948.279|<tuple|21.953|1843|Measure.tm>>
-    <associate|eq 20.949.279|<tuple|21.954|1843|Measure.tm>>
-    <associate|eq 20.95.200|<tuple|21.92|1511|Measure.tm>>
-    <associate|eq 20.950.279|<tuple|21.955|1843|Measure.tm>>
-    <associate|eq 20.951.279|<tuple|21.956|1843|Measure.tm>>
-    <associate|eq 20.952.279|<tuple|21.957|1844|Measure.tm>>
-    <associate|eq 20.953.279|<tuple|21.958|1844|Measure.tm>>
-    <associate|eq 20.954.279|<tuple|21.971|1846|Measure.tm>>
-    <associate|eq 20.954.280|<tuple|21.959|1844|Measure.tm>>
-    <associate|eq 20.955.279|<tuple|21.972|1846|Measure.tm>>
-    <associate|eq 20.955.280|<tuple|21.960|1844|Measure.tm>>
-    <associate|eq 20.956.279|<tuple|21.973|1846|Measure.tm>>
-    <associate|eq 20.956.280|<tuple|21.961|1844|Measure.tm>>
-    <associate|eq 20.957.279|<tuple|21.974|1846|Measure.tm>>
-    <associate|eq 20.957.280|<tuple|21.962|1844|Measure.tm>>
-    <associate|eq 20.958.280|<tuple|21.963|1845|Measure.tm>>
-    <associate|eq 20.959.280|<tuple|21.964|1845|Measure.tm>>
-    <associate|eq 20.96.200|<tuple|21.93|1512|Measure.tm>>
-    <associate|eq 20.960.280|<tuple|21.965|1845|Measure.tm>>
-    <associate|eq 20.961.280|<tuple|21.966|1845|Measure.tm>>
-    <associate|eq 20.962.280|<tuple|21.967|1845|Measure.tm>>
-    <associate|eq 20.963.280|<tuple|21.968|1845|Measure.tm>>
-    <associate|eq 20.964.280|<tuple|21.969|1846|Measure.tm>>
-    <associate|eq 20.965.280|<tuple|21.970|1846|Measure.tm>>
-    <associate|eq 20.97.200|<tuple|21.94|1512|Measure.tm>>
-    <associate|eq 20.970.280|<tuple|21.975|1847|Measure.tm>>
-    <associate|eq 20.971.280|<tuple|21.976|1847|Measure.tm>>
-    <associate|eq 20.972.280|<tuple|21.977|1847|Measure.tm>>
-    <associate|eq 20.973.280|<tuple|21.978|1847|Measure.tm>>
-    <associate|eq 20.974.280|<tuple|21.979|1849|Measure.tm>>
-    <associate|eq 20.975.280|<tuple|21.980|1849|Measure.tm>>
-    <associate|eq 20.976.280|<tuple|21.981|1849|Measure.tm>>
-    <associate|eq 20.977.280|<tuple|21.982|1849|Measure.tm>>
-    <associate|eq 20.978.280|<tuple|21.983|1849|Measure.tm>>
-    <associate|eq 20.979.280|<tuple|21.984|1850|Measure.tm>>
-    <associate|eq 20.98.200|<tuple|21.95|1512|Measure.tm>>
-    <associate|eq 20.980.280|<tuple|21.985|1850|Measure.tm>>
-    <associate|eq 20.981.280|<tuple|21.986|1850|Measure.tm>>
-    <associate|eq 20.982.280|<tuple|21.987|1850|Measure.tm>>
-    <associate|eq 20.983.280|<tuple|21.988|1850|Measure.tm>>
-    <associate|eq 20.984.280|<tuple|21.989|1850|Measure.tm>>
-    <associate|eq 20.985.280|<tuple|21.990|1851|Measure.tm>>
-    <associate|eq 20.986.280|<tuple|21.991|1851|Measure.tm>>
-    <associate|eq 20.987.280|<tuple|21.992|1852|Measure.tm>>
-    <associate|eq 20.988.280|<tuple|21.994|1855|Measure.tm>>
-    <associate|eq 20.988.281|<tuple|21.993|1854|Measure.tm>>
-    <associate|eq 20.989.280|<tuple|21.995|1855|Measure.tm>>
-    <associate|eq 20.99.200|<tuple|21.96|1512|Measure.tm>>
-    <associate|eq 20.990.280|<tuple|21.996|1855|Measure.tm>>
-    <associate|eq 20.991.280|<tuple|21.997|1855|Measure.tm>>
-    <associate|eq 20.992.280|<tuple|21.998|1855|Measure.tm>>
-    <associate|eq 20.993.280|<tuple|21.999|1855|Measure.tm>>
-    <associate|eq 20.994.280|<tuple|21.1000|1855|Measure.tm>>
-    <associate|eq 20.995.280|<tuple|21.1001|1855|Measure.tm>>
-    <associate|eq 20.996.280|<tuple|21.1002|1855|Measure.tm>>
-    <associate|eq 20.997.280|<tuple|21.1003|1855|Measure.tm>>
-    <associate|eq 21.1.171|<tuple|22.7|1919|AffineSpaces.tm>>
-    <associate|eq 21.1.172|<tuple|22.1|1916|AffineSpaces.tm>>
-    <associate|eq 21.10.271|<tuple|22.18|1921|AffineSpaces.tm>>
-    <associate|eq 21.1000.285|<tuple|21.1064|1867|Measure.tm>>
-    <associate|eq 21.1001.285|<tuple|21.1065|1867|Measure.tm>>
-    <associate|eq 21.1002.285|<tuple|21.1066|1867|Measure.tm>>
-    <associate|eq 21.1003.285|<tuple|21.1067|1867|Measure.tm>>
-    <associate|eq 21.1004.286|<tuple|21.1068|1871|Measure.tm>>
-    <associate|eq 21.1004.307|<tuple|21.1004|1856|Measure.tm>>
-    <associate|eq 21.1005.286|<tuple|21.1069|1871|Measure.tm>>
-    <associate|eq 21.1005.307|<tuple|21.1005|1856|Measure.tm>>
-    <associate|eq 21.1006.286|<tuple|21.1070|1872|Measure.tm>>
-    <associate|eq 21.1006.307|<tuple|21.1006|1856|Measure.tm>>
-    <associate|eq 21.1007.286|<tuple|21.1071|1872|Measure.tm>>
-    <associate|eq 21.1007.307|<tuple|21.1007|1856|Measure.tm>>
-    <associate|eq 21.1008.286|<tuple|21.1072|1873|Measure.tm>>
-    <associate|eq 21.1008.307|<tuple|21.1008|1856|Measure.tm>>
-    <associate|eq 21.1009.286|<tuple|21.1073|1873|Measure.tm>>
-    <associate|eq 21.1009.307|<tuple|21.1009|1856|Measure.tm>>
-    <associate|eq 21.1010.286|<tuple|21.1074|1873|Measure.tm>>
-    <associate|eq 21.1010.307|<tuple|21.1010|1856|Measure.tm>>
-    <associate|eq 21.1011.286|<tuple|21.1075|1873|Measure.tm>>
-    <associate|eq 21.1011.307|<tuple|21.1013|1856|Measure.tm>>
-    <associate|eq 21.1011.308|<tuple|21.1011|1856|Measure.tm>>
-    <associate|eq 21.1012.286|<tuple|21.1076|1873|Measure.tm>>
-    <associate|eq 21.1012.307|<tuple|21.1014|1857|Measure.tm>>
-    <associate|eq 21.1012.308|<tuple|21.1012|1856|Measure.tm>>
-    <associate|eq 21.1013.286|<tuple|21.1077|1873|Measure.tm>>
-    <associate|eq 21.1013.307|<tuple|21.1015|1857|Measure.tm>>
-    <associate|eq 21.1014.286|<tuple|21.1078|1874|Measure.tm>>
-    <associate|eq 21.1014.307|<tuple|21.1016|1857|Measure.tm>>
-    <associate|eq 21.1015.286|<tuple|21.1079|1874|Measure.tm>>
-    <associate|eq 21.1015.307|<tuple|21.1017|1857|Measure.tm>>
-    <associate|eq 21.1016.286|<tuple|21.1080|1874|Measure.tm>>
-    <associate|eq 21.1016.307|<tuple|21.1018|1857|Measure.tm>>
-    <associate|eq 21.1017.286|<tuple|21.1081|1874|Measure.tm>>
-    <associate|eq 21.1017.307|<tuple|21.1019|1857|Measure.tm>>
-    <associate|eq 21.1018.286|<tuple|21.1082|1875|Measure.tm>>
-    <associate|eq 21.1018.307|<tuple|21.1020|1857|Measure.tm>>
-    <associate|eq 21.1019.286|<tuple|21.1083|1875|Measure.tm>>
-    <associate|eq 21.1020.286|<tuple|21.1084|1875|Measure.tm>>
-    <associate|eq 21.1021.286|<tuple|21.1085|1876|Measure.tm>>
-    <associate|eq 21.1021.308|<tuple|21.1021|1857|Measure.tm>>
-    <associate|eq 21.1022.286|<tuple|21.1086|1876|Measure.tm>>
-    <associate|eq 21.1022.308|<tuple|21.1022|1857|Measure.tm>>
-    <associate|eq 21.1023.286|<tuple|21.1087|1876|Measure.tm>>
-    <associate|eq 21.1023.308|<tuple|21.1023|1857|Measure.tm>>
-    <associate|eq 21.1024.286|<tuple|21.1088|1876|Measure.tm>>
-    <associate|eq 21.1025.286|<tuple|21.1089|1876|Measure.tm>>
-    <associate|eq 21.1026.286|<tuple|21.1090|1877|Measure.tm>>
-    <associate|eq 21.1027.286|<tuple|21.1091|1877|Measure.tm>>
-    <associate|eq 21.1028.286|<tuple|21.1092|1877|Measure.tm>>
-    <associate|eq 21.1029.286|<tuple|21.1093|1877|Measure.tm>>
-    <associate|eq 21.1030.286|<tuple|21.1094|1877|Measure.tm>>
-    <associate|eq 21.1031.286|<tuple|21.1095|1877|Measure.tm>>
-    <associate|eq 21.1032.286|<tuple|21.1096|1880|Measure.tm>>
-    <associate|eq 21.1032.286.1|<tuple|21.25|1491|Measure.tm>>
-    <associate|eq 21.1033.286|<tuple|21.1097|1880|Measure.tm>>
-    <associate|eq 21.1033.286.1|<tuple|21.27|1491|Measure.tm>>
-    <associate|eq 21.1036.287|<tuple|21.1098|1881|Measure.tm>>
-    <associate|eq 21.1037.287|<tuple|21.1099|1881|Measure.tm>>
-    <associate|eq 21.1038.287|<tuple|21.1100|1881|Measure.tm>>
-    <associate|eq 21.1039.287|<tuple|21.1101|1882|Measure.tm>>
-    <associate|eq 21.1040.290|<tuple|21.1102|1882|Measure.tm>>
-    <associate|eq 21.1041.290|<tuple|21.1103|1882|Measure.tm>>
-    <associate|eq 21.1042.290|<tuple|21.1104|1882|Measure.tm>>
-    <associate|eq 21.1043.290|<tuple|21.1105|1883|Measure.tm>>
-    <associate|eq 21.1044.290|<tuple|21.1124|1887|Measure.tm>>
-    <associate|eq 21.1045.290|<tuple|21.1125|1887|Measure.tm>>
-    <associate|eq 21.1045.291|<tuple|21.1107|1884|Measure.tm>>
-    <associate|eq 21.1046.290|<tuple|21.1126|1888|Measure.tm>>
-    <associate|eq 21.1046.291|<tuple|21.1108|1884|Measure.tm>>
-    <associate|eq 21.1047.291|<tuple|21.1109|1884|Measure.tm>>
-    <associate|eq 21.1048.291|<tuple|21.1110|1885|Measure.tm>>
-    <associate|eq 21.1049.291|<tuple|21.1111|1885|Measure.tm>>
-    <associate|eq 21.1050.291|<tuple|21.1112|1885|Measure.tm>>
-    <associate|eq 21.1051.291|<tuple|21.1113|1885|Measure.tm>>
-    <associate|eq 21.1052.291|<tuple|21.1114|1885|Measure.tm>>
-    <associate|eq 21.1054.291|<tuple|21.1116|1886|Measure.tm>>
-    <associate|eq 21.1055.291|<tuple|21.1117|1886|Measure.tm>>
-    <associate|eq 21.1056.291|<tuple|21.1118|1886|Measure.tm>>
-    <associate|eq 21.1057.291|<tuple|21.1119|1886|Measure.tm>>
-    <associate|eq 21.1058.291|<tuple|21.1120|1886|Measure.tm>>
-    <associate|eq 21.1059.291|<tuple|21.1121|1887|Measure.tm>>
-    <associate|eq 21.1060.291|<tuple|21.1122|1887|Measure.tm>>
-    <associate|eq 21.1061.291|<tuple|21.1123|1887|Measure.tm>>
-    <associate|eq 21.1062.308|<tuple|21.1062|1866|Measure.tm>>
-    <associate|eq 21.1065.291|<tuple|21.1127|1888|Measure.tm>>
-    <associate|eq 21.1066.291|<tuple|21.1128|1889|Measure.tm>>
-    <associate|eq 21.1067.291|<tuple|21.1129|1889|Measure.tm>>
-    <associate|eq 21.1068.291|<tuple|21.1130|1890|Measure.tm>>
-    <associate|eq 21.1069.291|<tuple|21.1131|1890|Measure.tm>>
-    <associate|eq 21.1070.291|<tuple|21.1132|1890|Measure.tm>>
-    <associate|eq 21.1071.291|<tuple|21.1133|1890|Measure.tm>>
-    <associate|eq 21.1072.291|<tuple|21.1134|1891|Measure.tm>>
-    <associate|eq 21.1073.291|<tuple|21.1135|1891|Measure.tm>>
-    <associate|eq 21.109.300|<tuple|21.109|1519|Measure.tm>>
-    <associate|eq 21.1136.308|<tuple|21.1136|1892|Measure.tm>>
-    <associate|eq 21.1137.308|<tuple|21.1137|1895|Measure.tm>>
-    <associate|eq 21.1138.308|<tuple|21.1138|1895|Measure.tm>>
-    <associate|eq 21.1139.308|<tuple|21.1139|1895|Measure.tm>>
-    <associate|eq 21.1140.308|<tuple|21.1140|1896|Measure.tm>>
-    <associate|eq 21.1141.309|<tuple|21.1141|1897|Measure.tm>>
-    <associate|eq 21.1142.308|<tuple|21.1142|1897|Measure.tm>>
-    <associate|eq 21.1143.308|<tuple|21.1143|1897|Measure.tm>>
-    <associate|eq 21.1144.308|<tuple|21.1144|1897|Measure.tm>>
-    <associate|eq 21.1145.308|<tuple|21.1145|1897|Measure.tm>>
-    <associate|eq 21.1146.308|<tuple|21.1146|1898|Measure.tm>>
-    <associate|eq 21.1147.308|<tuple|21.1147|1898|Measure.tm>>
-    <associate|eq 21.1148.308|<tuple|21.1148|1898|Measure.tm>>
-    <associate|eq 21.1149.308|<tuple|21.1149|1898|Measure.tm>>
-    <associate|eq 21.1150.308|<tuple|21.1150|1899|Measure.tm>>
-    <associate|eq 21.1151|<tuple|21.1151|1899|Measure.tm>>
-    <associate|eq 21.1152.309|<tuple|21.1152|1899|Measure.tm>>
-    <associate|eq 21.1153.309|<tuple|21.1153|1899|Measure.tm>>
-    <associate|eq 21.1154.309|<tuple|21.1154|1900|Measure.tm>>
-    <associate|eq 21.1155.309|<tuple|21.1155|1900|Measure.tm>>
-    <associate|eq 21.1156.309|<tuple|21.1156|1900|Measure.tm>>
-    <associate|eq 21.1157.309|<tuple|21.1157|1900|Measure.tm>>
-    <associate|eq 21.1158.309|<tuple|21.1158|1901|Measure.tm>>
-    <associate|eq 21.1159.309|<tuple|21.1159|1901|Measure.tm>>
-    <associate|eq 21.1160.309|<tuple|21.1160|1901|Measure.tm>>
-    <associate|eq 21.1161.309|<tuple|21.1161|1902|Measure.tm>>
-    <associate|eq 21.1162.309|<tuple|21.1162|1902|Measure.tm>>
-    <associate|eq 21.11630.309|<tuple|21.1163|1902|Measure.tm>>
-    <associate|eq 21.1164.309|<tuple|21.1164|1903|Measure.tm>>
-    <associate|eq 21.1165.309|<tuple|21.1165|1904|Measure.tm>>
-    <associate|eq 21.1166\<point\>309|<tuple|21.1166|1904|Measure.tm>>
-    <associate|eq 21.1167.309|<tuple|21.1167|1904|Measure.tm>>
-    <associate|eq 21.1168.309|<tuple|21.1168|1904|Measure.tm>>
-    <associate|eq 21.1169.309|<tuple|21.1169|1904|Measure.tm>>
-    <associate|eq 21.1170.309|<tuple|21.1170|1905|Measure.tm>>
-    <associate|eq 21.1171.309|<tuple|21.1171|1905|Measure.tm>>
-    <associate|eq 21.1172.309|<tuple|21.1172|1905|Measure.tm>>
-    <associate|eq 21.1173.309|<tuple|21.1173|1905|Measure.tm>>
-    <associate|eq 21.1174.309|<tuple|21.1174|1905|Measure.tm>>
-    <associate|eq 21.1175.309|<tuple|21.1175|1906|Measure.tm>>
-    <associate|eq 21.1176.309|<tuple|21.1176|1906|Measure.tm>>
-    <associate|eq 21.1177.309|<tuple|21.1177|1908|Measure.tm>>
-    <associate|eq 21.1178.309|<tuple|21.1178|1908|Measure.tm>>
-    <associate|eq 21.1179.309|<tuple|21.1179|1908|Measure.tm>>
-    <associate|eq 21.1180.309|<tuple|21.1180|1909|Measure.tm>>
-    <associate|eq 21.1181.309|<tuple|21.1181|1910|Measure.tm>>
-    <associate|eq 21.160.300|<tuple|21.161|1559|Measure.tm>>
-    <associate|eq 21.17.173|<tuple|22.20|1922|AffineSpaces.tm>>
-    <associate|eq 21.18.273|<tuple|22.21|1922|AffineSpaces.tm>>
-    <associate|eq 21.19.273|<tuple|22.22|1923|AffineSpaces.tm>>
-    <associate|eq 21.2.171|<tuple|22.8|1919|AffineSpaces.tm>>
-    <associate|eq 21.2.172|<tuple|22.2|1916|AffineSpaces.tm>>
-    <associate|eq 21.20.273|<tuple|22.23|1923|AffineSpaces.tm>>
-    <associate|eq 21.21.173|<tuple|22.24|1923|AffineSpaces.tm>>
-    <associate|eq 21.22.273|<tuple|22.25|1924|AffineSpaces.tm>>
-    <associate|eq 21.23.173|<tuple|22.26|1924|AffineSpaces.tm>>
-    <associate|eq 21.24.173|<tuple|22.27|1924|AffineSpaces.tm>>
-    <associate|eq 21.25.173|<tuple|22.28|1924|AffineSpaces.tm>>
-    <associate|eq 21.259.300|<tuple|21.259|1572|Measure.tm>>
-    <associate|eq 21.26.273|<tuple|22.29|1924|AffineSpaces.tm>>
-    <associate|eq 21.26.300|<tuple|21.26|1491|Measure.tm>>
-    <associate|eq 21.27.275|<tuple|22.30|1924|AffineSpaces.tm>>
-    <associate|eq 21.28.273|<tuple|22.34|1925|AffineSpaces.tm>>
-    <associate|eq 21.28.275|<tuple|22.31|1925|AffineSpaces.tm>>
-    <associate|eq 21.29.273|<tuple|22.35|1925|AffineSpaces.tm>>
-    <associate|eq 21.29.274|<tuple|22.36|1926|AffineSpaces.tm>>
-    <associate|eq 21.29.275|<tuple|22.32|1925|AffineSpaces.tm>>
-    <associate|eq 21.3.172|<tuple|22.3|1917|AffineSpaces.tm>>
-    <associate|eq 21.3.271|<tuple|22.9|1919|AffineSpaces.tm>>
-    <associate|eq 21.30.274|<tuple|22.37|1926|AffineSpaces.tm>>
-    <associate|eq 21.30.275|<tuple|22.33|1925|AffineSpaces.tm>>
-    <associate|eq 21.35.275|<tuple|22.38|1926|AffineSpaces.tm>>
-    <associate|eq 21.350.293|<tuple|21.349|1599|Measure.tm>>
-    <associate|eq 21.351.293|<tuple|21.350|1599|Measure.tm>>
-    <associate|eq 21.352.293|<tuple|21.351|1600|Measure.tm>>
-    <associate|eq 21.353.293|<tuple|21.352|1600|Measure.tm>>
-    <associate|eq 21.354.296|<tuple|21.353|1600|Measure.tm>>
-    <associate|eq 21.355.296|<tuple|21.354|1600|Measure.tm>>
-    <associate|eq 21.36.275|<tuple|22.39|1926|AffineSpaces.tm>>
-    <associate|eq 21.37.275|<tuple|22.40|1927|AffineSpaces.tm>>
-    <associate|eq 21.372.300|<tuple|21.376|1608|Measure.tm>>
-    <associate|eq 21.373.300|<tuple|21.377|1608|Measure.tm>>
-    <associate|eq 21.374.300|<tuple|21.378|1609|Measure.tm>>
-    <associate|eq 21.38.275|<tuple|22.41|1927|AffineSpaces.tm>>
-    <associate|eq 21.382.300|<tuple|21.382|1616|Measure.tm>>
-    <associate|eq 21.385.300|<tuple|21.385|1619|Measure.tm>>
-    <associate|eq 21.386.301|<tuple|21.386|1619|Measure.tm>>
-    <associate|eq 21.387.300|<tuple|21.387|1619|Measure.tm>>
-    <associate|eq 21.388.300|<tuple|21.388|1620|Measure.tm>>
-    <associate|eq 21.389.300|<tuple|21.389|1620|Measure.tm>>
-    <associate|eq 21.39.275|<tuple|22.42|1927|AffineSpaces.tm>>
-    <associate|eq 21.398.301|<tuple|21.398|1627|Measure.tm>>
-    <associate|eq 21.4.171|<tuple|22.10|1919|AffineSpaces.tm>>
-    <associate|eq 21.4.272|<tuple|22.4|1917|AffineSpaces.tm>>
-    <associate|eq 21.40.275|<tuple|22.43|1927|AffineSpaces.tm>>
-    <associate|eq 21.401.301|<tuple|21.401|1628|Measure.tm>>
-    <associate|eq 21.402.301|<tuple|21.402|1629|Measure.tm>>
-    <associate|eq 21.403.301|<tuple|21.403|1629|Measure.tm>>
-    <associate|eq 21.404.301|<tuple|21.404|1629|Measure.tm>>
-    <associate|eq 21.405.301|<tuple|21.405|1629|Measure.tm>>
-    <associate|eq 21.406.301|<tuple|21.406|1630|Measure.tm>>
-    <associate|eq 21.407.301|<tuple|21.407|1630|Measure.tm>>
-    <associate|eq 21.408.301|<tuple|21.408|1630|Measure.tm>>
-    <associate|eq 21.409.301|<tuple|21.409|1630|Measure.tm>>
-    <associate|eq 21.41.275|<tuple|22.44|1927|AffineSpaces.tm>>
-    <associate|eq 21.412.301|<tuple|21.412|1634|Measure.tm>>
-    <associate|eq 21.413.301|<tuple|21.413|1634|Measure.tm>>
-    <associate|eq 21.414.301|<tuple|21.414|1634|Measure.tm>>
-    <associate|eq 21.415.301|<tuple|21.415|1634|Measure.tm>>
-    <associate|eq 21.42.275|<tuple|22.45|1928|AffineSpaces.tm>>
-    <associate|eq 21.422.301|<tuple|21.422|1641|Measure.tm>>
-    <associate|eq 21.43.275|<tuple|22.46|1928|AffineSpaces.tm>>
-    <associate|eq 21.44.275|<tuple|22.47|1928|AffineSpaces.tm>>
-    <associate|eq 21.45.275|<tuple|22.48|1928|AffineSpaces.tm>>
-    <associate|eq 21.46.275|<tuple|22.49|1928|AffineSpaces.tm>>
-    <associate|eq 21.47.275|<tuple|22.50|1928|AffineSpaces.tm>>
-    <associate|eq 21.48.275|<tuple|22.51|1928|AffineSpaces.tm>>
-    <associate|eq 21.49.275|<tuple|22.52|1929|AffineSpaces.tm>>
-    <associate|eq 21.5.171|<tuple|22.11|1919|AffineSpaces.tm>>
-    <associate|eq 21.5.272|<tuple|22.5|1917|AffineSpaces.tm>>
-    <associate|eq 21.514.301|<tuple|21.514|1686|Measure.tm>>
-    <associate|eq 21.540.301|<tuple|21.540|1694|Measure.tm>>
-    <associate|eq 21.541.301|<tuple|21.541|1694|Measure.tm>>
-    <associate|eq 21.542.301|<tuple|21.542|1694|Measure.tm>>
-    <associate|eq 21.543.301|<tuple|21.543|1694|Measure.tm>>
-    <associate|eq 21.544.301|<tuple|21.544|1695|Measure.tm>>
-    <associate|eq 21.545.301|<tuple|21.545|1695|Measure.tm>>
-    <associate|eq 21.546.301|<tuple|21.546|1695|Measure.tm>>
-    <associate|eq 21.557.301|<tuple|21.557|1697|Measure.tm>>
-    <associate|eq 21.558.301|<tuple|21.558|1698|Measure.tm>>
-    <associate|eq 21.559.301|<tuple|21.559|1698|Measure.tm>>
-    <associate|eq 21.560.301|<tuple|21.560|1698|Measure.tm>>
-    <associate|eq 21.561.301|<tuple|21.561|1698|Measure.tm>>
-    <associate|eq 21.562.301|<tuple|21.562|1698|Measure.tm>>
-    <associate|eq 21.563.301|<tuple|21.563|1698|Measure.tm>>
-    <associate|eq 21.564.301|<tuple|21.564|1698|Measure.tm>>
-    <associate|eq 21.565.301|<tuple|21.565|1699|Measure.tm>>
-    <associate|eq 21.566.301|<tuple|21.566|1699|Measure.tm>>
-    <associate|eq 21.567.301|<tuple|21.567|1699|Measure.tm>>
-    <associate|eq 21.568.301|<tuple|21.568|1699|Measure.tm>>
-    <associate|eq 21.569.301|<tuple|21.569|1699|Measure.tm>>
-    <associate|eq 21.570.301|<tuple|21.570|1701|Measure.tm>>
-    <associate|eq 21.571.301|<tuple|21.571|1701|Measure.tm>>
-    <associate|eq 21.572.301|<tuple|21.572|1702|Measure.tm>>
-    <associate|eq 21.573.301|<tuple|21.573|1703|Measure.tm>>
-    <associate|eq 21.574.301|<tuple|21.574|1705|Measure.tm>>
-    <associate|eq 21.575.301|<tuple|21.575|1705|Measure.tm>>
-    <associate|eq 21.576.301|<tuple|21.576|1705|Measure.tm>>
-    <associate|eq 21.580.302|<tuple|21.580|1708|Measure.tm>>
-    <associate|eq 21.591.301|<tuple|21.592|1709|Measure.tm>>
-    <associate|eq 21.592.301|<tuple|21.593|1709|Measure.tm>>
-    <associate|eq 21.593.301|<tuple|21.594|1709|Measure.tm>>
-    <associate|eq 21.6.171|<tuple|22.12|1920|AffineSpaces.tm>>
-    <associate|eq 21.6.172|<tuple|22.6|1917|AffineSpaces.tm>>
-    <associate|eq 21.600.302|<tuple|21.600|1712|Measure.tm>>
-    <associate|eq 21.604.302|<tuple|21.604|1715|Measure.tm>>
-    <associate|eq 21.605.302|<tuple|21.605|1715|Measure.tm>>
-    <associate|eq 21.606.302|<tuple|21.606|1715|Measure.tm>>
-    <associate|eq 21.607.302|<tuple|21.607|1715|Measure.tm>>
-    <associate|eq 21.608.302|<tuple|21.608|1715|Measure.tm>>
-    <associate|eq 21.609.302|<tuple|21.609|1715|Measure.tm>>
-    <associate|eq 21.610.302|<tuple|21.610|1715|Measure.tm>>
-    <associate|eq 21.611.302|<tuple|21.611|1716|Measure.tm>>
-    <associate|eq 21.612.302|<tuple|21.612|1716|Measure.tm>>
-    <associate|eq 21.613.302|<tuple|21.613|1716|Measure.tm>>
-    <associate|eq 21.614.32|<tuple|21.614|1716|Measure.tm>>
-    <associate|eq 21.615.302|<tuple|21.615|1716|Measure.tm>>
-    <associate|eq 21.616.302|<tuple|21.616|1716|Measure.tm>>
-    <associate|eq 21.617.203|<tuple|21.617|1716|Measure.tm>>
-    <associate|eq 21.618.302|<tuple|21.618|1716|Measure.tm>>
-    <associate|eq 21.619.302|<tuple|21.619|1717|Measure.tm>>
-    <associate|eq 21.620.302|<tuple|21.620|1717|Measure.tm>>
-    <associate|eq 21.621.302|<tuple|21.621|1717|Measure.tm>>
-    <associate|eq 21.622.302|<tuple|21.622|1717|Measure.tm>>
-    <associate|eq 21.623.302|<tuple|21.623|1717|Measure.tm>>
-    <associate|eq 21.624.302|<tuple|21.624|1717|Measure.tm>>
-    <associate|eq 21.625.302|<tuple|21.625|1717|Measure.tm>>
-    <associate|eq 21.626.302|<tuple|21.626|1717|Measure.tm>>
-    <associate|eq 21.627.302|<tuple|21.627|1717|Measure.tm>>
-    <associate|eq 21.628.302|<tuple|21.628|1718|Measure.tm>>
-    <associate|eq 21.629.302|<tuple|21.629|1718|Measure.tm>>
-    <associate|eq 21.630.302|<tuple|21.630|1720|Measure.tm>>
-    <associate|eq 21.631.302|<tuple|21.632|1720|Measure.tm>>
-    <associate|eq 21.631.303|<tuple|21.631|1720|Measure.tm>>
-    <associate|eq 21.632.302|<tuple|21.633|1720|Measure.tm>>
-    <associate|eq 21.633.302|<tuple|21.634|1720|Measure.tm>>
-    <associate|eq 21.634.302|<tuple|21.635|1720|Measure.tm>>
-    <associate|eq 21.635.302|<tuple|21.636|1720|Measure.tm>>
-    <associate|eq 21.636.302|<tuple|21.637|1720|Measure.tm>>
-    <associate|eq 21.638.303|<tuple|21.638|1721|Measure.tm>>
-    <associate|eq 21.639.303|<tuple|21.639|1721|Measure.tm>>
-    <associate|eq 21.640.303|<tuple|21.640|1724|Measure.tm>>
-    <associate|eq 21.649.303|<tuple|21.649|1733|Measure.tm>>
-    <associate|eq 21.650.303|<tuple|21.650|1734|Measure.tm>>
-    <associate|eq 21.661.303|<tuple|21.661|1741|Measure.tm>>
-    <associate|eq 21.662.303|<tuple|21.662|1741|Measure.tm>>
-    <associate|eq 21.693.303|<tuple|21.693|1752|Measure.tm>>
-    <associate|eq 21.7.171|<tuple|22.13|1920|AffineSpaces.tm>>
-    <associate|eq 21.712.307|<tuple|21.712|1755|Measure.tm>>
-    <associate|eq 21.713.304|<tuple|21.710|1755|Measure.tm>>
-    <associate|eq 21.714.304|<tuple|21.711|1755|Measure.tm>>
-    <associate|eq 21.715.304|<tuple|21.713|1755|Measure.tm>>
-    <associate|eq 21.716.304|<tuple|21.714|1756|Measure.tm>>
-    <associate|eq 21.717.304|<tuple|21.715|1756|Measure.tm>>
-    <associate|eq 21.718.304|<tuple|21.716|1756|Measure.tm>>
-    <associate|eq 21.719.305|<tuple|21.717|1756|Measure.tm>>
-    <associate|eq 21.720.304|<tuple|21.718|1756|Measure.tm>>
-    <associate|eq 21.721.304|<tuple|21.719|1756|Measure.tm>>
-    <associate|eq 21.722.304|<tuple|21.720|1756|Measure.tm>>
-    <associate|eq 21.723.304|<tuple|21.721|1757|Measure.tm>>
-    <associate|eq 21.724.304|<tuple|21.722|1757|Measure.tm>>
-    <associate|eq 21.725.304|<tuple|21.723|1757|Measure.tm>>
-    <associate|eq 21.726.304|<tuple|21.724|1757|Measure.tm>>
-    <associate|eq 21.727.304|<tuple|21.726|1757|Measure.tm>>
-    <associate|eq 21.727.306|<tuple|21.725|1757|Measure.tm>>
-    <associate|eq 21.728.304|<tuple|21.727|1757|Measure.tm>>
-    <associate|eq 21.729.304|<tuple|21.729|1758|Measure.tm>>
-    <associate|eq 21.729.305|<tuple|21.728|1757|Measure.tm>>
-    <associate|eq 21.730.304|<tuple|21.730|1758|Measure.tm>>
-    <associate|eq 21.731.304|<tuple|21.731|1758|Measure.tm>>
-    <associate|eq 21.732.304|<tuple|21.732|1758|Measure.tm>>
-    <associate|eq 21.733.304.1|<tuple|21.733|1758|Measure.tm>>
-    <associate|eq 21.734.304|<tuple|21.734|1759|Measure.tm>>
-    <associate|eq 21.737.306|<tuple|21.735|1759|Measure.tm>>
-    <associate|eq 21.738.306|<tuple|21.736|1759|Measure.tm>>
-    <associate|eq 21.739.306|<tuple|21.737|1759|Measure.tm>>
-    <associate|eq 21.740.306|<tuple|21.738|1760|Measure.tm>>
-    <associate|eq 21.8.271|<tuple|22.15|1920|AffineSpaces.tm>>
-    <associate|eq 21.84.300|<tuple|21.84|1506|Measure.tm>>
-    <associate|eq 21.9.271|<tuple|22.16|1921|AffineSpaces.tm>>
-    <associate|eq 21.991.285|<tuple|21.1054|1864|Measure.tm>>
-    <associate|eq 21.992.285|<tuple|21.1055|1865|Measure.tm>>
-    <associate|eq 21.992.285.1|<tuple|21.1055|1864|Measure.tm>>
-    <associate|eq 21.993.285|<tuple|21.1056|1865|Measure.tm>>
-    <associate|eq 21.994.285|<tuple|21.1057|1865|Measure.tm>>
-    <associate|eq 21.995.285|<tuple|21.1058|1865|Measure.tm>>
-    <associate|eq 21.996.285|<tuple|21.1059|1865|Measure.tm>>
-    <associate|eq 21.997.285|<tuple|21.1060|1865|Measure.tm>>
-    <associate|eq 21.998.285|<tuple|21.1061|1866|Measure.tm>>
-    <associate|eq 21.999.285|<tuple|21.1063|1866|Measure.tm>>
-    <associate|eq 22.14.1|<tuple|22.14|1920|AffineSpaces.tm>>
-    <associate|eq 22.17.1|<tuple|22.17|1921|AffineSpaces.tm>>
-    <associate|eq 22.19.1|<tuple|22.19|1921|AffineSpaces.tm>>
-    <associate|eq 23.1.1|<tuple|23.8|1937|Manifold.tm>>
-    <associate|eq 23.1.1000|<tuple|23.1|1932|Manifold.tm>>
-    <associate|eq 23.1.3|<tuple|23.4|1934|Manifold.tm>>
-    <associate|eq 23.1.4|<tuple|23.3|1934|Manifold.tm>>
-    <associate|eq 23.13.1000|<tuple|23.13|1937|Manifold.tm>>
-    <associate|eq 23.13.3|<tuple|23.24|1942|Manifold.tm>>
-    <associate|eq 23.14.3|<tuple|23.25|1942|Manifold.tm>>
-    <associate|eq 23.147.18|<tuple|16.13|943|Differentiation.tm>>
-    <associate|eq 23.148.18|<tuple|16.14|943|Differentiation.tm>>
-    <associate|eq 23.149.18|<tuple|16.15|944|Differentiation.tm>>
-    <associate|eq 23.15.1000|<tuple|23.15|1938|Manifold.tm>>
-    <associate|eq 23.150.18|<tuple|16.16|944|Differentiation.tm>>
-    <associate|eq 23.16.1000|<tuple|23.16|1938|Manifold.tm>>
-    <associate|eq 23.2.1|<tuple|23.10|1937|Manifold.tm>>
-    <associate|eq 23.2.1000|<tuple|23.2|1932|Manifold.tm>>
-    <associate|eq 23.2.3|<tuple|23.5|1934|Manifold.tm>>
-    <associate|eq 23.3.1|<tuple|23.11|1937|Manifold.tm>>
-    <associate|eq 23.3.3|<tuple|23.6|1934|Manifold.tm>>
-    <associate|eq 23.4.1|<tuple|23.12|1937|Manifold.tm>>
-    <associate|eq 23.5.1|<tuple|23.14|1938|Manifold.tm>>
-    <associate|eq 23.6.1|<tuple|23.18|1939|Manifold.tm>>
-    <associate|eq 23.6.3|<tuple|23.17|1938|Manifold.tm>>
-    <associate|eq 23.7.1|<tuple|23.21|1940|Manifold.tm>>
-    <associate|eq 23.7.1000|<tuple|23.7|1936|Manifold.tm>>
-    <associate|eq 23.7.2|<tuple|23.19|1940|Manifold.tm>>
-    <associate|eq 23.8.1|<tuple|23.22|1940|Manifold.tm>>
-    <associate|eq 23.8.2|<tuple|23.20|1940|Manifold.tm>>
-    <associate|eq 23.9.1|<tuple|23.23|1941|Manifold.tm>>
-    <associate|eq 23.9.1000|<tuple|23.9|1937|Manifold.tm>>
+    <associate|eq 20.1.155|<tuple|20.1|1417|ExtendedRealNumbers.tm>>
+    <associate|eq 20.10.155|<tuple|20.10|1428|ExtendedRealNumbers.tm>>
+    <associate|eq 20.100.200|<tuple|21.97|1514|Measure.tm>>
+    <associate|eq 20.101.200|<tuple|21.98|1514|Measure.tm>>
+    <associate|eq 20.1010.281|<tuple|21.1024|1863|Measure.tm>>
+    <associate|eq 20.1011.281|<tuple|21.1025|1863|Measure.tm>>
+    <associate|eq 20.1014.281|<tuple|21.1028|1863|Measure.tm>>
+    <associate|eq 20.1015.281|<tuple|21.1029|1863|Measure.tm>>
+    <associate|eq 20.1015.285|<tuple|21.1026|1863|Measure.tm>>
+    <associate|eq 20.1016.281|<tuple|21.1030|1863|Measure.tm>>
+    <associate|eq 20.1017.281|<tuple|21.1031|1863|Measure.tm>>
+    <associate|eq 20.1018.281|<tuple|21.1032|1863|Measure.tm>>
+    <associate|eq 20.1019.281|<tuple|21.1033|1863|Measure.tm>>
+    <associate|eq 20.102.200|<tuple|21.99|1514|Measure.tm>>
+    <associate|eq 20.1020.281|<tuple|21.1034|1863|Measure.tm>>
+    <associate|eq 20.1021.281|<tuple|21.1035|1863|Measure.tm>>
+    <associate|eq 20.1022.281|<tuple|21.1036|1863|Measure.tm>>
+    <associate|eq 20.1023.281|<tuple|21.1037|1863|Measure.tm>>
+    <associate|eq 20.1024.281|<tuple|21.1038|1864|Measure.tm>>
+    <associate|eq 20.1025.281|<tuple|21.1039|1864|Measure.tm>>
+    <associate|eq 20.1026.281|<tuple|21.1040|1865|Measure.tm>>
+    <associate|eq 20.1027.281|<tuple|21.1041|1865|Measure.tm>>
+    <associate|eq 20.1028.281|<tuple|21.1042|1865|Measure.tm>>
+    <associate|eq 20.1029.281|<tuple|21.1043|1865|Measure.tm>>
+    <associate|eq 20.103.200|<tuple|21.100|1514|Measure.tm>>
+    <associate|eq 20.1033.283|<tuple|21.1044|1865|Measure.tm>>
+    <associate|eq 20.1034.284|<tuple|21.1045|1865|Measure.tm>>
+    <associate|eq 20.1035.284|<tuple|21.1046|1865|Measure.tm>>
+    <associate|eq 20.1036.284|<tuple|21.1047|1865|Measure.tm>>
+    <associate|eq 20.1037.284|<tuple|21.1048|1865|Measure.tm>>
+    <associate|eq 20.1038.284|<tuple|21.1049|1865|Measure.tm>>
+    <associate|eq 20.1039.284|<tuple|21.1050|1865|Measure.tm>>
+    <associate|eq 20.104.200|<tuple|21.101|1515|Measure.tm>>
+    <associate|eq 20.1040.284|<tuple|21.1051|1866|Measure.tm>>
+    <associate|eq 20.1041.285|<tuple|21.1052|1866|Measure.tm>>
+    <associate|eq 20.1042.285|<tuple|21.1053|1866|Measure.tm>>
+    <associate|eq 20.105.200|<tuple|21.102|1515|Measure.tm>>
+    <associate|eq 20.106.200|<tuple|21.103|1515|Measure.tm>>
+    <associate|eq 20.107.200|<tuple|21.104|1516|Measure.tm>>
+    <associate|eq 20.108.200|<tuple|21.105|1516|Measure.tm>>
+    <associate|eq 20.109.227|<tuple|21.62|1502|Measure.tm>>
+    <associate|eq 20.11.155|<tuple|20.11|1428|ExtendedRealNumbers.tm>>
+    <associate|eq 20.110.227|<tuple|21.63|1502|Measure.tm>>
+    <associate|eq 20.111.227|<tuple|21.64|1502|Measure.tm>>
+    <associate|eq 20.112.201|<tuple|21.1|1473|Measure.tm>>
+    <associate|eq 20.112.227|<tuple|21.65|1503|Measure.tm>>
+    <associate|eq 20.113.201|<tuple|21.108|1521|Measure.tm>>
+    <associate|eq 20.113.227|<tuple|21.66|1504|Measure.tm>>
+    <associate|eq 20.114.201|<tuple|21.110|1525|Measure.tm>>
+    <associate|eq 20.114.227|<tuple|21.67|1504|Measure.tm>>
+    <associate|eq 20.115.201|<tuple|21.111|1526|Measure.tm>>
+    <associate|eq 20.115.227|<tuple|21.68|1504|Measure.tm>>
+    <associate|eq 20.116.201|<tuple|21.112|1526|Measure.tm>>
+    <associate|eq 20.116.227|<tuple|21.69|1504|Measure.tm>>
+    <associate|eq 20.117.201|<tuple|21.113|1526|Measure.tm>>
+    <associate|eq 20.117.227|<tuple|21.70|1504|Measure.tm>>
+    <associate|eq 20.118.118.201|<tuple|21.114|1526|Measure.tm>>
+    <associate|eq 20.118.227|<tuple|21.71|1504|Measure.tm>>
+    <associate|eq 20.119.201|<tuple|21.115|1526|Measure.tm>>
+    <associate|eq 20.119.227|<tuple|21.72|1504|Measure.tm>>
+    <associate|eq 20.12.155|<tuple|20.12|1428|ExtendedRealNumbers.tm>>
+    <associate|eq 20.120.201|<tuple|21.116|1526|Measure.tm>>
+    <associate|eq 20.120.227|<tuple|21.73|1504|Measure.tm>>
+    <associate|eq 20.121.201|<tuple|21.117|1527|Measure.tm>>
+    <associate|eq 20.121.227|<tuple|21.74|1504|Measure.tm>>
+    <associate|eq 20.122.201|<tuple|21.118|1527|Measure.tm>>
+    <associate|eq 20.122.227|<tuple|21.75|1505|Measure.tm>>
+    <associate|eq 20.123.201|<tuple|21.119|1527|Measure.tm>>
+    <associate|eq 20.123.227|<tuple|21.76|1505|Measure.tm>>
+    <associate|eq 20.124.201|<tuple|21.120|1527|Measure.tm>>
+    <associate|eq 20.124.227|<tuple|21.77|1505|Measure.tm>>
+    <associate|eq 20.125.227|<tuple|21.78|1505|Measure.tm>>
+    <associate|eq 20.126.201.1|<tuple|21.121|1527|Measure.tm>>
+    <associate|eq 20.126.201.2|<tuple|21.122|1527|Measure.tm>>
+    <associate|eq 20.126.227|<tuple|21.79|1505|Measure.tm>>
+    <associate|eq 20.127.201.1|<tuple|21.123|1528|Measure.tm>>
+    <associate|eq 20.127.227|<tuple|21.80|1505|Measure.tm>>
+    <associate|eq 20.128.227|<tuple|21.81|1505|Measure.tm>>
+    <associate|eq 20.129.227|<tuple|21.82|1505|Measure.tm>>
+    <associate|eq 20.13.155|<tuple|20.14|1429|ExtendedRealNumbers.tm>>
+    <associate|eq 20.13.156|<tuple|20.13|1429|ExtendedRealNumbers.tm>>
+    <associate|eq 20.130.227|<tuple|21.83|1505|Measure.tm>>
+    <associate|eq 20.131.202|<tuple|21.124|1528|Measure.tm>>
+    <associate|eq 20.132.202|<tuple|21.125|1528|Measure.tm>>
+    <associate|eq 20.133.202|<tuple|21.140|1537|Measure.tm>>
+    <associate|eq 20.134.202|<tuple|21.141|1537|Measure.tm>>
+    <associate|eq 20.135.202|<tuple|21.142|1537|Measure.tm>>
+    <associate|eq 20.136.202|<tuple|21.143|1537|Measure.tm>>
+    <associate|eq 20.137.202|<tuple|21.144|1537|Measure.tm>>
+    <associate|eq 20.138.202|<tuple|21.145|1537|Measure.tm>>
+    <associate|eq 20.139.202|<tuple|21.146|1537|Measure.tm>>
+    <associate|eq 20.14.155|<tuple|20.15|1430|ExtendedRealNumbers.tm>>
+    <associate|eq 20.140.202|<tuple|21.147|1538|Measure.tm>>
+    <associate|eq 20.140.210.1|<tuple|21.126|1529|Measure.tm>>
+    <associate|eq 20.141.202|<tuple|21.148|1538|Measure.tm>>
+    <associate|eq 20.141.210.2|<tuple|21.127|1529|Measure.tm>>
+    <associate|eq 20.142.202|<tuple|21.149|1538|Measure.tm>>
+    <associate|eq 20.142.210.3|<tuple|21.128|1529|Measure.tm>>
+    <associate|eq 20.143.202|<tuple|21.150|1538|Measure.tm>>
+    <associate|eq 20.144.202|<tuple|21.151|1538|Measure.tm>>
+    <associate|eq 20.145.202|<tuple|21.152|1539|Measure.tm>>
+    <associate|eq 20.146.202|<tuple|21.153|1539|Measure.tm>>
+    <associate|eq 20.147.202|<tuple|21.154|1539|Measure.tm>>
+    <associate|eq 20.148.202|<tuple|21.155|1539|Measure.tm>>
+    <associate|eq 20.149.202|<tuple|21.156|1539|Measure.tm>>
+    <associate|eq 20.150.202|<tuple|21.157|1539|Measure.tm>>
+    <associate|eq 20.151.202|<tuple|21.158|1540|Measure.tm>>
+    <associate|eq 20.152.202|<tuple|21.159|1540|Measure.tm>>
+    <associate|eq 20.152.241|<tuple|21.106|1517|Measure.tm>>
+    <associate|eq 20.153.202|<tuple|21.160|1540|Measure.tm>>
+    <associate|eq 20.153.241|<tuple|21.107|1517|Measure.tm>>
+    <associate|eq 20.154.202|<tuple|21.161|1540|Measure.tm>>
+    <associate|eq 20.155.202|<tuple|21.163|1540|Measure.tm>>
+    <associate|eq 20.156.202|<tuple|21.164|1540|Measure.tm>>
+    <associate|eq 20.157.202|<tuple|21.165|1541|Measure.tm>>
+    <associate|eq 20.158.202|<tuple|21.166|1541|Measure.tm>>
+    <associate|eq 20.159.202|<tuple|21.167|1542|Measure.tm>>
+    <associate|eq 20.16.156|<tuple|20.16|1431|ExtendedRealNumbers.tm>>
+    <associate|eq 20.160.202|<tuple|21.168|1542|Measure.tm>>
+    <associate|eq 20.161.202|<tuple|21.169|1543|Measure.tm>>
+    <associate|eq 20.163\<point\>202|<tuple|21.129|1531|Measure.tm>>
+    <associate|eq 20.164.202|<tuple|21.130|1531|Measure.tm>>
+    <associate|eq 20.165.202|<tuple|21.131|1532|Measure.tm>>
+    <associate|eq 20.165.204|<tuple|21.181|1547|Measure.tm>>
+    <associate|eq 20.166.202|<tuple|21.132|1532|Measure.tm>>
+    <associate|eq 20.167.202|<tuple|21.133|1532|Measure.tm>>
+    <associate|eq 20.168.202|<tuple|21.134|1532|Measure.tm>>
+    <associate|eq 20.169.202|<tuple|21.135|1532|Measure.tm>>
+    <associate|eq 20.17.156|<tuple|20.17|1431|ExtendedRealNumbers.tm>>
+    <associate|eq 20.170.202|<tuple|21.136|1533|Measure.tm>>
+    <associate|eq 20.171.202|<tuple|21.137|1533|Measure.tm>>
+    <associate|eq 20.172.202|<tuple|21.138|1534|Measure.tm>>
+    <associate|eq 20.173.1|<tuple|21.162|1540|Measure.tm>>
+    <associate|eq 20.173.202|<tuple|21.139|1534|Measure.tm>>
+    <associate|eq 20.177.204|<tuple|21.170|1543|Measure.tm>>
+    <associate|eq 20.18.156|<tuple|20.18|1432|ExtendedRealNumbers.tm>>
+    <associate|eq 20.188.217|<tuple|21.171|1544|Measure.tm>>
+    <associate|eq 20.189.217|<tuple|21.172|1544|Measure.tm>>
+    <associate|eq 20.19.156|<tuple|20.19|1434|ExtendedRealNumbers.tm>>
+    <associate|eq 20.190.210|<tuple|21.185|1549|Measure.tm>>
+    <associate|eq 20.190.217|<tuple|21.173|1544|Measure.tm>>
+    <associate|eq 20.191.210|<tuple|21.186|1549|Measure.tm>>
+    <associate|eq 20.191.217|<tuple|21.174|1544|Measure.tm>>
+    <associate|eq 20.191.217.1|<tuple|21.174|1544|Measure.tm>>
+    <associate|eq 20.192.210|<tuple|21.187|1549|Measure.tm>>
+    <associate|eq 20.192.217|<tuple|21.176|1544|Measure.tm>>
+    <associate|eq 20.193.210|<tuple|21.188|1549|Measure.tm>>
+    <associate|eq 20.193.217|<tuple|21.177|1545|Measure.tm>>
+    <associate|eq 20.194.210|<tuple|21.189|1549|Measure.tm>>
+    <associate|eq 20.195.210|<tuple|21.190|1550|Measure.tm>>
+    <associate|eq 20.195.217|<tuple|21.178|1545|Measure.tm>>
+    <associate|eq 20.196.210|<tuple|21.191|1550|Measure.tm>>
+    <associate|eq 20.196.217|<tuple|21.179|1546|Measure.tm>>
+    <associate|eq 20.197.210|<tuple|21.192|1550|Measure.tm>>
+    <associate|eq 20.197.217|<tuple|21.180|1546|Measure.tm>>
+    <associate|eq 20.198.210|<tuple|21.193|1551|Measure.tm>>
+    <associate|eq 20.199.210|<tuple|21.194|1551|Measure.tm>>
+    <associate|eq 20.2.155|<tuple|20.2|1417|ExtendedRealNumbers.tm>>
+    <associate|eq 20.20.156|<tuple|20.20|1434|ExtendedRealNumbers.tm>>
+    <associate|eq 20.200.210|<tuple|21.195|1551|Measure.tm>>
+    <associate|eq 20.201.210|<tuple|21.196|1552|Measure.tm>>
+    <associate|eq 20.202.204|<tuple|21.252|1571|Measure.tm>>
+    <associate|eq 20.202.210|<tuple|21.197|1552|Measure.tm>>
+    <associate|eq 20.203.204|<tuple|21.253|1571|Measure.tm>>
+    <associate|eq 20.203.218|<tuple|21.182|1547|Measure.tm>>
+    <associate|eq 20.204.204|<tuple|21.254|1571|Measure.tm>>
+    <associate|eq 20.204.218|<tuple|21.183|1547|Measure.tm>>
+    <associate|eq 20.205.204|<tuple|21.255|1571|Measure.tm>>
+    <associate|eq 20.205.218|<tuple|21.184|1547|Measure.tm>>
+    <associate|eq 20.206.204|<tuple|21.256|1571|Measure.tm>>
+    <associate|eq 20.206.210|<tuple|21.205|1556|Measure.tm>>
+    <associate|eq 20.206.211|<tuple|21.198|1554|Measure.tm>>
+    <associate|eq 20.207.204|<tuple|21.257|1572|Measure.tm>>
+    <associate|eq 20.207.210|<tuple|21.206|1556|Measure.tm>>
+    <associate|eq 20.207.211|<tuple|21.199|1554|Measure.tm>>
+    <associate|eq 20.208.210|<tuple|21.207|1556|Measure.tm>>
+    <associate|eq 20.208.211|<tuple|21.200|1554|Measure.tm>>
+    <associate|eq 20.209.210|<tuple|21.208|1556|Measure.tm>>
+    <associate|eq 20.209.211|<tuple|21.201|1554|Measure.tm>>
+    <associate|eq 20.21.156|<tuple|20.21|1434|ExtendedRealNumbers.tm>>
+    <associate|eq 20.210.210|<tuple|21.209|1556|Measure.tm>>
+    <associate|eq 20.210.211|<tuple|21.202|1555|Measure.tm>>
+    <associate|eq 20.211.210|<tuple|21.210|1557|Measure.tm>>
+    <associate|eq 20.211.211|<tuple|21.203|1555|Measure.tm>>
+    <associate|eq 20.212.210|<tuple|21.211|1557|Measure.tm>>
+    <associate|eq 20.213.210|<tuple|21.212|1557|Measure.tm>>
+    <associate|eq 20.215.205|<tuple|21.260|1575|Measure.tm>>
+    <associate|eq 20.216.205|<tuple|21.261|1575|Measure.tm>>
+    <associate|eq 20.217.205|<tuple|21.263|1575|Measure.tm>>
+    <associate|eq 20.217.206|<tuple|21.262|1575|Measure.tm>>
+    <associate|eq 20.218.205|<tuple|21.264|1575|Measure.tm>>
+    <associate|eq 20.219.205|<tuple|21.265|1575|Measure.tm>>
+    <associate|eq 20.22.156|<tuple|20.22|1435|ExtendedRealNumbers.tm>>
+    <associate|eq 20.220.205|<tuple|21.266|1575|Measure.tm>>
+    <associate|eq 20.220.212|<tuple|21.214|1557|Measure.tm>>
+    <associate|eq 20.220.212.1|<tuple|21.213|1557|Measure.tm>>
+    <associate|eq 20.221.205|<tuple|21.267|1575|Measure.tm>>
+    <associate|eq 20.221.212|<tuple|21.215|1557|Measure.tm>>
+    <associate|eq 20.222.205|<tuple|21.268|1575|Measure.tm>>
+    <associate|eq 20.222.212|<tuple|21.216|1557|Measure.tm>>
+    <associate|eq 20.223.203|<tuple|21.269|1575|Measure.tm>>
+    <associate|eq 20.223.212|<tuple|21.217|1557|Measure.tm>>
+    <associate|eq 20.224.205|<tuple|21.270|1575|Measure.tm>>
+    <associate|eq 20.225.205|<tuple|21.271|1575|Measure.tm>>
+    <associate|eq 20.225.212|<tuple|21.218|1558|Measure.tm>>
+    <associate|eq 20.225.219|<tuple|21.204|1555|Measure.tm>>
+    <associate|eq 20.226.205|<tuple|21.272|1576|Measure.tm>>
+    <associate|eq 20.226.212|<tuple|21.219|1558|Measure.tm>>
+    <associate|eq 20.227.212|<tuple|21.220|1559|Measure.tm>>
+    <associate|eq 20.228.212|<tuple|21.221|1559|Measure.tm>>
+    <associate|eq 20.229.212|<tuple|21.222|1559|Measure.tm>>
+    <associate|eq 20.23.156|<tuple|20.23|1435|ExtendedRealNumbers.tm>>
+    <associate|eq 20.230.212|<tuple|21.223|1559|Measure.tm>>
+    <associate|eq 20.231.212|<tuple|21.224|1560|Measure.tm>>
+    <associate|eq 20.232.212|<tuple|21.225|1560|Measure.tm>>
+    <associate|eq 20.233.212|<tuple|21.226|1560|Measure.tm>>
+    <associate|eq 20.248.220|<tuple|21.227|1561|Measure.tm>>
+    <associate|eq 20.249.220|<tuple|21.228|1561|Measure.tm>>
+    <associate|eq 20.24\<point\>156|<tuple|20.24|1435|ExtendedRealNumbers.tm>>
+    <associate|eq 20.25.156|<tuple|20.25|1435|ExtendedRealNumbers.tm>>
+    <associate|eq 20.250.220|<tuple|21.229|1562|Measure.tm>>
+    <associate|eq 20.251.220|<tuple|21.230|1562|Measure.tm>>
+    <associate|eq 20.252.220|<tuple|21.231|1562|Measure.tm>>
+    <associate|eq 20.253.220|<tuple|21.232|1563|Measure.tm>>
+    <associate|eq 20.257.216|<tuple|21.236|1565|Measure.tm>>
+    <associate|eq 20.258.216|<tuple|21.237|1565|Measure.tm>>
+    <associate|eq 20.259.216|<tuple|21.238|1566|Measure.tm>>
+    <associate|eq 20.259.220|<tuple|21.233|1564|Measure.tm>>
+    <associate|eq 20.26.156|<tuple|20.26|1437|ExtendedRealNumbers.tm>>
+    <associate|eq 20.260.216|<tuple|21.239|1566|Measure.tm>>
+    <associate|eq 20.260.220|<tuple|21.234|1564|Measure.tm>>
+    <associate|eq 20.261.216|<tuple|21.240|1566|Measure.tm>>
+    <associate|eq 20.261.220|<tuple|21.235|1564|Measure.tm>>
+    <associate|eq 20.262.216|<tuple|21.241|1566|Measure.tm>>
+    <associate|eq 20.263.216|<tuple|21.243|1567|Measure.tm>>
+    <associate|eq 20.264.216|<tuple|21.244|1567|Measure.tm>>
+    <associate|eq 20.265.216|<tuple|21.245|1567|Measure.tm>>
+    <associate|eq 20.266.216|<tuple|21.246|1567|Measure.tm>>
+    <associate|eq 20.267.216|<tuple|21.247|1567|Measure.tm>>
+    <associate|eq 20.268.216|<tuple|21.248|1568|Measure.tm>>
+    <associate|eq 20.269.216|<tuple|21.250|1569|Measure.tm>>
+    <associate|eq 20.27.156|<tuple|20.27|1438|ExtendedRealNumbers.tm>>
+    <associate|eq 20.273.220|<tuple|21.242|1567|Measure.tm>>
+    <associate|eq 20.273.226|<tuple|21.348|1602|Measure.tm>>
+    <associate|eq 20.274.220|<tuple|21.249|1568|Measure.tm>>
+    <associate|eq 20.275.220|<tuple|21.251|1569|Measure.tm>>
+    <associate|eq 20.28.156|<tuple|20.28|1448|ExtendedRealNumbers.tm>>
+    <associate|eq 20.284.221|<tuple|21.258|1573|Measure.tm>>
+    <associate|eq 20.29.156|<tuple|20.29|1448|ExtendedRealNumbers.tm>>
+    <associate|eq 20.290.279|<tuple|21.925|1838|Measure.tm>>
+    <associate|eq 20.294.279|<tuple|21.929|1840|Measure.tm>>
+    <associate|eq 20.295.220|<tuple|21.273|1576|Measure.tm>>
+    <associate|eq 20.296.220|<tuple|21.274|1576|Measure.tm>>
+    <associate|eq 20.297.220|<tuple|21.277|1577|Measure.tm>>
+    <associate|eq 20.298.220|<tuple|21.276|1576|Measure.tm>>
+    <associate|eq 20.299.220|<tuple|21.275|1576|Measure.tm>>
+    <associate|eq 20.3.155|<tuple|20.3|1417|ExtendedRealNumbers.tm>>
+    <associate|eq 20.30.156|<tuple|20.30|1448|ExtendedRealNumbers.tm>>
+    <associate|eq 20.300.220|<tuple|21.278|1577|Measure.tm>>
+    <associate|eq 20.301.221|<tuple|21.277|1577|Measure.tm>>
+    <associate|eq 20.304.221|<tuple|21.285|1582|Measure.tm>>
+    <associate|eq 20.305.221|<tuple|21.286|1582|Measure.tm>>
+    <associate|eq 20.306.221|<tuple|21.287|1583|Measure.tm>>
+    <associate|eq 20.307.221|<tuple|21.288|1583|Measure.tm>>
+    <associate|eq 20.308.221|<tuple|21.289|1583|Measure.tm>>
+    <associate|eq 20.309.221|<tuple|21.290|1583|Measure.tm>>
+    <associate|eq 20.31.156|<tuple|20.31|1448|ExtendedRealNumbers.tm>>
+    <associate|eq 20.310.221|<tuple|21.291|1583|Measure.tm>>
+    <associate|eq 20.311.221|<tuple|21.279|1579|Measure.tm>>
+    <associate|eq 20.312.221|<tuple|21.280|1580|Measure.tm>>
+    <associate|eq 20.313.221|<tuple|21.281|1580|Measure.tm>>
+    <associate|eq 20.314.221|<tuple|21.282|1580|Measure.tm>>
+    <associate|eq 20.315.221|<tuple|21.283|1580|Measure.tm>>
+    <associate|eq 20.316.221|<tuple|21.284|1582|Measure.tm>>
+    <associate|eq 20.317.222|<tuple|21.292|1584|Measure.tm>>
+    <associate|eq 20.318.222|<tuple|21.293|1584|Measure.tm>>
+    <associate|eq 20.319.222|<tuple|21.294|1584|Measure.tm>>
+    <associate|eq 20.32.156|<tuple|20.32|1453|ExtendedRealNumbers.tm>>
+    <associate|eq 20.32.156.1|<tuple|20.33|1453|ExtendedRealNumbers.tm>>
+    <associate|eq 20.320.224|<tuple|21.296|1587|Measure.tm>>
+    <associate|eq 20.320.226|<tuple|21.295|1585|Measure.tm>>
+    <associate|eq 20.321.224|<tuple|21.297|1587|Measure.tm>>
+    <associate|eq 20.322.224|<tuple|21.298|1587|Measure.tm>>
+    <associate|eq 20.323.224|<tuple|21.299|1587|Measure.tm>>
+    <associate|eq 20.325.226|<tuple|21.300|1588|Measure.tm>>
+    <associate|eq 20.327.224|<tuple|21.301|1590|Measure.tm>>
+    <associate|eq 20.328.224|<tuple|21.302|1591|Measure.tm>>
+    <associate|eq 20.329.224|<tuple|21.303|1591|Measure.tm>>
+    <associate|eq 20.330.224|<tuple|21.304|1591|Measure.tm>>
+    <associate|eq 20.331.224|<tuple|21.305|1591|Measure.tm>>
+    <associate|eq 20.332.224|<tuple|21.306|1591|Measure.tm>>
+    <associate|eq 20.333.224|<tuple|21.307|1591|Measure.tm>>
+    <associate|eq 20.334.224|<tuple|21.308|1591|Measure.tm>>
+    <associate|eq 20.335.224|<tuple|21.309|1591|Measure.tm>>
+    <associate|eq 20.336.224|<tuple|21.310|1592|Measure.tm>>
+    <associate|eq 20.337.224|<tuple|21.311|1592|Measure.tm>>
+    <associate|eq 20.338.224|<tuple|21.312|1592|Measure.tm>>
+    <associate|eq 20.34.156|<tuple|20.34|1453|ExtendedRealNumbers.tm>>
+    <associate|eq 20.343.224|<tuple|21.314|1593|Measure.tm>>
+    <associate|eq 20.344.224|<tuple|21.315|1593|Measure.tm>>
+    <associate|eq 20.345.224|<tuple|21.316|1593|Measure.tm>>
+    <associate|eq 20.345.225|<tuple|21.319|1595|Measure.tm>>
+    <associate|eq 20.346.225|<tuple|21.320|1595|Measure.tm>>
+    <associate|eq 20.3463224|<tuple|21.317|1593|Measure.tm>>
+    <associate|eq 20.347.224|<tuple|21.318|1594|Measure.tm>>
+    <associate|eq 20.347.225|<tuple|21.321|1595|Measure.tm>>
+    <associate|eq 20.348.225|<tuple|21.322|1596|Measure.tm>>
+    <associate|eq 20.349.225|<tuple|21.323|1596|Measure.tm>>
+    <associate|eq 20.35.156|<tuple|20.35|1454|ExtendedRealNumbers.tm>>
+    <associate|eq 20.350.225|<tuple|21.324|1596|Measure.tm>>
+    <associate|eq 20.351.225|<tuple|21.325|1596|Measure.tm>>
+    <associate|eq 20.352.225|<tuple|21.326|1596|Measure.tm>>
+    <associate|eq 20.353.225|<tuple|21.327|1596|Measure.tm>>
+    <associate|eq 20.354.225|<tuple|21.328|1596|Measure.tm>>
+    <associate|eq 20.355.225|<tuple|21.329|1596|Measure.tm>>
+    <associate|eq 20.356.225|<tuple|21.330|1596|Measure.tm>>
+    <associate|eq 20.357.225|<tuple|21.331|1596|Measure.tm>>
+    <associate|eq 20.358.225|<tuple|21.332|1596|Measure.tm>>
+    <associate|eq 20.359.225|<tuple|21.333|1596|Measure.tm>>
+    <associate|eq 20.36.156|<tuple|20.36|1454|ExtendedRealNumbers.tm>>
+    <associate|eq 20.360.225|<tuple|21.334|1597|Measure.tm>>
+    <associate|eq 20.361.225|<tuple|21.335|1597|Measure.tm>>
+    <associate|eq 20.361.226|<tuple|21.337|1598|Measure.tm>>
+    <associate|eq 20.362.225|<tuple|21.336|1597|Measure.tm>>
+    <associate|eq 20.362.226|<tuple|21.338|1598|Measure.tm>>
+    <associate|eq 20.363.226|<tuple|21.339|1599|Measure.tm>>
+    <associate|eq 20.364.226|<tuple|21.340|1599|Measure.tm>>
+    <associate|eq 20.365.226|<tuple|21.341|1599|Measure.tm>>
+    <associate|eq 20.366.226|<tuple|21.342|1599|Measure.tm>>
+    <associate|eq 20.367.226|<tuple|21.343|1599|Measure.tm>>
+    <associate|eq 20.369.226|<tuple|21.345|1601|Measure.tm>>
+    <associate|eq 20.37.156|<tuple|20.37|1454|ExtendedRealNumbers.tm>>
+    <associate|eq 20.371.226|<tuple|21.346|1602|Measure.tm>>
+    <associate|eq 20.372.226|<tuple|21.347|1602|Measure.tm>>
+    <associate|eq 20.374.226|<tuple|21.355|1607|Measure.tm>>
+    <associate|eq 20.375.226|<tuple|21.356|1607|Measure.tm>>
+    <associate|eq 20.376.226|<tuple|21.357|1607|Measure.tm>>
+    <associate|eq 20.377.226|<tuple|21.358|1608|Measure.tm>>
+    <associate|eq 20.378.226|<tuple|21.359|1608|Measure.tm>>
+    <associate|eq 20.379.226|<tuple|21.360|1608|Measure.tm>>
+    <associate|eq 20.38.156|<tuple|20.38|1457|ExtendedRealNumbers.tm>>
+    <associate|eq 20.380.226|<tuple|21.361|1608|Measure.tm>>
+    <associate|eq 20.381.226|<tuple|21.362|1608|Measure.tm>>
+    <associate|eq 20.382.226|<tuple|21.363|1608|Measure.tm>>
+    <associate|eq 20.383.226|<tuple|21.364|1608|Measure.tm>>
+    <associate|eq 20.384.226|<tuple|21.365|1608|Measure.tm>>
+    <associate|eq 20.385.226|<tuple|21.366|1608|Measure.tm>>
+    <associate|eq 20.386.226|<tuple|21.367|1608|Measure.tm>>
+    <associate|eq 20.387.226|<tuple|21.368|1608|Measure.tm>>
+    <associate|eq 20.388.226|<tuple|21.369|1609|Measure.tm>>
+    <associate|eq 20.389.226|<tuple|21.370|1609|Measure.tm>>
+    <associate|eq 20.39.156|<tuple|20.40|1459|ExtendedRealNumbers.tm>>
+    <associate|eq 20.39.201|<tuple|20.39|1459|ExtendedRealNumbers.tm>>
+    <associate|eq 20.390.226|<tuple|21.371|1609|Measure.tm>>
+    <associate|eq 20.4.155|<tuple|20.4|1423|ExtendedRealNumbers.tm>>
+    <associate|eq 20.40.156|<tuple|20.41|1460|ExtendedRealNumbers.tm>>
+    <associate|eq 20.41.156|<tuple|20.42|1460|ExtendedRealNumbers.tm>>
+    <associate|eq 20.413.227|<tuple|21.372|1610|Measure.tm>>
+    <associate|eq 20.414.227|<tuple|21.373|1610|Measure.tm>>
+    <associate|eq 20.415.227|<tuple|21.374|1610|Measure.tm>>
+    <associate|eq 20.416.227|<tuple|21.375|1610|Measure.tm>>
+    <associate|eq 20.417.227|<tuple|21.379|1616|Measure.tm>>
+    <associate|eq 20.418.227|<tuple|21.380|1616|Measure.tm>>
+    <associate|eq 20.419.227|<tuple|21.381|1618|Measure.tm>>
+    <associate|eq 20.42.156|<tuple|20.43|1462|ExtendedRealNumbers.tm>>
+    <associate|eq 20.422.228|<tuple|21.383|1620|Measure.tm>>
+    <associate|eq 20.424.228|<tuple|21.384|1622|Measure.tm>>
+    <associate|eq 20.428.228|<tuple|21.390|1626|Measure.tm>>
+    <associate|eq 20.429.228|<tuple|21.391|1627|Measure.tm>>
+    <associate|eq 20.43.156|<tuple|20.44|1463|ExtendedRealNumbers.tm>>
+    <associate|eq 20.430.228|<tuple|21.392|1627|Measure.tm>>
+    <associate|eq 20.431.228|<tuple|21.393|1627|Measure.tm>>
+    <associate|eq 20.432.228|<tuple|21.394|1627|Measure.tm>>
+    <associate|eq 20.433.228|<tuple|21.395|1628|Measure.tm>>
+    <associate|eq 20.434.228|<tuple|21.396|1628|Measure.tm>>
+    <associate|eq 20.435.228|<tuple|21.397|1628|Measure.tm>>
+    <associate|eq 20.44.156|<tuple|20.45|1463|ExtendedRealNumbers.tm>>
+    <associate|eq 20.440.229|<tuple|21.416|1639|Measure.tm>>
+    <associate|eq 20.440.249|<tuple|21.399|1631|Measure.tm>>
+    <associate|eq 20.441.229|<tuple|21.417|1640|Measure.tm>>
+    <associate|eq 20.441.249|<tuple|21.400|1631|Measure.tm>>
+    <associate|eq 20.442.229|<tuple|21.418|1640|Measure.tm>>
+    <associate|eq 20.443.229|<tuple|21.419|1644|Measure.tm>>
+    <associate|eq 20.444.229|<tuple|21.420|1644|Measure.tm>>
+    <associate|eq 20.445.229|<tuple|21.421|1645|Measure.tm>>
+    <associate|eq 20.447.229|<tuple|21.423|1645|Measure.tm>>
+    <associate|eq 20.448.229|<tuple|21.424|1645|Measure.tm>>
+    <associate|eq 20.449.229|<tuple|21.425|1649|Measure.tm>>
+    <associate|eq 20.45.156|<tuple|20.46|1465|ExtendedRealNumbers.tm>>
+    <associate|eq 20.451.229|<tuple|21.427|1649|Measure.tm>>
+    <associate|eq 20.452.229|<tuple|21.428|1649|Measure.tm>>
+    <associate|eq 20.453.229|<tuple|21.429|1649|Measure.tm>>
+    <associate|eq 20.454.229|<tuple|21.430|1649|Measure.tm>>
+    <associate|eq 20.455.229|<tuple|21.431|1649|Measure.tm>>
+    <associate|eq 20.456\<point\>229|<tuple|21.432|1651|Measure.tm>>
+    <associate|eq 20.457.229|<tuple|21.433|1652|Measure.tm>>
+    <associate|eq 20.458.229|<tuple|21.434|1652|Measure.tm>>
+    <associate|eq 20.459.229|<tuple|21.435|1652|Measure.tm>>
+    <associate|eq 20.46.156|<tuple|20.47|1466|ExtendedRealNumbers.tm>>
+    <associate|eq 20.460.229|<tuple|21.436|1652|Measure.tm>>
+    <associate|eq 20.461.229|<tuple|21.437|1652|Measure.tm>>
+    <associate|eq 20.462.229|<tuple|21.438|1652|Measure.tm>>
+    <associate|eq 20.463.229|<tuple|21.439|1654|Measure.tm>>
+    <associate|eq 20.464.229|<tuple|21.440|1654|Measure.tm>>
+    <associate|eq 20.465\<point\>229|<tuple|21.441|1655|Measure.tm>>
+    <associate|eq 20.466.229|<tuple|21.442|1656|Measure.tm>>
+    <associate|eq 20.467.229|<tuple|21.443|1658|Measure.tm>>
+    <associate|eq 20.468.229|<tuple|21.444|1658|Measure.tm>>
+    <associate|eq 20.469.229|<tuple|21.445|1658|Measure.tm>>
+    <associate|eq 20.47.156|<tuple|20.48|1466|ExtendedRealNumbers.tm>>
+    <associate|eq 20.470.229|<tuple|21.446|1658|Measure.tm>>
+    <associate|eq 20.471.229|<tuple|21.447|1658|Measure.tm>>
+    <associate|eq 20.472.229|<tuple|21.449|1659|Measure.tm>>
+    <associate|eq 20.472.231|<tuple|21.448|1659|Measure.tm>>
+    <associate|eq 20.473.229|<tuple|21.450|1659|Measure.tm>>
+    <associate|eq 20.476.229|<tuple|21.451|1659|Measure.tm>>
+    <associate|eq 20.477.229|<tuple|21.452|1659|Measure.tm>>
+    <associate|eq 20.478.229|<tuple|21.453|1659|Measure.tm>>
+    <associate|eq 20.479.229|<tuple|21.454|1660|Measure.tm>>
+    <associate|eq 20.48.156|<tuple|20.49|1467|ExtendedRealNumbers.tm>>
+    <associate|eq 20.480.229|<tuple|21.455|1660|Measure.tm>>
+    <associate|eq 20.481.229|<tuple|21.456|1660|Measure.tm>>
+    <associate|eq 20.482.229|<tuple|21.457|1660|Measure.tm>>
+    <associate|eq 20.482.230|<tuple|21.459|1660|Measure.tm>>
+    <associate|eq 20.483.229|<tuple|21.458|1660|Measure.tm>>
+    <associate|eq 20.484.229|<tuple|21.460|1660|Measure.tm>>
+    <associate|eq 20.484.230|<tuple|21.461|1661|Measure.tm>>
+    <associate|eq 20.485.230|<tuple|21.462|1661|Measure.tm>>
+    <associate|eq 20.487.231|<tuple|21.463|1662|Measure.tm>>
+    <associate|eq 20.488.231|<tuple|21.495|1673|Measure.tm>>
+    <associate|eq 20.489.231|<tuple|21.496|1673|Measure.tm>>
+    <associate|eq 20.49.156|<tuple|20.50|1467|ExtendedRealNumbers.tm>>
+    <associate|eq 20.490.231|<tuple|21.497|1673|Measure.tm>>
+    <associate|eq 20.490.249|<tuple|21.477|1668|Measure.tm>>
+    <associate|eq 20.492.231|<tuple|21.499|1673|Measure.tm>>
+    <associate|eq 20.493.231|<tuple|21.500|1673|Measure.tm>>
+    <associate|eq 20.494.231|<tuple|21.501|1673|Measure.tm>>
+    <associate|eq 20.495.231|<tuple|21.502|1674|Measure.tm>>
+    <associate|eq 20.496.231|<tuple|21.503|1674|Measure.tm>>
+    <associate|eq 20.497.231|<tuple|21.504|1674|Measure.tm>>
+    <associate|eq 20.498.231|<tuple|21.505|1674|Measure.tm>>
+    <associate|eq 20.498.263|<tuple|21.466|1664|Measure.tm>>
+    <associate|eq 20.499.231|<tuple|21.506|1674|Measure.tm>>
+    <associate|eq 20.499.263|<tuple|21.467|1664|Measure.tm>>
+    <associate|eq 20.5.155|<tuple|20.5|1423|ExtendedRealNumbers.tm>>
+    <associate|eq 20.50.156|<tuple|20.51|1467|ExtendedRealNumbers.tm>>
+    <associate|eq 20.500.231|<tuple|21.478|1669|Measure.tm>>
+    <associate|eq 20.500.232|<tuple|21.492|1671|Measure.tm>>
+    <associate|eq 20.501.231|<tuple|21.479|1669|Measure.tm>>
+    <associate|eq 20.501.232|<tuple|21.493|1671|Measure.tm>>
+    <associate|eq 20.502.231|<tuple|21.480|1669|Measure.tm>>
+    <associate|eq 20.502.232|<tuple|21.494|1671|Measure.tm>>
+    <associate|eq 20.503.231|<tuple|21.481|1669|Measure.tm>>
+    <associate|eq 20.503.261|<tuple|21.484|1669|Measure.tm>>
+    <associate|eq 20.504.231|<tuple|21.482|1669|Measure.tm>>
+    <associate|eq 20.504.261|<tuple|21.485|1669|Measure.tm>>
+    <associate|eq 20.504.263|<tuple|21.472|1665|Measure.tm>>
+    <associate|eq 20.505.231|<tuple|21.483|1669|Measure.tm>>
+    <associate|eq 20.506.231|<tuple|21.487|1670|Measure.tm>>
+    <associate|eq 20.506.263|<tuple|21.474|1665|Measure.tm>>
+    <associate|eq 20.507.231|<tuple|21.486|1669|Measure.tm>>
+    <associate|eq 20.508.231|<tuple|21.488|1670|Measure.tm>>
+    <associate|eq 20.509.231|<tuple|21.489|1670|Measure.tm>>
+    <associate|eq 20.51.156|<tuple|20.52|1468|ExtendedRealNumbers.tm>>
+    <associate|eq 20.510.231|<tuple|21.490|1670|Measure.tm>>
+    <associate|eq 20.511.231|<tuple|21.491|1670|Measure.tm>>
+    <associate|eq 20.515.232|<tuple|21.507|1676|Measure.tm>>
+    <associate|eq 20.515.233|<tuple|21.508|1678|Measure.tm>>
+    <associate|eq 20.516.232|<tuple|21.513|1679|Measure.tm>>
+    <associate|eq 20.516.233|<tuple|21.509|1678|Measure.tm>>
+    <associate|eq 20.517.233|<tuple|21.510|1678|Measure.tm>>
+    <associate|eq 20.518.233|<tuple|21.511|1679|Measure.tm>>
+    <associate|eq 20.519.232|<tuple|21.535|1697|Measure.tm>>
+    <associate|eq 20.519.233|<tuple|21.512|1679|Measure.tm>>
+    <associate|eq 20.52.200|<tuple|21.28|1494|Measure.tm>>
+    <associate|eq 20.52.200.1|<tuple|21.21|1488|Measure.tm>>
+    <associate|eq 20.520.232|<tuple|21.536|1697|Measure.tm>>
+    <associate|eq 20.521.232|<tuple|21.537|1697|Measure.tm>>
+    <associate|eq 20.522.232|<tuple|21.538|1697|Measure.tm>>
+    <associate|eq 20.523.232|<tuple|21.539|1697|Measure.tm>>
+    <associate|eq 20.524.232|<tuple|21.547|1699|Measure.tm>>
+    <associate|eq 20.525.232|<tuple|21.551|1700|Measure.tm>>
+    <associate|eq 20.525.232.1|<tuple|21.548|1699|Measure.tm>>
+    <associate|eq 20.526.232|<tuple|21.549|1699|Measure.tm>>
+    <associate|eq 20.527.232|<tuple|21.550|1699|Measure.tm>>
+    <associate|eq 20.529.232|<tuple|21.552|1700|Measure.tm>>
+    <associate|eq 20.53.200|<tuple|21.29|1494|Measure.tm>>
+    <associate|eq 20.53.200.1|<tuple|21.22|1488|Measure.tm>>
+    <associate|eq 20.530.232|<tuple|21.553|1700|Measure.tm>>
+    <associate|eq 20.531.232|<tuple|21.554|1701|Measure.tm>>
+    <associate|eq 20.532.232|<tuple|21.555|1701|Measure.tm>>
+    <associate|eq 20.533.232|<tuple|21.556|1701|Measure.tm>>
+    <associate|eq 20.54.200|<tuple|21.30|1494|Measure.tm>>
+    <associate|eq 20.54.200.1|<tuple|21.23|1489|Measure.tm>>
+    <associate|eq 20.54.202|<tuple|21.2|1474|Measure.tm>>
+    <associate|eq 20.541.234|<tuple|21.659|1745|Measure.tm>>
+    <associate|eq 20.542.234|<tuple|21.660|1745|Measure.tm>>
+    <associate|eq 20.546.234|<tuple|21.577|1710|Measure.tm>>
+    <associate|eq 20.547.234|<tuple|21.578|1710|Measure.tm>>
+    <associate|eq 20.548.234|<tuple|21.579|1711|Measure.tm>>
+    <associate|eq 20.549.240|<tuple|21.581|1712|Measure.tm>>
+    <associate|eq 20.55.200|<tuple|21.31|1495|Measure.tm>>
+    <associate|eq 20.55.200.1|<tuple|21.24|1489|Measure.tm>>
+    <associate|eq 20.55.202|<tuple|21.3|1474|Measure.tm>>
+    <associate|eq 20.550.240|<tuple|21.582|1712|Measure.tm>>
+    <associate|eq 20.550.263|<tuple|21.517|1694|Measure.tm>>
+    <associate|eq 20.551.240|<tuple|21.583|1712|Measure.tm>>
+    <associate|eq 20.551.263|<tuple|21.518|1694|Measure.tm>>
+    <associate|eq 20.552.240|<tuple|21.584|1712|Measure.tm>>
+    <associate|eq 20.552.263|<tuple|21.519|1694|Measure.tm>>
+    <associate|eq 20.553.240|<tuple|21.585|1712|Measure.tm>>
+    <associate|eq 20.553.263|<tuple|21.520|1694|Measure.tm>>
+    <associate|eq 20.554.240|<tuple|21.586|1712|Measure.tm>>
+    <associate|eq 20.554.263|<tuple|21.521|1694|Measure.tm>>
+    <associate|eq 20.555.240|<tuple|21.587|1712|Measure.tm>>
+    <associate|eq 20.555.263|<tuple|21.522|1694|Measure.tm>>
+    <associate|eq 20.556.240|<tuple|21.588|1712|Measure.tm>>
+    <associate|eq 20.556.263|<tuple|21.523|1694|Measure.tm>>
+    <associate|eq 20.557.240|<tuple|21.589|1712|Measure.tm>>
+    <associate|eq 20.557.263|<tuple|21.524|1694|Measure.tm>>
+    <associate|eq 20.558.240|<tuple|21.590|1712|Measure.tm>>
+    <associate|eq 20.558.263|<tuple|21.525|1694|Measure.tm>>
+    <associate|eq 20.559.240|<tuple|21.591|1713|Measure.tm>>
+    <associate|eq 20.56.200|<tuple|21.32|1495|Measure.tm>>
+    <associate|eq 20.56.202|<tuple|21.4|1474|Measure.tm>>
+    <associate|eq 20.560.240|<tuple|21.595|1713|Measure.tm>>
+    <associate|eq 20.561.240|<tuple|21.596|1714|Measure.tm>>
+    <associate|eq 20.562.240|<tuple|21.597|1715|Measure.tm>>
+    <associate|eq 20.563.240|<tuple|21.598|1715|Measure.tm>>
+    <associate|eq 20.564.240|<tuple|21.599|1716|Measure.tm>>
+    <associate|eq 20.565.240|<tuple|21.601|1718|Measure.tm>>
+    <associate|eq 20.566.240|<tuple|21.602|1718|Measure.tm>>
+    <associate|eq 20.567.240|<tuple|21.603|1718|Measure.tm>>
+    <associate|eq 20.57.200|<tuple|21.33|1495|Measure.tm>>
+    <associate|eq 20.57.203|<tuple|21.14|1480|Measure.tm>>
+    <associate|eq 20.57.212|<tuple|21.5|1476|Measure.tm>>
+    <associate|eq 20.58.200|<tuple|21.34|1495|Measure.tm>>
+    <associate|eq 20.58.203|<tuple|21.15|1480|Measure.tm>>
+    <associate|eq 20.58.212|<tuple|21.6|1476|Measure.tm>>
+    <associate|eq 20.59.203|<tuple|21.16|1481|Measure.tm>>
+    <associate|eq 20.59.212|<tuple|21.7|1477|Measure.tm>>
+    <associate|eq 20.590.241|<tuple|21.641|1729|Measure.tm>>
+    <associate|eq 20.591.241|<tuple|21.642|1729|Measure.tm>>
+    <associate|eq 20.592.241|<tuple|21.643|1733|Measure.tm>>
+    <associate|eq 20.594.244|<tuple|21.644|1734|Measure.tm>>
+    <associate|eq 20.595.244|<tuple|21.645|1734|Measure.tm>>
+    <associate|eq 20.596.244|<tuple|21.646|1735|Measure.tm>>
+    <associate|eq 20.597.245|<tuple|21.647|1736|Measure.tm>>
+    <associate|eq 20.598.245|<tuple|21.648|1737|Measure.tm>>
+    <associate|eq 20.598.249|<tuple|21.464|1664|Measure.tm>>
+    <associate|eq 20.599.245|<tuple|21.651|1739|Measure.tm>>
+    <associate|eq 20.599.249|<tuple|21.465|1664|Measure.tm>>
+    <associate|eq 20.6.155|<tuple|20.6|1424|ExtendedRealNumbers.tm>>
+    <associate|eq 20.60.203|<tuple|21.17|1481|Measure.tm>>
+    <associate|eq 20.60.218|<tuple|21.8|1478|Measure.tm>>
+    <associate|eq 20.600.245|<tuple|21.652|1739|Measure.tm>>
+    <associate|eq 20.601.245|<tuple|21.653|1739|Measure.tm>>
+    <associate|eq 20.602.245|<tuple|21.654|1740|Measure.tm>>
+    <associate|eq 20.603.245|<tuple|21.655|1740|Measure.tm>>
+    <associate|eq 20.603.249|<tuple|21.468|1664|Measure.tm>>
+    <associate|eq 20.604.245|<tuple|21.656|1740|Measure.tm>>
+    <associate|eq 20.604.249|<tuple|21.469|1665|Measure.tm>>
+    <associate|eq 20.605.246|<tuple|21.657|1744|Measure.tm>>
+    <associate|eq 20.605.249|<tuple|21.470|1665|Measure.tm>>
+    <associate|eq 20.606.246|<tuple|21.658|1744|Measure.tm>>
+    <associate|eq 20.606.249|<tuple|21.471|1665|Measure.tm>>
+    <associate|eq 20.607.246|<tuple|21.663|1746|Measure.tm>>
+    <associate|eq 20.607.249|<tuple|21.473|1665|Measure.tm>>
+    <associate|eq 20.607.250|<tuple|21.515|1694|Measure.tm>>
+    <associate|eq 20.608.246|<tuple|21.664|1746|Measure.tm>>
+    <associate|eq 20.608.249|<tuple|21.475|1665|Measure.tm>>
+    <associate|eq 20.608.250|<tuple|21.516|1694|Measure.tm>>
+    <associate|eq 20.609.246|<tuple|21.665|1746|Measure.tm>>
+    <associate|eq 20.609.249|<tuple|21.476|1666|Measure.tm>>
+    <associate|eq 20.61.204|<tuple|21.18|1481|Measure.tm>>
+    <associate|eq 20.61.218|<tuple|21.9|1478|Measure.tm>>
+    <associate|eq 20.610.246|<tuple|21.666|1746|Measure.tm>>
+    <associate|eq 20.611.246|<tuple|21.667|1746|Measure.tm>>
+    <associate|eq 20.612.246|<tuple|21.668|1746|Measure.tm>>
+    <associate|eq 20.613.246|<tuple|21.670|1746|Measure.tm>>
+    <associate|eq 20.614.246|<tuple|21.671|1747|Measure.tm>>
+    <associate|eq 20.615.246|<tuple|21.672|1747|Measure.tm>>
+    <associate|eq 20.616.246|<tuple|21.673|1747|Measure.tm>>
+    <associate|eq 20.617.247|<tuple|21.674|1747|Measure.tm>>
+    <associate|eq 20.617.250|<tuple|21.526|1695|Measure.tm>>
+    <associate|eq 20.618.247|<tuple|21.675|1748|Measure.tm>>
+    <associate|eq 20.618.250|<tuple|21.527|1695|Measure.tm>>
+    <associate|eq 20.619.246|<tuple|21.676|1749|Measure.tm>>
+    <associate|eq 20.619.250|<tuple|21.528|1695|Measure.tm>>
+    <associate|eq 20.62.204|<tuple|21.19|1481|Measure.tm>>
+    <associate|eq 20.62.218|<tuple|21.10|1479|Measure.tm>>
+    <associate|eq 20.620.246|<tuple|21.677|1749|Measure.tm>>
+    <associate|eq 20.620.250|<tuple|21.529|1695|Measure.tm>>
+    <associate|eq 20.621.246|<tuple|21.679|1750|Measure.tm>>
+    <associate|eq 20.621.250|<tuple|21.530|1695|Measure.tm>>
+    <associate|eq 20.622.246|<tuple|21.680|1750|Measure.tm>>
+    <associate|eq 20.622.250|<tuple|21.531|1695|Measure.tm>>
+    <associate|eq 20.623.246|<tuple|21.681|1750|Measure.tm>>
+    <associate|eq 20.623.250|<tuple|21.532|1695|Measure.tm>>
+    <associate|eq 20.624.246|<tuple|21.682|1750|Measure.tm>>
+    <associate|eq 20.624.250|<tuple|21.533|1696|Measure.tm>>
+    <associate|eq 20.625.246|<tuple|21.683|1750|Measure.tm>>
+    <associate|eq 20.625.250|<tuple|21.534|1696|Measure.tm>>
+    <associate|eq 20.626.246|<tuple|21.684|1752|Measure.tm>>
+    <associate|eq 20.627.246|<tuple|21.685|1752|Measure.tm>>
+    <associate|eq 20.628.246|<tuple|21.686|1753|Measure.tm>>
+    <associate|eq 20.629.246|<tuple|21.687|1753|Measure.tm>>
+    <associate|eq 20.63.204|<tuple|21.20|1481|Measure.tm>>
+    <associate|eq 20.63.218|<tuple|21.11|1479|Measure.tm>>
+    <associate|eq 20.630.249|<tuple|21.688|1753|Measure.tm>>
+    <associate|eq 20.631.246|<tuple|21.689|1753|Measure.tm>>
+    <associate|eq 20.632.246|<tuple|21.690|1754|Measure.tm>>
+    <associate|eq 20.633.246|<tuple|21.692|1755|Measure.tm>>
+    <associate|eq 20.634.246|<tuple|21.694|1756|Measure.tm>>
+    <associate|eq 20.635.246|<tuple|21.695|1756|Measure.tm>>
+    <associate|eq 20.636.246|<tuple|21.696|1756|Measure.tm>>
+    <associate|eq 20.637.247|<tuple|21.697|1756|Measure.tm>>
+    <associate|eq 20.638.246|<tuple|21.698|1757|Measure.tm>>
+    <associate|eq 20.639.246|<tuple|21.699|1757|Measure.tm>>
+    <associate|eq 20.640.246|<tuple|21.700|1757|Measure.tm>>
+    <associate|eq 20.641.246|<tuple|21.701|1757|Measure.tm>>
+    <associate|eq 20.642.246|<tuple|21.702|1758|Measure.tm>>
+    <associate|eq 20.643.246|<tuple|21.703|1758|Measure.tm>>
+    <associate|eq 20.644.246|<tuple|21.704|1758|Measure.tm>>
+    <associate|eq 20.645.246|<tuple|21.705|1758|Measure.tm>>
+    <associate|eq 20.646.246|<tuple|21.706|1758|Measure.tm>>
+    <associate|eq 20.647.246|<tuple|21.707|1758|Measure.tm>>
+    <associate|eq 20.648\<point\>246|<tuple|21.708|1758|Measure.tm>>
+    <associate|eq 20.649.246|<tuple|21.709|1759|Measure.tm>>
+    <associate|eq 20.660.265|<tuple|21.669|1746|Measure.tm>>
+    <associate|eq 20.669.265|<tuple|21.678|1750|Measure.tm>>
+    <associate|eq 20.678.247|<tuple|21.739|1765|Measure.tm>>
+    <associate|eq 20.679.247|<tuple|21.740|1765|Measure.tm>>
+    <associate|eq 20.680.247|<tuple|21.742|1765|Measure.tm>>
+    <associate|eq 20.680.247.1|<tuple|21.741|1765|Measure.tm>>
+    <associate|eq 20.681.247|<tuple|21.743|1765|Measure.tm>>
+    <associate|eq 20.682.247|<tuple|21.744|1766|Measure.tm>>
+    <associate|eq 20.682.265|<tuple|21.691|1754|Measure.tm>>
+    <associate|eq 20.683.247|<tuple|21.745|1766|Measure.tm>>
+    <associate|eq 20.685.248|<tuple|21.746|1767|Measure.tm>>
+    <associate|eq 20.686.248|<tuple|21.747|1767|Measure.tm>>
+    <associate|eq 20.687.248|<tuple|21.748|1767|Measure.tm>>
+    <associate|eq 20.688.248|<tuple|21.749|1767|Measure.tm>>
+    <associate|eq 20.689.248|<tuple|21.750|1767|Measure.tm>>
+    <associate|eq 20.690.248|<tuple|21.751|1767|Measure.tm>>
+    <associate|eq 20.691.248|<tuple|21.752|1767|Measure.tm>>
+    <associate|eq 20.692.248|<tuple|21.753|1773|Measure.tm>>
+    <associate|eq 20.693.248|<tuple|21.754|1774|Measure.tm>>
+    <associate|eq 20.694.248|<tuple|21.755|1774|Measure.tm>>
+    <associate|eq 20.695.248|<tuple|21.756|1774|Measure.tm>>
+    <associate|eq 20.696.248|<tuple|21.757|1775|Measure.tm>>
+    <associate|eq 20.698.248|<tuple|21.759|1776|Measure.tm>>
+    <associate|eq 20.699.248|<tuple|21.760|1776|Measure.tm>>
+    <associate|eq 20.7.155|<tuple|20.7|1424|ExtendedRealNumbers.tm>>
+    <associate|eq 20.700.248|<tuple|21.761|1776|Measure.tm>>
+    <associate|eq 20.701.248|<tuple|21.762|1777|Measure.tm>>
+    <associate|eq 20.702.248|<tuple|21.763|1777|Measure.tm>>
+    <associate|eq 20.703.248|<tuple|21.764|1777|Measure.tm>>
+    <associate|eq 20.704.248|<tuple|21.765|1778|Measure.tm>>
+    <associate|eq 20.705.248|<tuple|21.766|1779|Measure.tm>>
+    <associate|eq 20.706.248|<tuple|21.767|1779|Measure.tm>>
+    <associate|eq 20.707.248|<tuple|21.768|1779|Measure.tm>>
+    <associate|eq 20.708.248|<tuple|21.769|1779|Measure.tm>>
+    <associate|eq 20.709.248|<tuple|21.770|1780|Measure.tm>>
+    <associate|eq 20.710.248|<tuple|21.771|1780|Measure.tm>>
+    <associate|eq 20.711.248|<tuple|21.772|1780|Measure.tm>>
+    <associate|eq 20.712.248|<tuple|21.773|1780|Measure.tm>>
+    <associate|eq 20.713.248|<tuple|21.774|1780|Measure.tm>>
+    <associate|eq 20.714.248|<tuple|21.775|1781|Measure.tm>>
+    <associate|eq 20.715.248|<tuple|21.776|1781|Measure.tm>>
+    <associate|eq 20.716.248|<tuple|21.777|1781|Measure.tm>>
+    <associate|eq 20.717.248|<tuple|21.778|1782|Measure.tm>>
+    <associate|eq 20.718.248|<tuple|21.779|1782|Measure.tm>>
+    <associate|eq 20.719.248|<tuple|21.780|1782|Measure.tm>>
+    <associate|eq 20.720.248|<tuple|21.781|1783|Measure.tm>>
+    <associate|eq 20.721.248|<tuple|21.782|1785|Measure.tm>>
+    <associate|eq 20.723.248|<tuple|21.786|1786|Measure.tm>>
+    <associate|eq 20.724.148|<tuple|21.787|1786|Measure.tm>>
+    <associate|eq 20.725.248|<tuple|21.788|1786|Measure.tm>>
+    <associate|eq 20.726.248|<tuple|21.789|1786|Measure.tm>>
+    <associate|eq 20.727.248|<tuple|21.790|1786|Measure.tm>>
+    <associate|eq 20.728.248|<tuple|21.791|1787|Measure.tm>>
+    <associate|eq 20.729.248|<tuple|21.792|1787|Measure.tm>>
+    <associate|eq 20.730.248|<tuple|21.793|1788|Measure.tm>>
+    <associate|eq 20.731.248|<tuple|21.794|1788|Measure.tm>>
+    <associate|eq 20.732.248|<tuple|21.795|1788|Measure.tm>>
+    <associate|eq 20.733.248|<tuple|21.796|1788|Measure.tm>>
+    <associate|eq 20.734.248|<tuple|21.797|1788|Measure.tm>>
+    <associate|eq 20.735.248|<tuple|21.798|1789|Measure.tm>>
+    <associate|eq 20.736.248|<tuple|21.799|1789|Measure.tm>>
+    <associate|eq 20.737.248|<tuple|21.800|1789|Measure.tm>>
+    <associate|eq 20.738.248|<tuple|21.801|1789|Measure.tm>>
+    <associate|eq 20.739.248|<tuple|21.802|1789|Measure.tm>>
+    <associate|eq 20.740.248|<tuple|21.803|1789|Measure.tm>>
+    <associate|eq 20.741.248|<tuple|21.804|1789|Measure.tm>>
+    <associate|eq 20.742.248|<tuple|21.805|1789|Measure.tm>>
+    <associate|eq 20.743.248|<tuple|21.806|1790|Measure.tm>>
+    <associate|eq 20.744.248|<tuple|21.807|1790|Measure.tm>>
+    <associate|eq 20.745.248|<tuple|21.808|1791|Measure.tm>>
+    <associate|eq 20.746.248|<tuple|21.809|1791|Measure.tm>>
+    <associate|eq 20.747.248|<tuple|21.810|1791|Measure.tm>>
+    <associate|eq 20.748.248|<tuple|21.811|1791|Measure.tm>>
+    <associate|eq 20.749.248|<tuple|21.812|1791|Measure.tm>>
+    <associate|eq 20.751.248|<tuple|21.814|1792|Measure.tm>>
+    <associate|eq 20.752.248|<tuple|21.815|1792|Measure.tm>>
+    <associate|eq 20.753.248|<tuple|21.816|1792|Measure.tm>>
+    <associate|eq 20.754.248|<tuple|21.817|1792|Measure.tm>>
+    <associate|eq 20.755.243|<tuple|21.818|1792|Measure.tm>>
+    <associate|eq 20.756.248|<tuple|21.819|1792|Measure.tm>>
+    <associate|eq 20.757.248|<tuple|21.820|1794|Measure.tm>>
+    <associate|eq 20.758.248|<tuple|21.821|1794|Measure.tm>>
+    <associate|eq 20.759.248|<tuple|21.822|1794|Measure.tm>>
+    <associate|eq 20.76.200|<tuple|21.50|1499|Measure.tm>>
+    <associate|eq 20.760.248|<tuple|21.823|1794|Measure.tm>>
+    <associate|eq 20.768.248|<tuple|21.824|1797|Measure.tm>>
+    <associate|eq 20.769.248|<tuple|21.825|1797|Measure.tm>>
+    <associate|eq 20.77.200|<tuple|21.51|1499|Measure.tm>>
+    <associate|eq 20.770.248|<tuple|21.826|1798|Measure.tm>>
+    <associate|eq 20.771.248|<tuple|21.827|1800|Measure.tm>>
+    <associate|eq 20.772.248|<tuple|21.828|1800|Measure.tm>>
+    <associate|eq 20.773.248|<tuple|21.829|1800|Measure.tm>>
+    <associate|eq 20.774.248|<tuple|21.830|1801|Measure.tm>>
+    <associate|eq 20.775.248|<tuple|21.831|1801|Measure.tm>>
+    <associate|eq 20.775.265|<tuple|21.783|1786|Measure.tm>>
+    <associate|eq 20.776.248|<tuple|21.832|1801|Measure.tm>>
+    <associate|eq 20.776.265|<tuple|21.784|1786|Measure.tm>>
+    <associate|eq 20.777.248|<tuple|21.833|1801|Measure.tm>>
+    <associate|eq 20.777.265|<tuple|21.785|1786|Measure.tm>>
+    <associate|eq 20.778.248|<tuple|21.834|1802|Measure.tm>>
+    <associate|eq 20.779.248|<tuple|21.835|1802|Measure.tm>>
+    <associate|eq 20.78.200|<tuple|21.52|1500|Measure.tm>>
+    <associate|eq 20.780.248|<tuple|21.836|1804|Measure.tm>>
+    <associate|eq 20.781.248|<tuple|21.837|1804|Measure.tm>>
+    <associate|eq 20.782.248|<tuple|21.838|1804|Measure.tm>>
+    <associate|eq 20.783.248|<tuple|21.839|1805|Measure.tm>>
+    <associate|eq 20.784.248|<tuple|21.840|1805|Measure.tm>>
+    <associate|eq 20.785.248|<tuple|21.841|1805|Measure.tm>>
+    <associate|eq 20.786.248|<tuple|21.842|1805|Measure.tm>>
+    <associate|eq 20.787.248|<tuple|21.843|1806|Measure.tm>>
+    <associate|eq 20.788.248|<tuple|21.844|1807|Measure.tm>>
+    <associate|eq 20.789.248|<tuple|21.845|1807|Measure.tm>>
+    <associate|eq 20.79.200|<tuple|21.53|1500|Measure.tm>>
+    <associate|eq 20.790.248|<tuple|21.846|1807|Measure.tm>>
+    <associate|eq 20.791.231|<tuple|21.498|1673|Measure.tm>>
+    <associate|eq 20.791.248|<tuple|21.847|1807|Measure.tm>>
+    <associate|eq 20.792.248|<tuple|21.848|1807|Measure.tm>>
+    <associate|eq 20.793.248|<tuple|21.849|1808|Measure.tm>>
+    <associate|eq 20.794.248|<tuple|21.850|1808|Measure.tm>>
+    <associate|eq 20.795.248|<tuple|21.851|1808|Measure.tm>>
+    <associate|eq 20.796.248|<tuple|21.852|1808|Measure.tm>>
+    <associate|eq 20.797.248|<tuple|21.853|1809|Measure.tm>>
+    <associate|eq 20.798.248|<tuple|21.854|1809|Measure.tm>>
+    <associate|eq 20.799.248|<tuple|21.855|1809|Measure.tm>>
+    <associate|eq 20.8.155|<tuple|20.8|1426|ExtendedRealNumbers.tm>>
+    <associate|eq 20.80.200|<tuple|21.54|1500|Measure.tm>>
+    <associate|eq 20.800.248|<tuple|21.856|1810|Measure.tm>>
+    <associate|eq 20.801.248|<tuple|21.857|1810|Measure.tm>>
+    <associate|eq 20.802.248|<tuple|21.858|1810|Measure.tm>>
+    <associate|eq 20.803.248|<tuple|21.859|1810|Measure.tm>>
+    <associate|eq 20.804.248|<tuple|21.860|1810|Measure.tm>>
+    <associate|eq 20.805.248|<tuple|21.861|1811|Measure.tm>>
+    <associate|eq 20.806.248|<tuple|21.862|1811|Measure.tm>>
+    <associate|eq 20.807.248|<tuple|21.863|1811|Measure.tm>>
+    <associate|eq 20.808.248|<tuple|21.864|1811|Measure.tm>>
+    <associate|eq 20.81.200|<tuple|21.55|1500|Measure.tm>>
+    <associate|eq 20.810.248|<tuple|21.866|1812|Measure.tm>>
+    <associate|eq 20.811.248|<tuple|21.867|1812|Measure.tm>>
+    <associate|eq 20.813.248|<tuple|21.868|1814|Measure.tm>>
+    <associate|eq 20.814.248|<tuple|21.869|1814|Measure.tm>>
+    <associate|eq 20.815.248|<tuple|21.870|1814|Measure.tm>>
+    <associate|eq 20.816.248|<tuple|21.871|1815|Measure.tm>>
+    <associate|eq 20.817.249|<tuple|21.872|1818|Measure.tm>>
+    <associate|eq 20.818.249|<tuple|21.873|1818|Measure.tm>>
+    <associate|eq 20.819.249|<tuple|21.874|1818|Measure.tm>>
+    <associate|eq 20.82.200|<tuple|21.56|1500|Measure.tm>>
+    <associate|eq 20.820.249|<tuple|21.875|1819|Measure.tm>>
+    <associate|eq 20.821.249|<tuple|21.876|1819|Measure.tm>>
+    <associate|eq 20.822.249|<tuple|21.877|1820|Measure.tm>>
+    <associate|eq 20.83.200|<tuple|21.57|1500|Measure.tm>>
+    <associate|eq 20.84.200|<tuple|21.58|1501|Measure.tm>>
+    <associate|eq 20.85.200|<tuple|21.59|1501|Measure.tm>>
+    <associate|eq 20.86.200|<tuple|21.60|1501|Measure.tm>>
+    <associate|eq 20.87.200|<tuple|21.61|1501|Measure.tm>>
+    <associate|eq 20.870.265|<tuple|21.878|1820|Measure.tm>>
+    <associate|eq 20.871.265|<tuple|21.881|1821|Measure.tm>>
+    <associate|eq 20.871.266|<tuple|21.879|1820|Measure.tm>>
+    <associate|eq 20.872.266|<tuple|21.880|1821|Measure.tm>>
+    <associate|eq 20.874.265|<tuple|21.882|1821|Measure.tm>>
+    <associate|eq 20.875.265|<tuple|21.883|1822|Measure.tm>>
+    <associate|eq 20.876.265|<tuple|21.884|1823|Measure.tm>>
+    <associate|eq 20.877.265|<tuple|21.885|1823|Measure.tm>>
+    <associate|eq 20.879.265|<tuple|21.886|1823|Measure.tm>>
+    <associate|eq 20.880.265|<tuple|21.887|1823|Measure.tm>>
+    <associate|eq 20.880.266|<tuple|21.896|1825|Measure.tm>>
+    <associate|eq 20.881.265|<tuple|21.888|1824|Measure.tm>>
+    <associate|eq 20.882.265|<tuple|21.889|1824|Measure.tm>>
+    <associate|eq 20.884.265|<tuple|21.890|1824|Measure.tm>>
+    <associate|eq 20.885.266|<tuple|21.891|1824|Measure.tm>>
+    <associate|eq 20.886.265|<tuple|21.893|1824|Measure.tm>>
+    <associate|eq 20.886.266|<tuple|21.892|1824|Measure.tm>>
+    <associate|eq 20.888.266|<tuple|21.895|1825|Measure.tm>>
+    <associate|eq 20.888.268|<tuple|21.894|1824|Measure.tm>>
+    <associate|eq 20.890.266|<tuple|21.897|1825|Measure.tm>>
+    <associate|eq 20.891.269|<tuple|21.898|1825|Measure.tm>>
+    <associate|eq 20.892.266|<tuple|21.899|1825|Measure.tm>>
+    <associate|eq 20.893.266|<tuple|21.900|1825|Measure.tm>>
+    <associate|eq 20.894.266|<tuple|21.901|1825|Measure.tm>>
+    <associate|eq 20.896.267|<tuple|21.902|1826|Measure.tm>>
+    <associate|eq 20.897.268|<tuple|21.903|1826|Measure.tm>>
+    <associate|eq 20.898.268|<tuple|21.904|1826|Measure.tm>>
+    <associate|eq 20.9.155|<tuple|20.9|1426|ExtendedRealNumbers.tm>>
+    <associate|eq 20.900.269|<tuple|21.905|1827|Measure.tm>>
+    <associate|eq 20.901.269|<tuple|21.906|1827|Measure.tm>>
+    <associate|eq 20.902.269|<tuple|21.907|1827|Measure.tm>>
+    <associate|eq 20.903.269|<tuple|21.910|1828|Measure.tm>>
+    <associate|eq 20.903.270|<tuple|21.908|1828|Measure.tm>>
+    <associate|eq 20.904.269|<tuple|21.911|1828|Measure.tm>>
+    <associate|eq 20.904.271|<tuple|21.909|1828|Measure.tm>>
+    <associate|eq 20.905.269|<tuple|21.912|1829|Measure.tm>>
+    <associate|eq 20.907.270|<tuple|21.913|1829|Measure.tm>>
+    <associate|eq 20.909.271|<tuple|21.914|1829|Measure.tm>>
+    <associate|eq 20.910.271|<tuple|21.915|1831|Measure.tm>>
+    <associate|eq 20.913.271|<tuple|21.918|1832|Measure.tm>>
+    <associate|eq 20.914.271|<tuple|21.919|1832|Measure.tm>>
+    <associate|eq 20.915.271|<tuple|21.920|1834|Measure.tm>>
+    <associate|eq 20.916.271|<tuple|21.921|1834|Measure.tm>>
+    <associate|eq 20.918.249|<tuple|21.923|1837|Measure.tm>>
+    <associate|eq 20.919.279|<tuple|21.924|1838|Measure.tm>>
+    <associate|eq 20.921.279|<tuple|21.926|1838|Measure.tm>>
+    <associate|eq 20.922.279|<tuple|21.927|1839|Measure.tm>>
+    <associate|eq 20.923.279|<tuple|21.928|1840|Measure.tm>>
+    <associate|eq 20.925.279|<tuple|21.930|1840|Measure.tm>>
+    <associate|eq 20.926.279|<tuple|21.931|1841|Measure.tm>>
+    <associate|eq 20.927.279|<tuple|21.932|1841|Measure.tm>>
+    <associate|eq 20.928.279|<tuple|21.933|1841|Measure.tm>>
+    <associate|eq 20.929.279|<tuple|21.934|1841|Measure.tm>>
+    <associate|eq 20.93.200|<tuple|21.90|1513|Measure.tm>>
+    <associate|eq 20.930.279|<tuple|21.935|1841|Measure.tm>>
+    <associate|eq 20.931.279|<tuple|21.936|1841|Measure.tm>>
+    <associate|eq 20.932.279|<tuple|21.937|1845|Measure.tm>>
+    <associate|eq 20.933.279|<tuple|21.938|1845|Measure.tm>>
+    <associate|eq 20.934.279|<tuple|21.939|1845|Measure.tm>>
+    <associate|eq 20.935.279|<tuple|21.940|1845|Measure.tm>>
+    <associate|eq 20.936.279|<tuple|21.941|1845|Measure.tm>>
+    <associate|eq 20.937.279|<tuple|21.942|1845|Measure.tm>>
+    <associate|eq 20.938.279|<tuple|21.943|1845|Measure.tm>>
+    <associate|eq 20.939.279|<tuple|21.944|1846|Measure.tm>>
+    <associate|eq 20.94.200|<tuple|21.91|1513|Measure.tm>>
+    <associate|eq 20.940.279|<tuple|21.945|1846|Measure.tm>>
+    <associate|eq 20.941.279|<tuple|21.946|1846|Measure.tm>>
+    <associate|eq 20.942.279|<tuple|21.947|1846|Measure.tm>>
+    <associate|eq 20.943.279|<tuple|21.948|1846|Measure.tm>>
+    <associate|eq 20.944.279|<tuple|21.949|1846|Measure.tm>>
+    <associate|eq 20.945.279|<tuple|21.950|1846|Measure.tm>>
+    <associate|eq 20.946.279|<tuple|21.951|1847|Measure.tm>>
+    <associate|eq 20.947.279|<tuple|21.952|1847|Measure.tm>>
+    <associate|eq 20.948.279|<tuple|21.953|1847|Measure.tm>>
+    <associate|eq 20.949.279|<tuple|21.954|1847|Measure.tm>>
+    <associate|eq 20.95.200|<tuple|21.92|1513|Measure.tm>>
+    <associate|eq 20.950.279|<tuple|21.955|1847|Measure.tm>>
+    <associate|eq 20.951.279|<tuple|21.956|1847|Measure.tm>>
+    <associate|eq 20.952.279|<tuple|21.957|1848|Measure.tm>>
+    <associate|eq 20.953.279|<tuple|21.958|1848|Measure.tm>>
+    <associate|eq 20.954.279|<tuple|21.971|1850|Measure.tm>>
+    <associate|eq 20.954.280|<tuple|21.959|1848|Measure.tm>>
+    <associate|eq 20.955.279|<tuple|21.972|1850|Measure.tm>>
+    <associate|eq 20.955.280|<tuple|21.960|1848|Measure.tm>>
+    <associate|eq 20.956.279|<tuple|21.973|1850|Measure.tm>>
+    <associate|eq 20.956.280|<tuple|21.961|1848|Measure.tm>>
+    <associate|eq 20.957.279|<tuple|21.974|1850|Measure.tm>>
+    <associate|eq 20.957.280|<tuple|21.962|1848|Measure.tm>>
+    <associate|eq 20.958.280|<tuple|21.963|1848|Measure.tm>>
+    <associate|eq 20.959.280|<tuple|21.964|1849|Measure.tm>>
+    <associate|eq 20.96.200|<tuple|21.93|1514|Measure.tm>>
+    <associate|eq 20.960.280|<tuple|21.965|1849|Measure.tm>>
+    <associate|eq 20.961.280|<tuple|21.966|1849|Measure.tm>>
+    <associate|eq 20.962.280|<tuple|21.967|1849|Measure.tm>>
+    <associate|eq 20.963.280|<tuple|21.968|1849|Measure.tm>>
+    <associate|eq 20.964.280|<tuple|21.969|1850|Measure.tm>>
+    <associate|eq 20.965.280|<tuple|21.970|1850|Measure.tm>>
+    <associate|eq 20.97.200|<tuple|21.94|1514|Measure.tm>>
+    <associate|eq 20.970.280|<tuple|21.975|1851|Measure.tm>>
+    <associate|eq 20.971.280|<tuple|21.976|1851|Measure.tm>>
+    <associate|eq 20.972.280|<tuple|21.977|1851|Measure.tm>>
+    <associate|eq 20.973.280|<tuple|21.978|1851|Measure.tm>>
+    <associate|eq 20.974.280|<tuple|21.979|1853|Measure.tm>>
+    <associate|eq 20.975.280|<tuple|21.980|1853|Measure.tm>>
+    <associate|eq 20.976.280|<tuple|21.981|1853|Measure.tm>>
+    <associate|eq 20.977.280|<tuple|21.982|1853|Measure.tm>>
+    <associate|eq 20.978.280|<tuple|21.983|1853|Measure.tm>>
+    <associate|eq 20.979.280|<tuple|21.984|1854|Measure.tm>>
+    <associate|eq 20.98.200|<tuple|21.95|1514|Measure.tm>>
+    <associate|eq 20.980.280|<tuple|21.985|1854|Measure.tm>>
+    <associate|eq 20.981.280|<tuple|21.986|1854|Measure.tm>>
+    <associate|eq 20.982.280|<tuple|21.987|1854|Measure.tm>>
+    <associate|eq 20.983.280|<tuple|21.988|1854|Measure.tm>>
+    <associate|eq 20.984.280|<tuple|21.989|1854|Measure.tm>>
+    <associate|eq 20.985.280|<tuple|21.990|1855|Measure.tm>>
+    <associate|eq 20.986.280|<tuple|21.991|1855|Measure.tm>>
+    <associate|eq 20.987.280|<tuple|21.992|1855|Measure.tm>>
+    <associate|eq 20.988.280|<tuple|21.994|1858|Measure.tm>>
+    <associate|eq 20.988.281|<tuple|21.993|1858|Measure.tm>>
+    <associate|eq 20.989.280|<tuple|21.995|1858|Measure.tm>>
+    <associate|eq 20.99.200|<tuple|21.96|1514|Measure.tm>>
+    <associate|eq 20.990.280|<tuple|21.996|1859|Measure.tm>>
+    <associate|eq 20.991.280|<tuple|21.997|1859|Measure.tm>>
+    <associate|eq 20.992.280|<tuple|21.998|1859|Measure.tm>>
+    <associate|eq 20.993.280|<tuple|21.999|1859|Measure.tm>>
+    <associate|eq 20.994.280|<tuple|21.1000|1859|Measure.tm>>
+    <associate|eq 20.995.280|<tuple|21.1001|1859|Measure.tm>>
+    <associate|eq 20.996.280|<tuple|21.1002|1859|Measure.tm>>
+    <associate|eq 20.997.280|<tuple|21.1003|1859|Measure.tm>>
+    <associate|eq 21.1.171|<tuple|22.7|1923|AffineSpaces.tm>>
+    <associate|eq 21.1.172|<tuple|22.1|1920|AffineSpaces.tm>>
+    <associate|eq 21.10.271|<tuple|22.18|1925|AffineSpaces.tm>>
+    <associate|eq 21.1000.285|<tuple|21.1064|1870|Measure.tm>>
+    <associate|eq 21.1001.285|<tuple|21.1065|1870|Measure.tm>>
+    <associate|eq 21.1002.285|<tuple|21.1066|1870|Measure.tm>>
+    <associate|eq 21.1003.285|<tuple|21.1067|1871|Measure.tm>>
+    <associate|eq 21.1004.286|<tuple|21.1068|1875|Measure.tm>>
+    <associate|eq 21.1004.307|<tuple|21.1004|1860|Measure.tm>>
+    <associate|eq 21.1005.286|<tuple|21.1069|1875|Measure.tm>>
+    <associate|eq 21.1005.307|<tuple|21.1005|1860|Measure.tm>>
+    <associate|eq 21.1006.286|<tuple|21.1070|1875|Measure.tm>>
+    <associate|eq 21.1006.307|<tuple|21.1006|1860|Measure.tm>>
+    <associate|eq 21.1007.286|<tuple|21.1071|1876|Measure.tm>>
+    <associate|eq 21.1007.307|<tuple|21.1007|1860|Measure.tm>>
+    <associate|eq 21.1008.286|<tuple|21.1072|1876|Measure.tm>>
+    <associate|eq 21.1008.307|<tuple|21.1008|1860|Measure.tm>>
+    <associate|eq 21.1009.286|<tuple|21.1073|1876|Measure.tm>>
+    <associate|eq 21.1009.307|<tuple|21.1009|1860|Measure.tm>>
+    <associate|eq 21.1010.286|<tuple|21.1074|1876|Measure.tm>>
+    <associate|eq 21.1010.307|<tuple|21.1010|1860|Measure.tm>>
+    <associate|eq 21.1011.286|<tuple|21.1075|1876|Measure.tm>>
+    <associate|eq 21.1011.307|<tuple|21.1013|1860|Measure.tm>>
+    <associate|eq 21.1011.308|<tuple|21.1011|1860|Measure.tm>>
+    <associate|eq 21.1012.286|<tuple|21.1076|1877|Measure.tm>>
+    <associate|eq 21.1012.307|<tuple|21.1014|1860|Measure.tm>>
+    <associate|eq 21.1012.308|<tuple|21.1012|1860|Measure.tm>>
+    <associate|eq 21.1013.286|<tuple|21.1077|1877|Measure.tm>>
+    <associate|eq 21.1013.307|<tuple|21.1015|1861|Measure.tm>>
+    <associate|eq 21.1014.286|<tuple|21.1078|1877|Measure.tm>>
+    <associate|eq 21.1014.307|<tuple|21.1016|1861|Measure.tm>>
+    <associate|eq 21.1015.286|<tuple|21.1079|1877|Measure.tm>>
+    <associate|eq 21.1015.307|<tuple|21.1017|1861|Measure.tm>>
+    <associate|eq 21.1016.286|<tuple|21.1080|1877|Measure.tm>>
+    <associate|eq 21.1016.307|<tuple|21.1018|1861|Measure.tm>>
+    <associate|eq 21.1017.286|<tuple|21.1081|1877|Measure.tm>>
+    <associate|eq 21.1017.307|<tuple|21.1019|1861|Measure.tm>>
+    <associate|eq 21.1018.286|<tuple|21.1082|1878|Measure.tm>>
+    <associate|eq 21.1018.307|<tuple|21.1020|1861|Measure.tm>>
+    <associate|eq 21.1019.286|<tuple|21.1083|1878|Measure.tm>>
+    <associate|eq 21.1020.286|<tuple|21.1084|1879|Measure.tm>>
+    <associate|eq 21.1021.286|<tuple|21.1085|1879|Measure.tm>>
+    <associate|eq 21.1021.308|<tuple|21.1021|1861|Measure.tm>>
+    <associate|eq 21.1022.286|<tuple|21.1086|1879|Measure.tm>>
+    <associate|eq 21.1022.308|<tuple|21.1022|1861|Measure.tm>>
+    <associate|eq 21.1023.286|<tuple|21.1087|1879|Measure.tm>>
+    <associate|eq 21.1023.308|<tuple|21.1023|1861|Measure.tm>>
+    <associate|eq 21.1024.286|<tuple|21.1088|1880|Measure.tm>>
+    <associate|eq 21.1025.286|<tuple|21.1089|1880|Measure.tm>>
+    <associate|eq 21.1026.286|<tuple|21.1090|1880|Measure.tm>>
+    <associate|eq 21.1027.286|<tuple|21.1091|1880|Measure.tm>>
+    <associate|eq 21.1028.286|<tuple|21.1092|1880|Measure.tm>>
+    <associate|eq 21.1029.286|<tuple|21.1093|1880|Measure.tm>>
+    <associate|eq 21.1030.286|<tuple|21.1094|1880|Measure.tm>>
+    <associate|eq 21.1031.286|<tuple|21.1095|1881|Measure.tm>>
+    <associate|eq 21.1032.286|<tuple|21.1096|1883|Measure.tm>>
+    <associate|eq 21.1032.286.1|<tuple|21.25|1493|Measure.tm>>
+    <associate|eq 21.1033.286|<tuple|21.1097|1883|Measure.tm>>
+    <associate|eq 21.1033.286.1|<tuple|21.27|1493|Measure.tm>>
+    <associate|eq 21.1036.287|<tuple|21.1098|1885|Measure.tm>>
+    <associate|eq 21.1037.287|<tuple|21.1099|1885|Measure.tm>>
+    <associate|eq 21.1038.287|<tuple|21.1100|1885|Measure.tm>>
+    <associate|eq 21.1039.287|<tuple|21.1101|1885|Measure.tm>>
+    <associate|eq 21.1040.290|<tuple|21.1102|1886|Measure.tm>>
+    <associate|eq 21.1041.290|<tuple|21.1103|1886|Measure.tm>>
+    <associate|eq 21.1042.290|<tuple|21.1104|1886|Measure.tm>>
+    <associate|eq 21.1043.290|<tuple|21.1105|1886|Measure.tm>>
+    <associate|eq 21.1044.290|<tuple|21.1124|1891|Measure.tm>>
+    <associate|eq 21.1045.290|<tuple|21.1125|1891|Measure.tm>>
+    <associate|eq 21.1045.291|<tuple|21.1107|1887|Measure.tm>>
+    <associate|eq 21.1046.290|<tuple|21.1126|1891|Measure.tm>>
+    <associate|eq 21.1046.291|<tuple|21.1108|1888|Measure.tm>>
+    <associate|eq 21.1047.291|<tuple|21.1109|1888|Measure.tm>>
+    <associate|eq 21.1048.291|<tuple|21.1110|1889|Measure.tm>>
+    <associate|eq 21.1049.291|<tuple|21.1111|1889|Measure.tm>>
+    <associate|eq 21.1050.291|<tuple|21.1112|1889|Measure.tm>>
+    <associate|eq 21.1051.291|<tuple|21.1113|1889|Measure.tm>>
+    <associate|eq 21.1052.291|<tuple|21.1114|1889|Measure.tm>>
+    <associate|eq 21.1054.291|<tuple|21.1116|1889|Measure.tm>>
+    <associate|eq 21.1055.291|<tuple|21.1117|1889|Measure.tm>>
+    <associate|eq 21.1056.291|<tuple|21.1118|1890|Measure.tm>>
+    <associate|eq 21.1057.291|<tuple|21.1119|1890|Measure.tm>>
+    <associate|eq 21.1058.291|<tuple|21.1120|1890|Measure.tm>>
+    <associate|eq 21.1059.291|<tuple|21.1121|1890|Measure.tm>>
+    <associate|eq 21.1060.291|<tuple|21.1122|1890|Measure.tm>>
+    <associate|eq 21.1061.291|<tuple|21.1123|1890|Measure.tm>>
+    <associate|eq 21.1062.308|<tuple|21.1062|1870|Measure.tm>>
+    <associate|eq 21.1065.291|<tuple|21.1127|1891|Measure.tm>>
+    <associate|eq 21.1066.291|<tuple|21.1128|1892|Measure.tm>>
+    <associate|eq 21.1067.291|<tuple|21.1129|1893|Measure.tm>>
+    <associate|eq 21.1068.291|<tuple|21.1130|1893|Measure.tm>>
+    <associate|eq 21.1069.291|<tuple|21.1131|1893|Measure.tm>>
+    <associate|eq 21.1070.291|<tuple|21.1132|1893|Measure.tm>>
+    <associate|eq 21.1071.291|<tuple|21.1133|1894|Measure.tm>>
+    <associate|eq 21.1072.291|<tuple|21.1134|1894|Measure.tm>>
+    <associate|eq 21.1073.291|<tuple|21.1135|1895|Measure.tm>>
+    <associate|eq 21.109.300|<tuple|21.109|1521|Measure.tm>>
+    <associate|eq 21.1136.308|<tuple|21.1136|1895|Measure.tm>>
+    <associate|eq 21.1137.308|<tuple|21.1137|1898|Measure.tm>>
+    <associate|eq 21.1138.308|<tuple|21.1138|1898|Measure.tm>>
+    <associate|eq 21.1139.308|<tuple|21.1139|1898|Measure.tm>>
+    <associate|eq 21.1140.308|<tuple|21.1140|1899|Measure.tm>>
+    <associate|eq 21.1141.309|<tuple|21.1141|1900|Measure.tm>>
+    <associate|eq 21.1142.308|<tuple|21.1142|1900|Measure.tm>>
+    <associate|eq 21.1143.308|<tuple|21.1143|1900|Measure.tm>>
+    <associate|eq 21.1144.308|<tuple|21.1144|1900|Measure.tm>>
+    <associate|eq 21.1145.308|<tuple|21.1145|1900|Measure.tm>>
+    <associate|eq 21.1146.308|<tuple|21.1146|1901|Measure.tm>>
+    <associate|eq 21.1147.308|<tuple|21.1147|1901|Measure.tm>>
+    <associate|eq 21.1148.308|<tuple|21.1148|1901|Measure.tm>>
+    <associate|eq 21.1149.308|<tuple|21.1149|1901|Measure.tm>>
+    <associate|eq 21.1150.308|<tuple|21.1150|1902|Measure.tm>>
+    <associate|eq 21.1151|<tuple|21.1151|1902|Measure.tm>>
+    <associate|eq 21.1152.309|<tuple|21.1152|1902|Measure.tm>>
+    <associate|eq 21.1153.309|<tuple|21.1153|1902|Measure.tm>>
+    <associate|eq 21.1154.309|<tuple|21.1154|1903|Measure.tm>>
+    <associate|eq 21.1155.309|<tuple|21.1155|1903|Measure.tm>>
+    <associate|eq 21.1156.309|<tuple|21.1156|1903|Measure.tm>>
+    <associate|eq 21.1157.309|<tuple|21.1157|1903|Measure.tm>>
+    <associate|eq 21.1158.309|<tuple|21.1158|1904|Measure.tm>>
+    <associate|eq 21.1159.309|<tuple|21.1159|1904|Measure.tm>>
+    <associate|eq 21.1160.309|<tuple|21.1160|1904|Measure.tm>>
+    <associate|eq 21.1161.309|<tuple|21.1161|1905|Measure.tm>>
+    <associate|eq 21.1162.309|<tuple|21.1162|1905|Measure.tm>>
+    <associate|eq 21.11630.309|<tuple|21.1163|1905|Measure.tm>>
+    <associate|eq 21.1164.309|<tuple|21.1164|1906|Measure.tm>>
+    <associate|eq 21.1165.309|<tuple|21.1165|1907|Measure.tm>>
+    <associate|eq 21.1166\<point\>309|<tuple|21.1166|1907|Measure.tm>>
+    <associate|eq 21.1167.309|<tuple|21.1167|1907|Measure.tm>>
+    <associate|eq 21.1168.309|<tuple|21.1168|1907|Measure.tm>>
+    <associate|eq 21.1169.309|<tuple|21.1169|1907|Measure.tm>>
+    <associate|eq 21.1170.309|<tuple|21.1170|1908|Measure.tm>>
+    <associate|eq 21.1171.309|<tuple|21.1171|1908|Measure.tm>>
+    <associate|eq 21.1172.309|<tuple|21.1172|1908|Measure.tm>>
+    <associate|eq 21.1173.309|<tuple|21.1173|1908|Measure.tm>>
+    <associate|eq 21.1174.309|<tuple|21.1174|1908|Measure.tm>>
+    <associate|eq 21.1175.309|<tuple|21.1175|1909|Measure.tm>>
+    <associate|eq 21.1176.309|<tuple|21.1176|1909|Measure.tm>>
+    <associate|eq 21.1177.309|<tuple|21.1177|1911|Measure.tm>>
+    <associate|eq 21.1178.309|<tuple|21.1178|1911|Measure.tm>>
+    <associate|eq 21.1179.309|<tuple|21.1179|1911|Measure.tm>>
+    <associate|eq 21.1180.309|<tuple|21.1180|1912|Measure.tm>>
+    <associate|eq 21.1181.309|<tuple|21.1181|1913|Measure.tm>>
+    <associate|eq 21.160.300|<tuple|21.161|1561|Measure.tm>>
+    <associate|eq 21.17.173|<tuple|22.20|1926|AffineSpaces.tm>>
+    <associate|eq 21.18.273|<tuple|22.21|1926|AffineSpaces.tm>>
+    <associate|eq 21.19.273|<tuple|22.22|1927|AffineSpaces.tm>>
+    <associate|eq 21.2.171|<tuple|22.8|1923|AffineSpaces.tm>>
+    <associate|eq 21.2.172|<tuple|22.2|1920|AffineSpaces.tm>>
+    <associate|eq 21.20.273|<tuple|22.23|1927|AffineSpaces.tm>>
+    <associate|eq 21.21.173|<tuple|22.24|1927|AffineSpaces.tm>>
+    <associate|eq 21.22.273|<tuple|22.25|1928|AffineSpaces.tm>>
+    <associate|eq 21.23.173|<tuple|22.26|1928|AffineSpaces.tm>>
+    <associate|eq 21.24.173|<tuple|22.27|1928|AffineSpaces.tm>>
+    <associate|eq 21.25.173|<tuple|22.28|1928|AffineSpaces.tm>>
+    <associate|eq 21.259.300|<tuple|21.259|1574|Measure.tm>>
+    <associate|eq 21.26.273|<tuple|22.29|1928|AffineSpaces.tm>>
+    <associate|eq 21.26.300|<tuple|21.26|1493|Measure.tm>>
+    <associate|eq 21.27.275|<tuple|22.30|1928|AffineSpaces.tm>>
+    <associate|eq 21.28.273|<tuple|22.34|1929|AffineSpaces.tm>>
+    <associate|eq 21.28.275|<tuple|22.31|1929|AffineSpaces.tm>>
+    <associate|eq 21.29.273|<tuple|22.35|1929|AffineSpaces.tm>>
+    <associate|eq 21.29.274|<tuple|22.36|1930|AffineSpaces.tm>>
+    <associate|eq 21.29.275|<tuple|22.32|1929|AffineSpaces.tm>>
+    <associate|eq 21.3.172|<tuple|22.3|1921|AffineSpaces.tm>>
+    <associate|eq 21.3.271|<tuple|22.9|1923|AffineSpaces.tm>>
+    <associate|eq 21.30.274|<tuple|22.37|1930|AffineSpaces.tm>>
+    <associate|eq 21.30.275|<tuple|22.33|1929|AffineSpaces.tm>>
+    <associate|eq 21.35.275|<tuple|22.38|1930|AffineSpaces.tm>>
+    <associate|eq 21.350.293|<tuple|21.349|1602|Measure.tm>>
+    <associate|eq 21.351.293|<tuple|21.350|1602|Measure.tm>>
+    <associate|eq 21.352.293|<tuple|21.351|1603|Measure.tm>>
+    <associate|eq 21.353.293|<tuple|21.352|1603|Measure.tm>>
+    <associate|eq 21.354.296|<tuple|21.353|1603|Measure.tm>>
+    <associate|eq 21.355.296|<tuple|21.354|1603|Measure.tm>>
+    <associate|eq 21.36.275|<tuple|22.39|1930|AffineSpaces.tm>>
+    <associate|eq 21.37.275|<tuple|22.40|1931|AffineSpaces.tm>>
+    <associate|eq 21.372.300|<tuple|21.376|1611|Measure.tm>>
+    <associate|eq 21.373.300|<tuple|21.377|1612|Measure.tm>>
+    <associate|eq 21.374.300|<tuple|21.378|1612|Measure.tm>>
+    <associate|eq 21.38.275|<tuple|22.41|1931|AffineSpaces.tm>>
+    <associate|eq 21.382.300|<tuple|21.382|1619|Measure.tm>>
+    <associate|eq 21.385.300|<tuple|21.385|1623|Measure.tm>>
+    <associate|eq 21.386.301|<tuple|21.386|1623|Measure.tm>>
+    <associate|eq 21.387.300|<tuple|21.387|1623|Measure.tm>>
+    <associate|eq 21.388.300|<tuple|21.388|1623|Measure.tm>>
+    <associate|eq 21.389.300|<tuple|21.389|1623|Measure.tm>>
+    <associate|eq 21.39.275|<tuple|22.42|1931|AffineSpaces.tm>>
+    <associate|eq 21.398.301|<tuple|21.398|1630|Measure.tm>>
+    <associate|eq 21.4.171|<tuple|22.10|1923|AffineSpaces.tm>>
+    <associate|eq 21.4.272|<tuple|22.4|1921|AffineSpaces.tm>>
+    <associate|eq 21.40.275|<tuple|22.43|1931|AffineSpaces.tm>>
+    <associate|eq 21.401.301|<tuple|21.401|1632|Measure.tm>>
+    <associate|eq 21.402.301|<tuple|21.402|1633|Measure.tm>>
+    <associate|eq 21.403.301|<tuple|21.403|1633|Measure.tm>>
+    <associate|eq 21.404.301|<tuple|21.404|1633|Measure.tm>>
+    <associate|eq 21.405.301|<tuple|21.405|1633|Measure.tm>>
+    <associate|eq 21.406.301|<tuple|21.406|1634|Measure.tm>>
+    <associate|eq 21.407.301|<tuple|21.407|1634|Measure.tm>>
+    <associate|eq 21.408.301|<tuple|21.408|1634|Measure.tm>>
+    <associate|eq 21.409.301|<tuple|21.409|1634|Measure.tm>>
+    <associate|eq 21.41.275|<tuple|22.44|1931|AffineSpaces.tm>>
+    <associate|eq 21.412.301|<tuple|21.412|1637|Measure.tm>>
+    <associate|eq 21.413.301|<tuple|21.413|1637|Measure.tm>>
+    <associate|eq 21.414.301|<tuple|21.414|1637|Measure.tm>>
+    <associate|eq 21.415.301|<tuple|21.415|1638|Measure.tm>>
+    <associate|eq 21.42.275|<tuple|22.45|1932|AffineSpaces.tm>>
+    <associate|eq 21.422.301|<tuple|21.422|1645|Measure.tm>>
+    <associate|eq 21.43.275|<tuple|22.46|1932|AffineSpaces.tm>>
+    <associate|eq 21.44.275|<tuple|22.47|1932|AffineSpaces.tm>>
+    <associate|eq 21.45.275|<tuple|22.48|1932|AffineSpaces.tm>>
+    <associate|eq 21.46.275|<tuple|22.49|1932|AffineSpaces.tm>>
+    <associate|eq 21.47.275|<tuple|22.50|1932|AffineSpaces.tm>>
+    <associate|eq 21.48.275|<tuple|22.51|1932|AffineSpaces.tm>>
+    <associate|eq 21.49.275|<tuple|22.52|1933|AffineSpaces.tm>>
+    <associate|eq 21.5.171|<tuple|22.11|1923|AffineSpaces.tm>>
+    <associate|eq 21.5.272|<tuple|22.5|1921|AffineSpaces.tm>>
+    <associate|eq 21.514.301|<tuple|21.514|1690|Measure.tm>>
+    <associate|eq 21.540.301|<tuple|21.540|1698|Measure.tm>>
+    <associate|eq 21.541.301|<tuple|21.541|1698|Measure.tm>>
+    <associate|eq 21.542.301|<tuple|21.542|1698|Measure.tm>>
+    <associate|eq 21.543.301|<tuple|21.543|1698|Measure.tm>>
+    <associate|eq 21.544.301|<tuple|21.544|1699|Measure.tm>>
+    <associate|eq 21.545.301|<tuple|21.545|1699|Measure.tm>>
+    <associate|eq 21.546.301|<tuple|21.546|1699|Measure.tm>>
+    <associate|eq 21.557.301|<tuple|21.557|1701|Measure.tm>>
+    <associate|eq 21.558.301|<tuple|21.558|1702|Measure.tm>>
+    <associate|eq 21.559.301|<tuple|21.559|1702|Measure.tm>>
+    <associate|eq 21.560.301|<tuple|21.560|1702|Measure.tm>>
+    <associate|eq 21.561.301|<tuple|21.561|1702|Measure.tm>>
+    <associate|eq 21.562.301|<tuple|21.562|1702|Measure.tm>>
+    <associate|eq 21.563.301|<tuple|21.563|1702|Measure.tm>>
+    <associate|eq 21.564.301|<tuple|21.564|1702|Measure.tm>>
+    <associate|eq 21.565.301|<tuple|21.565|1703|Measure.tm>>
+    <associate|eq 21.566.301|<tuple|21.566|1703|Measure.tm>>
+    <associate|eq 21.567.301|<tuple|21.567|1703|Measure.tm>>
+    <associate|eq 21.568.301|<tuple|21.568|1703|Measure.tm>>
+    <associate|eq 21.569.301|<tuple|21.569|1703|Measure.tm>>
+    <associate|eq 21.570.301|<tuple|21.570|1705|Measure.tm>>
+    <associate|eq 21.571.301|<tuple|21.571|1705|Measure.tm>>
+    <associate|eq 21.572.301|<tuple|21.572|1706|Measure.tm>>
+    <associate|eq 21.573.301|<tuple|21.573|1707|Measure.tm>>
+    <associate|eq 21.574.301|<tuple|21.574|1709|Measure.tm>>
+    <associate|eq 21.575.301|<tuple|21.575|1709|Measure.tm>>
+    <associate|eq 21.576.301|<tuple|21.576|1709|Measure.tm>>
+    <associate|eq 21.580.302|<tuple|21.580|1712|Measure.tm>>
+    <associate|eq 21.591.301|<tuple|21.592|1713|Measure.tm>>
+    <associate|eq 21.592.301|<tuple|21.593|1713|Measure.tm>>
+    <associate|eq 21.593.301|<tuple|21.594|1713|Measure.tm>>
+    <associate|eq 21.6.171|<tuple|22.12|1924|AffineSpaces.tm>>
+    <associate|eq 21.6.172|<tuple|22.6|1921|AffineSpaces.tm>>
+    <associate|eq 21.600.302|<tuple|21.600|1716|Measure.tm>>
+    <associate|eq 21.604.302|<tuple|21.604|1719|Measure.tm>>
+    <associate|eq 21.605.302|<tuple|21.605|1719|Measure.tm>>
+    <associate|eq 21.606.302|<tuple|21.606|1719|Measure.tm>>
+    <associate|eq 21.607.302|<tuple|21.607|1719|Measure.tm>>
+    <associate|eq 21.608.302|<tuple|21.608|1719|Measure.tm>>
+    <associate|eq 21.609.302|<tuple|21.609|1719|Measure.tm>>
+    <associate|eq 21.610.302|<tuple|21.610|1719|Measure.tm>>
+    <associate|eq 21.611.302|<tuple|21.611|1720|Measure.tm>>
+    <associate|eq 21.612.302|<tuple|21.612|1720|Measure.tm>>
+    <associate|eq 21.613.302|<tuple|21.613|1720|Measure.tm>>
+    <associate|eq 21.614.32|<tuple|21.614|1720|Measure.tm>>
+    <associate|eq 21.615.302|<tuple|21.615|1720|Measure.tm>>
+    <associate|eq 21.616.302|<tuple|21.616|1720|Measure.tm>>
+    <associate|eq 21.617.203|<tuple|21.617|1720|Measure.tm>>
+    <associate|eq 21.618.302|<tuple|21.618|1720|Measure.tm>>
+    <associate|eq 21.619.302|<tuple|21.619|1721|Measure.tm>>
+    <associate|eq 21.620.302|<tuple|21.620|1721|Measure.tm>>
+    <associate|eq 21.621.302|<tuple|21.621|1721|Measure.tm>>
+    <associate|eq 21.622.302|<tuple|21.622|1721|Measure.tm>>
+    <associate|eq 21.623.302|<tuple|21.623|1721|Measure.tm>>
+    <associate|eq 21.624.302|<tuple|21.624|1721|Measure.tm>>
+    <associate|eq 21.625.302|<tuple|21.625|1721|Measure.tm>>
+    <associate|eq 21.626.302|<tuple|21.626|1721|Measure.tm>>
+    <associate|eq 21.627.302|<tuple|21.627|1721|Measure.tm>>
+    <associate|eq 21.628.302|<tuple|21.628|1722|Measure.tm>>
+    <associate|eq 21.629.302|<tuple|21.629|1722|Measure.tm>>
+    <associate|eq 21.630.302|<tuple|21.630|1723|Measure.tm>>
+    <associate|eq 21.631.302|<tuple|21.632|1724|Measure.tm>>
+    <associate|eq 21.631.303|<tuple|21.631|1724|Measure.tm>>
+    <associate|eq 21.632.302|<tuple|21.633|1724|Measure.tm>>
+    <associate|eq 21.633.302|<tuple|21.634|1724|Measure.tm>>
+    <associate|eq 21.634.302|<tuple|21.635|1724|Measure.tm>>
+    <associate|eq 21.635.302|<tuple|21.636|1724|Measure.tm>>
+    <associate|eq 21.636.302|<tuple|21.637|1724|Measure.tm>>
+    <associate|eq 21.638.303|<tuple|21.638|1725|Measure.tm>>
+    <associate|eq 21.639.303|<tuple|21.639|1725|Measure.tm>>
+    <associate|eq 21.640.303|<tuple|21.640|1728|Measure.tm>>
+    <associate|eq 21.649.303|<tuple|21.649|1737|Measure.tm>>
+    <associate|eq 21.650.303|<tuple|21.650|1738|Measure.tm>>
+    <associate|eq 21.661.303|<tuple|21.661|1745|Measure.tm>>
+    <associate|eq 21.662.303|<tuple|21.662|1745|Measure.tm>>
+    <associate|eq 21.693.303|<tuple|21.693|1756|Measure.tm>>
+    <associate|eq 21.7.171|<tuple|22.13|1924|AffineSpaces.tm>>
+    <associate|eq 21.712.307|<tuple|21.712|1759|Measure.tm>>
+    <associate|eq 21.713.304|<tuple|21.710|1759|Measure.tm>>
+    <associate|eq 21.714.304|<tuple|21.711|1759|Measure.tm>>
+    <associate|eq 21.715.304|<tuple|21.713|1759|Measure.tm>>
+    <associate|eq 21.716.304|<tuple|21.714|1760|Measure.tm>>
+    <associate|eq 21.717.304|<tuple|21.715|1760|Measure.tm>>
+    <associate|eq 21.718.304|<tuple|21.716|1760|Measure.tm>>
+    <associate|eq 21.719.305|<tuple|21.717|1760|Measure.tm>>
+    <associate|eq 21.720.304|<tuple|21.718|1760|Measure.tm>>
+    <associate|eq 21.721.304|<tuple|21.719|1760|Measure.tm>>
+    <associate|eq 21.722.304|<tuple|21.720|1760|Measure.tm>>
+    <associate|eq 21.723.304|<tuple|21.721|1761|Measure.tm>>
+    <associate|eq 21.724.304|<tuple|21.722|1761|Measure.tm>>
+    <associate|eq 21.725.304|<tuple|21.723|1761|Measure.tm>>
+    <associate|eq 21.726.304|<tuple|21.724|1761|Measure.tm>>
+    <associate|eq 21.727.304|<tuple|21.726|1761|Measure.tm>>
+    <associate|eq 21.727.306|<tuple|21.725|1761|Measure.tm>>
+    <associate|eq 21.728.304|<tuple|21.727|1761|Measure.tm>>
+    <associate|eq 21.729.304|<tuple|21.729|1762|Measure.tm>>
+    <associate|eq 21.729.305|<tuple|21.728|1761|Measure.tm>>
+    <associate|eq 21.730.304|<tuple|21.730|1762|Measure.tm>>
+    <associate|eq 21.731.304|<tuple|21.731|1762|Measure.tm>>
+    <associate|eq 21.732.304|<tuple|21.732|1762|Measure.tm>>
+    <associate|eq 21.733.304.1|<tuple|21.733|1762|Measure.tm>>
+    <associate|eq 21.734.304|<tuple|21.734|1763|Measure.tm>>
+    <associate|eq 21.737.306|<tuple|21.735|1763|Measure.tm>>
+    <associate|eq 21.738.306|<tuple|21.736|1763|Measure.tm>>
+    <associate|eq 21.739.306|<tuple|21.737|1763|Measure.tm>>
+    <associate|eq 21.740.306|<tuple|21.738|1764|Measure.tm>>
+    <associate|eq 21.8.271|<tuple|22.15|1924|AffineSpaces.tm>>
+    <associate|eq 21.84.300|<tuple|21.84|1508|Measure.tm>>
+    <associate|eq 21.9.271|<tuple|22.16|1925|AffineSpaces.tm>>
+    <associate|eq 21.991.285|<tuple|21.1054|1868|Measure.tm>>
+    <associate|eq 21.992.285|<tuple|21.1055|1868|Measure.tm>>
+    <associate|eq 21.992.285.1|<tuple|21.1055|1868|Measure.tm>>
+    <associate|eq 21.993.285|<tuple|21.1056|1869|Measure.tm>>
+    <associate|eq 21.994.285|<tuple|21.1057|1869|Measure.tm>>
+    <associate|eq 21.995.285|<tuple|21.1058|1869|Measure.tm>>
+    <associate|eq 21.996.285|<tuple|21.1059|1869|Measure.tm>>
+    <associate|eq 21.997.285|<tuple|21.1060|1869|Measure.tm>>
+    <associate|eq 21.998.285|<tuple|21.1061|1869|Measure.tm>>
+    <associate|eq 21.999.285|<tuple|21.1063|1870|Measure.tm>>
+    <associate|eq 22.14.1|<tuple|22.14|1924|AffineSpaces.tm>>
+    <associate|eq 22.17.1|<tuple|22.17|1925|AffineSpaces.tm>>
+    <associate|eq 22.19.1|<tuple|22.19|1925|AffineSpaces.tm>>
+    <associate|eq 23.1.1|<tuple|23.8|1941|Manifold.tm>>
+    <associate|eq 23.1.1000|<tuple|23.1|1936|Manifold.tm>>
+    <associate|eq 23.1.3|<tuple|23.4|1938|Manifold.tm>>
+    <associate|eq 23.1.4|<tuple|23.3|1938|Manifold.tm>>
+    <associate|eq 23.100.12|<tuple|23.142|?|Manifold.tm>>
+    <associate|eq 23.101.12|<tuple|23.143|?|Manifold.tm>>
+    <associate|eq 23.102.12|<tuple|23.144|?|Manifold.tm>>
+    <associate|eq 23.103.12|<tuple|23.145|?|Manifold.tm>>
+    <associate|eq 23.104.12|<tuple|23.146|?|Manifold.tm>>
+    <associate|eq 23.104.13|<tuple|23.147|?|Manifold.tm>>
+    <associate|eq 23.105.13|<tuple|23.148|?|Manifold.tm>>
+    <associate|eq 23.106.13|<tuple|23.149|?|Manifold.tm>>
+    <associate|eq 23.13.1000|<tuple|23.13|1942|Manifold.tm>>
+    <associate|eq 23.13.3|<tuple|23.24|1946|Manifold.tm>>
+    <associate|eq 23.133|<tuple|23.133|?|Manifold.tm>>
+    <associate|eq 23.14.3|<tuple|23.25|1946|Manifold.tm>>
+    <associate|eq 23.147.18|<tuple|16.13|945|Differentiation.tm>>
+    <associate|eq 23.148.18|<tuple|16.14|945|Differentiation.tm>>
+    <associate|eq 23.149.18|<tuple|16.15|946|Differentiation.tm>>
+    <associate|eq 23.15.1000|<tuple|23.15|1943|Manifold.tm>>
+    <associate|eq 23.15.2|<tuple|23.26|1948|Manifold.tm>>
+    <associate|eq 23.150.18|<tuple|16.16|946|Differentiation.tm>>
+    <associate|eq 23.16.1000|<tuple|23.16|1943|Manifold.tm>>
+    <associate|eq 23.16.2|<tuple|23.27|1948|Manifold.tm>>
+    <associate|eq 23.17.2|<tuple|23.29|1948|Manifold.tm>>
+    <associate|eq 23.2.1|<tuple|23.10|1941|Manifold.tm>>
+    <associate|eq 23.2.1000|<tuple|23.2|1936|Manifold.tm>>
+    <associate|eq 23.2.3|<tuple|23.5|1938|Manifold.tm>>
+    <associate|eq 23.21.6|<tuple|23.28|1948|Manifold.tm>>
+    <associate|eq 23.22.3|<tuple|23.30|1952|Manifold.tm>>
+    <associate|eq 23.23.4|<tuple|23.31|1952|Manifold.tm>>
+    <associate|eq 23.23.402|<tuple|23.32|1952|Manifold.tm>>
+    <associate|eq 23.24.402|<tuple|23.33|1952|Manifold.tm>>
+    <associate|eq 23.25.3|<tuple|23.34|1952|Manifold.tm>>
+    <associate|eq 23.26.3|<tuple|23.37|1953|Manifold.tm>>
+    <associate|eq 23.27.3|<tuple|23.38|1953|Manifold.tm>>
+    <associate|eq 23.27.4|<tuple|23.35|1953|Manifold.tm>>
+    <associate|eq 23.28.3|<tuple|23.39|1953|Manifold.tm>>
+    <associate|eq 23.28.5|<tuple|23.36|1953|Manifold.tm>>
+    <associate|eq 23.3.1|<tuple|23.11|1941|Manifold.tm>>
+    <associate|eq 23.3.3|<tuple|23.6|1939|Manifold.tm>>
+    <associate|eq 23.31.4|<tuple|23.40|1953|Manifold.tm>>
+    <associate|eq 23.33.5|<tuple|23.41|1954|Manifold.tm>>
+    <associate|eq 23.4.1|<tuple|23.12|1941|Manifold.tm>>
+    <associate|eq 23.42|<tuple|23.42|1956|Manifold.tm>>
+    <associate|eq 23.43|<tuple|23.43|1956|Manifold.tm>>
+    <associate|eq 23.44|<tuple|23.44|1956|Manifold.tm>>
+    <associate|eq 23.45|<tuple|23.46|1957|Manifold.tm>>
+    <associate|eq 23.45.1|<tuple|23.45|1957|Manifold.tm>>
+    <associate|eq 23.46|<tuple|23.47|1957|Manifold.tm>>
+    <associate|eq 23.47|<tuple|23.48|1957|Manifold.tm>>
+    <associate|eq 23.47.6|<tuple|23.71|1964|Manifold.tm>>
+    <associate|eq 23.48|<tuple|23.49|1957|Manifold.tm>>
+    <associate|eq 23.48.6|<tuple|23.73|1964|Manifold.tm>>
+    <associate|eq 23.48.7|<tuple|23.72|1964|Manifold.tm>>
+    <associate|eq 23.49|<tuple|23.50|1958|Manifold.tm>>
+    <associate|eq 23.49.6|<tuple|23.74|1964|Manifold.tm>>
+    <associate|eq 23.5.1|<tuple|23.14|1942|Manifold.tm>>
+    <associate|eq 23.50|<tuple|23.51|1958|Manifold.tm>>
+    <associate|eq 23.50.6|<tuple|23.75|1964|Manifold.tm>>
+    <associate|eq 23.52|<tuple|23.52|1958|Manifold.tm>>
+    <associate|eq 23.52.7|<tuple|23.77|1965|Manifold.tm>>
+    <associate|eq 23.53|<tuple|23.53|1958|Manifold.tm>>
+    <associate|eq 23.53.7|<tuple|23.78|1965|Manifold.tm>>
+    <associate|eq 23.54|<tuple|23.54|1959|Manifold.tm>>
+    <associate|eq 23.54.7|<tuple|23.79|1965|Manifold.tm>>
+    <associate|eq 23.55|<tuple|23.57|1961|Manifold.tm>>
+    <associate|eq 23.55.1|<tuple|23.55|1960|Manifold.tm>>
+    <associate|eq 23.56|<tuple|23.58|1962|Manifold.tm>>
+    <associate|eq 23.56.1|<tuple|23.56|1960|Manifold.tm>>
+    <associate|eq 23.57|<tuple|23.59|1962|Manifold.tm>>
+    <associate|eq 23.58|<tuple|23.60|1962|Manifold.tm>>
+    <associate|eq 23.59|<tuple|23.61|1962|Manifold.tm>>
+    <associate|eq 23.6.1|<tuple|23.18|1943|Manifold.tm>>
+    <associate|eq 23.6.3|<tuple|23.17|1943|Manifold.tm>>
+    <associate|eq 23.60|<tuple|23.62|1962|Manifold.tm>>
+    <associate|eq 23.61|<tuple|23.63|1962|Manifold.tm>>
+    <associate|eq 23.61.10|<tuple|23.81|1967|Manifold.tm>>
+    <associate|eq 23.62|<tuple|23.64|1962|Manifold.tm>>
+    <associate|eq 23.62.10|<tuple|23.82|1967|Manifold.tm>>
+    <associate|eq 23.63|<tuple|23.65|1962|Manifold.tm>>
+    <associate|eq 23.63.10|<tuple|23.83|1967|Manifold.tm>>
+    <associate|eq 23.63.12|<tuple|23.80|1967|Manifold.tm>>
+    <associate|eq 23.64|<tuple|23.66|1962|Manifold.tm>>
+    <associate|eq 23.64.10|<tuple|23.84|1967|Manifold.tm>>
+    <associate|eq 23.65|<tuple|23.67|1962|Manifold.tm>>
+    <associate|eq 23.65\<point\>10|<tuple|23.85|1968|Manifold.tm>>
+    <associate|eq 23.66|<tuple|23.68|1962|Manifold.tm>>
+    <associate|eq 23.66.10|<tuple|23.111|1982|Manifold.tm>>
+    <associate|eq 23.67|<tuple|23.69|1963|Manifold.tm>>
+    <associate|eq 23.68|<tuple|23.70|1963|Manifold.tm>>
+    <associate|eq 23.69.10|<tuple|23.113|1983|Manifold.tm>>
+    <associate|eq 23.69.14|<tuple|23.101|1980|Manifold.tm>>
+    <associate|eq 23.7.1|<tuple|23.21|1944|Manifold.tm>>
+    <associate|eq 23.7.1000|<tuple|23.7|1941|Manifold.tm>>
+    <associate|eq 23.7.2|<tuple|23.19|1944|Manifold.tm>>
+    <associate|eq 23.70.10|<tuple|23.114|1983|Manifold.tm>>
+    <associate|eq 23.70.14|<tuple|23.102|1980|Manifold.tm>>
+    <associate|eq 23.71.10|<tuple|23.115|1983|Manifold.tm>>
+    <associate|eq 23.71.12|<tuple|23.112|1982|Manifold.tm>>
+    <associate|eq 23.71.14|<tuple|23.103|1980|Manifold.tm>>
+    <associate|eq 23.72.10|<tuple|23.116|1983|Manifold.tm>>
+    <associate|eq 23.72.14|<tuple|23.104|1980|Manifold.tm>>
+    <associate|eq 23.73.10|<tuple|23.117|1984|Manifold.tm>>
+    <associate|eq 23.73.14|<tuple|23.105|1980|Manifold.tm>>
+    <associate|eq 23.74|<tuple|23.76|1964|Manifold.tm>>
+    <associate|eq 23.74.10|<tuple|23.118|1984|Manifold.tm>>
+    <associate|eq 23.74.14|<tuple|23.106|1980|Manifold.tm>>
+    <associate|eq 23.75.10|<tuple|23.120|1984|Manifold.tm>>
+    <associate|eq 23.75.14|<tuple|23.107|1981|Manifold.tm>>
+    <associate|eq 23.76.10|<tuple|23.121|1984|Manifold.tm>>
+    <associate|eq 23.76.14|<tuple|23.108|1981|Manifold.tm>>
+    <associate|eq 23.76.17|<tuple|23.90|1971|Manifold.tm>>
+    <associate|eq 23.77.10|<tuple|23.122|1984|Manifold.tm>>
+    <associate|eq 23.77.14|<tuple|23.109|1981|Manifold.tm>>
+    <associate|eq 23.78.10|<tuple|23.123|1984|Manifold.tm>>
+    <associate|eq 23.78.14|<tuple|23.110|1982|Manifold.tm>>
+    <associate|eq 23.78.29|<tuple|23.86|1968|Manifold.tm>>
+    <associate|eq 23.79.10|<tuple|23.124|1984|Manifold.tm>>
+    <associate|eq 23.79.29|<tuple|23.87|1968|Manifold.tm>>
+    <associate|eq 23.8.1|<tuple|23.22|1945|Manifold.tm>>
+    <associate|eq 23.8.2|<tuple|23.20|1944|Manifold.tm>>
+    <associate|eq 23.80.10|<tuple|23.125|1984|Manifold.tm>>
+    <associate|eq 23.80.29|<tuple|23.88|1968|Manifold.tm>>
+    <associate|eq 23.81.10|<tuple|23.126|1984|Manifold.tm>>
+    <associate|eq 23.81.29|<tuple|23.89|1968|Manifold.tm>>
+    <associate|eq 23.82.10|<tuple|23.127|1984|Manifold.tm>>
+    <associate|eq 23.83.10|<tuple|23.128|1984|Manifold.tm>>
+    <associate|eq 23.83.29|<tuple|23.98|1976|Manifold.tm>>
+    <associate|eq 23.84.10|<tuple|23.129|1985|Manifold.tm>>
+    <associate|eq 23.84.29|<tuple|23.99|1978|Manifold.tm>>
+    <associate|eq 23.85.10|<tuple|23.130|1985|Manifold.tm>>
+    <associate|eq 23.85.29|<tuple|23.100|1978|Manifold.tm>>
+    <associate|eq 23.86.10|<tuple|23.131|1985|Manifold.tm>>
+    <associate|eq 23.87.10|<tuple|23.132|1985|Manifold.tm>>
+    <associate|eq 23.88.10|<tuple|23.134|?|Manifold.tm>>
+    <associate|eq 23.9.1|<tuple|23.23|1945|Manifold.tm>>
+    <associate|eq 23.9.1000|<tuple|23.9|1941|Manifold.tm>>
+    <associate|eq 23.91.1|<tuple|23.91|1973|Manifold.tm>>
+    <associate|eq 23.92|<tuple|23.92|1973|Manifold.tm>>
+    <associate|eq 23.92.12|<tuple|23.135|?|Manifold.tm>>
+    <associate|eq 23.93|<tuple|23.93|1973|Manifold.tm>>
+    <associate|eq 23.93.12|<tuple|23.136|?|Manifold.tm>>
+    <associate|eq 23.94|<tuple|23.94|1973|Manifold.tm>>
+    <associate|eq 23.94.12|<tuple|23.137|?|Manifold.tm>>
+    <associate|eq 23.95|<tuple|23.95|1973|Manifold.tm>>
+    <associate|eq 23.96|<tuple|23.96|1975|Manifold.tm>>
+    <associate|eq 23.96.12|<tuple|23.138|?|Manifold.tm>>
+    <associate|eq 23.97|<tuple|23.97|1975|Manifold.tm>>
+    <associate|eq 23.97.12|<tuple|23.139|?|Manifold.tm>>
+    <associate|eq 23.98.12|<tuple|23.140|?|Manifold.tm>>
+    <associate|eq 23.99.12|<tuple|23.141|?|Manifold.tm>>
     <associate|eq 3.1.009|<tuple|3.1|89|Sets.tm>>
     <associate|eq 3.10.012|<tuple|3.10|102|Sets.tm>>
     <associate|eq 3.11.012|<tuple|3.11|102|Sets.tm>>
     <associate|eq 3.12.012|<tuple|3.12|103|Sets.tm>>
     <associate|eq 3.14.012|<tuple|3.13|103|Sets.tm>>
-    <associate|eq 3.14.013|<tuple|3.16|106|Sets.tm>>
+    <associate|eq 3.14.013|<tuple|3.16|105|Sets.tm>>
     <associate|eq 3.14.026|<tuple|3.14|104|Sets.tm>>
     <associate|eq 3.15.013|<tuple|3.17|106|Sets.tm>>
     <associate|eq 3.15.026|<tuple|3.15|104|Sets.tm>>
@@ -7440,7 +7621,7 @@
     <associate|eq 3.16.016|<tuple|3.18|107|Sets.tm>>
     <associate|eq 3.17.014|<tuple|3.21|107|Sets.tm>>
     <associate|eq 3.17.016|<tuple|3.19|107|Sets.tm>>
-    <associate|eq 3.18.014|<tuple|3.22|108|Sets.tm>>
+    <associate|eq 3.18.014|<tuple|3.22|107|Sets.tm>>
     <associate|eq 3.19.014|<tuple|3.23|108|Sets.tm>>
     <associate|eq 3.2.009|<tuple|3.2|89|Sets.tm>>
     <associate|eq 3.20.014|<tuple|3.24|108|Sets.tm>>
@@ -7451,8 +7632,8 @@
     <associate|eq 3.25.014|<tuple|3.30|108|Sets.tm>>
     <associate|eq 3.25.015|<tuple|3.29|108|Sets.tm>>
     <associate|eq 3.26.014|<tuple|3.31|108|Sets.tm>>
-    <associate|eq 3.27.014|<tuple|3.32|109|Sets.tm>>
-    <associate|eq 3.28.014|<tuple|3.33|109|Sets.tm>>
+    <associate|eq 3.27.014|<tuple|3.32|108|Sets.tm>>
+    <associate|eq 3.28.014|<tuple|3.33|108|Sets.tm>>
     <associate|eq 3.29.014|<tuple|3.34|109|Sets.tm>>
     <associate|eq 3.3.009|<tuple|3.3|89|Sets.tm>>
     <associate|eq 3.30.014|<tuple|3.35|109|Sets.tm>>
@@ -7463,14 +7644,14 @@
     <associate|eq 3.35.014|<tuple|3.40|109|Sets.tm>>
     <associate|eq 3.36.014|<tuple|3.41|109|Sets.tm>>
     <associate|eq 3.37.014|<tuple|3.42|109|Sets.tm>>
-    <associate|eq 3.39.015|<tuple|3.43|110|Sets.tm>>
+    <associate|eq 3.39.015|<tuple|3.43|109|Sets.tm>>
     <associate|eq 3.4.009|<tuple|3.4|89|Sets.tm>>
     <associate|eq 3.42.015|<tuple|3.44|110|Sets.tm>>
     <associate|eq 3.43.015|<tuple|3.45|110|Sets.tm>>
     <associate|eq 3.44.015|<tuple|3.46|110|Sets.tm>>
     <associate|eq 3.46.016|<tuple|3.48|112|Sets.tm>>
-    <associate|eq 3.47.016|<tuple|3.49|113|Sets.tm>>
-    <associate|eq 3.48.016|<tuple|3.50|113|Sets.tm>>
+    <associate|eq 3.47.016|<tuple|3.49|112|Sets.tm>>
+    <associate|eq 3.48.016|<tuple|3.50|112|Sets.tm>>
     <associate|eq 3.49.016|<tuple|3.51|113|Sets.tm>>
     <associate|eq 3.5.009|<tuple|3.5|89|Sets.tm>>
     <associate|eq 3.50.016|<tuple|3.52|113|Sets.tm>>
@@ -7479,7 +7660,7 @@
     <associate|eq 3.53.016|<tuple|3.55|113|Sets.tm>>
     <associate|eq 3.54.016|<tuple|3.56|113|Sets.tm>>
     <associate|eq 3.55.016|<tuple|3.57|113|Sets.tm>>
-    <associate|eq 3.56.016|<tuple|3.58|114|Sets.tm>>
+    <associate|eq 3.56.016|<tuple|3.58|113|Sets.tm>>
     <associate|eq 3.57.018|<tuple|3.60|116|Sets.tm>>
     <associate|eq 3.58.018|<tuple|3.61|116|Sets.tm>>
     <associate|eq 3.59.018|<tuple|3.62|117|Sets.tm>>
@@ -7494,29 +7675,29 @@
     <associate|eq 3.66.019|<tuple|3.68|121|Sets.tm>>
     <associate|eq 3.68.019|<tuple|3.70|122|Sets.tm>>
     <associate|eq 3.69.019|<tuple|3.71|122|Sets.tm>>
-    <associate|eq 3.7.009|<tuple|3.7|90|Sets.tm>>
+    <associate|eq 3.7.009|<tuple|3.7|89|Sets.tm>>
     <associate|eq 3.70.019|<tuple|3.72|122|Sets.tm>>
     <associate|eq 3.71.019|<tuple|3.73|122|Sets.tm>>
     <associate|eq 3.72.019|<tuple|3.74|123|Sets.tm>>
-    <associate|eq 3.8.011|<tuple|3.8|102|Sets.tm>>
+    <associate|eq 3.8.011|<tuple|3.8|101|Sets.tm>>
     <associate|eq 3.82.146|<tuple|3.83|132|Sets.tm>>
     <associate|eq 3.83.146|<tuple|3.84|132|Sets.tm>>
     <associate|eq 3.84.146|<tuple|3.85|132|Sets.tm>>
     <associate|eq 3.85.146|<tuple|3.86|132|Sets.tm>>
     <associate|eq 3.86.146|<tuple|3.87|132|Sets.tm>>
     <associate|eq 3.9.011|<tuple|3.9|102|Sets.tm>>
-    <associate|eq 5.1.019|<tuple|5.1|164|NaturalNumbers.tm>>
+    <associate|eq 5.1.019|<tuple|5.1|165|NaturalNumbers.tm>>
     <associate|eq 5.10.019|<tuple|5.10|169|NaturalNumbers.tm>>
     <associate|eq 5.11.019|<tuple|5.11|169|NaturalNumbers.tm>>
     <associate|eq 5.12.019|<tuple|5.12|169|NaturalNumbers.tm>>
     <associate|eq 5.13.019|<tuple|5.13|169|NaturalNumbers.tm>>
-    <associate|eq 5.14.019|<tuple|5.14|181|NaturalNumbers.tm>>
+    <associate|eq 5.14.019|<tuple|5.14|182|NaturalNumbers.tm>>
     <associate|eq 5.15.019|<tuple|5.15|182|NaturalNumbers.tm>>
     <associate|eq 5.16.019|<tuple|5.16|182|NaturalNumbers.tm>>
-    <associate|eq 5.17.019|<tuple|5.17|184|NaturalNumbers.tm>>
+    <associate|eq 5.17.019|<tuple|5.17|185|NaturalNumbers.tm>>
     <associate|eq 5.18.053|<tuple|5.18|185|NaturalNumbers.tm>>
     <associate|eq 5.19.053|<tuple|5.19|185|NaturalNumbers.tm>>
-    <associate|eq 5.2.019|<tuple|5.2|164|NaturalNumbers.tm>>
+    <associate|eq 5.2.019|<tuple|5.2|165|NaturalNumbers.tm>>
     <associate|eq 5.3.019|<tuple|5.3|165|NaturalNumbers.tm>>
     <associate|eq 5.4.019|<tuple|5.4|165|NaturalNumbers.tm>>
     <associate|eq 5.5.019|<tuple|5.5|165|NaturalNumbers.tm>>
@@ -7534,12 +7715,12 @@
     <associate|eq 6.2.063|<tuple|6.2|193|NaturalNumbers.tm>>
     <associate|eq 6.20.022|<tuple|6.17|205|NaturalNumbers.tm>>
     <associate|eq 6.21.022|<tuple|6.18|205|NaturalNumbers.tm>>
-    <associate|eq 6.22.022|<tuple|6.19|207|NaturalNumbers.tm>>
-    <associate|eq 6.23.022|<tuple|6.20|207|NaturalNumbers.tm>>
+    <associate|eq 6.22.022|<tuple|6.19|208|NaturalNumbers.tm>>
+    <associate|eq 6.23.022|<tuple|6.20|208|NaturalNumbers.tm>>
     <associate|eq 6.24.022|<tuple|6.21|208|NaturalNumbers.tm>>
-    <associate|eq 6.25.022|<tuple|6.22|208|NaturalNumbers.tm>>
-    <associate|eq 6.25.221|<tuple|6.25|216|NaturalNumbers.tm>>
-    <associate|eq 6.26.221|<tuple|6.26|216|NaturalNumbers.tm>>
+    <associate|eq 6.25.022|<tuple|6.22|209|NaturalNumbers.tm>>
+    <associate|eq 6.25.221|<tuple|6.25|217|NaturalNumbers.tm>>
+    <associate|eq 6.26.221|<tuple|6.26|217|NaturalNumbers.tm>>
     <associate|eq 6.27.130|<tuple|6.23|216|NaturalNumbers.tm>>
     <associate|eq 6.27.221|<tuple|6.27|217|NaturalNumbers.tm>>
     <associate|eq 6.28.130|<tuple|6.24|216|NaturalNumbers.tm>>
@@ -7554,7 +7735,7 @@
     <associate|eq 7.1.019|<tuple|6.1|192|NaturalNumbers.tm>>
     <associate|eq 7.1.022|<tuple|7.1|222|Numbers.tm>>
     <associate|eq 7.11.022|<tuple|7.10|232|Numbers.tm>>
-    <associate|eq 7.12.022|<tuple|7.11|234|Numbers.tm>>
+    <associate|eq 7.12.022|<tuple|7.11|233|Numbers.tm>>
     <associate|eq 7.13.022|<tuple|7.12|234|Numbers.tm>>
     <associate|eq 7.16.022|<tuple|7.13|234|Numbers.tm>>
     <associate|eq 7.17.022|<tuple|7.14|234|Numbers.tm>>
@@ -7693,8 +7874,8 @@
     <associate|eq 9.82.036|<tuple|9.82|298|Numbers.tm>>
     <associate|eq 9.89.047|<tuple|9.83|299|Numbers.tm>>
     <associate|eq 9.90.047|<tuple|9.84|300|Numbers.tm>>
-    <associate|eq: 14.124.176.1|<tuple|14.169|805|Topology.tm>>
-    <associate|eq: 15.14.175|<tuple|15.14|908|IntegrationBanach.tm>>
+    <associate|eq: 14.124.176.1|<tuple|14.169|807|Topology.tm>>
+    <associate|eq: 15.14.175|<tuple|15.14|910|IntegrationBanach.tm>>
     <associate|equipotence|<tuple|6.1|189|NaturalNumbers.tm>>
     <associate|equipotence 2^A and P(A)|<tuple|6.14|191|NaturalNumbers.tm>>
     <associate|equipotence \<less\>= condition|<tuple|6.6|189|NaturalNumbers.tm>>
@@ -7720,7 +7901,7 @@
     <associate|equivalence relation defines a partition
     (1)|<tuple|3.18|87|Sets.tm>>
     <associate|equivalence relation determined by a
-    function|<tuple|3.21|88|Sets.tm>>
+    function|<tuple|3.21|87|Sets.tm>>
     <associate|equivalence relation function|<tuple|3.19|87|Sets.tm>>
     <associate|equivalence relation partition|<tuple|3.6|84|Sets.tm>>
     <associate|equivalence relation partition
@@ -7728,183 +7909,183 @@
     <associate|equivalence relation subsets|<tuple|3.20|87|Sets.tm>>
     <associate|every subset of a finite set is
     finite|<tuple|6.33|195|NaturalNumbers.tm>>
-    <associate|exp|<tuple|19.22|1347|Exponential.tm>>
-    <associate|exp (*)^x is continuous|<tuple|19.59|1369|Exponential.tm>>
-    <associate|exp 0 is in convergence domain|<tuple|19.4|1337|Exponential.tm>>
-    <associate|exp Abel Dirichlet|<tuple|19.18|1343|Exponential.tm>>
-    <associate|exp Euler's equation|<tuple|19.74|1384|Exponential.tm>>
-    <associate|exp Euler's number|<tuple|19.37|1360|Exponential.tm>>
-    <associate|exp Mertens theorem|<tuple|19.30|1355|Exponential.tm>>
-    <associate|exp Young's inequality|<tuple|19.62|1371|Exponential.tm>>
-    <associate|exp arccosine arcsine|<tuple|19.76|1385|Exponential.tm>>
-    <associate|exp arccosine arcsine properties|<tuple|19.77|1386|Exponential.tm>>
-    <associate|exp arctan|<tuple|19.81|1388|Exponential.tm>>
-    <associate|exp ball extensions|<tuple|19.11|1340|Exponential.tm>>
-    <associate|exp ball of convergence|<tuple|19.7|1338|Exponential.tm>>
-    <associate|exp balls inclucsion|<tuple|19.14|1341|Exponential.tm>>
-    <associate|exp bijection|<tuple|19.40|1361|Exponential.tm>>
+    <associate|exp|<tuple|19.22|1349|Exponential.tm>>
+    <associate|exp (*)^x is continuous|<tuple|19.59|1372|Exponential.tm>>
+    <associate|exp 0 is in convergence domain|<tuple|19.4|1339|Exponential.tm>>
+    <associate|exp Abel Dirichlet|<tuple|19.18|1345|Exponential.tm>>
+    <associate|exp Euler's equation|<tuple|19.74|1387|Exponential.tm>>
+    <associate|exp Euler's number|<tuple|19.37|1363|Exponential.tm>>
+    <associate|exp Mertens theorem|<tuple|19.30|1358|Exponential.tm>>
+    <associate|exp Young's inequality|<tuple|19.62|1374|Exponential.tm>>
+    <associate|exp arccosine arcsine|<tuple|19.76|1388|Exponential.tm>>
+    <associate|exp arccosine arcsine properties|<tuple|19.77|1389|Exponential.tm>>
+    <associate|exp arctan|<tuple|19.81|1391|Exponential.tm>>
+    <associate|exp ball extensions|<tuple|19.11|1342|Exponential.tm>>
+    <associate|exp ball of convergence|<tuple|19.7|1340|Exponential.tm>>
+    <associate|exp balls inclucsion|<tuple|19.14|1343|Exponential.tm>>
+    <associate|exp bijection|<tuple|19.40|1364|Exponential.tm>>
     <associate|exp complement and absolute
-    norm|<tuple|19.64|1374|Exponential.tm>>
-    <associate|exp convergence domain|<tuple|19.3|1337|Exponential.tm>>
-    <associate|exp convergence domain (1)|<tuple|19.6|1338|Exponential.tm>>
+    norm|<tuple|19.64|1377|Exponential.tm>>
+    <associate|exp convergence domain|<tuple|19.3|1339|Exponential.tm>>
+    <associate|exp convergence domain (1)|<tuple|19.6|1340|Exponential.tm>>
     <associate|exp convergence domains and balls
-    (1)|<tuple|19.10|1339|Exponential.tm>>
+    (1)|<tuple|19.10|1341|Exponential.tm>>
     <associate|exp convergence domains and balls
-    (2)|<tuple|19.13|1340|Exponential.tm>>
-    <associate|exp convergence domains property|<tuple|19.5|1338|Exponential.tm>>
-    <associate|exp convergion radius|<tuple|19.8|1338|Exponential.tm>>
-    <associate|exp cos , sin bijection|<tuple|19.75|1384|Exponential.tm>>
-    <associate|exp cos has a zero element|<tuple|19.68|1378|Exponential.tm>>
-    <associate|exp cos/sin in range 0 to pi/2|<tuple|19.72|1380|Exponential.tm>>
-    <associate|exp d'Alembert|<tuple|19.20|1344|Exponential.tm>>
-    <associate|exp derivative|<tuple|19.27|1353|Exponential.tm>>
-    <associate|exp derivative (1)|<tuple|19.34|1359|Exponential.tm>>
-    <associate|exp derivative (2)|<tuple|19.28|1354|Exponential.tm>>
-    <associate|exp derivative (3)|<tuple|19.36|1360|Exponential.tm>>
-    <associate|exp derivative of (*)^x|<tuple|19.54|1367|Exponential.tm>>
+    (2)|<tuple|19.13|1343|Exponential.tm>>
+    <associate|exp convergence domains property|<tuple|19.5|1340|Exponential.tm>>
+    <associate|exp convergion radius|<tuple|19.8|1341|Exponential.tm>>
+    <associate|exp cos , sin bijection|<tuple|19.75|1387|Exponential.tm>>
+    <associate|exp cos has a zero element|<tuple|19.68|1381|Exponential.tm>>
+    <associate|exp cos/sin in range 0 to pi/2|<tuple|19.72|1383|Exponential.tm>>
+    <associate|exp d'Alembert|<tuple|19.20|1347|Exponential.tm>>
+    <associate|exp derivative|<tuple|19.27|1356|Exponential.tm>>
+    <associate|exp derivative (1)|<tuple|19.34|1362|Exponential.tm>>
+    <associate|exp derivative (2)|<tuple|19.28|1357|Exponential.tm>>
+    <associate|exp derivative (3)|<tuple|19.36|1363|Exponential.tm>>
+    <associate|exp derivative of (*)^x|<tuple|19.54|1370|Exponential.tm>>
     <associate|exp derivative of (*)^x higher
-    order|<tuple|19.55|1367|Exponential.tm>>
-    <associate|exp derivative of a power series|<tuple|19.26|1349|Exponential.tm>>
+    order|<tuple|19.55|1370|Exponential.tm>>
+    <associate|exp derivative of a power series|<tuple|19.26|1352|Exponential.tm>>
     <associate|exp derivative of cos(x) and
-    sin(x)|<tuple|19.67|1377|Exponential.tm>>
-    <associate|exp derivative of x^(*)|<tuple|19.58|1368|Exponential.tm>>
-    <associate|exp derived power series|<tuple|19.24|1347|Exponential.tm>>
-    <associate|exp derived power service properties|<tuple|19.25|1347|Exponential.tm>>
-    <associate|exp exp series|<tuple|19.21|1345|Exponential.tm>>
-    <associate|exp exp tends to infinity|<tuple|19.39|1361|Exponential.tm>>
-    <associate|exp exp(x+y)=exp(x).exp(y)|<tuple|19.32|1358|Exponential.tm>>
-    <associate|exp generalized power|<tuple|19.43|1363|Exponential.tm>>
-    <associate|exp generalized power properties|<tuple|19.46|1363|Exponential.tm>>
-    <associate|exp inequality of Abel|<tuple|19.17|1342|Exponential.tm>>
-    <associate|exp is continuous|<tuple|19.29|1354|Exponential.tm>>
-    <associate|exp logarithm properties|<tuple|19.42|1362|Exponential.tm>>
-    <associate|exp natural logarithm|<tuple|19.41|1362|Exponential.tm>>
-    <associate|exp of natural numbers|<tuple|19.38|1360|Exponential.tm>>
-    <associate|exp pi|<tuple|19.70|1380|Exponential.tm>>
-    <associate|exp power function|<tuple|19.15|1341|Exponential.tm>>
-    <associate|exp power series|<tuple|19.1|1337|Exponential.tm>>
-    <associate|exp product of power series|<tuple|19.31|1358|Exponential.tm>>
-    <associate|exp properties|<tuple|19.33|1358|Exponential.tm>>
-    <associate|exp square root|<tuple|19.53|1366|Exponential.tm>>
-    <associate|exp square root derivates|<tuple|19.57|1368|Exponential.tm>>
-    <associate|exp square root is continuous|<tuple|19.60|1369|Exponential.tm>>
-    <associate|exp tangent|<tuple|19.78|1386|Exponential.tm>>
-    <associate|exp tangent properties|<tuple|19.80|1387|Exponential.tm>>
-    <associate|exp triginiometric function|<tuple|19.65|1375|Exponential.tm>>
-    <associate|exp trigoniometric properties|<tuple|19.66|1375|Exponential.tm>>
+    sin(x)|<tuple|19.67|1380|Exponential.tm>>
+    <associate|exp derivative of x^(*)|<tuple|19.58|1371|Exponential.tm>>
+    <associate|exp derived power series|<tuple|19.24|1350|Exponential.tm>>
+    <associate|exp derived power service properties|<tuple|19.25|1350|Exponential.tm>>
+    <associate|exp exp series|<tuple|19.21|1348|Exponential.tm>>
+    <associate|exp exp tends to infinity|<tuple|19.39|1364|Exponential.tm>>
+    <associate|exp exp(x+y)=exp(x).exp(y)|<tuple|19.32|1361|Exponential.tm>>
+    <associate|exp generalized power|<tuple|19.43|1366|Exponential.tm>>
+    <associate|exp generalized power properties|<tuple|19.46|1366|Exponential.tm>>
+    <associate|exp inequality of Abel|<tuple|19.17|1344|Exponential.tm>>
+    <associate|exp is continuous|<tuple|19.29|1357|Exponential.tm>>
+    <associate|exp logarithm properties|<tuple|19.42|1365|Exponential.tm>>
+    <associate|exp natural logarithm|<tuple|19.41|1364|Exponential.tm>>
+    <associate|exp of natural numbers|<tuple|19.38|1363|Exponential.tm>>
+    <associate|exp pi|<tuple|19.70|1383|Exponential.tm>>
+    <associate|exp power function|<tuple|19.15|1343|Exponential.tm>>
+    <associate|exp power series|<tuple|19.1|1339|Exponential.tm>>
+    <associate|exp product of power series|<tuple|19.31|1360|Exponential.tm>>
+    <associate|exp properties|<tuple|19.33|1361|Exponential.tm>>
+    <associate|exp square root|<tuple|19.53|1369|Exponential.tm>>
+    <associate|exp square root derivates|<tuple|19.57|1371|Exponential.tm>>
+    <associate|exp square root is continuous|<tuple|19.60|1372|Exponential.tm>>
+    <associate|exp tangent|<tuple|19.78|1389|Exponential.tm>>
+    <associate|exp tangent properties|<tuple|19.80|1390|Exponential.tm>>
+    <associate|exp triginiometric function|<tuple|19.65|1378|Exponential.tm>>
+    <associate|exp trigoniometric properties|<tuple|19.66|1378|Exponential.tm>>
     <associate|exp trigoniometric properties
-    (1)|<tuple|19.73|1381|Exponential.tm>>
-    <associate|extended -(x.y)|<tuple|20.39|1409|ExtendedRealNumbers.tm>>
+    (1)|<tuple|19.73|1384|Exponential.tm>>
+    <associate|extended -(x.y)|<tuple|20.39|1411|ExtendedRealNumbers.tm>>
     <associate|extended 0\<less\>=x and 0\<less\>=y then
-    x-y\<less\>=x|<tuple|20.27|1399|ExtendedRealNumbers.tm>>
+    x-y\<less\>=x|<tuple|20.27|1401|ExtendedRealNumbers.tm>>
     <associate|extended 0\<less\>=y and z=x+y then
-    x\<less\>=z|<tuple|20.35|1405|ExtendedRealNumbers.tm>>
+    x\<less\>=z|<tuple|20.35|1407|ExtendedRealNumbers.tm>>
     <associate|extended 0\<less\>x and 0\<less\>=y then
-    0\<less\>x+y|<tuple|20.34|1404|ExtendedRealNumbers.tm>>
-    <associate|extended 1/x|<tuple|20.21|1397|ExtendedRealNumbers.tm>>
-    <associate|extended abelian semi group|<tuple|20.26|1398|ExtendedRealNumbers.tm>>
+    0\<less\>x+y|<tuple|20.34|1407|ExtendedRealNumbers.tm>>
+    <associate|extended 1/x|<tuple|20.21|1400|ExtendedRealNumbers.tm>>
+    <associate|extended abelian semi group|<tuple|20.26|1400|ExtendedRealNumbers.tm>>
     <associate|extended abelian semi group
-    (1)|<tuple|20.38|1406|ExtendedRealNumbers.tm>>
-    <associate|extended absolute value|<tuple|20.44|1412|ExtendedRealNumbers.tm>>
-    <associate|extended basis for the topology|<tuple|20.48|1413|ExtendedRealNumbers.tm>>
+    (1)|<tuple|20.38|1408|ExtendedRealNumbers.tm>>
+    <associate|extended absolute value|<tuple|20.44|1414|ExtendedRealNumbers.tm>>
+    <associate|extended basis for the topology|<tuple|20.48|1415|ExtendedRealNumbers.tm>>
     <associate|extended canonical topologies on the real and extended real
-    space|<tuple|20.51|1415|ExtendedRealNumbers.tm>>
-    <associate|extended canonical topology|<tuple|20.50|1414|ExtendedRealNumbers.tm>>
-    <associate|extended closed sets|<tuple|20.52|1415|ExtendedRealNumbers.tm>>
-    <associate|extended constant sequence|<tuple|20.60|1422|ExtendedRealNumbers.tm>>
-    <associate|extended continuous functions|<tuple|20.54|1417|ExtendedRealNumbers.tm>>
-    <associate|extended density|<tuple|20.12|1393|ExtendedRealNumbers.tm>>
+    space|<tuple|20.51|1417|ExtendedRealNumbers.tm>>
+    <associate|extended canonical topology|<tuple|20.50|1417|ExtendedRealNumbers.tm>>
+    <associate|extended closed sets|<tuple|20.52|1418|ExtendedRealNumbers.tm>>
+    <associate|extended constant sequence|<tuple|20.60|1424|ExtendedRealNumbers.tm>>
+    <associate|extended continuous functions|<tuple|20.54|1419|ExtendedRealNumbers.tm>>
+    <associate|extended density|<tuple|20.12|1395|ExtendedRealNumbers.tm>>
     <associate|extended denumerable sum of denumerable
-    sums|<tuple|20.108|1464|ExtendedRealNumbers.tm>>
+    sums|<tuple|20.108|1467|ExtendedRealNumbers.tm>>
     <associate|extended denumerable sum of finite
-    sums|<tuple|20.107|1462|ExtendedRealNumbers.tm>>
-    <associate|extended distributitivy|<tuple|20.42|1411|ExtendedRealNumbers.tm>>
+    sums|<tuple|20.107|1464|ExtendedRealNumbers.tm>>
+    <associate|extended distributitivy|<tuple|20.42|1413|ExtendedRealNumbers.tm>>
     <associate|extended distributitivy finite
-    sum|<tuple|20.98|1455|ExtendedRealNumbers.tm>>
-    <associate|extended finite sums|<tuple|20.93|1452|ExtendedRealNumbers.tm>>
-    <associate|extended fully order|<tuple|20.9|1392|ExtendedRealNumbers.tm>>
-    <associate|extended generating basis|<tuple|20.49|1413|ExtendedRealNumbers.tm>>
-    <associate|extended inf sup negate|<tuple|20.66|1425|ExtendedRealNumbers.tm>>
-    <associate|extended inf(sup) sup(inf)|<tuple|20.57|1420|ExtendedRealNumbers.tm>>
-    <associate|extended infinite inf sup|<tuple|20.15|1396|ExtendedRealNumbers.tm>>
-    <associate|extended infinite sum|<tuple|20.95|1455|ExtendedRealNumbers.tm>>
+    sum|<tuple|20.98|1457|ExtendedRealNumbers.tm>>
+    <associate|extended finite sums|<tuple|20.93|1454|ExtendedRealNumbers.tm>>
+    <associate|extended fully order|<tuple|20.9|1394|ExtendedRealNumbers.tm>>
+    <associate|extended generating basis|<tuple|20.49|1416|ExtendedRealNumbers.tm>>
+    <associate|extended inf sup negate|<tuple|20.66|1427|ExtendedRealNumbers.tm>>
+    <associate|extended inf(sup) sup(inf)|<tuple|20.57|1422|ExtendedRealNumbers.tm>>
+    <associate|extended infinite inf sup|<tuple|20.15|1398|ExtendedRealNumbers.tm>>
+    <associate|extended infinite sum|<tuple|20.95|1457|ExtendedRealNumbers.tm>>
     <associate|extended infinite sum of zero
-    elements|<tuple|20.97|1455|ExtendedRealNumbers.tm>>
-    <associate|extended infinite sum properties|<tuple|20.99|1456|ExtendedRealNumbers.tm>>
-    <associate|extended lemma 20.62.155|<tuple|20.68|1427|ExtendedRealNumbers.tm>>
+    elements|<tuple|20.97|1457|ExtendedRealNumbers.tm>>
+    <associate|extended infinite sum properties|<tuple|20.99|1458|ExtendedRealNumbers.tm>>
+    <associate|extended lemma 20.62.155|<tuple|20.68|1429|ExtendedRealNumbers.tm>>
     <associate|extended lim inf \<less\>= lim
-    sup|<tuple|20.70|1430|ExtendedRealNumbers.tm>>
-    <associate|extended lim inf and lim sup|<tuple|20.58|1421|ExtendedRealNumbers.tm>>
+    sup|<tuple|20.70|1432|ExtendedRealNumbers.tm>>
+    <associate|extended lim inf and lim sup|<tuple|20.58|1423|ExtendedRealNumbers.tm>>
     <associate|extended lim inf and lim sup and
-    sum|<tuple|20.65|1425|ExtendedRealNumbers.tm>>
+    sum|<tuple|20.65|1427|ExtendedRealNumbers.tm>>
     <associate|extended lim inf lim sup and
-    negation|<tuple|20.67|1426|ExtendedRealNumbers.tm>>
+    negation|<tuple|20.67|1428|ExtendedRealNumbers.tm>>
     <associate|extended lim inf lim sup in the set of real
-    numbers|<tuple|20.71|1430|ExtendedRealNumbers.tm>>
+    numbers|<tuple|20.71|1432|ExtendedRealNumbers.tm>>
     <associate|extended lim inf lim sup in the set of real numbers
-    (1)|<tuple|20.77|1434|ExtendedRealNumbers.tm>>
+    (1)|<tuple|20.77|1436|ExtendedRealNumbers.tm>>
     <associate|extended lim inf lim sup ineqality
-    (1)|<tuple|20.62|1423|ExtendedRealNumbers.tm>>
+    (1)|<tuple|20.62|1425|ExtendedRealNumbers.tm>>
     <associate|extended lim inf lim sup ineqality
-    (2)|<tuple|20.63|1423|ExtendedRealNumbers.tm>>
-    <associate|extended lim inf lim sup properties|<tuple|20.69|1428|ExtendedRealNumbers.tm>>
-    <associate|extended lim inf x_i+n|<tuple|20.61|1422|ExtendedRealNumbers.tm>>
-    <associate|extended lim n to infinite|<tuple|20.82|1437|ExtendedRealNumbers.tm>>
-    <associate|extended limit|<tuple|20.72|1431|ExtendedRealNumbers.tm>>
-    <associate|extended limit (-@@)^n|<tuple|20.75|1432|ExtendedRealNumbers.tm>>
-    <associate|extended limit 1/(x_i)|<tuple|20.90|1449|ExtendedRealNumbers.tm>>
-    <associate|extended limit 1/n|<tuple|20.78|1434|ExtendedRealNumbers.tm>>
-    <associate|extended limit absolute value|<tuple|20.81|1437|ExtendedRealNumbers.tm>>
-    <associate|extended limit and finite sum|<tuple|20.88|1448|ExtendedRealNumbers.tm>>
-    <associate|extended limit and index translation|<tuple|20.84|1438|ExtendedRealNumbers.tm>>
+    (2)|<tuple|20.63|1425|ExtendedRealNumbers.tm>>
+    <associate|extended lim inf lim sup properties|<tuple|20.69|1430|ExtendedRealNumbers.tm>>
+    <associate|extended lim inf x_i+n|<tuple|20.61|1424|ExtendedRealNumbers.tm>>
+    <associate|extended lim n to infinite|<tuple|20.82|1439|ExtendedRealNumbers.tm>>
+    <associate|extended limit|<tuple|20.72|1433|ExtendedRealNumbers.tm>>
+    <associate|extended limit (-@@)^n|<tuple|20.75|1434|ExtendedRealNumbers.tm>>
+    <associate|extended limit 1/(x_i)|<tuple|20.90|1451|ExtendedRealNumbers.tm>>
+    <associate|extended limit 1/n|<tuple|20.78|1436|ExtendedRealNumbers.tm>>
+    <associate|extended limit absolute value|<tuple|20.81|1439|ExtendedRealNumbers.tm>>
+    <associate|extended limit and finite sum|<tuple|20.88|1450|ExtendedRealNumbers.tm>>
+    <associate|extended limit and index translation|<tuple|20.84|1440|ExtendedRealNumbers.tm>>
     <associate|extended limit based on supremum and
-    infinnum|<tuple|20.83|1437|ExtendedRealNumbers.tm>>
-    <associate|extended limit constant sequence|<tuple|20.74|1431|ExtendedRealNumbers.tm>>
-    <associate|extended limit equivalences|<tuple|20.79|1434|ExtendedRealNumbers.tm>>
+    infinnum|<tuple|20.83|1439|ExtendedRealNumbers.tm>>
+    <associate|extended limit constant sequence|<tuple|20.74|1433|ExtendedRealNumbers.tm>>
+    <associate|extended limit equivalences|<tuple|20.79|1436|ExtendedRealNumbers.tm>>
     <associate|extended limit in the (extended) real
-    numbers|<tuple|20.76|1432|ExtendedRealNumbers.tm>>
+    numbers|<tuple|20.76|1434|ExtendedRealNumbers.tm>>
     <associate|extended limit increasing / decreasing sequence
-    exist|<tuple|20.92|1451|ExtendedRealNumbers.tm>>
-    <associate|extended limit properties|<tuple|20.85|1438|ExtendedRealNumbers.tm>>
-    <associate|extended negate|<tuple|20.37|1406|ExtendedRealNumbers.tm>>
-    <associate|extended negate inequality|<tuple|20.41|1410|ExtendedRealNumbers.tm>>
-    <associate|extended neutral element|<tuple|20.18|1397|ExtendedRealNumbers.tm>>
-    <associate|extended open set properties|<tuple|20.53|1416|ExtendedRealNumbers.tm>>
+    exist|<tuple|20.92|1453|ExtendedRealNumbers.tm>>
+    <associate|extended limit properties|<tuple|20.85|1440|ExtendedRealNumbers.tm>>
+    <associate|extended negate|<tuple|20.37|1408|ExtendedRealNumbers.tm>>
+    <associate|extended negate inequality|<tuple|20.41|1412|ExtendedRealNumbers.tm>>
+    <associate|extended neutral element|<tuple|20.18|1399|ExtendedRealNumbers.tm>>
+    <associate|extended open set properties|<tuple|20.53|1418|ExtendedRealNumbers.tm>>
     <associate|extended open set scaling and
-    translation|<tuple|20.55|1417|ExtendedRealNumbers.tm>>
-    <associate|extended order relation|<tuple|20.4|1391|ExtendedRealNumbers.tm>>
-    <associate|extended partial sums converges|<tuple|20.94|1454|ExtendedRealNumbers.tm>>
+    translation|<tuple|20.55|1419|ExtendedRealNumbers.tm>>
+    <associate|extended order relation|<tuple|20.4|1393|ExtendedRealNumbers.tm>>
+    <associate|extended partial sums converges|<tuple|20.94|1456|ExtendedRealNumbers.tm>>
     <associate|extended positive and non negative
-    numbers|<tuple|20.25|1398|ExtendedRealNumbers.tm>>
-    <associate|extended reals|<tuple|20.1|1391|ExtendedRealNumbers.tm>>
+    numbers|<tuple|20.25|1400|ExtendedRealNumbers.tm>>
+    <associate|extended reals|<tuple|20.1|1393|ExtendedRealNumbers.tm>>
     <associate|extended reals existence|<tuple|10.99|350|Numbers.tm>>
     <associate|extended reals finite real
-    number|<tuple|20.3|1391|ExtendedRealNumbers.tm>>
-    <associate|extended series and index translation|<tuple|20.100|1456|ExtendedRealNumbers.tm>>
-    <associate|extended series and permutations|<tuple|20.101|1457|ExtendedRealNumbers.tm>>
+    number|<tuple|20.3|1393|ExtendedRealNumbers.tm>>
+    <associate|extended series and index translation|<tuple|20.100|1458|ExtendedRealNumbers.tm>>
+    <associate|extended series and permutations|<tuple|20.101|1459|ExtendedRealNumbers.tm>>
     <associate|extended series is finite then all the terms are
-    finite|<tuple|20.111|1467|ExtendedRealNumbers.tm>>
-    <associate|extended sum|<tuple|20.16|1397|ExtendedRealNumbers.tm>>
-    <associate|extended sum of sums|<tuple|20.104|1458|ExtendedRealNumbers.tm>>
-    <associate|extended sup and inf exist|<tuple|20.13|1394|ExtendedRealNumbers.tm>>
-    <associate|extended sup inf of real numbers|<tuple|20.14|1396|ExtendedRealNumbers.tm>>
-    <associate|extended sup of set and sum|<tuple|20.64|1424|ExtendedRealNumbers.tm>>
-    <associate|extended topology od Hsusdorff|<tuple|20.56|1419|ExtendedRealNumbers.tm>>
-    <associate|extended x+y\<less\>z=\<gtr\>x\<less\>z-y|<tuple|20.31|1403|ExtendedRealNumbers.tm>>
-    <associate|extended x+z=y+z=\<gtr\>x-y|<tuple|20.28|1399|ExtendedRealNumbers.tm>>
-    <associate|extended x.y|<tuple|20.36|1405|ExtendedRealNumbers.tm>>
-    <associate|extended x\<less\>=x+e=\<gtr\>x\<less\>=e|<tuple|20.43|1411|ExtendedRealNumbers.tm>>
+    finite|<tuple|20.111|1469|ExtendedRealNumbers.tm>>
+    <associate|extended sum|<tuple|20.16|1399|ExtendedRealNumbers.tm>>
+    <associate|extended sum of sums|<tuple|20.104|1460|ExtendedRealNumbers.tm>>
+    <associate|extended sup and inf exist|<tuple|20.13|1396|ExtendedRealNumbers.tm>>
+    <associate|extended sup inf of real numbers|<tuple|20.14|1398|ExtendedRealNumbers.tm>>
+    <associate|extended sup of set and sum|<tuple|20.64|1426|ExtendedRealNumbers.tm>>
+    <associate|extended topology od Hsusdorff|<tuple|20.56|1421|ExtendedRealNumbers.tm>>
+    <associate|extended x+y\<less\>z=\<gtr\>x\<less\>z-y|<tuple|20.31|1406|ExtendedRealNumbers.tm>>
+    <associate|extended x+z=y+z=\<gtr\>x-y|<tuple|20.28|1402|ExtendedRealNumbers.tm>>
+    <associate|extended x.y|<tuple|20.36|1407|ExtendedRealNumbers.tm>>
+    <associate|extended x\<less\>=x+e=\<gtr\>x\<less\>=e|<tuple|20.43|1414|ExtendedRealNumbers.tm>>
     <associate|extended x\<less\>=y then for 0\<less\>=s we have
-    s.x\<less\>=s.y|<tuple|20.40|1409|ExtendedRealNumbers.tm>>
-    <associate|extended x\<less\>=y then x+z\<less\>=y+z|<tuple|20.29|1402|ExtendedRealNumbers.tm>>
+    s.x\<less\>=s.y|<tuple|20.40|1411|ExtendedRealNumbers.tm>>
+    <associate|extended x\<less\>=y then x+z\<less\>=y+z|<tuple|20.29|1404|ExtendedRealNumbers.tm>>
     <associate|extended x\<less\>y =\<gtr\> x\<less\>\<gtr\>@@ and
-    y\<less\>\<gtr\>@@|<tuple|20.11|1393|ExtendedRealNumbers.tm>>
-    <associate|extended x\<less\>y-z=\<gtr\>z\<less\>y-x|<tuple|20.32|1404|ExtendedRealNumbers.tm>>
+    y\<less\>\<gtr\>@@|<tuple|20.11|1395|ExtendedRealNumbers.tm>>
+    <associate|extended x\<less\>y-z=\<gtr\>z\<less\>y-x|<tuple|20.32|1406|ExtendedRealNumbers.tm>>
     <associate|extended x\<less\>y-z=\<gtr\>z\<less\>y-x
-    (1)|<tuple|20.33|1404|ExtendedRealNumbers.tm>>
+    (1)|<tuple|20.33|1407|ExtendedRealNumbers.tm>>
     <associate|extract maximum element of a
     family|<tuple|6.52|202|NaturalNumbers.tm>>
-    <associate|faculity|<tuple|11.223|460|LinearAlgebra.tm>>
+    <associate|faculity|<tuple|11.223|463|LinearAlgebra.tm>>
     <associate|family|<tuple|2.111|64|Sets.tm>>
     <associate|family and function composition|<tuple|2.120|65|Sets.tm>>
     <associate|family de Morgan|<tuple|2.141|71|Sets.tm>>
@@ -7934,22 +8115,22 @@
     <associate|family union intersection and
     inclusion|<tuple|2.138|69|Sets.tm>>
     <associate|family union of a empty set|<tuple|2.130|67|Sets.tm>>
-    <associate|family union of family of families|<tuple|2.144|74|Sets.tm>>
+    <associate|family union of family of families|<tuple|2.144|75|Sets.tm>>
     <associate|family union of family set and
     surjections|<tuple|2.128|66|Sets.tm>>
     <associate|family union of union of two
     families|<tuple|2.140|71|Sets.tm>>
     <associate|family union{A,B}|<tuple|2.135|67|Sets.tm>>
     <associate|family {x}xeA|<tuple|2.116|64|Sets.tm>>
-    <associate|field|<tuple|4.51|150|NaturalNumbers.tm>>
-    <associate|field (-1).(-1)|<tuple|11.277|502|LinearAlgebra.tm>>
-    <associate|field (-1).f=-f|<tuple|11.279|503|LinearAlgebra.tm>>
-    <associate|field (-1).x=-x|<tuple|11.280|503|LinearAlgebra.tm>>
-    <associate|field (-1)^-1=-1|<tuple|11.278|502|LinearAlgebra.tm>>
-    <associate|field (-1)^n.f|<tuple|11.286|504|LinearAlgebra.tm>>
-    <associate|field -1|<tuple|11.276|502|LinearAlgebra.tm>>
+    <associate|field|<tuple|4.51|151|NaturalNumbers.tm>>
+    <associate|field (-1).(-1)|<tuple|11.277|505|LinearAlgebra.tm>>
+    <associate|field (-1).f=-f|<tuple|11.279|505|LinearAlgebra.tm>>
+    <associate|field (-1).x=-x|<tuple|11.280|505|LinearAlgebra.tm>>
+    <associate|field (-1)^-1=-1|<tuple|11.278|505|LinearAlgebra.tm>>
+    <associate|field (-1)^n.f|<tuple|11.286|507|LinearAlgebra.tm>>
+    <associate|field -1|<tuple|11.276|504|LinearAlgebra.tm>>
     <associate|field field homeomorphism is a ring
-    isomomorphism|<tuple|4.65|153|NaturalNumbers.tm>>
+    isomomorphism|<tuple|4.65|154|NaturalNumbers.tm>>
     <associate|field homeomorphism|<tuple|4.63|153|NaturalNumbers.tm>>
     <associate|field homeomorphism composition|<tuple|4.71|156|NaturalNumbers.tm>>
     <associate|field homeomorphism to a sub
@@ -7965,75 +8146,75 @@
     element|<tuple|4.70|155|NaturalNumbers.tm>>
     <associate|field order properties|<tuple|4.73|157|NaturalNumbers.tm>>
     <associate|field ordered field|<tuple|4.72|157|NaturalNumbers.tm>>
-    <associate|field power|<tuple|11.281|503|LinearAlgebra.tm>>
-    <associate|field power of -1 properties|<tuple|11.284|504|LinearAlgebra.tm>>
-    <associate|field power of 1 or -1|<tuple|11.283|503|LinearAlgebra.tm>>
-    <associate|field power property|<tuple|11.282|503|LinearAlgebra.tm>>
+    <associate|field power|<tuple|11.281|505|LinearAlgebra.tm>>
+    <associate|field power of -1 properties|<tuple|11.284|506|LinearAlgebra.tm>>
+    <associate|field power of 1 or -1|<tuple|11.283|505|LinearAlgebra.tm>>
+    <associate|field power property|<tuple|11.282|505|LinearAlgebra.tm>>
     <associate|field sub sub field|<tuple|4.62|153|NaturalNumbers.tm>>
-    <associate|field subfield|<tuple|4.59|152|NaturalNumbers.tm>>
+    <associate|field subfield|<tuple|4.59|153|NaturalNumbers.tm>>
     <associate|field subfield is a field|<tuple|4.61|153|NaturalNumbers.tm>>
-    <associate|field subfield subgroup|<tuple|4.60|152|NaturalNumbers.tm>>
+    <associate|field subfield subgroup|<tuple|4.60|153|NaturalNumbers.tm>>
     <associate|field with characteristics zero|<tuple|10.48|330|Numbers.tm>>
     <associate|field x.y=0\<less\>=\<gtr\>x=0 or
     y=0|<tuple|4.57|152|NaturalNumbers.tm>>
     <associate|field x=y\<less\>=\<gtr\>x.z=y.z if
     z\<less\>\<gtr\>0|<tuple|4.56|152|NaturalNumbers.tm>>
     <associate|field x^-1=y^-1=\<gtr\>x=y|<tuple|4.54|151|NaturalNumbers.tm>>
-    <associate|field {-1,1}xF|<tuple|11.285|504|LinearAlgebra.tm>>
-    <associate|fig 4.311|<tuple|16.4|1188|Differentiation.tm>>
-    <associate|fig 5.311|<tuple|16.5|1188|Differentiation.tm>>
-    <associate|figure 20.6.234|<tuple|21.6|1664|Measure.tm>>
-    <associate|figure 20.7.234|<tuple|21.7|1668|Measure.tm>>
-    <associate|figure 22.1.1|<tuple|22.1|1912|AffineSpaces.tm>>
-    <associate|filter base|<tuple|14.294|808|Topology.tm>>
-    <associate|filter base accumulating alternative|<tuple|14.303|810|Topology.tm>>
-    <associate|filter base and compactness|<tuple|14.320|816|Topology.tm>>
-    <associate|filter base and continuity|<tuple|14.313|813|Topology.tm>>
+    <associate|field {-1,1}xF|<tuple|11.285|506|LinearAlgebra.tm>>
+    <associate|fig 4.311|<tuple|16.4|1190|Differentiation.tm>>
+    <associate|fig 5.311|<tuple|16.5|1190|Differentiation.tm>>
+    <associate|figure 20.6.234|<tuple|21.6|1668|Measure.tm>>
+    <associate|figure 20.7.234|<tuple|21.7|1672|Measure.tm>>
+    <associate|figure 22.1.1|<tuple|22.1|1916|AffineSpaces.tm>>
+    <associate|filter base|<tuple|14.294|810|Topology.tm>>
+    <associate|filter base accumulating alternative|<tuple|14.303|812|Topology.tm>>
+    <associate|filter base and compactness|<tuple|14.320|818|Topology.tm>>
+    <associate|filter base and continuity|<tuple|14.313|815|Topology.tm>>
     <associate|filter base and continuity at a
-    point|<tuple|14.312|813|Topology.tm>>
+    point|<tuple|14.312|815|Topology.tm>>
     <associate|filter base and properties of subordinate and
-    inclusion|<tuple|14.307|811|Topology.tm>>
+    inclusion|<tuple|14.307|813|Topology.tm>>
     <associate|filter base closure and on
-    relation|<tuple|14.310|812|Topology.tm>>
+    relation|<tuple|14.310|814|Topology.tm>>
     <associate|filter base convergence and
-    Hausdorf|<tuple|14.302|810|Topology.tm>>
-    <associate|filter base convergence properties|<tuple|14.308|811|Topology.tm>>
+    Hausdorf|<tuple|14.302|812|Topology.tm>>
+    <associate|filter base convergence properties|<tuple|14.308|813|Topology.tm>>
     <associate|filter base converging and
-    acummulating|<tuple|14.301|810|Topology.tm>>
-    <associate|filter base finite intersection|<tuple|14.295|808|Topology.tm>>
+    acummulating|<tuple|14.301|812|Topology.tm>>
+    <associate|filter base finite intersection|<tuple|14.295|810|Topology.tm>>
     <associate|filter base finite intersection
-    property|<tuple|14.300|810|Topology.tm>>
+    property|<tuple|14.300|812|Topology.tm>>
     <associate|filter base function preserves
-    maximality|<tuple|14.319|816|Topology.tm>>
-    <associate|filter base inclusion|<tuple|14.306|811|Topology.tm>>
-    <associate|filter base mapping|<tuple|14.311|812|Topology.tm>>
-    <associate|filter base maximal condition|<tuple|14.316|814|Topology.tm>>
-    <associate|filter base maximal existence|<tuple|14.317|815|Topology.tm>>
+    maximality|<tuple|14.319|818|Topology.tm>>
+    <associate|filter base inclusion|<tuple|14.306|813|Topology.tm>>
+    <associate|filter base mapping|<tuple|14.311|814|Topology.tm>>
+    <associate|filter base maximal condition|<tuple|14.316|816|Topology.tm>>
+    <associate|filter base maximal existence|<tuple|14.317|817|Topology.tm>>
     <associate|filter base maximal filter base and
-    convergence|<tuple|14.318|816|Topology.tm>>
+    convergence|<tuple|14.318|818|Topology.tm>>
     <associate|filter base maximum filter
-    base|<tuple|14.315|814|Topology.tm>>
+    base|<tuple|14.315|816|Topology.tm>>
     <associate|filter base neighborhood filter and
-    converging|<tuple|14.304|811|Topology.tm>>
+    converging|<tuple|14.304|813|Topology.tm>>
     <associate|filter base neighborhood filter
-    base|<tuple|14.297|809|Topology.tm>>
+    base|<tuple|14.297|811|Topology.tm>>
     <associate|filter base neighborhood filter base is a filter
-    base|<tuple|14.298|809|Topology.tm>>
-    <associate|filter base on a subset|<tuple|14.309|812|Topology.tm>>
-    <associate|filter base projection operator|<tuple|14.314|813|Topology.tm>>
-    <associate|filter base subordinate|<tuple|14.305|811|Topology.tm>>
-    <associate|filter base trivial|<tuple|14.296|809|Topology.tm>>
-    <associate|filter base union and intersection|<tuple|14.299|809|Topology.tm>>
-    <associate|finite distinct empty set|<tuple|11.90|396|LinearAlgebra.tm>>
-    <associate|finite distinct set|<tuple|11.84|395|LinearAlgebra.tm>>
-    <associate|finite distinct set existence|<tuple|11.89|396|LinearAlgebra.tm>>
-    <associate|finite distinct set inclusion|<tuple|11.91|396|LinearAlgebra.tm>>
-    <associate|finite distinct set index bijection|<tuple|11.92|397|LinearAlgebra.tm>>
-    <associate|finite distinct set properties|<tuple|11.85|395|LinearAlgebra.tm>>
+    base|<tuple|14.298|811|Topology.tm>>
+    <associate|filter base on a subset|<tuple|14.309|814|Topology.tm>>
+    <associate|filter base projection operator|<tuple|14.314|815|Topology.tm>>
+    <associate|filter base subordinate|<tuple|14.305|813|Topology.tm>>
+    <associate|filter base trivial|<tuple|14.296|811|Topology.tm>>
+    <associate|filter base union and intersection|<tuple|14.299|811|Topology.tm>>
+    <associate|finite distinct empty set|<tuple|11.90|398|LinearAlgebra.tm>>
+    <associate|finite distinct set|<tuple|11.84|397|LinearAlgebra.tm>>
+    <associate|finite distinct set existence|<tuple|11.89|398|LinearAlgebra.tm>>
+    <associate|finite distinct set inclusion|<tuple|11.91|398|LinearAlgebra.tm>>
+    <associate|finite distinct set index bijection|<tuple|11.92|399|LinearAlgebra.tm>>
+    <associate|finite distinct set properties|<tuple|11.85|397|LinearAlgebra.tm>>
     <associate|finite ordered sets have a maximum and
     minimum|<tuple|6.49|201|NaturalNumbers.tm>>
     <associate|finite power notation|<tuple|6.85|215|NaturalNumbers.tm>>
-    <associate|finite power of a set|<tuple|10.100|350|Numbers.tm>>
+    <associate|finite power of a set|<tuple|10.100|351|Numbers.tm>>
     <associate|finite product of sets|<tuple|6.84|215|NaturalNumbers.tm>>
     <associate|finite product of sets bijection|<tuple|6.91|217|NaturalNumbers.tm>>
     <associate|finite product of sets power|<tuple|6.92|218|NaturalNumbers.tm>>
@@ -8044,7 +8225,7 @@
     <associate|finite product of sets single
     set|<tuple|6.94|218|NaturalNumbers.tm>>
     <associate|finite product of two sets|<tuple|6.88|215|NaturalNumbers.tm>>
-    <associate|finite product properties|<tuple|6.89|215|NaturalNumbers.tm>>
+    <associate|finite product properties|<tuple|6.89|216|NaturalNumbers.tm>>
     <associate|finite product properties (1)|<tuple|6.90|216|NaturalNumbers.tm>>
     <associate|finite set|<tuple|6.19|193|NaturalNumbers.tm>>
     <associate|finite set alternate definition
@@ -8145,40 +8326,40 @@
     <associate|function surjection condition|<tuple|2.53|45|Sets.tm>>
     <associate|function trivial bijection|<tuple|2.68|48|Sets.tm>>
     <associate|function: A^B and sets|<tuple|2.37|41|Sets.tm>>
-    <associate|fundamental binomial coefficient|<tuple|17.22|1248|FundamentalTheoremOfAlgebra.tm>>
-    <associate|fundamental binomial formula|<tuple|17.24|1248|FundamentalTheoremOfAlgebra.tm>>
-    <associate|fundamental binomial properties|<tuple|17.23|1248|FundamentalTheoremOfAlgebra.tm>>
+    <associate|fundamental binomial coefficient|<tuple|17.22|1249|FundamentalTheoremOfAlgebra.tm>>
+    <associate|fundamental binomial formula|<tuple|17.24|1250|FundamentalTheoremOfAlgebra.tm>>
+    <associate|fundamental binomial properties|<tuple|17.23|1249|FundamentalTheoremOfAlgebra.tm>>
     <associate|fundamental coefficients are unique
-    (1)|<tuple|17.4|1236|FundamentalTheoremOfAlgebra.tm>>
+    (1)|<tuple|17.4|1238|FundamentalTheoremOfAlgebra.tm>>
     <associate|fundamental coefficients of a
-    polynomial|<tuple|17.6|1237|FundamentalTheoremOfAlgebra.tm>>
+    polynomial|<tuple|17.6|1239|FundamentalTheoremOfAlgebra.tm>>
     <associate|fundamental coefficients of a polynomial
-    bijection|<tuple|17.7|1237|FundamentalTheoremOfAlgebra.tm>>
+    bijection|<tuple|17.7|1239|FundamentalTheoremOfAlgebra.tm>>
     <associate|fundamental coefficients of zero
-    polynome|<tuple|17.2|1235|FundamentalTheoremOfAlgebra.tm>>
-    <associate|fundamental coefficients uniqueness|<tuple|17.5|1236|FundamentalTheoremOfAlgebra.tm>>
+    polynome|<tuple|17.2|1237|FundamentalTheoremOfAlgebra.tm>>
+    <associate|fundamental coefficients uniqueness|<tuple|17.5|1238|FundamentalTheoremOfAlgebra.tm>>
     <associate|fundamental condition for a polynomial to have real
-    coefficients|<tuple|17.35|1272|FundamentalTheoremOfAlgebra.tm>>
-    <associate|fundamental continuity|<tuple|17.19|1244|FundamentalTheoremOfAlgebra.tm>>
-    <associate|fundamental divergent limit|<tuple|17.14|1240|FundamentalTheoremOfAlgebra.tm>>
+    coefficients|<tuple|17.35|1274|FundamentalTheoremOfAlgebra.tm>>
+    <associate|fundamental continuity|<tuple|17.19|1246|FundamentalTheoremOfAlgebra.tm>>
+    <associate|fundamental divergent limit|<tuple|17.14|1242|FundamentalTheoremOfAlgebra.tm>>
     <associate|fundamental divergent limit of
-    -f|<tuple|17.15|1240|FundamentalTheoremOfAlgebra.tm>>
-    <associate|fundamental factorial|<tuple|17.21|1247|FundamentalTheoremOfAlgebra.tm>>
+    -f|<tuple|17.15|1242|FundamentalTheoremOfAlgebra.tm>>
+    <associate|fundamental factorial|<tuple|17.21|1249|FundamentalTheoremOfAlgebra.tm>>
     <associate|fundamental factorization of a polynomial
-    (1)|<tuple|17.34|1270|FundamentalTheoremOfAlgebra.tm>>
+    (1)|<tuple|17.34|1272|FundamentalTheoremOfAlgebra.tm>>
     <associate|fundamental factorization of a polynomial
-    (2)|<tuple|17.36|1272|FundamentalTheoremOfAlgebra.tm>>
+    (2)|<tuple|17.36|1274|FundamentalTheoremOfAlgebra.tm>>
     <associate|fundamental finite product of
-    polynomials|<tuple|17.13|1240|FundamentalTheoremOfAlgebra.tm>>
-    <associate|fundamental non constant polynomal|<tuple|17.9|1238|FundamentalTheoremOfAlgebra.tm>>
-    <associate|fundamental norm in C|<tuple|17.17|1242|FundamentalTheoremOfAlgebra.tm>>
-    <associate|fundamental norm properties|<tuple|17.18|1242|FundamentalTheoremOfAlgebra.tm>>
-    <associate|fundamental p(z)=(z-z0)|<tuple|17.33|1269|FundamentalTheoremOfAlgebra.tm>>
-    <associate|fundamental polynomal|<tuple|17.1|1235|FundamentalTheoremOfAlgebra.tm>>
+    polynomials|<tuple|17.13|1241|FundamentalTheoremOfAlgebra.tm>>
+    <associate|fundamental non constant polynomal|<tuple|17.9|1240|FundamentalTheoremOfAlgebra.tm>>
+    <associate|fundamental norm in C|<tuple|17.17|1243|FundamentalTheoremOfAlgebra.tm>>
+    <associate|fundamental norm properties|<tuple|17.18|1244|FundamentalTheoremOfAlgebra.tm>>
+    <associate|fundamental p(z)=(z-z0)|<tuple|17.33|1271|FundamentalTheoremOfAlgebra.tm>>
+    <associate|fundamental polynomal|<tuple|17.1|1237|FundamentalTheoremOfAlgebra.tm>>
     <associate|fundamental product of polynomials is a
-    polynomial|<tuple|17.12|1239|FundamentalTheoremOfAlgebra.tm>>
-    <associate|fundamental theorem and conjugate|<tuple|17.32|1269|FundamentalTheoremOfAlgebra.tm>>
-    <associate|fundamental theorem of algebra|<tuple|17.30|1261|FundamentalTheoremOfAlgebra.tm>>
+    polynomial|<tuple|17.12|1241|FundamentalTheoremOfAlgebra.tm>>
+    <associate|fundamental theorem and conjugate|<tuple|17.32|1271|FundamentalTheoremOfAlgebra.tm>>
+    <associate|fundamental theorem of algebra|<tuple|17.30|1263|FundamentalTheoremOfAlgebra.tm>>
     <associate|generalized intervals and boundaries|<tuple|3.145|131|Sets.tm>>
     <associate|group -x=-y\<less\>=\<gtr\>x=y|<tuple|4.10|137|NaturalNumbers.tm>>
     <associate|group abelian group/sub group|<tuple|4.11|137|NaturalNumbers.tm>>
@@ -8186,96 +8367,96 @@
     <associate|group example bijections|<tuple|4.18|138|NaturalNumbers.tm>>
     <associate|group example set of functions|<tuple|4.4|135|NaturalNumbers.tm>>
     <associate|group faithful, transitive action
-    (1)|<tuple|4.30|142|NaturalNumbers.tm>>
+    (1)|<tuple|4.30|143|NaturalNumbers.tm>>
     <associate|group faithful, transitive action
-    (2)|<tuple|4.31|142|NaturalNumbers.tm>>
+    (2)|<tuple|4.31|143|NaturalNumbers.tm>>
     <associate|group finite power|<tuple|6.95|218|NaturalNumbers.tm>>
     <associate|group group|<tuple|4.5|136|NaturalNumbers.tm>>
     <associate|group group inheritance|<tuple|4.16|138|NaturalNumbers.tm>>
     <associate|group group inverse of inverse|<tuple|4.9|136|NaturalNumbers.tm>>
-    <associate|group homeomorphism|<tuple|4.19|138|NaturalNumbers.tm>>
+    <associate|group homeomorphism|<tuple|4.19|139|NaturalNumbers.tm>>
     <associate|group homeomorphism composition|<tuple|4.25|140|NaturalNumbers.tm>>
     <associate|group homeomorphism properties|<tuple|4.22|139|NaturalNumbers.tm>>
     <associate|group homeomorphism to a sub
     group|<tuple|4.21|139|NaturalNumbers.tm>>
     <associate|group inverse element|<tuple|4.7|136|NaturalNumbers.tm>>
     <associate|group inverse of x.y|<tuple|4.8|136|NaturalNumbers.tm>>
-    <associate|group isomorphism|<tuple|4.23|139|NaturalNumbers.tm>>
+    <associate|group isomorphism|<tuple|4.23|140|NaturalNumbers.tm>>
     <associate|group isomorphism inverse|<tuple|4.24|140|NaturalNumbers.tm>>
     <associate|group left (right action)|<tuple|4.27|142|NaturalNumbers.tm>>
     <associate|group product of groups|<tuple|4.26|141|NaturalNumbers.tm>>
     <associate|group semi-group inheritance|<tuple|4.14|137|NaturalNumbers.tm>>
     <associate|group semigroup properties|<tuple|4.3|135|NaturalNumbers.tm>>
     <associate|group sub sub group|<tuple|4.17|138|NaturalNumbers.tm>>
-    <associate|group sub sub semi-group|<tuple|4.15|137|NaturalNumbers.tm>>
+    <associate|group sub sub semi-group|<tuple|4.15|138|NaturalNumbers.tm>>
     <associate|group sub-group|<tuple|4.13|137|NaturalNumbers.tm>>
-    <associate|image of a countable set|<tuple|6.73|211|NaturalNumbers.tm>>
-    <associate|image of a finite set|<tuple|6.45|200|NaturalNumbers.tm>>
+    <associate|image of a countable set|<tuple|6.73|212|NaturalNumbers.tm>>
+    <associate|image of a finite set|<tuple|6.45|201|NaturalNumbers.tm>>
     <associate|infinite condition (1)|<tuple|6.37|197|NaturalNumbers.tm>>
     <associate|infinite family of pairwise disjoint non empty sets is
     infinite|<tuple|6.48|201|NaturalNumbers.tm>>
     <associate|infinite set|<tuple|6.23|193|NaturalNumbers.tm>>
     <associate|injection and infinite sets|<tuple|6.47|201|NaturalNumbers.tm>>
-    <associate|inner Gram-Schmidt procedure|<tuple|18.31|1290|InnerProductSpaces.tm>>
+    <associate|inner Gram-Schmidt procedure|<tuple|18.31|1292|InnerProductSpaces.tm>>
     <associate|inner Riesz Representation
-    theorm|<tuple|18.36|1293|InnerProductSpaces.tm>>
-    <associate|inner Schwartz in equality|<tuple|18.18|1284|InnerProductSpaces.tm>>
-    <associate|inner adjoint and composition|<tuple|18.41|1297|InnerProductSpaces.tm>>
-    <associate|inner adjoint of adjoint|<tuple|18.38|1296|InnerProductSpaces.tm>>
-    <associate|inner adjoint operator|<tuple|18.37|1294|InnerProductSpaces.tm>>
+    theorm|<tuple|18.36|1295|InnerProductSpaces.tm>>
+    <associate|inner Schwartz in equality|<tuple|18.18|1286|InnerProductSpaces.tm>>
+    <associate|inner adjoint and composition|<tuple|18.41|1299|InnerProductSpaces.tm>>
+    <associate|inner adjoint of adjoint|<tuple|18.38|1298|InnerProductSpaces.tm>>
+    <associate|inner adjoint operator|<tuple|18.37|1296|InnerProductSpaces.tm>>
     <associate|inner adjoint operator and
-    composition|<tuple|18.41|1297|InnerProductSpaces.tm>>
-    <associate|inner adjoint operator is linear|<tuple|18.39|1296|InnerProductSpaces.tm>>
-    <associate|inner canonical basis are orthonormal|<tuple|18.27|1289|InnerProductSpaces.tm>>
+    composition|<tuple|18.41|1299|InnerProductSpaces.tm>>
+    <associate|inner adjoint operator is linear|<tuple|18.39|1298|InnerProductSpaces.tm>>
+    <associate|inner canonical basis are orthonormal|<tuple|18.27|1291|InnerProductSpaces.tm>>
     <associate|inner complex inner product
-    properties|<tuple|18.10|1280|InnerProductSpaces.tm>>
+    properties|<tuple|18.10|1282|InnerProductSpaces.tm>>
     <associate|inner complex inner product
-    space|<tuple|18.5|1278|InnerProductSpaces.tm>>
+    space|<tuple|18.5|1280|InnerProductSpaces.tm>>
     <associate|inner complex product space
-    construction|<tuple|18.15|1283|InnerProductSpaces.tm>>
+    construction|<tuple|18.15|1285|InnerProductSpaces.tm>>
     <associate|inner condition for linear operator to be
-    zero|<tuple|18.12|1281|InnerProductSpaces.tm>>
+    zero|<tuple|18.12|1283|InnerProductSpaces.tm>>
     <associate|inner determinant of adjoint
-    mapping|<tuple|18.51|1298|InnerProductSpaces.tm>>
+    mapping|<tuple|18.51|1300|InnerProductSpaces.tm>>
     <associate|inner euclidean norm complex
-    numbers|<tuple|18.21|1288|InnerProductSpaces.tm>>
+    numbers|<tuple|18.21|1290|InnerProductSpaces.tm>>
     <associate|inner euclidean norm on finite dimensional spaces
-    (complex)|<tuple|18.24|1288|InnerProductSpaces.tm>>
+    (complex)|<tuple|18.24|1290|InnerProductSpaces.tm>>
     <associate|inner euclidean norm on finite dimensional spaces
-    (real)|<tuple|18.22|1288|InnerProductSpaces.tm>>
-    <associate|inner euclidean norm real numbers|<tuple|18.20|1288|InnerProductSpaces.tm>>
+    (real)|<tuple|18.22|1290|InnerProductSpaces.tm>>
+    <associate|inner euclidean norm real numbers|<tuple|18.20|1290|InnerProductSpaces.tm>>
     <associate|inner expansion in a orthonormal
-    basis|<tuple|18.29|1290|InnerProductSpaces.tm>>
-    <associate|inner hermitian matrix|<tuple|18.45|1297|InnerProductSpaces.tm>>
+    basis|<tuple|18.29|1292|InnerProductSpaces.tm>>
+    <associate|inner hermitian matrix|<tuple|18.45|1299|InnerProductSpaces.tm>>
     <associate|inner linear function from inner
-    product|<tuple|18.35|1293|InnerProductSpaces.tm>>
+    product|<tuple|18.35|1295|InnerProductSpaces.tm>>
     <associate|inner linear independence and
-    orthogonality|<tuple|18.28|1289|InnerProductSpaces.tm>>
-    <associate|inner linear isometry|<tuple|18.91|1314|InnerProductSpaces.tm>>
-    <associate|inner linear isometry inverse|<tuple|18.93|1314|InnerProductSpaces.tm>>
-    <associate|inner linear isometry is injective|<tuple|18.92|1314|InnerProductSpaces.tm>>
-    <associate|inner matrix of adjoint operator|<tuple|18.50|1298|InnerProductSpaces.tm>>
-    <associate|inner matrix of linear mapping|<tuple|18.30|1290|InnerProductSpaces.tm>>
-    <associate|inner orthogonality|<tuple|18.25|1289|InnerProductSpaces.tm>>
-    <associate|inner orthonormal set|<tuple|18.33|1292|InnerProductSpaces.tm>>
-    <associate|inner orthonormal set definition|<tuple|18.26|1289|InnerProductSpaces.tm>>
-    <associate|inner orthonormalization (1)|<tuple|18.32|1292|InnerProductSpaces.tm>>
-    <associate|inner product and finite sums|<tuple|18.11|1280|InnerProductSpaces.tm>>
-    <associate|inner product complex subspace|<tuple|18.8|1279|InnerProductSpaces.tm>>
-    <associate|inner product norm|<tuple|18.16|1284|InnerProductSpaces.tm>>
-    <associate|inner product norm (1)|<tuple|18.19|1286|InnerProductSpaces.tm>>
-    <associate|inner product on C^n|<tuple|18.9|1279|InnerProductSpaces.tm>>
-    <associate|inner product on R^n|<tuple|18.4|1278|InnerProductSpaces.tm>>
-    <associate|inner product real subspace|<tuple|18.2|1277|InnerProductSpaces.tm>>
-    <associate|inner real inner product space|<tuple|18.1|1277|InnerProductSpaces.tm>>
+    orthogonality|<tuple|18.28|1291|InnerProductSpaces.tm>>
+    <associate|inner linear isometry|<tuple|18.91|1316|InnerProductSpaces.tm>>
+    <associate|inner linear isometry inverse|<tuple|18.93|1316|InnerProductSpaces.tm>>
+    <associate|inner linear isometry is injective|<tuple|18.92|1316|InnerProductSpaces.tm>>
+    <associate|inner matrix of adjoint operator|<tuple|18.50|1299|InnerProductSpaces.tm>>
+    <associate|inner matrix of linear mapping|<tuple|18.30|1292|InnerProductSpaces.tm>>
+    <associate|inner orthogonality|<tuple|18.25|1291|InnerProductSpaces.tm>>
+    <associate|inner orthonormal set|<tuple|18.33|1294|InnerProductSpaces.tm>>
+    <associate|inner orthonormal set definition|<tuple|18.26|1291|InnerProductSpaces.tm>>
+    <associate|inner orthonormalization (1)|<tuple|18.32|1294|InnerProductSpaces.tm>>
+    <associate|inner product and finite sums|<tuple|18.11|1282|InnerProductSpaces.tm>>
+    <associate|inner product complex subspace|<tuple|18.8|1281|InnerProductSpaces.tm>>
+    <associate|inner product norm|<tuple|18.16|1286|InnerProductSpaces.tm>>
+    <associate|inner product norm (1)|<tuple|18.19|1288|InnerProductSpaces.tm>>
+    <associate|inner product on C^n|<tuple|18.9|1281|InnerProductSpaces.tm>>
+    <associate|inner product on R^n|<tuple|18.4|1280|InnerProductSpaces.tm>>
+    <associate|inner product real subspace|<tuple|18.2|1279|InnerProductSpaces.tm>>
+    <associate|inner real inner product space|<tuple|18.1|1279|InnerProductSpaces.tm>>
     <associate|inner real inner product space
-    properties|<tuple|18.3|1277|InnerProductSpaces.tm>>
-    <associate|inner real product space construction|<tuple|18.14|1282|InnerProductSpaces.tm>>
-    <associate|inner symmetric matrix|<tuple|18.44|1297|InnerProductSpaces.tm>>
-    <associate|inner unitary matrix|<tuple|18.47|1298|InnerProductSpaces.tm>>
+    properties|<tuple|18.3|1279|InnerProductSpaces.tm>>
+    <associate|inner real product space construction|<tuple|18.14|1284|InnerProductSpaces.tm>>
+    <associate|inner symmetric matrix|<tuple|18.44|1299|InnerProductSpaces.tm>>
+    <associate|inner unitary matrix|<tuple|18.47|1299|InnerProductSpaces.tm>>
     <associate|integeres order|<tuple|7.21|229|Numbers.tm>>
     <associate|integers|<tuple|7.2|222|Numbers.tm>>
-    <associate|integers 0\<less\>1 and 0\<less\>2|<tuple|7.25|231|Numbers.tm>>
+    <associate|integers 0\<less\>1 and 0\<less\>2|<tuple|7.25|230|Numbers.tm>>
     <associate|integers 0\<less\>n and 0\<less\>m then
     0\<less\>n.m|<tuple|7.26|231|Numbers.tm>>
     <associate|integers 1+1=2|<tuple|7.12|226|Numbers.tm>>
@@ -8287,15 +8468,15 @@
     <associate|integers denumerability|<tuple|7.53|237|Numbers.tm>>
     <associate|integers difference|<tuple|7.8|224|Numbers.tm>>
     <associate|integers divide relation|<tuple|7.39|235|Numbers.tm>>
-    <associate|integers division|<tuple|7.38|234|Numbers.tm>>
+    <associate|integers division|<tuple|7.38|233|Numbers.tm>>
     <associate|integers divisor 1|<tuple|7.41|235|Numbers.tm>>
     <associate|integers divisors |<tuple|7.42|235|Numbers.tm>>
     <associate|integers divisors properties|<tuple|7.46|235|Numbers.tm>>
     <associate|integers equivalence relation|<tuple|7.1|222|Numbers.tm>>
     <associate|integers even condition|<tuple|7.52|237|Numbers.tm>>
-    <associate|integers even odd|<tuple|7.50|237|Numbers.tm>>
-    <associate|integers even odd equivalences|<tuple|7.51|237|Numbers.tm>>
-    <associate|integers gcd existence|<tuple|7.47|236|Numbers.tm>>
+    <associate|integers even odd|<tuple|7.50|236|Numbers.tm>>
+    <associate|integers even odd equivalences|<tuple|7.51|236|Numbers.tm>>
+    <associate|integers gcd existence|<tuple|7.47|235|Numbers.tm>>
     <associate|integers gcd properties|<tuple|7.49|236|Numbers.tm>>
     <associate|integers greatest common divisor|<tuple|7.48|236|Numbers.tm>>
     <associate|integers integers forms a group|<tuple|7.7|223|Numbers.tm>>
@@ -8315,18 +8496,18 @@
     <associate|integers properties (1)|<tuple|7.17|227|Numbers.tm>>
     <associate|integers quotient|<tuple|7.44|235|Numbers.tm>>
     <associate|integers quotient theorem|<tuple|7.43|235|Numbers.tm>>
-    <associate|integers strict positive numbers|<tuple|7.24|231|Numbers.tm>>
+    <associate|integers strict positive numbers|<tuple|7.24|230|Numbers.tm>>
     <associate|integers sum uniqueness|<tuple|7.4|222|Numbers.tm>>
-    <associate|integers sup is max|<tuple|7.33|233|Numbers.tm>>
+    <associate|integers sup is max|<tuple|7.33|232|Numbers.tm>>
     <associate|integers without 0|<tuple|8.2|240|Numbers.tm>>
     <associate|integers x\<less\>=\|x\||<tuple|7.36|233|Numbers.tm>>
-    <associate|integers x\<less\>y=\<gtr\>x+1\<less\>=y|<tuple|7.28|232|Numbers.tm>>
+    <associate|integers x\<less\>y=\<gtr\>x+1\<less\>=y|<tuple|7.28|231|Numbers.tm>>
     <associate|integers z=-z=\<gtr\>z=0|<tuple|7.14|227|Numbers.tm>>
     <associate|integers {x\|-\<less\>=x}|<tuple|7.22|229|Numbers.tm>>
     <associate|integers \|x.y\|=\|x\|.\|y\||<tuple|7.35|233|Numbers.tm>>
     <associate|integers \|x\|\<less\>=\<gtr\>x=0|<tuple|7.37|233|Numbers.tm>>
     <associate|integers ~([n,m])~([n+k,m+k)]|<tuple|7.3|222|Numbers.tm>>
-    <associate|integral convention|<tuple|21.555|1847|Measure.tm>>
+    <associate|integral convention|<tuple|21.555|1851|Measure.tm>>
     <associate|interval and inf or sup|<tuple|3.143|128|Sets.tm>>
     <associate|interval condition to be empty|<tuple|3.140|127|Sets.tm>>
     <associate|interval generalized condition (1)|<tuple|3.144|130|Sets.tm>>
@@ -8334,833 +8515,914 @@
     <associate|interval generalized interval
     condition|<tuple|3.142|127|Sets.tm>>
     <associate|interval interval|<tuple|3.139|127|Sets.tm>>
-    <associate|interval power|<tuple|21.68|1505|Measure.tm>>
-    <associate|inverse function and derivate|<tuple|16.381|1186|Differentiation.tm>>
+    <associate|interval power|<tuple|21.68|1507|Measure.tm>>
+    <associate|inverse function and derivate|<tuple|16.381|1188|Differentiation.tm>>
     <associate|inverse of a field isomorphism is a field
-    isomorphism|<tuple|4.69|154|NaturalNumbers.tm>>
+    isomorphism|<tuple|4.69|155|NaturalNumbers.tm>>
     <associate|iteration final|<tuple|5.85|184|NaturalNumbers.tm>>
-    <associate|label 20.147.200|<tuple|21.94|1516|Measure.tm>>
-    <associate|lemma 11.216.205|<tuple|11.236|470|LinearAlgebra.tm>>
-    <associate|lemma 14.342.156|<tuple|14.433|865|Topology.tm>>
-    <associate|lemma 14.344.156|<tuple|14.434|866|Topology.tm>>
-    <associate|lemma 14.345.156|<tuple|14.435|867|Topology.tm>>
-    <associate|lemma 14.356.158|<tuple|14.444|875|Topology.tm>>
-    <associate|lemma 14.376|<tuple|14.449|880|Topology.tm>>
-    <associate|lemma 14.381.166|<tuple|14.451|882|Topology.tm>>
-    <associate|lemma 14.382.166|<tuple|14.452|883|Topology.tm>>
-    <associate|lemma 14.387.166|<tuple|14.460|887|Topology.tm>>
-    <associate|lemma 14.413.294|<tuple|14.221|768|Topology.tm>>
-    <associate|lemma 14.416.294|<tuple|14.224|771|Topology.tm>>
-    <associate|lemma 14.417.294|<tuple|14.225|771|Topology.tm>>
-    <associate|lemma 14.462.401|<tuple|14.478|897|Topology.tm>>
-    <associate|lemma 15.14.177|<tuple|15.17|911|IntegrationBanach.tm>>
-    <associate|lemma 15.15.176|<tuple|15.18|912|IntegrationBanach.tm>>
-    <associate|lemma 15.18.177|<tuple|15.19|914|IntegrationBanach.tm>>
-    <associate|lemma 15.2.175|<tuple|15.3|901|IntegrationBanach.tm>>
-    <associate|lemma 15.21.177|<tuple|15.23|915|IntegrationBanach.tm>>
-    <associate|lemma 15.30.177|<tuple|15.30|920|IntegrationBanach.tm>>
-    <associate|lemma 15.5.175|<tuple|15.6|904|IntegrationBanach.tm>>
-    <associate|lemma 15.6.175|<tuple|15.7|905|IntegrationBanach.tm>>
-    <associate|lemma 15.8.175|<tuple|15.9|907|IntegrationBanach.tm>>
-    <associate|lemma 15.9.175|<tuple|15.10|907|IntegrationBanach.tm>>
-    <associate|lemma 16.101.194|<tuple|16.215|1046|Differentiation.tm>>
-    <associate|lemma 16.104.194|<tuple|16.265|1090|Differentiation.tm>>
-    <associate|lemma 16.105.194|<tuple|16.266|1091|Differentiation.tm>>
-    <associate|lemma 16.11.500|<tuple|16.6|926|Differentiation.tm>>
-    <associate|lemma 16.135.200|<tuple|16.240|1072|Differentiation.tm>>
-    <associate|lemma 16.144.201|<tuple|16.249|1076|Differentiation.tm>>
-    <associate|lemma 16.155.203|<tuple|16.260|1084|Differentiation.tm>>
-    <associate|lemma 16.157.205|<tuple|16.259|1084|Differentiation.tm>>
-    <associate|lemma 16.159.206|<tuple|16.262|1089|Differentiation.tm>>
-    <associate|lemma 16.160.206|<tuple|16.263|1089|Differentiation.tm>>
-    <associate|lemma 16.166.210|<tuple|16.267|1092|Differentiation.tm>>
-    <associate|lemma 16.167.210|<tuple|16.268|1093|Differentiation.tm>>
-    <associate|lemma 16.173.211|<tuple|16.274|1096|Differentiation.tm>>
-    <associate|lemma 16.174.211|<tuple|16.275|1097|Differentiation.tm>>
-    <associate|lemma 16.177.211|<tuple|16.278|1099|Differentiation.tm>>
-    <associate|lemma 16.178.210|<tuple|16.279|1099|Differentiation.tm>>
-    <associate|lemma 16.179.210|<tuple|16.280|1101|Differentiation.tm>>
-    <associate|lemma 16.18.2|<tuple|16.20|931|Differentiation.tm>>
-    <associate|lemma 16.180.210|<tuple|16.281|1102|Differentiation.tm>>
-    <associate|lemma 16.181.210|<tuple|16.282|1102|Differentiation.tm>>
-    <associate|lemma 16.182.210|<tuple|16.283|1103|Differentiation.tm>>
-    <associate|lemma 16.19.2|<tuple|16.21|932|Differentiation.tm>>
-    <associate|lemma 16.192.122|<tuple|16.296|1110|Differentiation.tm>>
-    <associate|lemma 16.195.124|<tuple|16.297|1111|Differentiation.tm>>
-    <associate|lemma 16.200.126|<tuple|16.305|1117|Differentiation.tm>>
-    <associate|lemma 16.202.127|<tuple|16.306|1119|Differentiation.tm>>
-    <associate|lemma 16.211.127|<tuple|16.328|1143|Differentiation.tm>>
-    <associate|lemma 16.216.144|<tuple|16.334|1149|Differentiation.tm>>
-    <associate|lemma 16.227.23|<tuple|16.255|1079|Differentiation.tm>>
-    <associate|lemma 16.228.127|<tuple|16.349|1155|Differentiation.tm>>
-    <associate|lemma 16.229.127|<tuple|16.350|1156|Differentiation.tm>>
-    <associate|lemma 16.232.301|<tuple|16.254|1079|Differentiation.tm>>
-    <associate|lemma 16.24.178|<tuple|16.83|962|Differentiation.tm>>
-    <associate|lemma 16.254.143|<tuple|16.382|1188|Differentiation.tm>>
-    <associate|lemma 16.313.310|<tuple|16.309|1127|Differentiation.tm>>
-    <associate|lemma 16.314.320|<tuple|16.310|1128|Differentiation.tm>>
-    <associate|lemma 16.315.320|<tuple|16.311|1129|Differentiation.tm>>
-    <associate|lemma 16.316.320|<tuple|16.312|1130|Differentiation.tm>>
-    <associate|lemma 16.318.320|<tuple|16.314|1132|Differentiation.tm>>
-    <associate|lemma 16.37.4|<tuple|16.57|947|Differentiation.tm>>
-    <associate|lemma 16.380.312|<tuple|16.414|1226|Differentiation.tm>>
-    <associate|lemma 16.380.315|<tuple|16.397|1204|Differentiation.tm>>
-    <associate|lemma 16.381.315|<tuple|16.398|1205|Differentiation.tm>>
-    <associate|lemma 16.382.315|<tuple|16.399|1206|Differentiation.tm>>
-    <associate|lemma 16.383.23|<tuple|16.420|1232|Differentiation.tm>>
-    <associate|lemma 16.383.315|<tuple|16.400|1211|Differentiation.tm>>
-    <associate|lemma 16.389.316|<tuple|16.408|1219|Differentiation.tm>>
-    <associate|lemma 16.391.316|<tuple|16.409|1220|Differentiation.tm>>
-    <associate|lemma 16.392.316|<tuple|16.410|1220|Differentiation.tm>>
-    <associate|lemma 16.51.186|<tuple|16.129|987|Differentiation.tm>>
-    <associate|lemma 16.53.186|<tuple|16.131|989|Differentiation.tm>>
-    <associate|lemma 16.54.187|<tuple|16.132|989|Differentiation.tm>>
-    <associate|lemma 16.55.187|<tuple|16.133|990|Differentiation.tm>>
-    <associate|lemma 16.56.187|<tuple|16.134|991|Differentiation.tm>>
-    <associate|lemma 16.57.187|<tuple|16.135|992|Differentiation.tm>>
-    <associate|lemma 16.58.188|<tuple|16.136|992|Differentiation.tm>>
-    <associate|lemma 16.59.188|<tuple|16.137|993|Differentiation.tm>>
-    <associate|lemma 16.61.207|<tuple|16.124|986|Differentiation.tm>>
-    <associate|lemma 16.69.4|<tuple|16.85|964|Differentiation.tm>>
-    <associate|lemma 16.72.189|<tuple|16.187|1015|Differentiation.tm>>
-    <associate|lemma 16.83.197|<tuple|16.176|1010|Differentiation.tm>>
-    <associate|lemma 16.93.193|<tuple|16.207|1037|Differentiation.tm>>
-    <associate|lemma 16.96.193|<tuple|16.208|1037|Differentiation.tm>>
-    <associate|lemma 16.97.193|<tuple|16.209|1038|Differentiation.tm>>
-    <associate|lemma 16.98.194|<tuple|16.211|1040|Differentiation.tm>>
-    <associate|lemma 17.10.155|<tuple|17.10|1238|FundamentalTheoremOfAlgebra.tm>>
-    <associate|lemma 17.19.136|<tuple|17.20|1247|FundamentalTheoremOfAlgebra.tm>>
-    <associate|lemma 17.24.136|<tuple|17.25|1249|FundamentalTheoremOfAlgebra.tm>>
-    <associate|lemma 17.25.136|<tuple|17.26|1251|FundamentalTheoremOfAlgebra.tm>>
-    <associate|lemma 17.26.136|<tuple|17.27|1251|FundamentalTheoremOfAlgebra.tm>>
-    <associate|lemma 17.27.136|<tuple|17.28|1253|FundamentalTheoremOfAlgebra.tm>>
-    <associate|lemma 17.28.136|<tuple|17.29|1253|FundamentalTheoremOfAlgebra.tm>>
-    <associate|lemma 17.8.145|<tuple|17.11|1238|FundamentalTheoremOfAlgebra.tm>>
-    <associate|lemma 18.95.148|<tuple|18.111|1327|InnerProductSpaces.tm>>
-    <associate|lemma 19.15.150|<tuple|19.16|1341|Exponential.tm>>
-    <associate|lemma 19.18.150|<tuple|19.19|1344|Exponential.tm>>
-    <associate|lemma 19.51.151|<tuple|19.61|1369|Exponential.tm>>
-    <associate|lemma 20.102.202|<tuple|21.7|1472|Measure.tm>>
-    <associate|lemma 20.109.213|<tuple|21.10|1473|Measure.tm>>
-    <associate|lemma 20.110.214|<tuple|21.11|1476|Measure.tm>>
-    <associate|lemma 20.119.200|<tuple|21.53|1492|Measure.tm>>
-    <associate|lemma 20.121.200|<tuple|21.54|1493|Measure.tm>>
-    <associate|lemma 20.129.200|<tuple|21.71|1506|Measure.tm>>
-    <associate|lemma 20.132.200|<tuple|21.76|1508|Measure.tm>>
-    <associate|lemma 20.136.200|<tuple|21.82|1509|Measure.tm>>
-    <associate|lemma 20.138.200|<tuple|21.84|1511|Measure.tm>>
-    <associate|lemma 20.139.200|<tuple|21.85|1511|Measure.tm>>
-    <associate|lemma 20.141.200|<tuple|21.86|1514|Measure.tm>>
-    <associate|lemma 20.150.227|<tuple|21.57|1500|Measure.tm>>
-    <associate|lemma 20.151.227|<tuple|21.58|1500|Measure.tm>>
-    <associate|lemma 20.152.227|<tuple|21.59|1501|Measure.tm>>
-    <associate|lemma 20.153.227 |<tuple|21.60|1502|Measure.tm>>
-    <associate|lemma 20.158.223|<tuple|21.75|1508|Measure.tm>>
-    <associate|lemma 20.161.201|<tuple|21.6|1471|Measure.tm>>
-    <associate|lemma 20.172.1|<tuple|21.127|1533|Measure.tm>>
-    <associate|lemma 20.183.240|<tuple|21.89|1514|Measure.tm>>
-    <associate|lemma 20.184.240|<tuple|21.90|1515|Measure.tm>>
-    <associate|lemma 20.204.217|<tuple|21.142|1542|Measure.tm>>
-    <associate|lemma 20.225.220|<tuple|21.162|1559|Measure.tm>>
-    <associate|lemma 20.226.220|<tuple|21.163|1560|Measure.tm>>
-    <associate|lemma 20.228.220|<tuple|21.164|1561|Measure.tm>>
-    <associate|lemma 20.229.220|<tuple|21.165|1561|Measure.tm>>
-    <associate|lemma 20.246.220|<tuple|21.180|1574|Measure.tm>>
-    <associate|lemma 20.248.220|<tuple|21.181|1575|Measure.tm>>
-    <associate|lemma 20.256.220|<tuple|21.188|1581|Measure.tm>>
-    <associate|lemma 20.268.224|<tuple|21.198|1588|Measure.tm>>
-    <associate|lemma 20.269.224|<tuple|21.199|1590|Measure.tm>>
-    <associate|lemma 20.270.225|<tuple|21.200|1592|Measure.tm>>
-    <associate|lemma 20.271.225|<tuple|21.201|1592|Measure.tm>>
-    <associate|lemma 20.272.226|<tuple|21.203|1597|Measure.tm>>
-    <associate|lemma 20.286.226|<tuple|21.221|1604|Measure.tm>>
-    <associate|lemma 20.287.224|<tuple|21.197|1587|Measure.tm>>
-    <associate|lemma 20.298.246|<tuple|21.212|1601|Measure.tm>>
-    <associate|lemma 20.309.227|<tuple|21.253|1612|Measure.tm>>
-    <associate|lemma 20.349.249|<tuple|21.275|1627|Measure.tm>>
-    <associate|lemma 20.351.229|<tuple|21.308|1647|Measure.tm>>
-    <associate|lemma 20.371.262|<tuple|21.294|1639|Measure.tm>>
-    <associate|lemma 20.377.232|<tuple|21.334|1675|Measure.tm>>
-    <associate|lemma 20.447.245|<tuple|21.416|1733|Measure.tm>>
-    <associate|lemma 20.448.245|<tuple|21.417|1734|Measure.tm>>
-    <associate|lemma 20.449.245|<tuple|21.418|1734|Measure.tm>>
-    <associate|lemma 20.463.246|<tuple|21.433|1740|Measure.tm>>
-    <associate|lemma 20.476.246|<tuple|21.447|1752|Measure.tm>>
-    <associate|lemma 20.479.246|<tuple|21.448|1753|Measure.tm>>
-    <associate|lemma 20.480.246|<tuple|21.450|1753|Measure.tm>>
-    <associate|lemma 20.482.247|<tuple|21.451|1755|Measure.tm>>
-    <associate|lemma 20.491.248|<tuple|21.455|1762|Measure.tm>>
-    <associate|lemma 20.513.248|<tuple|21.481|1780|Measure.tm>>
-    <associate|lemma 20.514.248|<tuple|21.482|1780|Measure.tm>>
-    <associate|lemma 20.515.248|<tuple|21.483|1781|Measure.tm>>
-    <associate|lemma 20.516.248|<tuple|21.484|1783|Measure.tm>>
-    <associate|lemma 20.555.149|<tuple|21.521|1813|Measure.tm>>
-    <associate|lemma 20.557.249|<tuple|21.523|1814|Measure.tm>>
-    <associate|lemma 20.558.249|<tuple|21.524|1815|Measure.tm>>
-    <associate|lemma 20.559.249|<tuple|21.525|1816|Measure.tm>>
-    <associate|lemma 20.594.271|<tuple|21.530|1827|Measure.tm>>
-    <associate|lemma 20.595.271|<tuple|21.531|1827|Measure.tm>>
-    <associate|lemma 20.613.279|<tuple|21.549|1838|Measure.tm>>
-    <associate|lemma 20.614.279|<tuple|21.550|1841|Measure.tm>>
-    <associate|lemma 20.619.279|<tuple|21.552|1842|Measure.tm>>
-    <associate|lemma 20.621.280|<tuple|21.554|1846|Measure.tm>>
-    <associate|lemma 20.628.280|<tuple|21.560|1852|Measure.tm>>
-    <associate|lemma 20.629.280|<tuple|21.561|1852|Measure.tm>>
-    <associate|lemma 20.630.280|<tuple|21.563|1853|Measure.tm>>
-    <associate|lemma 20.635.281|<tuple|21.569|1858|Measure.tm>>
-    <associate|lemma 20.78.156|<tuple|20.89|1449|ExtendedRealNumbers.tm>>
-    <associate|lemma 20.80.156|<tuple|20.91|1451|ExtendedRealNumbers.tm>>
-    <associate|lemma 20.90.156|<tuple|20.105|1460|ExtendedRealNumbers.tm>>
-    <associate|lemma 20.95.156|<tuple|20.110|1466|ExtendedRealNumbers.tm>>
-    <associate|lemma 21.185.300|<tuple|21.186|1577|Measure.tm>>
-    <associate|lemma 21.347.301|<tuple|21.350|1684|Measure.tm>>
-    <associate|lemma 21.383.303|<tuple|21.388|1719|Measure.tm>>
-    <associate|lemma 21.384.303|<tuple|21.389|1719|Measure.tm>>
-    <associate|lemma 21.385.303|<tuple|21.390|1720|Measure.tm>>
-    <associate|lemma 21.530.285|<tuple|21.574|1863|Measure.tm>>
-    <associate|lemma 21.532.285|<tuple|21.576|1865|Measure.tm>>
-    <associate|lemma 21.558.288|<tuple|21.596|1881|Measure.tm>>
-    <associate|lemma 21.562.291|<tuple|21.600|1883|Measure.tm>>
-    <associate|lemma 21.563.291|<tuple|21.601|1884|Measure.tm>>
-    <associate|lemma 21.612.308|<tuple|21.612|1897|Measure.tm>>
-    <associate|lemma 21.614.308|<tuple|21.614|1898|Measure.tm>>
-    <associate|lemma 21.616.308|<tuple|21.616|1899|Measure.tm>>
-    <associate|lemma 21.618.309|<tuple|21.618|1903|Measure.tm>>
-    <associate|lemma 21.619.309|<tuple|21.619|1903|Measure.tm>>
-    <associate|lemma 21.620.309|<tuple|21.620|1904|Measure.tm>>
-    <associate|lemma 21.621.309|<tuple|21.621|1905|Measure.tm>>
-    <associate|lemma 21.624.309|<tuple|21.624|1907|Measure.tm>>
-    <associate|lemma 21.626.309|<tuple|21.626|1908|Measure.tm>>
-    <associate|lemma 22.15.1|<tuple|22.15|1918|AffineSpaces.tm>>
-    <associate|lemma 23.13.8|<tuple|23.15|1935|Manifold.tm>>
-    <associate|lemma 23.5.10|<tuple|23.3|1931|Manifold.tm>>
-    <associate|limit (-1)^/i|<tuple|14.367|834|Topology.tm>>
-    <associate|limit (a+n)/(b+n)|<tuple|14.351|829|Topology.tm>>
-    <associate|limit 1/(a+i)|<tuple|14.350|828|Topology.tm>>
-    <associate|limit a.x_n|<tuple|14.359|831|Topology.tm>>
+    <associate|label 20.147.200|<tuple|21.94|1518|Measure.tm>>
+    <associate|lemma 11.216.205|<tuple|11.236|472|LinearAlgebra.tm>>
+    <associate|lemma 14.342.156|<tuple|14.433|867|Topology.tm>>
+    <associate|lemma 14.344.156|<tuple|14.434|868|Topology.tm>>
+    <associate|lemma 14.345.156|<tuple|14.435|869|Topology.tm>>
+    <associate|lemma 14.356.158|<tuple|14.444|877|Topology.tm>>
+    <associate|lemma 14.376|<tuple|14.449|882|Topology.tm>>
+    <associate|lemma 14.381.166|<tuple|14.451|884|Topology.tm>>
+    <associate|lemma 14.382.166|<tuple|14.452|885|Topology.tm>>
+    <associate|lemma 14.387.166|<tuple|14.460|889|Topology.tm>>
+    <associate|lemma 14.413.294|<tuple|14.221|770|Topology.tm>>
+    <associate|lemma 14.416.294|<tuple|14.224|773|Topology.tm>>
+    <associate|lemma 14.417.294|<tuple|14.225|773|Topology.tm>>
+    <associate|lemma 14.462.401|<tuple|14.478|899|Topology.tm>>
+    <associate|lemma 15.14.177|<tuple|15.17|913|IntegrationBanach.tm>>
+    <associate|lemma 15.15.176|<tuple|15.18|914|IntegrationBanach.tm>>
+    <associate|lemma 15.18.177|<tuple|15.19|916|IntegrationBanach.tm>>
+    <associate|lemma 15.2.175|<tuple|15.3|903|IntegrationBanach.tm>>
+    <associate|lemma 15.21.177|<tuple|15.23|917|IntegrationBanach.tm>>
+    <associate|lemma 15.30.177|<tuple|15.30|922|IntegrationBanach.tm>>
+    <associate|lemma 15.5.175|<tuple|15.6|906|IntegrationBanach.tm>>
+    <associate|lemma 15.6.175|<tuple|15.7|907|IntegrationBanach.tm>>
+    <associate|lemma 15.8.175|<tuple|15.9|909|IntegrationBanach.tm>>
+    <associate|lemma 15.9.175|<tuple|15.10|909|IntegrationBanach.tm>>
+    <associate|lemma 16.101.194|<tuple|16.215|1049|Differentiation.tm>>
+    <associate|lemma 16.104.194|<tuple|16.265|1093|Differentiation.tm>>
+    <associate|lemma 16.105.194|<tuple|16.266|1094|Differentiation.tm>>
+    <associate|lemma 16.11.500|<tuple|16.6|928|Differentiation.tm>>
+    <associate|lemma 16.135.200|<tuple|16.240|1075|Differentiation.tm>>
+    <associate|lemma 16.144.201|<tuple|16.249|1079|Differentiation.tm>>
+    <associate|lemma 16.155.203|<tuple|16.260|1087|Differentiation.tm>>
+    <associate|lemma 16.157.205|<tuple|16.259|1087|Differentiation.tm>>
+    <associate|lemma 16.159.206|<tuple|16.262|1092|Differentiation.tm>>
+    <associate|lemma 16.160.206|<tuple|16.263|1092|Differentiation.tm>>
+    <associate|lemma 16.166.210|<tuple|16.267|1095|Differentiation.tm>>
+    <associate|lemma 16.167.210|<tuple|16.268|1096|Differentiation.tm>>
+    <associate|lemma 16.173.211|<tuple|16.274|1099|Differentiation.tm>>
+    <associate|lemma 16.174.211|<tuple|16.275|1100|Differentiation.tm>>
+    <associate|lemma 16.177.211|<tuple|16.278|1102|Differentiation.tm>>
+    <associate|lemma 16.178.210|<tuple|16.279|1102|Differentiation.tm>>
+    <associate|lemma 16.179.210|<tuple|16.280|1104|Differentiation.tm>>
+    <associate|lemma 16.18.2|<tuple|16.20|933|Differentiation.tm>>
+    <associate|lemma 16.180.210|<tuple|16.281|1105|Differentiation.tm>>
+    <associate|lemma 16.181.210|<tuple|16.282|1105|Differentiation.tm>>
+    <associate|lemma 16.182.210|<tuple|16.283|1106|Differentiation.tm>>
+    <associate|lemma 16.19.2|<tuple|16.21|934|Differentiation.tm>>
+    <associate|lemma 16.192.122|<tuple|16.296|1113|Differentiation.tm>>
+    <associate|lemma 16.195.124|<tuple|16.297|1114|Differentiation.tm>>
+    <associate|lemma 16.200.126|<tuple|16.305|1120|Differentiation.tm>>
+    <associate|lemma 16.202.127|<tuple|16.306|1122|Differentiation.tm>>
+    <associate|lemma 16.211.127|<tuple|16.328|1146|Differentiation.tm>>
+    <associate|lemma 16.216.144|<tuple|16.334|1152|Differentiation.tm>>
+    <associate|lemma 16.227.23|<tuple|16.255|1082|Differentiation.tm>>
+    <associate|lemma 16.228.127|<tuple|16.349|1158|Differentiation.tm>>
+    <associate|lemma 16.229.127|<tuple|16.350|1159|Differentiation.tm>>
+    <associate|lemma 16.232.301|<tuple|16.254|1081|Differentiation.tm>>
+    <associate|lemma 16.24.178|<tuple|16.83|965|Differentiation.tm>>
+    <associate|lemma 16.254.143|<tuple|16.382|1190|Differentiation.tm>>
+    <associate|lemma 16.313.310|<tuple|16.309|1130|Differentiation.tm>>
+    <associate|lemma 16.314.320|<tuple|16.310|1131|Differentiation.tm>>
+    <associate|lemma 16.315.320|<tuple|16.311|1132|Differentiation.tm>>
+    <associate|lemma 16.316.320|<tuple|16.312|1133|Differentiation.tm>>
+    <associate|lemma 16.318.320|<tuple|16.314|1135|Differentiation.tm>>
+    <associate|lemma 16.37.4|<tuple|16.57|949|Differentiation.tm>>
+    <associate|lemma 16.380.312|<tuple|16.414|1228|Differentiation.tm>>
+    <associate|lemma 16.380.315|<tuple|16.397|1206|Differentiation.tm>>
+    <associate|lemma 16.381.315|<tuple|16.398|1207|Differentiation.tm>>
+    <associate|lemma 16.382.315|<tuple|16.399|1208|Differentiation.tm>>
+    <associate|lemma 16.383.23|<tuple|16.420|1234|Differentiation.tm>>
+    <associate|lemma 16.383.315|<tuple|16.400|1213|Differentiation.tm>>
+    <associate|lemma 16.389.316|<tuple|16.408|1221|Differentiation.tm>>
+    <associate|lemma 16.391.316|<tuple|16.409|1222|Differentiation.tm>>
+    <associate|lemma 16.392.316|<tuple|16.410|1222|Differentiation.tm>>
+    <associate|lemma 16.51.186|<tuple|16.129|990|Differentiation.tm>>
+    <associate|lemma 16.53.186|<tuple|16.131|992|Differentiation.tm>>
+    <associate|lemma 16.54.187|<tuple|16.132|992|Differentiation.tm>>
+    <associate|lemma 16.55.187|<tuple|16.133|993|Differentiation.tm>>
+    <associate|lemma 16.56.187|<tuple|16.134|994|Differentiation.tm>>
+    <associate|lemma 16.57.187|<tuple|16.135|995|Differentiation.tm>>
+    <associate|lemma 16.58.188|<tuple|16.136|995|Differentiation.tm>>
+    <associate|lemma 16.59.188|<tuple|16.137|996|Differentiation.tm>>
+    <associate|lemma 16.61.207|<tuple|16.124|989|Differentiation.tm>>
+    <associate|lemma 16.69.4|<tuple|16.85|967|Differentiation.tm>>
+    <associate|lemma 16.72.189|<tuple|16.187|1018|Differentiation.tm>>
+    <associate|lemma 16.83.197|<tuple|16.176|1013|Differentiation.tm>>
+    <associate|lemma 16.93.193|<tuple|16.207|1040|Differentiation.tm>>
+    <associate|lemma 16.96.193|<tuple|16.208|1040|Differentiation.tm>>
+    <associate|lemma 16.97.193|<tuple|16.209|1041|Differentiation.tm>>
+    <associate|lemma 16.98.194|<tuple|16.211|1043|Differentiation.tm>>
+    <associate|lemma 17.10.155|<tuple|17.10|1240|FundamentalTheoremOfAlgebra.tm>>
+    <associate|lemma 17.19.136|<tuple|17.20|1248|FundamentalTheoremOfAlgebra.tm>>
+    <associate|lemma 17.24.136|<tuple|17.25|1251|FundamentalTheoremOfAlgebra.tm>>
+    <associate|lemma 17.25.136|<tuple|17.26|1252|FundamentalTheoremOfAlgebra.tm>>
+    <associate|lemma 17.26.136|<tuple|17.27|1253|FundamentalTheoremOfAlgebra.tm>>
+    <associate|lemma 17.27.136|<tuple|17.28|1254|FundamentalTheoremOfAlgebra.tm>>
+    <associate|lemma 17.28.136|<tuple|17.29|1255|FundamentalTheoremOfAlgebra.tm>>
+    <associate|lemma 17.8.145|<tuple|17.11|1240|FundamentalTheoremOfAlgebra.tm>>
+    <associate|lemma 18.95.148|<tuple|18.111|1329|InnerProductSpaces.tm>>
+    <associate|lemma 19.15.150|<tuple|19.16|1343|Exponential.tm>>
+    <associate|lemma 19.18.150|<tuple|19.19|1347|Exponential.tm>>
+    <associate|lemma 19.51.151|<tuple|19.61|1372|Exponential.tm>>
+    <associate|lemma 20.102.202|<tuple|21.7|1474|Measure.tm>>
+    <associate|lemma 20.109.213|<tuple|21.10|1475|Measure.tm>>
+    <associate|lemma 20.110.214|<tuple|21.11|1478|Measure.tm>>
+    <associate|lemma 20.119.200|<tuple|21.53|1494|Measure.tm>>
+    <associate|lemma 20.121.200|<tuple|21.54|1495|Measure.tm>>
+    <associate|lemma 20.129.200|<tuple|21.71|1508|Measure.tm>>
+    <associate|lemma 20.132.200|<tuple|21.76|1510|Measure.tm>>
+    <associate|lemma 20.136.200|<tuple|21.82|1511|Measure.tm>>
+    <associate|lemma 20.138.200|<tuple|21.84|1513|Measure.tm>>
+    <associate|lemma 20.139.200|<tuple|21.85|1513|Measure.tm>>
+    <associate|lemma 20.141.200|<tuple|21.86|1516|Measure.tm>>
+    <associate|lemma 20.150.227|<tuple|21.57|1502|Measure.tm>>
+    <associate|lemma 20.151.227|<tuple|21.58|1502|Measure.tm>>
+    <associate|lemma 20.152.227|<tuple|21.59|1503|Measure.tm>>
+    <associate|lemma 20.153.227 |<tuple|21.60|1504|Measure.tm>>
+    <associate|lemma 20.158.223|<tuple|21.75|1510|Measure.tm>>
+    <associate|lemma 20.161.201|<tuple|21.6|1473|Measure.tm>>
+    <associate|lemma 20.172.1|<tuple|21.127|1535|Measure.tm>>
+    <associate|lemma 20.183.240|<tuple|21.89|1516|Measure.tm>>
+    <associate|lemma 20.184.240|<tuple|21.90|1517|Measure.tm>>
+    <associate|lemma 20.204.217|<tuple|21.142|1544|Measure.tm>>
+    <associate|lemma 20.225.220|<tuple|21.162|1561|Measure.tm>>
+    <associate|lemma 20.226.220|<tuple|21.163|1562|Measure.tm>>
+    <associate|lemma 20.228.220|<tuple|21.164|1563|Measure.tm>>
+    <associate|lemma 20.229.220|<tuple|21.165|1563|Measure.tm>>
+    <associate|lemma 20.246.220|<tuple|21.180|1576|Measure.tm>>
+    <associate|lemma 20.248.220|<tuple|21.181|1577|Measure.tm>>
+    <associate|lemma 20.256.220|<tuple|21.188|1583|Measure.tm>>
+    <associate|lemma 20.268.224|<tuple|21.198|1590|Measure.tm>>
+    <associate|lemma 20.269.224|<tuple|21.199|1593|Measure.tm>>
+    <associate|lemma 20.270.225|<tuple|21.200|1595|Measure.tm>>
+    <associate|lemma 20.271.225|<tuple|21.201|1595|Measure.tm>>
+    <associate|lemma 20.272.226|<tuple|21.203|1600|Measure.tm>>
+    <associate|lemma 20.286.226|<tuple|21.221|1607|Measure.tm>>
+    <associate|lemma 20.287.224|<tuple|21.197|1590|Measure.tm>>
+    <associate|lemma 20.298.246|<tuple|21.212|1604|Measure.tm>>
+    <associate|lemma 20.309.227|<tuple|21.253|1616|Measure.tm>>
+    <associate|lemma 20.349.249|<tuple|21.275|1631|Measure.tm>>
+    <associate|lemma 20.351.229|<tuple|21.308|1651|Measure.tm>>
+    <associate|lemma 20.371.262|<tuple|21.294|1643|Measure.tm>>
+    <associate|lemma 20.377.232|<tuple|21.334|1679|Measure.tm>>
+    <associate|lemma 20.447.245|<tuple|21.416|1737|Measure.tm>>
+    <associate|lemma 20.448.245|<tuple|21.417|1738|Measure.tm>>
+    <associate|lemma 20.449.245|<tuple|21.418|1738|Measure.tm>>
+    <associate|lemma 20.463.246|<tuple|21.433|1744|Measure.tm>>
+    <associate|lemma 20.476.246|<tuple|21.447|1756|Measure.tm>>
+    <associate|lemma 20.479.246|<tuple|21.448|1757|Measure.tm>>
+    <associate|lemma 20.480.246|<tuple|21.450|1757|Measure.tm>>
+    <associate|lemma 20.482.247|<tuple|21.451|1759|Measure.tm>>
+    <associate|lemma 20.491.248|<tuple|21.455|1766|Measure.tm>>
+    <associate|lemma 20.513.248|<tuple|21.481|1784|Measure.tm>>
+    <associate|lemma 20.514.248|<tuple|21.482|1784|Measure.tm>>
+    <associate|lemma 20.515.248|<tuple|21.483|1785|Measure.tm>>
+    <associate|lemma 20.516.248|<tuple|21.484|1787|Measure.tm>>
+    <associate|lemma 20.555.149|<tuple|21.521|1817|Measure.tm>>
+    <associate|lemma 20.557.249|<tuple|21.523|1818|Measure.tm>>
+    <associate|lemma 20.558.249|<tuple|21.524|1819|Measure.tm>>
+    <associate|lemma 20.559.249|<tuple|21.525|1820|Measure.tm>>
+    <associate|lemma 20.594.271|<tuple|21.530|1831|Measure.tm>>
+    <associate|lemma 20.595.271|<tuple|21.531|1831|Measure.tm>>
+    <associate|lemma 20.613.279|<tuple|21.549|1842|Measure.tm>>
+    <associate|lemma 20.614.279|<tuple|21.550|1844|Measure.tm>>
+    <associate|lemma 20.619.279|<tuple|21.552|1846|Measure.tm>>
+    <associate|lemma 20.621.280|<tuple|21.554|1850|Measure.tm>>
+    <associate|lemma 20.628.280|<tuple|21.560|1856|Measure.tm>>
+    <associate|lemma 20.629.280|<tuple|21.561|1856|Measure.tm>>
+    <associate|lemma 20.630.280|<tuple|21.563|1857|Measure.tm>>
+    <associate|lemma 20.635.281|<tuple|21.569|1862|Measure.tm>>
+    <associate|lemma 20.78.156|<tuple|20.89|1451|ExtendedRealNumbers.tm>>
+    <associate|lemma 20.80.156|<tuple|20.91|1453|ExtendedRealNumbers.tm>>
+    <associate|lemma 20.90.156|<tuple|20.105|1462|ExtendedRealNumbers.tm>>
+    <associate|lemma 20.95.156|<tuple|20.110|1468|ExtendedRealNumbers.tm>>
+    <associate|lemma 21.185.300|<tuple|21.186|1579|Measure.tm>>
+    <associate|lemma 21.347.301|<tuple|21.350|1688|Measure.tm>>
+    <associate|lemma 21.383.303|<tuple|21.388|1723|Measure.tm>>
+    <associate|lemma 21.384.303|<tuple|21.389|1723|Measure.tm>>
+    <associate|lemma 21.385.303|<tuple|21.390|1724|Measure.tm>>
+    <associate|lemma 21.530.285|<tuple|21.574|1867|Measure.tm>>
+    <associate|lemma 21.532.285|<tuple|21.576|1869|Measure.tm>>
+    <associate|lemma 21.558.288|<tuple|21.596|1884|Measure.tm>>
+    <associate|lemma 21.562.291|<tuple|21.600|1887|Measure.tm>>
+    <associate|lemma 21.563.291|<tuple|21.601|1888|Measure.tm>>
+    <associate|lemma 21.612.308|<tuple|21.612|1900|Measure.tm>>
+    <associate|lemma 21.614.308|<tuple|21.614|1901|Measure.tm>>
+    <associate|lemma 21.616.308|<tuple|21.616|1902|Measure.tm>>
+    <associate|lemma 21.618.309|<tuple|21.618|1906|Measure.tm>>
+    <associate|lemma 21.619.309|<tuple|21.619|1906|Measure.tm>>
+    <associate|lemma 21.620.309|<tuple|21.620|1907|Measure.tm>>
+    <associate|lemma 21.621.309|<tuple|21.621|1908|Measure.tm>>
+    <associate|lemma 21.624.309|<tuple|21.624|1910|Measure.tm>>
+    <associate|lemma 21.626.309|<tuple|21.626|1911|Measure.tm>>
+    <associate|lemma 22.15.1|<tuple|22.15|1922|AffineSpaces.tm>>
+    <associate|lemma 23.10.2|<tuple|23.19|1947|Manifold.tm>>
+    <associate|lemma 23.11.2|<tuple|23.20|1948|Manifold.tm>>
+    <associate|lemma 23.13.2|<tuple|23.21|1949|Manifold.tm>>
+    <associate|lemma 23.13.8|<tuple|23.16|1939|Manifold.tm>>
+    <associate|lemma 23.5.10|<tuple|23.6|1936|Manifold.tm>>
+    <associate|lemma 23.65|<tuple|23.66|1972|Manifold.tm>>
+    <associate|limit (-1)^/i|<tuple|14.367|836|Topology.tm>>
+    <associate|limit (a+n)/(b+n)|<tuple|14.351|830|Topology.tm>>
+    <associate|limit 1/(a+i)|<tuple|14.350|830|Topology.tm>>
+    <associate|limit a.x_n|<tuple|14.359|832|Topology.tm>>
     <associate|limit and closure in a metric
-    space|<tuple|14.352|829|Topology.tm>>
-    <associate|limit and continuity|<tuple|14.372|836|Topology.tm>>
+    space|<tuple|14.352|831|Topology.tm>>
+    <associate|limit and continuity|<tuple|14.372|837|Topology.tm>>
     <associate|limit and continuity in metric
-    space|<tuple|14.373|836|Topology.tm>>
-    <associate|limit and equivalent norms|<tuple|14.385|843|Topology.tm>>
-    <associate|limit and lower or upper bound|<tuple|14.364|833|Topology.tm>>
-    <associate|limit b^n|<tuple|14.349|828|Topology.tm>>
-    <associate|limit complex conjugate|<tuple|14.363|833|Topology.tm>>
-    <associate|limit complex numbers condition|<tuple|14.362|832|Topology.tm>>
-    <associate|limit constant sequence|<tuple|14.348|828|Topology.tm>>
-    <associate|limit convergence condition|<tuple|14.371|835|Topology.tm>>
-    <associate|limit convergence implies bounded|<tuple|14.365|834|Topology.tm>>
+    space|<tuple|14.373|838|Topology.tm>>
+    <associate|limit and equivalent norms|<tuple|14.385|844|Topology.tm>>
+    <associate|limit and lower or upper bound|<tuple|14.364|835|Topology.tm>>
+    <associate|limit b^n|<tuple|14.349|830|Topology.tm>>
+    <associate|limit complex conjugate|<tuple|14.363|835|Topology.tm>>
+    <associate|limit complex numbers condition|<tuple|14.362|834|Topology.tm>>
+    <associate|limit constant sequence|<tuple|14.348|830|Topology.tm>>
+    <associate|limit convergence condition|<tuple|14.371|837|Topology.tm>>
+    <associate|limit convergence implies bounded|<tuple|14.365|835|Topology.tm>>
     <associate|limit increasing decreasing
-    (1)|<tuple|14.377|837|Topology.tm>>
+    (1)|<tuple|14.377|839|Topology.tm>>
     <associate|limit increasing descending
-    sequences|<tuple|14.376|837|Topology.tm>>
+    sequences|<tuple|14.376|838|Topology.tm>>
     <associate|limit is independent of the
-    norm|<tuple|14.346|827|Topology.tm>>
+    norm|<tuple|14.346|829|Topology.tm>>
     <associate|limit limit of sequence limited by another
-    sequence|<tuple|14.368|834|Topology.tm>>
-    <associate|limit limsup liminf|<tuple|14.378|838|Topology.tm>>
+    sequence|<tuple|14.368|836|Topology.tm>>
+    <associate|limit limsup liminf|<tuple|14.378|840|Topology.tm>>
     <associate|limit limsup liminf (equivalent
-    definition)|<tuple|14.380|839|Topology.tm>>
-    <associate|limit limsup liminf and limit|<tuple|14.381|839|Topology.tm>>
-    <associate|limit limsup liminf inequality|<tuple|14.379|838|Topology.tm>>
-    <associate|limit limsup liminf properties|<tuple|14.382|841|Topology.tm>>
+    definition)|<tuple|14.380|840|Topology.tm>>
+    <associate|limit limsup liminf and limit|<tuple|14.381|841|Topology.tm>>
+    <associate|limit limsup liminf inequality|<tuple|14.379|840|Topology.tm>>
+    <associate|limit limsup liminf properties|<tuple|14.382|842|Topology.tm>>
     <associate|limit of a finite product of
-    sequences|<tuple|14.361|832|Topology.tm>>
-    <associate|limit of a product of sequences|<tuple|14.360|831|Topology.tm>>
-    <associate|limit of norm is norm of limit|<tuple|14.375|836|Topology.tm>>
+    sequences|<tuple|14.361|833|Topology.tm>>
+    <associate|limit of a product of sequences|<tuple|14.360|833|Topology.tm>>
+    <associate|limit of norm is norm of limit|<tuple|14.375|838|Topology.tm>>
     <associate|limit of sequence of non negatieve real numbers is
-    positive|<tuple|14.369|835|Topology.tm>>
+    positive|<tuple|14.369|836|Topology.tm>>
     <associate|limit sequence dominated by a sequence converting to
-    0|<tuple|14.356|830|Topology.tm>>
+    0|<tuple|14.356|832|Topology.tm>>
     <associate|limit sequence limited by a convergent real
-    sequence|<tuple|14.366|834|Topology.tm>>
-    <associate|limit x_n+a|<tuple|14.357|830|Topology.tm>>
-    <associate|limit x_n+y_n|<tuple|14.358|830|Topology.tm>>
+    sequence|<tuple|14.366|835|Topology.tm>>
+    <associate|limit x_n+a|<tuple|14.357|832|Topology.tm>>
+    <associate|limit x_n+y_n|<tuple|14.358|832|Topology.tm>>
     <associate|linear (in)dependency properties
-    (1)|<tuple|11.123|412|LinearAlgebra.tm>>
-    <associate|linear Steinitz (1)|<tuple|11.125|415|LinearAlgebra.tm>>
-    <associate|linear Steinitz (2)|<tuple|11.126|416|LinearAlgebra.tm>>
-    <associate|linear Steinitz lemma|<tuple|11.124|412|LinearAlgebra.tm>>
-    <associate|linear combination|<tuple|11.96|398|LinearAlgebra.tm>>
-    <associate|linear combination (1)|<tuple|11.97|398|LinearAlgebra.tm>>
-    <associate|linear combination (3)|<tuple|11.98|399|LinearAlgebra.tm>>
-    <associate|linear dependendent family|<tuple|11.127|416|LinearAlgebra.tm>>
-    <associate|linear dependent family alternative|<tuple|11.128|416|LinearAlgebra.tm>>
+    (1)|<tuple|11.123|414|LinearAlgebra.tm>>
+    <associate|linear Steinitz (1)|<tuple|11.125|418|LinearAlgebra.tm>>
+    <associate|linear Steinitz (2)|<tuple|11.126|418|LinearAlgebra.tm>>
+    <associate|linear Steinitz lemma|<tuple|11.124|415|LinearAlgebra.tm>>
+    <associate|linear combination|<tuple|11.96|400|LinearAlgebra.tm>>
+    <associate|linear combination (1)|<tuple|11.97|400|LinearAlgebra.tm>>
+    <associate|linear combination (3)|<tuple|11.98|401|LinearAlgebra.tm>>
+    <associate|linear dependendent family|<tuple|11.127|419|LinearAlgebra.tm>>
+    <associate|linear dependent family alternative|<tuple|11.128|419|LinearAlgebra.tm>>
     <associate|linear dependent family alternative
-    (1)|<tuple|11.129|417|LinearAlgebra.tm>>
-    <associate|linear dependent family condition|<tuple|11.130|418|LinearAlgebra.tm>>
-    <associate|linear dependent family set|<tuple|11.131|419|LinearAlgebra.tm>>
-    <associate|linear dependent finite set|<tuple|11.117|408|LinearAlgebra.tm>>
-    <associate|linear dependent set|<tuple|11.114|406|LinearAlgebra.tm>>
+    (1)|<tuple|11.129|420|LinearAlgebra.tm>>
+    <associate|linear dependent family condition|<tuple|11.130|420|LinearAlgebra.tm>>
+    <associate|linear dependent family set|<tuple|11.131|421|LinearAlgebra.tm>>
+    <associate|linear dependent finite set|<tuple|11.117|410|LinearAlgebra.tm>>
+    <associate|linear dependent set|<tuple|11.114|408|LinearAlgebra.tm>>
     <associate|linear dependent set alternative
-    condition|<tuple|11.116|407|LinearAlgebra.tm>>
+    condition|<tuple|11.116|409|LinearAlgebra.tm>>
     <associate|linear dependent set containing neutral
-    element|<tuple|11.115|406|LinearAlgebra.tm>>
-    <associate|linear family finite|<tuple|11.93|397|LinearAlgebra.tm>>
-    <associate|linear independent empty set|<tuple|11.121|412|LinearAlgebra.tm>>
-    <associate|linear independent family|<tuple|11.133|419|LinearAlgebra.tm>>
-    <associate|linear independent family alternative|<tuple|11.134|419|LinearAlgebra.tm>>
+    element|<tuple|11.115|409|LinearAlgebra.tm>>
+    <associate|linear family finite|<tuple|11.93|399|LinearAlgebra.tm>>
+    <associate|linear independent empty set|<tuple|11.121|414|LinearAlgebra.tm>>
+    <associate|linear independent family|<tuple|11.133|422|LinearAlgebra.tm>>
+    <associate|linear independent family alternative|<tuple|11.134|422|LinearAlgebra.tm>>
     <associate|linear independent family and
-    basis|<tuple|11.156|431|LinearAlgebra.tm>>
-    <associate|linear independent family set|<tuple|11.135|420|LinearAlgebra.tm>>
-    <associate|linear independent finite set|<tuple|11.120|411|LinearAlgebra.tm>>
-    <associate|linear independent set|<tuple|11.118|410|LinearAlgebra.tm>>
-    <associate|linear independent set alternative|<tuple|11.119|411|LinearAlgebra.tm>>
-    <associate|linear independent singleton|<tuple|11.122|412|LinearAlgebra.tm>>
-    <associate|linear mapping|<tuple|11.168|435|LinearAlgebra.tm>>
-    <associate|linear mapping Hom(X,Y)|<tuple|11.186|441|LinearAlgebra.tm>>
-    <associate|linear mapping Img Re|<tuple|11.173|437|LinearAlgebra.tm>>
-    <associate|linear mapping L(x)=L(y)=\<gtr\>x=y|<tuple|11.189|443|LinearAlgebra.tm>>
-    <associate|linear mapping and basis vectors|<tuple|11.339|563|LinearAlgebra.tm>>
-    <associate|linear mapping and finite sum|<tuple|11.191|444|LinearAlgebra.tm>>
-    <associate|linear mapping basis|<tuple|11.203|450|LinearAlgebra.tm>>
-    <associate|linear mapping change of basis|<tuple|11.341|564|LinearAlgebra.tm>>
-    <associate|linear mapping composition|<tuple|11.181|439|LinearAlgebra.tm>>
+    basis|<tuple|11.156|433|LinearAlgebra.tm>>
+    <associate|linear independent family set|<tuple|11.135|422|LinearAlgebra.tm>>
+    <associate|linear independent finite set|<tuple|11.120|413|LinearAlgebra.tm>>
+    <associate|linear independent set|<tuple|11.118|413|LinearAlgebra.tm>>
+    <associate|linear independent set alternative|<tuple|11.119|413|LinearAlgebra.tm>>
+    <associate|linear independent singleton|<tuple|11.122|414|LinearAlgebra.tm>>
+    <associate|linear mapping|<tuple|11.168|438|LinearAlgebra.tm>>
+    <associate|linear mapping Hom(X,Y)|<tuple|11.186|444|LinearAlgebra.tm>>
+    <associate|linear mapping Img Re|<tuple|11.173|439|LinearAlgebra.tm>>
+    <associate|linear mapping L(x)=L(y)=\<gtr\>x=y|<tuple|11.189|446|LinearAlgebra.tm>>
+    <associate|linear mapping and basis vectors|<tuple|11.339|566|LinearAlgebra.tm>>
+    <associate|linear mapping and finite sum|<tuple|11.191|447|LinearAlgebra.tm>>
+    <associate|linear mapping basis|<tuple|11.203|453|LinearAlgebra.tm>>
+    <associate|linear mapping change of basis|<tuple|11.341|567|LinearAlgebra.tm>>
+    <associate|linear mapping composition|<tuple|11.181|442|LinearAlgebra.tm>>
     <associate|linear mapping composition
-    isomorphism|<tuple|11.183|440|LinearAlgebra.tm>>
+    isomorphism|<tuple|11.183|443|LinearAlgebra.tm>>
     <associate|linear mapping composition
-    properties|<tuple|11.182|440|LinearAlgebra.tm>>
+    properties|<tuple|11.182|443|LinearAlgebra.tm>>
     <associate|linear mapping definition by its values for the basis
-    vectors|<tuple|11.340|564|LinearAlgebra.tm>>
-    <associate|linear mapping dimension theorem|<tuple|11.207|452|LinearAlgebra.tm>>
-    <associate|linear mapping dual space|<tuple|11.187|442|LinearAlgebra.tm>>
-    <associate|linear mapping equivalence|<tuple|11.172|436|LinearAlgebra.tm>>
+    vectors|<tuple|11.340|567|LinearAlgebra.tm>>
+    <associate|linear mapping dimension theorem|<tuple|11.207|455|LinearAlgebra.tm>>
+    <associate|linear mapping dual space|<tuple|11.187|445|LinearAlgebra.tm>>
+    <associate|linear mapping equivalence|<tuple|11.172|439|LinearAlgebra.tm>>
     <associate|linear mapping existance of non-zero linear
-    mapping|<tuple|11.188|442|LinearAlgebra.tm>>
-    <associate|linear mapping extention|<tuple|11.220|459|LinearAlgebra.tm>>
+    mapping|<tuple|11.188|445|LinearAlgebra.tm>>
+    <associate|linear mapping extention|<tuple|11.220|462|LinearAlgebra.tm>>
     <associate|linear mapping finite dimensional spaces
-    isomorphism|<tuple|11.179|438|LinearAlgebra.tm>>
+    isomorphism|<tuple|11.179|441|LinearAlgebra.tm>>
     <associate|linear mapping finite product of
-    transformations|<tuple|11.185|441|LinearAlgebra.tm>>
+    transformations|<tuple|11.185|444|LinearAlgebra.tm>>
     <associate|linear mapping for independent
-    set|<tuple|11.190|443|LinearAlgebra.tm>>
-    <associate|linear mapping independency|<tuple|11.202|450|LinearAlgebra.tm>>
-    <associate|linear mapping injective transformation|<tuple|11.205|451|LinearAlgebra.tm>>
+    set|<tuple|11.190|446|LinearAlgebra.tm>>
+    <associate|linear mapping independency|<tuple|11.202|453|LinearAlgebra.tm>>
+    <associate|linear mapping injective transformation|<tuple|11.205|454|LinearAlgebra.tm>>
     <associate|linear mapping injectivity and
-    kernel|<tuple|11.196|447|LinearAlgebra.tm>>
+    kernel|<tuple|11.196|450|LinearAlgebra.tm>>
     <associate|linear mapping injectivity and
-    surjectivity|<tuple|11.204|451|LinearAlgebra.tm>>
+    surjectivity|<tuple|11.204|454|LinearAlgebra.tm>>
     <associate|linear mapping inverse of a
-    isomorphism|<tuple|11.178|438|LinearAlgebra.tm>>
-    <associate|linear mapping isomorphic spaces|<tuple|11.206|451|LinearAlgebra.tm>>
+    isomorphism|<tuple|11.178|441|LinearAlgebra.tm>>
+    <associate|linear mapping isomorphic spaces|<tuple|11.206|454|LinearAlgebra.tm>>
     <associate|linear mapping isomorphic spaces and
-    dimension|<tuple|11.200|449|LinearAlgebra.tm>>
-    <associate|linear mapping kernel|<tuple|11.192|446|LinearAlgebra.tm>>
+    dimension|<tuple|11.200|452|LinearAlgebra.tm>>
+    <associate|linear mapping kernel|<tuple|11.192|449|LinearAlgebra.tm>>
     <associate|linear mapping kernel and range are
-    subspaces|<tuple|11.194|446|LinearAlgebra.tm>>
-    <associate|linear mapping linear isomorphism|<tuple|11.176|437|LinearAlgebra.tm>>
-    <associate|linear mapping of neutral element|<tuple|11.171|436|LinearAlgebra.tm>>
-    <associate|linear mapping on a field|<tuple|11.180|439|LinearAlgebra.tm>>
-    <associate|linear mapping projection map|<tuple|11.174|437|LinearAlgebra.tm>>
-    <associate|linear mapping projection mapping|<tuple|11.175|437|LinearAlgebra.tm>>
-    <associate|linear mapping range|<tuple|11.193|446|LinearAlgebra.tm>>
-    <associate|linear mapping rank|<tuple|11.195|447|LinearAlgebra.tm>>
-    <associate|linear mapping rank of composition|<tuple|11.199|448|LinearAlgebra.tm>>
-    <associate|linear mapping rank(L) dimension|<tuple|11.198|448|LinearAlgebra.tm>>
-    <associate|linear mapping restriction|<tuple|11.169|436|LinearAlgebra.tm>>
-    <associate|linear mapping semi-group|<tuple|11.184|440|LinearAlgebra.tm>>
-    <associate|linear mapping span|<tuple|11.197|447|LinearAlgebra.tm>>
-    <associate|linear mapping sum of sets|<tuple|11.170|436|LinearAlgebra.tm>>
+    subspaces|<tuple|11.194|449|LinearAlgebra.tm>>
+    <associate|linear mapping linear isomorphism|<tuple|11.176|440|LinearAlgebra.tm>>
+    <associate|linear mapping of neutral element|<tuple|11.171|439|LinearAlgebra.tm>>
+    <associate|linear mapping on a field|<tuple|11.180|442|LinearAlgebra.tm>>
+    <associate|linear mapping projection map|<tuple|11.174|440|LinearAlgebra.tm>>
+    <associate|linear mapping projection mapping|<tuple|11.175|440|LinearAlgebra.tm>>
+    <associate|linear mapping range|<tuple|11.193|449|LinearAlgebra.tm>>
+    <associate|linear mapping rank|<tuple|11.195|450|LinearAlgebra.tm>>
+    <associate|linear mapping rank of composition|<tuple|11.199|451|LinearAlgebra.tm>>
+    <associate|linear mapping rank(L) dimension|<tuple|11.198|451|LinearAlgebra.tm>>
+    <associate|linear mapping restriction|<tuple|11.169|438|LinearAlgebra.tm>>
+    <associate|linear mapping semi-group|<tuple|11.184|443|LinearAlgebra.tm>>
+    <associate|linear mapping span|<tuple|11.197|450|LinearAlgebra.tm>>
+    <associate|linear mapping sum of sets|<tuple|11.170|438|LinearAlgebra.tm>>
     <associate|linear mapping surjectivity and dim
-    image|<tuple|11.198|448|LinearAlgebra.tm>>
+    image|<tuple|11.198|451|LinearAlgebra.tm>>
     <associate|linear mapping surjectivity and
-    injectivity|<tuple|11.208|454|LinearAlgebra.tm>>
+    injectivity|<tuple|11.208|457|LinearAlgebra.tm>>
     <associate|linear mapping surjectivity and
-    rank|<tuple|11.201|449|LinearAlgebra.tm>>
-    <associate|linear ordered family and subset|<tuple|11.95|397|LinearAlgebra.tm>>
-    <associate|linear ordered family is finite|<tuple|11.94|397|LinearAlgebra.tm>>
-    <associate|linear span|<tuple|11.100|400|LinearAlgebra.tm>>
-    <associate|linear span (1)|<tuple|11.101|400|LinearAlgebra.tm>>
-    <associate|linear span contains set|<tuple|11.108|403|LinearAlgebra.tm>>
-    <associate|linear span equivalence 0|<tuple|11.106|403|LinearAlgebra.tm>>
-    <associate|linear span equivalence 1|<tuple|11.107|403|LinearAlgebra.tm>>
+    rank|<tuple|11.201|452|LinearAlgebra.tm>>
+    <associate|linear ordered family and subset|<tuple|11.95|399|LinearAlgebra.tm>>
+    <associate|linear ordered family is finite|<tuple|11.94|399|LinearAlgebra.tm>>
+    <associate|linear span|<tuple|11.100|402|LinearAlgebra.tm>>
+    <associate|linear span (1)|<tuple|11.101|402|LinearAlgebra.tm>>
+    <associate|linear span contains set|<tuple|11.108|405|LinearAlgebra.tm>>
+    <associate|linear span equivalence 0|<tuple|11.106|405|LinearAlgebra.tm>>
+    <associate|linear span equivalence 1|<tuple|11.107|405|LinearAlgebra.tm>>
     <associate|linear span extending a set without changing its
-    span|<tuple|11.113|405|LinearAlgebra.tm>>
-    <associate|linear span is a sub-space|<tuple|11.110|404|LinearAlgebra.tm>>
-    <associate|linear span of empty set|<tuple|11.104|402|LinearAlgebra.tm>>
-    <associate|linear span of span|<tuple|11.112|405|LinearAlgebra.tm>>
-    <associate|linear span off finite family|<tuple|11.102|401|LinearAlgebra.tm>>
-    <associate|linear span properties|<tuple|11.111|405|LinearAlgebra.tm>>
-    <associate|linear span subsets|<tuple|11.109|404|LinearAlgebra.tm>>
-    <associate|linear span({0})|<tuple|11.105|402|LinearAlgebra.tm>>
+    span|<tuple|11.113|407|LinearAlgebra.tm>>
+    <associate|linear span is a sub-space|<tuple|11.110|406|LinearAlgebra.tm>>
+    <associate|linear span of empty set|<tuple|11.104|404|LinearAlgebra.tm>>
+    <associate|linear span of span|<tuple|11.112|407|LinearAlgebra.tm>>
+    <associate|linear span off finite family|<tuple|11.102|403|LinearAlgebra.tm>>
+    <associate|linear span properties|<tuple|11.111|407|LinearAlgebra.tm>>
+    <associate|linear span subsets|<tuple|11.109|406|LinearAlgebra.tm>>
+    <associate|linear span({0})|<tuple|11.105|404|LinearAlgebra.tm>>
     <associate|linerar mapping between R^2 and
-    C|<tuple|11.177|437|LinearAlgebra.tm>>
-    <associate|manifold atlas|<tuple|23.7|1932|Manifold.tm>>
-    <associate|manifold canonical example|<tuple|23.13|1934|Manifold.tm>>
+    C|<tuple|11.177|440|LinearAlgebra.tm>>
+    <associate|manifold C^r functions are C^r
+    mappings|<tuple|23.83|1986|Manifold.tm>>
+    <associate|manifold a finite dimensional vector space is a differentiable
+    manifold|<tuple|23.62|1972|Manifold.tm>>
+    <associate|manifold a topological manifold is locally
+    compact|<tuple|23.26|1951|Manifold.tm>>
+    <associate|manifold atlas|<tuple|23.8|1937|Manifold.tm>>
+    <associate|manifold canonical example|<tuple|23.14|1938|Manifold.tm>>
+    <associate|manifold chart centered at a
+    point|<tuple|23.48|1960|Manifold.tm>>
+    <associate|manifold chart that is compatible with a
+    atlas|<tuple|23.42|1958|Manifold.tm>>
+    <associate|manifold compatibility and
+    restriction|<tuple|23.39|1956|Manifold.tm>>
+    <associate|manifold compatible atlas|<tuple|23.49|1961|Manifold.tm>>
+    <associate|manifold compatible atlas (1)|<tuple|23.50|1961|Manifold.tm>>
+    <associate|manifold compatible charts|<tuple|23.36|1955|Manifold.tm>>
+    <associate|manifold connectivity properties|<tuple|23.25|1950|Manifold.tm>>
     <associate|manifold coordinate ball and
-    cube|<tuple|23.10|1933|Manifold.tm>>
-    <associate|manifold coordinate domain|<tuple|23.9|1933|Manifold.tm>>
-    <associate|manifold cooridinate chart|<tuple|23.2|1931|Manifold.tm>>
-    <associate|manifold normed space|<tuple|23.17|1943|Manifold.tm>>
+    cube|<tuple|23.11|1937|Manifold.tm>>
+    <associate|manifold coordinate domain|<tuple|23.10|1937|Manifold.tm>>
+    <associate|manifold coordinate transforms are a
+    homeomorphism|<tuple|23.35|1955|Manifold.tm>>
+    <associate|manifold cooridinate chart|<tuple|23.5|1936|Manifold.tm>>
+    <associate|manifold countable basis of precompact
+    sets|<tuple|23.23|1950|Manifold.tm>>
+    <associate|manifold diffeomorphic manifolds|<tuple|23.88|?|Manifold.tm>>
+    <associate|manifold diffeomorphism|<tuple|23.87|?|Manifold.tm>>
+    <associate|manifold diffeomorphism equivalences|<tuple|23.89|?|Manifold.tm>>
+    <associate|manifold diffeomorphism is a
+    homeomorphism|<tuple|23.90|?|Manifold.tm>>
+    <associate|manifold differentiable manifold|<tuple|23.54|1966|Manifold.tm>>
+    <associate|manifold differentiable structure based on a smooth
+    atlas|<tuple|23.52|1963|Manifold.tm>>
+    <associate|manifold equivalence relation between
+    atlasses|<tuple|23.51|1961|Manifold.tm>>
+    <associate|manifold existence of a maximal
+    atlas|<tuple|23.53|1964|Manifold.tm>>
+    <associate|manifold extend a atlas by a
+    chart|<tuple|23.43|1958|Manifold.tm>>
+    <associate|manifold maximal atlas|<tuple|23.44|1959|Manifold.tm>>
+    <associate|manifold maximal atlas composition with a
+    diffeomorphism|<tuple|23.47|1959|Manifold.tm>>
+    <associate|manifold maximum atlas and sub
+    charts|<tuple|23.45|1959|Manifold.tm>>
+    <associate|manifold normed space|<tuple|23.18|1947|Manifold.tm>>
+    <associate|manifold normed space differentiable|<tuple|23.58|1966|Manifold.tm>>
     <associate|manifold open set is a sub
-    manifold|<tuple|23.14|1934|Manifold.tm>>
+    manifold|<tuple|23.15|1938|Manifold.tm>>
+    <associate|manifold open subset of a differentiable
+    manifold|<tuple|23.60|1966|Manifold.tm>>
+    <associate|manifold real numbers are a differentiable
+    manifold|<tuple|23.59|1966|Manifold.tm>>
     <associate|manifold real numbers form a topological
-    manifold|<tuple|23.12|1933|Manifold.tm>>
+    manifold|<tuple|23.13|1938|Manifold.tm>>
+    <associate|manifold restriction of a chart is a
+    chart|<tuple|23.7|1936|Manifold.tm>>
+    <associate|manifold singleton chart|<tuple|23.56|1966|Manifold.tm>>
+    <associate|manifold smooth atlas|<tuple|23.40|1957|Manifold.tm>>
+    <associate|manifold smooth atlas (1)|<tuple|23.41|1957|Manifold.tm>>
+    <associate|manifold smooth function|<tuple|23.68|1974|Manifold.tm>>
+    <associate|manifold smooth function using a
+    atlas|<tuple|23.64|1972|Manifold.tm>>
+    <associate|manifold smooth function using a atlas
+    (1)|<tuple|23.67|1973|Manifold.tm>>
+    <associate|manifold smooth function using a maximal
+    atlas|<tuple|23.70|1974|Manifold.tm>>
+    <associate|manifold smooth functions properties|<tuple|23.73|1976|Manifold.tm>>
+    <associate|manifold smooth mapping|<tuple|23.74|1979|Manifold.tm>>
+    <associate|manifold smooth mappings are
+    continuous|<tuple|23.78|1979|Manifold.tm>>
+    <associate|manifold smooth mappings are
+    local|<tuple|23.84|?|Manifold.tm>>
+    <associate|manifold smooth mappings are local
+    (1)|<tuple|23.85|?|Manifold.tm>>
+    <associate|manifold smooth mappings chain
+    rule|<tuple|23.86|?|Manifold.tm>>
+    <associate|manifold smooth mappings equivalences|<tuple|23.79|1980|Manifold.tm>>
+    <associate|manifold smooth mappings equivalences
+    (1)|<tuple|23.81|1982|Manifold.tm>>
+    <associate|manifold smootness is local|<tuple|23.71|1975|Manifold.tm>>
+    <associate|manifold smootness is local
+    (1)|<tuple|23.72|1975|Manifold.tm>>
+    <associate|manifold sphere is a differentiable
+    manifold|<tuple|23.61|1968|Manifold.tm>>
     <associate|manifold sphere is a topological
-    manifold|<tuple|23.16|1936|Manifold.tm>>
-    <associate|manifold topological|<tuple|23.4|1932|Manifold.tm>>
-    <associate|manifold topological (1)|<tuple|23.8|1932|Manifold.tm>>
-    <associate|manifold trivial example|<tuple|23.11|1933|Manifold.tm>>
+    manifold|<tuple|23.17|1940|Manifold.tm>>
+    <associate|manifold topological|<tuple|23.3|1935|Manifold.tm>>
+    <associate|manifold topological (1)|<tuple|23.9|1937|Manifold.tm>>
+    <associate|manifold topological manifold is
+    paracompact|<tuple|23.30|1951|Manifold.tm>>
+    <associate|manifold transition mapping|<tuple|23.32|1954|Manifold.tm>>
+    <associate|manifold trivial example|<tuple|23.12|1938|Manifold.tm>>
     <associate|mapping of N to a finite set
     (1)|<tuple|6.50|202|NaturalNumbers.tm>>
     <associate|mapping of N to a finite set
     (2)|<tuple|6.51|202|NaturalNumbers.tm>>
-    <associate|mathematical induction|<tuple|5.83|183|NaturalNumbers.tm>>
-    <associate|matrix (+)|<tuple|11.380|592|LinearAlgebra.tm>>
-    <associate|matrix Hom(X,Y) is isomorphic|<tuple|11.348|572|LinearAlgebra.tm>>
-    <associate|matrix [+]|<tuple|11.372|583|LinearAlgebra.tm>>
-    <associate|matrix [+] and transpose (1)|<tuple|11.374|583|LinearAlgebra.tm>>
-    <associate|matrix [+] and transpose (2)|<tuple|11.378|587|LinearAlgebra.tm>>
-    <associate|matrix [+a](x)|<tuple|11.370|582|LinearAlgebra.tm>>
-    <associate|matrix [a+]|<tuple|11.369|581|LinearAlgebra.tm>>
-    <associate|matrix adjoint|<tuple|11.382|592|LinearAlgebra.tm>>
+    <associate|mathematical induction|<tuple|5.83|184|NaturalNumbers.tm>>
+    <associate|matrix (+)|<tuple|11.380|595|LinearAlgebra.tm>>
+    <associate|matrix Hom(X,Y) is isomorphic|<tuple|11.348|575|LinearAlgebra.tm>>
+    <associate|matrix [+]|<tuple|11.372|586|LinearAlgebra.tm>>
+    <associate|matrix [+] and transpose (1)|<tuple|11.374|586|LinearAlgebra.tm>>
+    <associate|matrix [+] and transpose (2)|<tuple|11.378|590|LinearAlgebra.tm>>
+    <associate|matrix [+a](x)|<tuple|11.370|585|LinearAlgebra.tm>>
+    <associate|matrix [a+]|<tuple|11.369|584|LinearAlgebra.tm>>
+    <associate|matrix adjoint|<tuple|11.382|595|LinearAlgebra.tm>>
     <associate|matrix adjoint and det of the matrix of a linear
-    transformation|<tuple|11.384|594|LinearAlgebra.tm>>
+    transformation|<tuple|11.384|597|LinearAlgebra.tm>>
     <associate|matrix adjoint matrix linear
-    transformation|<tuple|11.383|592|LinearAlgebra.tm>>
-    <associate|matrix change of basis|<tuple|11.356|575|LinearAlgebra.tm>>
-    <associate|matrix cofactor|<tuple|11.387|599|LinearAlgebra.tm>>
-    <associate|matrix column rank is row rank|<tuple|11.337|561|LinearAlgebra.tm>>
-    <associate|matrix composition|<tuple|11.350|573|LinearAlgebra.tm>>
-    <associate|matrix definition|<tuple|11.327|557|LinearAlgebra.tm>>
-    <associate|matrix delta minus|<tuple|11.371|582|LinearAlgebra.tm>>
-    <associate|matrix determinant|<tuple|11.357|575|LinearAlgebra.tm>>
+    transformation|<tuple|11.383|595|LinearAlgebra.tm>>
+    <associate|matrix change of basis|<tuple|11.356|578|LinearAlgebra.tm>>
+    <associate|matrix cofactor|<tuple|11.387|602|LinearAlgebra.tm>>
+    <associate|matrix column rank is row rank|<tuple|11.337|564|LinearAlgebra.tm>>
+    <associate|matrix composition|<tuple|11.350|576|LinearAlgebra.tm>>
+    <associate|matrix definition|<tuple|11.327|560|LinearAlgebra.tm>>
+    <associate|matrix delta minus|<tuple|11.371|585|LinearAlgebra.tm>>
+    <associate|matrix determinant|<tuple|11.357|578|LinearAlgebra.tm>>
     <associate|matrix determinant and adjoint
-    properties|<tuple|11.385|595|LinearAlgebra.tm>>
-    <associate|matrix determinant and delta|<tuple|11.365|579|LinearAlgebra.tm>>
+    properties|<tuple|11.385|598|LinearAlgebra.tm>>
+    <associate|matrix determinant and delta|<tuple|11.365|582|LinearAlgebra.tm>>
     <associate|matrix determinant example
-    1|<tuple|11.358|576|LinearAlgebra.tm>>
+    1|<tuple|11.358|579|LinearAlgebra.tm>>
     <associate|matrix determinant of a diagonal
-    matrix|<tuple|11.360|576|LinearAlgebra.tm>>
-    <associate|matrix determinant of transpose|<tuple|11.361|577|LinearAlgebra.tm>>
+    matrix|<tuple|11.360|579|LinearAlgebra.tm>>
+    <associate|matrix determinant of transpose|<tuple|11.361|580|LinearAlgebra.tm>>
     <associate|matrix determinant permutation rows or
-    columns|<tuple|11.367|580|LinearAlgebra.tm>>
-    <associate|matrix determinant propertie|<tuple|11.364|578|LinearAlgebra.tm>>
-    <associate|matrix diagonal|<tuple|11.359|576|LinearAlgebra.tm>>
-    <associate|matrix dterminant is zero|<tuple|11.368|581|LinearAlgebra.tm>>
-    <associate|matrix dterminant shortcut|<tuple|11.390|599|LinearAlgebra.tm>>
-    <associate|matrix identity|<tuple|11.328|557|LinearAlgebra.tm>>
-    <associate|matrix inverse|<tuple|11.351|574|LinearAlgebra.tm>>
-    <associate|matrix inverse is unique|<tuple|11.352|574|LinearAlgebra.tm>>
+    columns|<tuple|11.367|583|LinearAlgebra.tm>>
+    <associate|matrix determinant propertie|<tuple|11.364|581|LinearAlgebra.tm>>
+    <associate|matrix diagonal|<tuple|11.359|579|LinearAlgebra.tm>>
+    <associate|matrix dterminant is zero|<tuple|11.368|584|LinearAlgebra.tm>>
+    <associate|matrix dterminant shortcut|<tuple|11.390|602|LinearAlgebra.tm>>
+    <associate|matrix identity|<tuple|11.328|560|LinearAlgebra.tm>>
+    <associate|matrix inverse|<tuple|11.351|577|LinearAlgebra.tm>>
+    <associate|matrix inverse is unique|<tuple|11.352|577|LinearAlgebra.tm>>
     <associate|matrix inverse matrix inverse linear
-    transformation|<tuple|11.355|574|LinearAlgebra.tm>>
-    <associate|matrix inverse of inverse|<tuple|11.354|574|LinearAlgebra.tm>>
-    <associate|matrix invertability condition|<tuple|11.391|602|LinearAlgebra.tm>>
-    <associate|matrix invertable matrix|<tuple|11.353|574|LinearAlgebra.tm>>
-    <associate|matrix linear map F^n F^m|<tuple|11.349|572|LinearAlgebra.tm>>
-    <associate|matrix linear map application|<tuple|11.344|565|LinearAlgebra.tm>>
+    transformation|<tuple|11.355|577|LinearAlgebra.tm>>
+    <associate|matrix inverse of inverse|<tuple|11.354|577|LinearAlgebra.tm>>
+    <associate|matrix invertability condition|<tuple|11.391|605|LinearAlgebra.tm>>
+    <associate|matrix invertable matrix|<tuple|11.353|577|LinearAlgebra.tm>>
+    <associate|matrix linear map F^n F^m|<tuple|11.349|575|LinearAlgebra.tm>>
+    <associate|matrix linear map application|<tuple|11.344|568|LinearAlgebra.tm>>
     <associate|matrix linear map application
-    (1)|<tuple|11.345|569|LinearAlgebra.tm>>
-    <associate|matrix linear mapping|<tuple|11.342|564|LinearAlgebra.tm>>
-    <associate|matrix mapping is linear|<tuple|11.346|569|LinearAlgebra.tm>>
+    (1)|<tuple|11.345|572|LinearAlgebra.tm>>
+    <associate|matrix linear mapping|<tuple|11.342|567|LinearAlgebra.tm>>
+    <associate|matrix mapping is linear|<tuple|11.346|572|LinearAlgebra.tm>>
     <associate|matrix mapping linear map to a matrix is a
-    bijection|<tuple|11.347|570|LinearAlgebra.tm>>
-    <associate|matrix non singular and isomorphism|<tuple|11.363|578|LinearAlgebra.tm>>
-    <associate|matrix null|<tuple|11.329|557|LinearAlgebra.tm>>
-    <associate|matrix operations|<tuple|11.330|557|LinearAlgebra.tm>>
-    <associate|matrix permutation|<tuple|11.366|580|LinearAlgebra.tm>>
-    <associate|matrix rank|<tuple|11.338|563|LinearAlgebra.tm>>
+    bijection|<tuple|11.347|573|LinearAlgebra.tm>>
+    <associate|matrix non singular and isomorphism|<tuple|11.363|581|LinearAlgebra.tm>>
+    <associate|matrix null|<tuple|11.329|560|LinearAlgebra.tm>>
+    <associate|matrix operations|<tuple|11.330|560|LinearAlgebra.tm>>
+    <associate|matrix permutation|<tuple|11.366|583|LinearAlgebra.tm>>
+    <associate|matrix rank|<tuple|11.338|566|LinearAlgebra.tm>>
     <associate|matrix remove rwows or columns after a specified
-    position|<tuple|11.375|584|LinearAlgebra.tm>>
-    <associate|matrix rows and columns|<tuple|11.336|561|LinearAlgebra.tm>>
-    <associate|matrix semigroup|<tuple|11.333|559|LinearAlgebra.tm>>
-    <associate|matrix transpose|<tuple|11.335|561|LinearAlgebra.tm>>
-    <associate|matrix vector space|<tuple|11.332|558|LinearAlgebra.tm>>
+    position|<tuple|11.375|587|LinearAlgebra.tm>>
+    <associate|matrix rows and columns|<tuple|11.336|564|LinearAlgebra.tm>>
+    <associate|matrix semigroup|<tuple|11.333|562|LinearAlgebra.tm>>
+    <associate|matrix transpose|<tuple|11.335|564|LinearAlgebra.tm>>
+    <associate|matrix vector space|<tuple|11.332|561|LinearAlgebra.tm>>
     <associate|matrix where first row and colum are
-    unit|<tuple|11.377|586|LinearAlgebra.tm>>
-    <associate|matrix[\<less\>m] and [\<gtr\>m]|<tuple|11.376|584|LinearAlgebra.tm>>
-    <associate|measurable function|<tuple|21.224|1606|Measure.tm>>
-    <associate|measurable function (1)|<tuple|21.240|1609|Measure.tm>>
-    <associate|measurable function (4)|<tuple|21.244|1610|Measure.tm>>
-    <associate|measurable function (5)|<tuple|21.245|1610|Measure.tm>>
-    <associate|measurable function (equality)|<tuple|21.227|1606|Measure.tm>>
-    <associate|measurable function Borel|<tuple|21.237|1609|Measure.tm>>
+    unit|<tuple|11.377|589|LinearAlgebra.tm>>
+    <associate|matrix[\<less\>m] and [\<gtr\>m]|<tuple|11.376|587|LinearAlgebra.tm>>
+    <associate|measurable function|<tuple|21.224|1609|Measure.tm>>
+    <associate|measurable function (1)|<tuple|21.240|1613|Measure.tm>>
+    <associate|measurable function (4)|<tuple|21.244|1613|Measure.tm>>
+    <associate|measurable function (5)|<tuple|21.245|1613|Measure.tm>>
+    <associate|measurable function (equality)|<tuple|21.227|1609|Measure.tm>>
+    <associate|measurable function Borel|<tuple|21.237|1612|Measure.tm>>
     <associate|measurable function alternative
-    (1)|<tuple|21.254|1614|Measure.tm>>
-    <associate|measurable function and continuity|<tuple|21.255|1614|Measure.tm>>
+    (1)|<tuple|21.254|1617|Measure.tm>>
+    <associate|measurable function and continuity|<tuple|21.255|1617|Measure.tm>>
     <associate|measurable function and generated sigma
-    algebra|<tuple|21.229|1607|Measure.tm>>
-    <associate|measurable function charasteristic|<tuple|21.273|1627|Measure.tm>>
+    algebra|<tuple|21.229|1610|Measure.tm>>
+    <associate|measurable function charasteristic|<tuple|21.273|1630|Measure.tm>>
     <associate|measurable function charasteristic
-    product|<tuple|21.276|1628|Measure.tm>>
+    product|<tuple|21.276|1631|Measure.tm>>
     <associate|measurable function charasteristic
-    properties|<tuple|21.272|1626|Measure.tm>>
-    <associate|measurable function comparisation|<tuple|21.256|1614|Measure.tm>>
+    properties|<tuple|21.272|1629|Measure.tm>>
+    <associate|measurable function comparisation|<tuple|21.256|1618|Measure.tm>>
     <associate|measurable function comparisation
-    definition|<tuple|21.252|1612|Measure.tm>>
-    <associate|measurable function composition|<tuple|21.230|1607|Measure.tm>>
+    definition|<tuple|21.252|1615|Measure.tm>>
+    <associate|measurable function composition|<tuple|21.230|1610|Measure.tm>>
     <associate|measurable function constant
-    function|<tuple|21.228|1606|Measure.tm>>
-    <associate|measurable function extension|<tuple|21.250|1611|Measure.tm>>
+    function|<tuple|21.228|1610|Measure.tm>>
+    <associate|measurable function extension|<tuple|21.250|1615|Measure.tm>>
     <associate|measurable function extension
-    (1)|<tuple|21.233|1608|Measure.tm>>
+    (1)|<tuple|21.233|1611|Measure.tm>>
     <associate|measurable function extension
-    (2)|<tuple|21.236|1608|Measure.tm>>
+    (2)|<tuple|21.236|1611|Measure.tm>>
     <associate|measurable function extension
-    (3)|<tuple|21.248|1611|Measure.tm>>
+    (3)|<tuple|21.248|1614|Measure.tm>>
     <associate|measurable function extension
-    (4)|<tuple|21.249|1611|Measure.tm>>
+    (4)|<tuple|21.249|1615|Measure.tm>>
     <associate|measurable function extension
-    definition|<tuple|21.246|1610|Measure.tm>>
+    definition|<tuple|21.246|1614|Measure.tm>>
     <associate|measurable function in sub
-    space|<tuple|21.277|1629|Measure.tm>>
-    <associate|measurable function limit|<tuple|21.270|1625|Measure.tm>>
+    space|<tuple|21.277|1633|Measure.tm>>
+    <associate|measurable function limit|<tuple|21.270|1629|Measure.tm>>
     <associate|measurable function min and
-    max|<tuple|21.267|1620|Measure.tm>>
+    max|<tuple|21.267|1624|Measure.tm>>
     <associate|measurable function min and max
-    (1)|<tuple|21.268|1621|Measure.tm>>
+    (1)|<tuple|21.268|1624|Measure.tm>>
     <associate|measurable function product with
-    scalar|<tuple|21.263|1617|Measure.tm>>
+    scalar|<tuple|21.263|1621|Measure.tm>>
     <associate|measurable function properties
-    (1)|<tuple|21.265|1618|Measure.tm>>
+    (1)|<tuple|21.265|1621|Measure.tm>>
     <associate|measurable function real or
-    extended|<tuple|21.243|1610|Measure.tm>>
+    extended|<tuple|21.243|1613|Measure.tm>>
     <associate|measurable function restriction
-    (2)|<tuple|21.231|1607|Measure.tm>>
-    <associate|measurable function sum (finite)|<tuple|21.257|1615|Measure.tm>>
-    <associate|measurable function sum finite|<tuple|21.261|1616|Measure.tm>>
+    (2)|<tuple|21.231|1611|Measure.tm>>
+    <associate|measurable function sum (finite)|<tuple|21.257|1619|Measure.tm>>
+    <associate|measurable function sum finite|<tuple|21.261|1620|Measure.tm>>
     <associate|measurable function sup inf
-    limit|<tuple|21.269|1622|Measure.tm>>
-    <associate|measurable locally finiteness|<tuple|21.584|1870|Measure.tm>>
-    <associate|measure A.B minus C.D|<tuple|21.2|1469|Measure.tm>>
-    <associate|measure Borel algebra|<tuple|21.46|1489|Measure.tm>>
-    <associate|measure Borel algebra and closure|<tuple|21.47|1490|Measure.tm>>
-    <associate|measure Borel algebra and continuity|<tuple|21.48|1490|Measure.tm>>
-    <associate|measure Borel algebra on R|<tuple|21.55|1497|Measure.tm>>
-    <associate|measure Borel algebra on R^n|<tuple|21.62|1504|Measure.tm>>
+    limit|<tuple|21.269|1626|Measure.tm>>
+    <associate|measurable locally finiteness|<tuple|21.584|1873|Measure.tm>>
+    <associate|measure A.B minus C.D|<tuple|21.2|1471|Measure.tm>>
+    <associate|measure Borel algebra|<tuple|21.46|1491|Measure.tm>>
+    <associate|measure Borel algebra and closure|<tuple|21.47|1492|Measure.tm>>
+    <associate|measure Borel algebra and continuity|<tuple|21.48|1492|Measure.tm>>
+    <associate|measure Borel algebra on R|<tuple|21.55|1499|Measure.tm>>
+    <associate|measure Borel algebra on R^n|<tuple|21.62|1506|Measure.tm>>
     <associate|measure Borel algebra on R^n (equivalences
-    1)|<tuple|21.194|1585|Measure.tm>>
+    1)|<tuple|21.194|1588|Measure.tm>>
     <associate|measure Borel algebra on R^n (equivalences
-    2)|<tuple|21.91|1515|Measure.tm>>
+    2)|<tuple|21.91|1517|Measure.tm>>
     <associate|measure Borel algebra on R^n
-    rectangles|<tuple|21.92|1515|Measure.tm>>
+    rectangles|<tuple|21.92|1517|Measure.tm>>
     <associate|measure Borel algebra on the extended real
-    numbers|<tuple|21.56|1499|Measure.tm>>
+    numbers|<tuple|21.56|1501|Measure.tm>>
     <associate|measure Borel algebra on the extended real numbers
-    (1)|<tuple|21.61|1504|Measure.tm>>
+    (1)|<tuple|21.61|1506|Measure.tm>>
     <associate|measure Borel algebras on R^n
-    equivalences|<tuple|21.87|1514|Measure.tm>>
-    <associate|measure Caratheodory|<tuple|21.122|1529|Measure.tm>>
+    equivalences|<tuple|21.87|1516|Measure.tm>>
+    <associate|measure Caratheodory|<tuple|21.122|1531|Measure.tm>>
     <associate|measure Caratheodory produces complete measure
-    space|<tuple|21.217|1603|Measure.tm>>
-    <associate|measure Dyadic cubes|<tuple|21.79|1509|Measure.tm>>
-    <associate|measure Dyadic cubes properties|<tuple|21.83|1510|Measure.tm>>
-    <associate|measure Dyadic intervals|<tuple|21.599|1883|Measure.tm>>
+    space|<tuple|21.217|1606|Measure.tm>>
+    <associate|measure Dyadic cubes|<tuple|21.79|1511|Measure.tm>>
+    <associate|measure Dyadic cubes properties|<tuple|21.83|1512|Measure.tm>>
+    <associate|measure Dyadic intervals|<tuple|21.599|1887|Measure.tm>>
     <associate|measure Dyadic intervals and open
-    sets|<tuple|21.602|1885|Measure.tm>>
-    <associate|measure Dynkin system|<tuple|21.123|1533|Measure.tm>>
-    <associate|measure Dynkin system P(X)|<tuple|21.126|1533|Measure.tm>>
+    sets|<tuple|21.602|1889|Measure.tm>>
+    <associate|measure Dynkin system|<tuple|21.123|1535|Measure.tm>>
+    <associate|measure Dynkin system P(X)|<tuple|21.126|1535|Measure.tm>>
     <associate|measure Dynkin system condition for sigma
-    algebra|<tuple|21.129|1534|Measure.tm>>
+    algebra|<tuple|21.129|1536|Measure.tm>>
     <associate|measure Dynkin system condition for sigma algebra
-    (1)|<tuple|21.130|1535|Measure.tm>>
-    <associate|measure Dynkin system generated|<tuple|21.128|1534|Measure.tm>>
-    <associate|measure Dynkin system properties|<tuple|21.125|1533|Measure.tm>>
+    (1)|<tuple|21.130|1537|Measure.tm>>
+    <associate|measure Dynkin system generated|<tuple|21.128|1536|Measure.tm>>
+    <associate|measure Dynkin system properties|<tuple|21.125|1535|Measure.tm>>
     <associate|measure Lebesgue measure of half-open closed
-    rectangles|<tuple|21.207|1599|Measure.tm>>
+    rectangles|<tuple|21.207|1602|Measure.tm>>
     <associate|measure Lebesgue measure of half-open open
-    intervals|<tuple|21.209|1600|Measure.tm>>
+    intervals|<tuple|21.209|1603|Measure.tm>>
     <associate|measure Lebesgue measure space on
-    R|<tuple|21.182|1576|Measure.tm>>
+    R|<tuple|21.182|1578|Measure.tm>>
     <associate|measure Lebesgue measure space on
-    R^n|<tuple|21.205|1598|Measure.tm>>
+    R^n|<tuple|21.205|1601|Measure.tm>>
     <associate|measure Lebesgue measure spaces are
-    complete|<tuple|21.218|1603|Measure.tm>>
-    <associate|measure P(X) is a algebra|<tuple|21.30|1481|Measure.tm>>
-    <associate|measure P(X) is a ring|<tuple|21.26|1480|Measure.tm>>
-    <associate|measure P(X) is a sigma algebra|<tuple|21.38|1486|Measure.tm>>
-    <associate|measure R^n alternative definition|<tuple|21.192|1584|Measure.tm>>
+    complete|<tuple|21.218|1606|Measure.tm>>
+    <associate|measure P(X) is a algebra|<tuple|21.30|1483|Measure.tm>>
+    <associate|measure P(X) is a ring|<tuple|21.26|1482|Measure.tm>>
+    <associate|measure P(X) is a sigma algebra|<tuple|21.38|1488|Measure.tm>>
+    <associate|measure R^n alternative definition|<tuple|21.192|1587|Measure.tm>>
     <associate|measure Radon and Borel measure on
-    R|<tuple|21.603|1887|Measure.tm>>
+    R|<tuple|21.603|1891|Measure.tm>>
     <associate|measure Radon and Borel measure on
-    R^n|<tuple|21.604|1889|Measure.tm>>
-    <associate|measure Radon condition|<tuple|21.588|1871|Measure.tm>>
-    <associate|measure Radon condition (1)|<tuple|21.589|1874|Measure.tm>>
-    <associate|measure [a,b[ in R^n|<tuple|21.67|1505|Measure.tm>>
-    <associate|measure additive function monotone|<tuple|21.144|1543|Measure.tm>>
-    <associate|measure additive set function|<tuple|21.15|1478|Measure.tm>>
-    <associate|measure algebra|<tuple|21.28|1481|Measure.tm>>
+    R^n|<tuple|21.604|1893|Measure.tm>>
+    <associate|measure Radon condition|<tuple|21.588|1874|Measure.tm>>
+    <associate|measure Radon condition (1)|<tuple|21.589|1878|Measure.tm>>
+    <associate|measure [a,b[ in R^n|<tuple|21.67|1507|Measure.tm>>
+    <associate|measure additive function monotone|<tuple|21.144|1545|Measure.tm>>
+    <associate|measure additive set function|<tuple|21.15|1480|Measure.tm>>
+    <associate|measure algebra|<tuple|21.28|1483|Measure.tm>>
     <associate|measure algebra equavalent
-    definition|<tuple|21.32|1482|Measure.tm>>
-    <associate|measure algebra properties|<tuple|21.31|1481|Measure.tm>>
+    definition|<tuple|21.32|1484|Measure.tm>>
+    <associate|measure algebra properties|<tuple|21.31|1483|Measure.tm>>
     <associate|measure alternative definition for a
-    content|<tuple|21.154|1551|Measure.tm>>
-    <associate|measure begin end|<tuple|21.77|1509|Measure.tm>>
-    <associate|measure begin end (R)|<tuple|21.174|1571|Measure.tm>>
-    <associate|measure borel algebrat on R|<tuple|21.50|1491|Measure.tm>>
-    <associate|measure bounded intervals|<tuple|21.51|1491|Measure.tm>>
-    <associate|measure compact class approximation|<tuple|21.158|1557|Measure.tm>>
+    content|<tuple|21.154|1553|Measure.tm>>
+    <associate|measure begin end|<tuple|21.77|1511|Measure.tm>>
+    <associate|measure begin end (R)|<tuple|21.174|1573|Measure.tm>>
+    <associate|measure borel algebrat on R|<tuple|21.50|1493|Measure.tm>>
+    <associate|measure bounded intervals|<tuple|21.51|1493|Measure.tm>>
+    <associate|measure compact class approximation|<tuple|21.158|1559|Measure.tm>>
     <associate|measure compact class approximation
-    (1)|<tuple|21.159|1558|Measure.tm>>
+    (1)|<tuple|21.159|1560|Measure.tm>>
     <associate|measure compact class approximation
-    (2)|<tuple|21.168|1565|Measure.tm>>
+    (2)|<tuple|21.168|1567|Measure.tm>>
     <associate|measure compact class approximation
-    (3)|<tuple|21.169|1566|Measure.tm>>
+    (3)|<tuple|21.169|1568|Measure.tm>>
     <associate|measure compact finite and
-    intervals|<tuple|21.586|1870|Measure.tm>>
+    intervals|<tuple|21.586|1873|Measure.tm>>
     <associate|measure compact finite and
-    rectangles|<tuple|21.587|1870|Measure.tm>>
-    <associate|measure complete measure|<tuple|21.215|1603|Measure.tm>>
-    <associate|measure complete measure characterization|<tuple|21.216|1603|Measure.tm>>
+    rectangles|<tuple|21.587|1874|Measure.tm>>
+    <associate|measure complete measure|<tuple|21.215|1606|Measure.tm>>
+    <associate|measure complete measure characterization|<tuple|21.216|1606|Measure.tm>>
     <associate|measure completing of a measure
-    space|<tuple|21.222|1604|Measure.tm>>
+    space|<tuple|21.222|1607|Measure.tm>>
     <associate|measure completion of a measure
-    space|<tuple|21.219|1603|Measure.tm>>
+    space|<tuple|21.219|1607|Measure.tm>>
     <associate|measure condition for a algebra to be a sigma
-    algebra|<tuple|21.40|1487|Measure.tm>>
-    <associate|measure content|<tuple|21.151|1550|Measure.tm>>
-    <associate|measure content extension|<tuple|21.167|1562|Measure.tm>>
-    <associate|measure content on R^n|<tuple|21.202|1595|Measure.tm>>
-    <associate|measure content properties|<tuple|21.155|1552|Measure.tm>>
+    algebra|<tuple|21.40|1489|Measure.tm>>
+    <associate|measure content|<tuple|21.151|1552|Measure.tm>>
+    <associate|measure content extension|<tuple|21.167|1564|Measure.tm>>
+    <associate|measure content on R^n|<tuple|21.202|1598|Measure.tm>>
+    <associate|measure content properties|<tuple|21.155|1554|Measure.tm>>
     <associate|measure countable additive set
-    function|<tuple|21.17|1478|Measure.tm>>
+    function|<tuple|21.17|1480|Measure.tm>>
     <associate|measure countable additivity implies
-    additivity|<tuple|21.95|1518|Measure.tm>>
+    additivity|<tuple|21.95|1520|Measure.tm>>
     <associate|measure countable additivity implies finite
-    additivity|<tuple|21.21|1478|Measure.tm>>
+    additivity|<tuple|21.21|1480|Measure.tm>>
     <associate|measure countable sub-additive set
-    function|<tuple|21.19|1478|Measure.tm>>
+    function|<tuple|21.19|1480|Measure.tm>>
     <associate|measure countable sub-additivity implies
-    sub-additivity|<tuple|21.23|1479|Measure.tm>>
+    sub-additivity|<tuple|21.23|1481|Measure.tm>>
     <associate|measure countable union is in sigma
-    algebra|<tuple|21.39|1486|Measure.tm>>
-    <associate|measure countable union pairwise|<tuple|21.100|1519|Measure.tm>>
+    algebra|<tuple|21.39|1488|Measure.tm>>
+    <associate|measure countable union pairwise|<tuple|21.100|1521|Measure.tm>>
     <associate|measure extending pre-measure to a
-    measure|<tuple|21.148|1546|Measure.tm>>
-    <associate|measure finite measure|<tuple|21.113|1523|Measure.tm>>
-    <associate|measure finite product of semi-rings|<tuple|21.190|1582|Measure.tm>>
+    measure|<tuple|21.148|1548|Measure.tm>>
+    <associate|measure finite measure|<tuple|21.113|1525|Measure.tm>>
+    <associate|measure finite product of semi-rings|<tuple|21.190|1585|Measure.tm>>
     <associate|measure finite product of semi-rings
-    (1)|<tuple|21.191|1583|Measure.tm>>
-    <associate|measure generated ring|<tuple|21.160|1559|Measure.tm>>
-    <associate|measure generated sigma algebra|<tuple|21.42|1488|Measure.tm>>
+    (1)|<tuple|21.191|1586|Measure.tm>>
+    <associate|measure generated ring|<tuple|21.160|1561|Measure.tm>>
+    <associate|measure generated sigma algebra|<tuple|21.42|1490|Measure.tm>>
     <associate|measure generated sigma algebra
-    (1)|<tuple|21.43|1488|Measure.tm>>
+    (1)|<tuple|21.43|1490|Measure.tm>>
     <associate|measure generated sigma algebra on
-    R|<tuple|21.173|1571|Measure.tm>>
+    R|<tuple|21.173|1573|Measure.tm>>
     <associate|measure half open intervals in
-    R^n|<tuple|21.72|1507|Measure.tm>>
-    <associate|measure halfo open spaces|<tuple|21.88|1514|Measure.tm>>
-    <associate|measure integral|<tuple|21.345|1683|Measure.tm>>
-    <associate|measure integral (1)|<tuple|21.354|1688|Measure.tm>>
-    <associate|measure integral alternative|<tuple|21.362|1699|Measure.tm>>
+    R^n|<tuple|21.72|1509|Measure.tm>>
+    <associate|measure halfo open spaces|<tuple|21.88|1516|Measure.tm>>
+    <associate|measure integral|<tuple|21.345|1687|Measure.tm>>
+    <associate|measure integral (1)|<tuple|21.354|1692|Measure.tm>>
+    <associate|measure integral alternative|<tuple|21.362|1703|Measure.tm>>
     <associate|measure integral alternative
-    (1)|<tuple|21.371|1706|Measure.tm>>
+    (1)|<tuple|21.371|1710|Measure.tm>>
     <associate|measure integral alternative
-    (2)|<tuple|21.351|1685|Measure.tm>>
-    <associate|measure integral and a.e. equalitiy|<tuple|21.364|1702|Measure.tm>>
+    (2)|<tuple|21.351|1689|Measure.tm>>
+    <associate|measure integral and a.e. equalitiy|<tuple|21.364|1706|Measure.tm>>
     <associate|measure integral change of
-    variables|<tuple|21.622|1905|Measure.tm>>
-    <associate|measure integral difference|<tuple|21.359|1693|Measure.tm>>
+    variables|<tuple|21.622|1908|Measure.tm>>
+    <associate|measure integral difference|<tuple|21.359|1697|Measure.tm>>
     <associate|measure integral domination
-    theorem|<tuple|21.365|1704|Measure.tm>>
-    <associate|measure integral example f+,f-|<tuple|21.339|1676|Measure.tm>>
-    <associate|measure integral extension|<tuple|21.352|1686|Measure.tm>>
-    <associate|measure integral f+ f-|<tuple|21.338|1676|Measure.tm>>
-    <associate|measure integral f+ f- alternative|<tuple|21.341|1677|Measure.tm>>
+    theorem|<tuple|21.365|1708|Measure.tm>>
+    <associate|measure integral example f+,f-|<tuple|21.339|1680|Measure.tm>>
+    <associate|measure integral extension|<tuple|21.352|1690|Measure.tm>>
+    <associate|measure integral f+ f-|<tuple|21.338|1680|Measure.tm>>
+    <associate|measure integral f+ f- alternative|<tuple|21.341|1681|Measure.tm>>
     <associate|measure integral f+ f- are
-    measurable|<tuple|21.342|1678|Measure.tm>>
-    <associate|measure integral f+ f- properties|<tuple|21.344|1679|Measure.tm>>
-    <associate|measure integral measure construction|<tuple|21.380|1712|Measure.tm>>
+    measurable|<tuple|21.342|1682|Measure.tm>>
+    <associate|measure integral f+ f- properties|<tuple|21.344|1683|Measure.tm>>
+    <associate|measure integral measure construction|<tuple|21.380|1716|Measure.tm>>
     <associate|measure integral of almost zero function is
-    zero|<tuple|21.358|1692|Measure.tm>>
+    zero|<tuple|21.358|1696|Measure.tm>>
     <associate|measure integral of scalar product with a
-    measure|<tuple|21.627|1908|Measure.tm>>
+    measure|<tuple|21.627|1911|Measure.tm>>
     <associate|measure integral of zero function
-    (1)|<tuple|21.349|1684|Measure.tm>>
+    (1)|<tuple|21.349|1688|Measure.tm>>
     <associate|measure integral on sub measure
-    spaces|<tuple|21.357|1689|Measure.tm>>
-    <associate|measure integral properties|<tuple|21.360|1693|Measure.tm>>
+    spaces|<tuple|21.357|1693|Measure.tm>>
+    <associate|measure integral properties|<tuple|21.360|1697|Measure.tm>>
     <associate|measure integral properties
-    (1)|<tuple|21.368|1705|Measure.tm>>
+    (1)|<tuple|21.368|1709|Measure.tm>>
     <associate|measure integral properties
-    (2)|<tuple|21.370|1706|Measure.tm>>
-    <associate|measure integral sigma finite|<tuple|21.434|1741|Measure.tm>>
+    (2)|<tuple|21.370|1710|Measure.tm>>
+    <associate|measure integral sigma finite|<tuple|21.434|1745|Measure.tm>>
     <associate|measure integral to measure
-    over|<tuple|21.356|1688|Measure.tm>>
+    over|<tuple|21.356|1692|Measure.tm>>
     <associate|measure integral zero is a.e.
-    zero|<tuple|21.366|1705|Measure.tm>>
-    <associate|measure length definition|<tuple|21.177|1571|Measure.tm>>
+    zero|<tuple|21.366|1709|Measure.tm>>
+    <associate|measure length definition|<tuple|21.177|1573|Measure.tm>>
     <associate|measure length of union of pairwise half opem
-    intervals|<tuple|21.179|1572|Measure.tm>>
-    <associate|measure measurable set equivalences|<tuple|21.120|1528|Measure.tm>>
-    <associate|measure measurable sets|<tuple|21.119|1528|Measure.tm>>
-    <associate|measure measurable sets properties|<tuple|21.121|1529|Measure.tm>>
-    <associate|measure measurable space|<tuple|21.35|1483|Measure.tm>>
-    <associate|measure measure conditions|<tuple|21.116|1526|Measure.tm>>
-    <associate|measure measure definition|<tuple|21.96|1518|Measure.tm>>
-    <associate|measure measure finite|<tuple|21.114|1523|Measure.tm>>
-    <associate|measure measure on A\|B|<tuple|21.111|1522|Measure.tm>>
-    <associate|measure measure space|<tuple|21.98|1518|Measure.tm>>
+    intervals|<tuple|21.179|1574|Measure.tm>>
+    <associate|measure measurable set equivalences|<tuple|21.120|1530|Measure.tm>>
+    <associate|measure measurable sets|<tuple|21.119|1530|Measure.tm>>
+    <associate|measure measurable sets properties|<tuple|21.121|1531|Measure.tm>>
+    <associate|measure measurable space|<tuple|21.35|1485|Measure.tm>>
+    <associate|measure measure conditions|<tuple|21.116|1528|Measure.tm>>
+    <associate|measure measure definition|<tuple|21.96|1520|Measure.tm>>
+    <associate|measure measure finite|<tuple|21.114|1525|Measure.tm>>
+    <associate|measure measure on A\|B|<tuple|21.111|1524|Measure.tm>>
+    <associate|measure measure space|<tuple|21.98|1520|Measure.tm>>
     <associate|measure measure space properties
-    (1)|<tuple|21.99|1518|Measure.tm>>
+    (1)|<tuple|21.99|1520|Measure.tm>>
     <associate|measure measure space properties
-    (2)|<tuple|21.101|1519|Measure.tm>>
+    (2)|<tuple|21.101|1521|Measure.tm>>
     <associate|measure measure space properties
-    (3)|<tuple|21.115|1523|Measure.tm>>
+    (3)|<tuple|21.115|1525|Measure.tm>>
     <associate|measure measure space properties
-    (4)|<tuple|21.102|1520|Measure.tm>>
-    <associate|measure monotone|<tuple|21.14|1477|Measure.tm>>
-    <associate|measure null set|<tuple|21.211|1601|Measure.tm>>
-    <associate|measure null set properties|<tuple|21.214|1602|Measure.tm>>
-    <associate|measure on sub sigma algebra|<tuple|21.110|1522|Measure.tm>>
-    <associate|measure open closed rectangles|<tuple|21.74|1507|Measure.tm>>
-    <associate|measure order on R^n|<tuple|21.63|1504|Measure.tm>>
+    (4)|<tuple|21.102|1522|Measure.tm>>
+    <associate|measure monotone|<tuple|21.14|1479|Measure.tm>>
+    <associate|measure null set|<tuple|21.211|1604|Measure.tm>>
+    <associate|measure null set properties|<tuple|21.214|1605|Measure.tm>>
+    <associate|measure on sub sigma algebra|<tuple|21.110|1524|Measure.tm>>
+    <associate|measure open closed rectangles|<tuple|21.74|1509|Measure.tm>>
+    <associate|measure order on R^n|<tuple|21.63|1506|Measure.tm>>
     <associate|measure order on half open
-    intervals|<tuple|21.178|1571|Measure.tm>>
-    <associate|measure outer measure|<tuple|21.117|1528|Measure.tm>>
-    <associate|measure outer measure construction|<tuple|21.134|1538|Measure.tm>>
+    intervals|<tuple|21.178|1573|Measure.tm>>
+    <associate|measure outer measure|<tuple|21.117|1530|Measure.tm>>
+    <associate|measure outer measure construction|<tuple|21.134|1540|Measure.tm>>
     <associate|measure outer measure construction from
-    pre-measure|<tuple|21.147|1546|Measure.tm>>
+    pre-measure|<tuple|21.147|1548|Measure.tm>>
     <associate|measure outer measure is finite
-    subadditive|<tuple|21.118|1528|Measure.tm>>
-    <associate|measure pairwise disjoint|<tuple|21.3|1471|Measure.tm>>
+    subadditive|<tuple|21.118|1530|Measure.tm>>
+    <associate|measure pairwise disjoint|<tuple|21.3|1473|Measure.tm>>
     <associate|measure pairwise disjoint sets and
-    bijections|<tuple|21.5|1471|Measure.tm>>
-    <associate|measure pre-measure|<tuple|21.140|1541|Measure.tm>>
-    <associate|measure pre-measure equivalences|<tuple|21.156|1553|Measure.tm>>
-    <associate|measure pre-measure is a content|<tuple|21.153|1550|Measure.tm>>
-    <associate|measure pre-measure is additive|<tuple|21.143|1543|Measure.tm>>
+    bijections|<tuple|21.5|1473|Measure.tm>>
+    <associate|measure pre-measure|<tuple|21.140|1543|Measure.tm>>
+    <associate|measure pre-measure equivalences|<tuple|21.156|1555|Measure.tm>>
+    <associate|measure pre-measure is a content|<tuple|21.153|1552|Measure.tm>>
+    <associate|measure pre-measure is additive|<tuple|21.143|1545|Measure.tm>>
     <associate|measure pre-measure is countable
-    sub-additive|<tuple|21.146|1545|Measure.tm>>
-    <associate|measure pre-measure monotonity|<tuple|21.145|1545|Measure.tm>>
-    <associate|measure product of two semi-rings|<tuple|21.184|1577|Measure.tm>>
-    <associate|measure proto-measure|<tuple|21.133|1538|Measure.tm>>
-    <associate|measure proto-ring|<tuple|21.132|1538|Measure.tm>>
+    sub-additive|<tuple|21.146|1547|Measure.tm>>
+    <associate|measure pre-measure monotonity|<tuple|21.145|1547|Measure.tm>>
+    <associate|measure product of two semi-rings|<tuple|21.184|1579|Measure.tm>>
+    <associate|measure proto-measure|<tuple|21.133|1540|Measure.tm>>
+    <associate|measure proto-ring|<tuple|21.132|1540|Measure.tm>>
     <associate|measure pushforward Borel measures in
-    R|<tuple|21.608|1894|Measure.tm>>
+    R|<tuple|21.608|1897|Measure.tm>>
     <associate|measure pushforward Borel measures in
-    R(1)|<tuple|21.610|1895|Measure.tm>>
+    R(1)|<tuple|21.610|1898|Measure.tm>>
     <associate|measure pushforward Borel measures in
-    R^n|<tuple|21.611|1896|Measure.tm>>
+    R^n|<tuple|21.611|1899|Measure.tm>>
     <associate|measure pushforward Borel measures in R^n
-    (1)|<tuple|21.617|1902|Measure.tm>>
-    <associate|measure pushforward measure|<tuple|21.605|1892|Measure.tm>>
+    (1)|<tuple|21.617|1905|Measure.tm>>
+    <associate|measure pushforward measure|<tuple|21.605|1895|Measure.tm>>
     <associate|measure pushforward measure and linear
-    isomorphism|<tuple|21.607|1893|Measure.tm>>
-    <associate|measure regularity|<tuple|21.578|1868|Measure.tm>>
+    isomorphism|<tuple|21.607|1896|Measure.tm>>
+    <associate|measure regularity|<tuple|21.578|1871|Measure.tm>>
     <associate|measure regularity and scalar
-    product|<tuple|21.582|1868|Measure.tm>>
-    <associate|measure regularity and uniqueness|<tuple|21.583|1869|Measure.tm>>
-    <associate|measure ring|<tuple|21.24|1480|Measure.tm>>
-    <associate|measure ring is a semi-ring|<tuple|21.150|1550|Measure.tm>>
-    <associate|measure ring properties|<tuple|21.27|1480|Measure.tm>>
-    <associate|measure semi-ring|<tuple|21.137|1541|Measure.tm>>
-    <associate|measure semi-ring bijection|<tuple|21.187|1580|Measure.tm>>
-    <associate|measure semi-ring on R^n|<tuple|21.193|1585|Measure.tm>>
+    product|<tuple|21.582|1872|Measure.tm>>
+    <associate|measure regularity and uniqueness|<tuple|21.583|1873|Measure.tm>>
+    <associate|measure ring|<tuple|21.24|1482|Measure.tm>>
+    <associate|measure ring is a semi-ring|<tuple|21.150|1552|Measure.tm>>
+    <associate|measure ring properties|<tuple|21.27|1482|Measure.tm>>
+    <associate|measure semi-ring|<tuple|21.137|1543|Measure.tm>>
+    <associate|measure semi-ring bijection|<tuple|21.187|1582|Measure.tm>>
+    <associate|measure semi-ring on R^n|<tuple|21.193|1588|Measure.tm>>
     <associate|measure semi-ring on the set of real
-    numbers|<tuple|21.172|1567|Measure.tm>>
+    numbers|<tuple|21.172|1569|Measure.tm>>
     <associate|measure semi-ring on the set of real numbers
-    (1)|<tuple|21.171|1567|Measure.tm>>
-    <associate|measure semi-ring to ring|<tuple|21.166|1562|Measure.tm>>
-    <associate|measure sigma algebra|<tuple|21.33|1483|Measure.tm>>
-    <associate|measure sigma algebra equivalences|<tuple|21.36|1483|Measure.tm>>
-    <associate|measure sigma algebra intersection|<tuple|21.41|1488|Measure.tm>>
-    <associate|measure sigma finite disjoint|<tuple|21.104|1520|Measure.tm>>
-    <associate|measure sigma finite increasing|<tuple|21.105|1521|Measure.tm>>
-    <associate|measure sigma finite measure|<tuple|21.106|1521|Measure.tm>>
-    <associate|measure sigma finite set|<tuple|21.103|1520|Measure.tm>>
-    <associate|measure sub measure space|<tuple|21.44|1489|Measure.tm>>
-    <associate|measure sub-additive set function|<tuple|21.16|1478|Measure.tm>>
+    (1)|<tuple|21.171|1569|Measure.tm>>
+    <associate|measure semi-ring to ring|<tuple|21.166|1564|Measure.tm>>
+    <associate|measure sigma algebra|<tuple|21.33|1485|Measure.tm>>
+    <associate|measure sigma algebra equivalences|<tuple|21.36|1485|Measure.tm>>
+    <associate|measure sigma algebra intersection|<tuple|21.41|1490|Measure.tm>>
+    <associate|measure sigma finite disjoint|<tuple|21.104|1522|Measure.tm>>
+    <associate|measure sigma finite increasing|<tuple|21.105|1523|Measure.tm>>
+    <associate|measure sigma finite measure|<tuple|21.106|1523|Measure.tm>>
+    <associate|measure sigma finite set|<tuple|21.103|1522|Measure.tm>>
+    <associate|measure sub measure space|<tuple|21.44|1491|Measure.tm>>
+    <associate|measure sub-additive set function|<tuple|21.16|1480|Measure.tm>>
     <associate|measure sum and scalar product of
-    measures|<tuple|21.108|1521|Measure.tm>>
+    measures|<tuple|21.108|1523|Measure.tm>>
     <associate|measure the Borel measure is translation invariant
-    (1)|<tuple|21.597|1881|Measure.tm>>
+    (1)|<tuple|21.597|1884|Measure.tm>>
     <associate|measure the Borel measure is translation invariant
-    (2)|<tuple|21.598|1882|Measure.tm>>
-    <associate|measure translation invariant|<tuple|21.594|1880|Measure.tm>>
+    (2)|<tuple|21.598|1885|Measure.tm>>
+    <associate|measure translation invariant|<tuple|21.594|1884|Measure.tm>>
     <associate|measure translation of a measurable
-    set|<tuple|21.593|1879|Measure.tm>>
+    set|<tuple|21.593|1883|Measure.tm>>
     <associate|measure translation of a measurable set
-    (1)|<tuple|21.49|1490|Measure.tm>>
+    (1)|<tuple|21.49|1492|Measure.tm>>
     <associate|measure union intersection
-    stable|<tuple|21.9|1472|Measure.tm>>
+    stable|<tuple|21.9|1474|Measure.tm>>
     <associate|measure uniqueness of extension of a
-    measure|<tuple|21.131|1537|Measure.tm>>
-    <associate|measure volume function|<tuple|21.195|1585|Measure.tm>>
-    <associate|measure volume is a pre-measure|<tuple|21.204|1597|Measure.tm>>
-    <associate|measure {empty set} is a ring|<tuple|21.25|1480|Measure.tm>>
+    measure|<tuple|21.131|1539|Measure.tm>>
+    <associate|measure volume function|<tuple|21.195|1588|Measure.tm>>
+    <associate|measure volume is a pre-measure|<tuple|21.204|1600|Measure.tm>>
+    <associate|measure {empty set} is a ring|<tuple|21.25|1482|Measure.tm>>
     <associate|measure {emptyset,set} is a
-    measure|<tuple|21.29|1481|Measure.tm>>
-    <associate|metric Banach fixed point theorem|<tuple|14.448|877|Topology.tm>>
-    <associate|metric ball image preimage|<tuple|14.77|712|Topology.tm>>
-    <associate|metric bounded set|<tuple|14.79|714|Topology.tm>>
-    <associate|metric bounded set inclusion|<tuple|14.81|714|Topology.tm>>
-    <associate|metric closed ball|<tuple|14.64|709|Topology.tm>>
-    <associate|metric closed balls are closed|<tuple|14.69|710|Topology.tm>>
+    measure|<tuple|21.29|1483|Measure.tm>>
+    <associate|metric Banach fixed point theorem|<tuple|14.448|879|Topology.tm>>
+    <associate|metric ball image preimage|<tuple|14.77|714|Topology.tm>>
+    <associate|metric bounded set|<tuple|14.79|716|Topology.tm>>
+    <associate|metric bounded set inclusion|<tuple|14.81|716|Topology.tm>>
+    <associate|metric closed ball|<tuple|14.64|711|Topology.tm>>
+    <associate|metric closed balls are closed|<tuple|14.69|712|Topology.tm>>
     <associate|metric closed open balls are
-    bounded|<tuple|14.82|714|Topology.tm>>
-    <associate|metric composition of isometries|<tuple|14.76|712|Topology.tm>>
-    <associate|metric contraction|<tuple|14.446|877|Topology.tm>>
-    <associate|metric contractions are continuous|<tuple|14.447|877|Topology.tm>>
-    <associate|metric dense set|<tuple|14.85|716|Topology.tm>>
-    <associate|metric empty set is bounded|<tuple|14.80|714|Topology.tm>>
-    <associate|metric equivalent metrics|<tuple|14.71|711|Topology.tm>>
-    <associate|metric equivalent metrics condition|<tuple|14.72|711|Topology.tm>>
-    <associate|metric isometry|<tuple|14.73|711|Topology.tm>>
-    <associate|metric isometry and its inverse|<tuple|14.75|712|Topology.tm>>
-    <associate|metric isometry and topologies|<tuple|14.78|713|Topology.tm>>
-    <associate|metric isometry is injective|<tuple|14.74|712|Topology.tm>>
-    <associate|metric open ball|<tuple|14.63|709|Topology.tm>>
-    <associate|metric open ball and intersection|<tuple|14.65|709|Topology.tm>>
-    <associate|metric product topology|<tuple|14.83|714|Topology.tm>>
-    <associate|metric pseudo metric space|<tuple|14.60|708|Topology.tm>>
-    <associate|metric refinement of a ball|<tuple|14.66|709|Topology.tm>>
-    <associate|metric space|<tuple|14.61|708|Topology.tm>>
-    <associate|metric space metric is positive|<tuple|14.62|709|Topology.tm>>
-    <associate|metric subtopology|<tuple|14.70|710|Topology.tm>>
-    <associate|metric topology|<tuple|14.67|709|Topology.tm>>
-    <associate|metric topology (1)|<tuple|14.68|710|Topology.tm>>
-    <associate|msnifolf topology|<tuple|23.1|1931|Manifold.tm>>
-    <associate|multi composition|<tuple|11.272|497|LinearAlgebra.tm>>
+    bounded|<tuple|14.82|716|Topology.tm>>
+    <associate|metric composition of isometries|<tuple|14.76|714|Topology.tm>>
+    <associate|metric contraction|<tuple|14.446|879|Topology.tm>>
+    <associate|metric contractions are continuous|<tuple|14.447|879|Topology.tm>>
+    <associate|metric dense set|<tuple|14.85|718|Topology.tm>>
+    <associate|metric empty set is bounded|<tuple|14.80|716|Topology.tm>>
+    <associate|metric equivalent metrics|<tuple|14.71|713|Topology.tm>>
+    <associate|metric equivalent metrics condition|<tuple|14.72|713|Topology.tm>>
+    <associate|metric isometry|<tuple|14.73|713|Topology.tm>>
+    <associate|metric isometry and its inverse|<tuple|14.75|714|Topology.tm>>
+    <associate|metric isometry and topologies|<tuple|14.78|715|Topology.tm>>
+    <associate|metric isometry is injective|<tuple|14.74|714|Topology.tm>>
+    <associate|metric open ball|<tuple|14.63|711|Topology.tm>>
+    <associate|metric open ball and intersection|<tuple|14.65|711|Topology.tm>>
+    <associate|metric product topology|<tuple|14.83|716|Topology.tm>>
+    <associate|metric pseudo metric space|<tuple|14.60|710|Topology.tm>>
+    <associate|metric refinement of a ball|<tuple|14.66|711|Topology.tm>>
+    <associate|metric space|<tuple|14.61|710|Topology.tm>>
+    <associate|metric space metric is positive|<tuple|14.62|711|Topology.tm>>
+    <associate|metric subtopology|<tuple|14.70|712|Topology.tm>>
+    <associate|metric topology|<tuple|14.67|711|Topology.tm>>
+    <associate|metric topology (1)|<tuple|14.68|712|Topology.tm>>
+    <associate|msnifolf topology|<tuple|23.2|1935|Manifold.tm>>
+    <associate|multi composition|<tuple|11.272|500|LinearAlgebra.tm>>
     <associate|multi function of many arguments
-    (1)|<tuple|11.268|496|LinearAlgebra.tm>>
-    <associate|multi induction argument|<tuple|11.267|496|LinearAlgebra.tm>>
-    <associate|multi linear extension|<tuple|11.274|499|LinearAlgebra.tm>>
+    (1)|<tuple|11.268|498|LinearAlgebra.tm>>
+    <associate|multi induction argument|<tuple|11.267|498|LinearAlgebra.tm>>
+    <associate|multi linear extension|<tuple|11.274|501|LinearAlgebra.tm>>
     <associate|multi multilinear mappin one argument is
-    0|<tuple|11.262|493|LinearAlgebra.tm>>
-    <associate|multi multilinear mapping|<tuple|11.261|493|LinearAlgebra.tm>>
-    <associate|multi multilinear mapping alternative|<tuple|11.263|494|LinearAlgebra.tm>>
+    0|<tuple|11.262|495|LinearAlgebra.tm>>
+    <associate|multi multilinear mapping|<tuple|11.261|495|LinearAlgebra.tm>>
+    <associate|multi multilinear mapping alternative|<tuple|11.263|496|LinearAlgebra.tm>>
     <associate|multi multilinear mapping and linear
-    mapping|<tuple|11.269|496|LinearAlgebra.tm>>
+    mapping|<tuple|11.269|498|LinearAlgebra.tm>>
     <associate|multi multilinear mapping and product of
-    scalars|<tuple|11.273|498|LinearAlgebra.tm>>
+    scalars|<tuple|11.273|500|LinearAlgebra.tm>>
     <associate|multi multilinear mapping from a family of linear
-    mappings|<tuple|11.264|494|LinearAlgebra.tm>>
+    mappings|<tuple|11.264|497|LinearAlgebra.tm>>
     <associate|multi multilinear mapping in a finite dimensional
-    space|<tuple|11.275|499|LinearAlgebra.tm>>
-    <associate|multi n-linear function|<tuple|11.265|495|LinearAlgebra.tm>>
+    space|<tuple|11.275|501|LinearAlgebra.tm>>
+    <associate|multi n-linear function|<tuple|11.265|498|LinearAlgebra.tm>>
     <associate|multi product of scalars is
-    multilinear|<tuple|11.266|495|LinearAlgebra.tm>>
-    <associate|multi tupple convention (1)|<tuple|11.259|492|LinearAlgebra.tm>>
+    multilinear|<tuple|11.266|498|LinearAlgebra.tm>>
+    <associate|multi tupple convention (1)|<tuple|11.259|494|LinearAlgebra.tm>>
     <associate|multi tupple convention and
-    permutations|<tuple|11.260|492|LinearAlgebra.tm>>
-    <associate|multi zero function|<tuple|11.270|497|LinearAlgebra.tm>>
+    permutations|<tuple|11.260|494|LinearAlgebra.tm>>
+    <associate|multi zero function|<tuple|11.270|499|LinearAlgebra.tm>>
     <associate|multilinear continuous mapping
-    space|<tuple|14.229|776|Topology.tm>>
-    <associate|multilinear mapping sub-space|<tuple|11.271|497|LinearAlgebra.tm>>
+    space|<tuple|14.229|778|Topology.tm>>
+    <associate|multilinear mapping sub-space|<tuple|11.271|499|LinearAlgebra.tm>>
     <associate|n\<less\>=m=\<gtr\>S_n\<less\>=S_m|<tuple|6.17|192|NaturalNumbers.tm>>
-    <associate|natural number {n,..,m}|<tuple|5.82|183|NaturalNumbers.tm>>
-    <associate|natural number {n,..}|<tuple|5.80|183|NaturalNumbers.tm>>
+    <associate|natural number {n,..,m}|<tuple|5.82|184|NaturalNumbers.tm>>
+    <associate|natural number {n,..}|<tuple|5.80|184|NaturalNumbers.tm>>
     <associate|natural numbers|<tuple|5.3|162|NaturalNumbers.tm>>
     <associate|natural numbers (n+m)-k=(n-k)+m|<tuple|5.65|179|NaturalNumbers.tm>>
-    <associate|natural numbers (n+m)-n=m|<tuple|5.66|179|NaturalNumbers.tm>>
+    <associate|natural numbers (n+m)-n=m|<tuple|5.66|180|NaturalNumbers.tm>>
     <associate|natural numbers 0|<tuple|5.7|162|NaturalNumbers.tm>>
     <associate|natural numbers 0\<less\>=n|<tuple|5.46|175|NaturalNumbers.tm>>
     <associate|natural numbers 1+1=2|<tuple|5.28|170|NaturalNumbers.tm>>
     <associate|natural numbers \<less\> properties|<tuple|5.49|176|NaturalNumbers.tm>>
     <associate|natural numbers Archimedean
-    property|<tuple|5.78|181|NaturalNumbers.tm>>
-    <associate|natural numbers N={0,..,}|<tuple|5.81|183|NaturalNumbers.tm>>
-    <associate|natural numbers Peano|<tuple|5.17|163|NaturalNumbers.tm>>
+    property|<tuple|5.78|182|NaturalNumbers.tm>>
+    <associate|natural numbers N={0,..,}|<tuple|5.81|184|NaturalNumbers.tm>>
+    <associate|natural numbers Peano|<tuple|5.17|164|NaturalNumbers.tm>>
     <associate|natural numbers absorbing element|<tuple|5.36|172|NaturalNumbers.tm>>
     <associate|natural numbers addition|<tuple|5.27|170|NaturalNumbers.tm>>
-    <associate|natural numbers additive semi-group|<tuple|5.34|171|NaturalNumbers.tm>>
+    <associate|natural numbers additive semi-group|<tuple|5.34|172|NaturalNumbers.tm>>
     <associate|natural numbers are infinite|<tuple|6.31|195|NaturalNumbers.tm>>
     <associate|natural numbers are segments|<tuple|6.16|192|NaturalNumbers.tm>>
     <associate|natural numbers are total ordered|<tuple|5.52|177|NaturalNumbers.tm>>
     <associate|natural numbers are transitive|<tuple|5.14|163|NaturalNumbers.tm>>
-    <associate|natural numbers are well ordered|<tuple|5.51|176|NaturalNumbers.tm>>
+    <associate|natural numbers are well ordered|<tuple|5.51|177|NaturalNumbers.tm>>
     <associate|natural numbers definition recursion
     finite|<tuple|5.91|186|NaturalNumbers.tm>>
     <associate|natural numbers difference|<tuple|5.63|179|NaturalNumbers.tm>>
@@ -9171,52 +9433,52 @@
     <associate|natural numbers examples|<tuple|5.8|162|NaturalNumbers.tm>>
     <associate|natural numbers is a set|<tuple|5.4|162|NaturalNumbers.tm>>
     <associate|natural numbers k\<less\>n
-    condition|<tuple|5.48|175|NaturalNumbers.tm>>
+    condition|<tuple|5.48|176|NaturalNumbers.tm>>
     <associate|natural numbers mathematical
     induction|<tuple|5.11|162|NaturalNumbers.tm>>
     <associate|natural numbers multiplication|<tuple|5.35|172|NaturalNumbers.tm>>
     <associate|natural numbers multiplication
     associativity|<tuple|5.41|174|NaturalNumbers.tm>>
     <associate|natural numbers multiplication
-    commutativity|<tuple|5.40|173|NaturalNumbers.tm>>
+    commutativity|<tuple|5.40|174|NaturalNumbers.tm>>
     <associate|natural numbers multiplication neutral
     element|<tuple|5.37|172|NaturalNumbers.tm>>
     <associate|natural numbers multiplicative abelian
     semi-group|<tuple|5.42|174|NaturalNumbers.tm>>
     <associate|natural numbers n+0=n|<tuple|5.29|170|NaturalNumbers.tm>>
     <associate|natural numbers n+k=0=\<gtr\>n=0|<tuple|5.57|178|NaturalNumbers.tm>>
-    <associate|natural numbers n+k=m+k\<less\>=\<gtr\>n=m|<tuple|5.43|174|NaturalNumbers.tm>>
+    <associate|natural numbers n+k=m+k\<less\>=\<gtr\>n=m|<tuple|5.43|175|NaturalNumbers.tm>>
     <associate|natural numbers n+s(m)=s(n+m)|<tuple|5.31|171|NaturalNumbers.tm>>
     <associate|natural numbers n.(m-1)=n.m-n|<tuple|5.69|180|NaturalNumbers.tm>>
-    <associate|natural numbers n.k=m.k=\<gtr\>n=m|<tuple|5.77|181|NaturalNumbers.tm>>
+    <associate|natural numbers n.k=m.k=\<gtr\>n=m|<tuple|5.77|182|NaturalNumbers.tm>>
     <associate|natural numbers n.s(m)=n+n.m|<tuple|5.38|173|NaturalNumbers.tm>>
     <associate|natural numbers n\<less\>=i\<less\>=m=\<gtr\>0\<less\>=i-n\<less\>=m-n|<tuple|5.70|180|NaturalNumbers.tm>>
     <associate|natural numbers n\<less\>=m\<less\>=\<gtr\>n-k\<less\>=m-k|<tuple|5.71|180|NaturalNumbers.tm>>
     <associate|natural numbers n\<less\>=m\<less\>=\<gtr\>there exists a k
-    such that m=k|<tuple|5.62|178|NaturalNumbers.tm>>
-    <associate|natural numbers n\<less\>=n+k|<tuple|5.56|177|NaturalNumbers.tm>>
+    such that m=k|<tuple|5.62|179|NaturalNumbers.tm>>
+    <associate|natural numbers n\<less\>=n+k|<tuple|5.56|178|NaturalNumbers.tm>>
     <associate|natural numbers n\<less\>k\<less\>s(n)|<tuple|5.72|180|NaturalNumbers.tm>>
     <associate|natural numbers n\<less\>m and r\<less\>s then
-    n+r\<less\>m+s|<tuple|5.74|180|NaturalNumbers.tm>>
+    n+r\<less\>m+s|<tuple|5.74|181|NaturalNumbers.tm>>
     <associate|natural numbers n\<less\>m then there exists a k such that
     m=n+k|<tuple|5.60|178|NaturalNumbers.tm>>
     <associate|natural numbers n\<less\>m\<less\>=\<gtr\>n+k\<less\>m+k|<tuple|5.55|177|NaturalNumbers.tm>>
-    <associate|natural numbers n\<less\>m\<less\>=\<gtr\>n\<less\>=m-1|<tuple|5.68|179|NaturalNumbers.tm>>
+    <associate|natural numbers n\<less\>m\<less\>=\<gtr\>n\<less\>=m-1|<tuple|5.68|180|NaturalNumbers.tm>>
     <associate|natural numbers n\<less\>m\<less\>=\<gtr\>there exists a k
-    such that m=k|<tuple|5.61|178|NaturalNumbers.tm>>
+    such that m=k|<tuple|5.61|179|NaturalNumbers.tm>>
     <associate|natural numbers n\<less\>m=\<gtr\>n.k\<less\>m.k|<tuple|5.76|181|NaturalNumbers.tm>>
-    <associate|natural numbers n\<less\>m=\<gtr\>n\<less\>=m-1|<tuple|5.67|179|NaturalNumbers.tm>>
+    <associate|natural numbers n\<less\>m=\<gtr\>n\<less\>=m-1|<tuple|5.67|180|NaturalNumbers.tm>>
     <associate|natural numbers n\<less\>m=\<gtr\>s(n)\<less\>=m|<tuple|5.50|176|NaturalNumbers.tm>>
     <associate|natural numbers n\<less\>m=\<gtr\>s(n)\<less\>s(m)|<tuple|5.54|177|NaturalNumbers.tm>>
     <associate|natural numbers n\<less\>s(m)=\<gtr\>s\<less\>=m|<tuple|5.58|178|NaturalNumbers.tm>>
-    <associate|natural numbers n\<less\>s(n)|<tuple|5.47|175|NaturalNumbers.tm>>
+    <associate|natural numbers n\<less\>s(n)|<tuple|5.47|176|NaturalNumbers.tm>>
     <associate|natural numbers n=/s(n)|<tuple|5.15|163|NaturalNumbers.tm>>
     <associate|natural numbers order relation|<tuple|5.45|175|NaturalNumbers.tm>>
     <associate|natural numbers product of non zero numbers is non
     zero|<tuple|5.75|181|NaturalNumbers.tm>>
     <associate|natural numbers recursion step form
     finite|<tuple|5.88|185|NaturalNumbers.tm>>
-    <associate|natural numbers s(n) = n+1|<tuple|5.30|170|NaturalNumbers.tm>>
+    <associate|natural numbers s(n) = n+1|<tuple|5.30|171|NaturalNumbers.tm>>
     <associate|natural numbers s(n)=/0|<tuple|5.10|162|NaturalNumbers.tm>>
     <associate|natural numbers successor|<tuple|5.5|162|NaturalNumbers.tm>>
     <associate|natural numbers successor function|<tuple|5.6|162|NaturalNumbers.tm>>
@@ -9225,122 +9487,125 @@
     <associate|natural numbers successor properties|<tuple|5.12|163|NaturalNumbers.tm>>
     <associate|natural numbers sum associativity|<tuple|5.32|171|NaturalNumbers.tm>>
     <associate|natural numbers sum commutativity|<tuple|5.33|171|NaturalNumbers.tm>>
-    <associate|natural numbers sup property|<tuple|5.73|180|NaturalNumbers.tm>>
+    <associate|natural numbers sup property|<tuple|5.73|181|NaturalNumbers.tm>>
     <associate|natural numbers transitive|<tuple|5.13|163|NaturalNumbers.tm>>
     <associate|natural numbers x\<less\>=y or
     y\<less\>x|<tuple|5.53|177|NaturalNumbers.tm>>
     <associate|non negative function as limit of simple
-    functions|<tuple|21.325|1664|Measure.tm>>
-    <associate|non negative integral|<tuple|21.313|1658|Measure.tm>>
-    <associate|non negative integral (1)|<tuple|21.320|1659|Measure.tm>>
-    <associate|non negative integral alternative|<tuple|21.329|1671|Measure.tm>>
+    functions|<tuple|21.325|1668|Measure.tm>>
+    <associate|non negative integral|<tuple|21.313|1662|Measure.tm>>
+    <associate|non negative integral (1)|<tuple|21.320|1663|Measure.tm>>
+    <associate|non negative integral alternative|<tuple|21.329|1675|Measure.tm>>
     <associate|non negative integral and a.e.
-    equality|<tuple|21.333|1674|Measure.tm>>
-    <associate|non negative integral characteristics|<tuple|21.319|1659|Measure.tm>>
-    <associate|non negative integral constant|<tuple|21.318|1659|Measure.tm>>
+    equality|<tuple|21.333|1678|Measure.tm>>
+    <associate|non negative integral characteristics|<tuple|21.319|1663|Measure.tm>>
+    <associate|non negative integral constant|<tuple|21.318|1663|Measure.tm>>
     <associate|non negative integral finite
-    integral|<tuple|21.336|1676|Measure.tm>>
+    integral|<tuple|21.336|1680|Measure.tm>>
     <associate|non negative integral finite
-    sum|<tuple|21.332|1673|Measure.tm>>
+    sum|<tuple|21.332|1677|Measure.tm>>
     <associate|non negative integral is a
-    extension|<tuple|21.317|1658|Measure.tm>>
-    <associate|non negative integral limit|<tuple|21.327|1669|Measure.tm>>
+    extension|<tuple|21.317|1662|Measure.tm>>
+    <associate|non negative integral limit|<tuple|21.327|1673|Measure.tm>>
     <associate|non negative integral scalar product, sum
-    inequality|<tuple|21.331|1671|Measure.tm>>
+    inequality|<tuple|21.331|1675|Measure.tm>>
     <associate|non negative integral sub measure space
-    (1)|<tuple|21.322|1659|Measure.tm>>
+    (1)|<tuple|21.322|1663|Measure.tm>>
     <associate|non negative integral sub measure space
-    (2)|<tuple|21.324|1663|Measure.tm>>
+    (2)|<tuple|21.324|1667|Measure.tm>>
     <associate|non negative integral sub measure space
-    (3)|<tuple|21.323|1662|Measure.tm>>
+    (3)|<tuple|21.323|1666|Measure.tm>>
     <associate|non negative integral zero a.e.
-    function|<tuple|21.330|1671|Measure.tm>>
-    <associate|non negative measurable function|<tuple|21.241|1609|Measure.tm>>
-    <associate|nonsingular elementary transformations|<tuple|11.396|607|LinearAlgebra.tm>>
-    <associate|nonsingular transformation|<tuple|11.392|603|LinearAlgebra.tm>>
+    function|<tuple|21.330|1675|Measure.tm>>
+    <associate|non negative measurable function|<tuple|21.241|1613|Measure.tm>>
+    <associate|nonsingular elementary transformations|<tuple|11.396|610|LinearAlgebra.tm>>
+    <associate|nonsingular transformation|<tuple|11.392|606|LinearAlgebra.tm>>
     <associate|nonsingular transformation
-    L(n)|<tuple|11.400|613|LinearAlgebra.tm>>
+    L(n)|<tuple|11.400|616|LinearAlgebra.tm>>
     <associate|nonsingular transformation L^n composition
-    (1)|<tuple|11.402|615|LinearAlgebra.tm>>
+    (1)|<tuple|11.402|618|LinearAlgebra.tm>>
     <associate|nonsingular transformation L^n composition
-    (2)|<tuple|11.403|616|LinearAlgebra.tm>>
+    (2)|<tuple|11.403|619|LinearAlgebra.tm>>
     <associate|nonsingular transformation
-    composition|<tuple|11.399|611|LinearAlgebra.tm>>
+    composition|<tuple|11.399|614|LinearAlgebra.tm>>
     <associate|nonsingular transformation composition and composed
-    of|<tuple|11.404|617|LinearAlgebra.tm>>
+    of|<tuple|11.404|620|LinearAlgebra.tm>>
     <associate|nonsingular transformation
-    group|<tuple|11.393|603|LinearAlgebra.tm>>
+    group|<tuple|11.393|606|LinearAlgebra.tm>>
     <associate|nonsingular transformation is composed of elementary
-    transformations|<tuple|11.405|617|LinearAlgebra.tm>>
+    transformations|<tuple|11.405|620|LinearAlgebra.tm>>
     <associate|nonsingular transformation is composed of nonsingular
-    elementary transformations|<tuple|11.406|625|LinearAlgebra.tm>>
+    elementary transformations|<tuple|11.406|628|LinearAlgebra.tm>>
     <associate|nonsingular transformations composition of B's
-    (1)|<tuple|11.397|607|LinearAlgebra.tm>>
+    (1)|<tuple|11.397|611|LinearAlgebra.tm>>
     <associate|nonsingular transformations composition of B's
-    (2)|<tuple|11.398|609|LinearAlgebra.tm>>
+    (2)|<tuple|11.398|612|LinearAlgebra.tm>>
     <associate|nonsingular transformations elementary
-    predefinition|<tuple|11.394|604|LinearAlgebra.tm>>
+    predefinition|<tuple|11.394|607|LinearAlgebra.tm>>
     <associate|nonsingular transformations elementary
-    properties|<tuple|11.395|605|LinearAlgebra.tm>>
+    properties|<tuple|11.395|609|LinearAlgebra.tm>>
     <associate|nonsingular transformations extend a elementary
-    transformation|<tuple|11.401|613|LinearAlgebra.tm>>
+    transformation|<tuple|11.401|616|LinearAlgebra.tm>>
     <associate|normed absolute value norm
-    differences|<tuple|14.91|717|Topology.tm>>
+    differences|<tuple|14.91|719|Topology.tm>>
     <associate|normed all norms in the set of complex numbers are
-    equivalent|<tuple|14.123|736|Topology.tm>>
+    equivalent|<tuple|14.123|738|Topology.tm>>
     <associate|normed all norms in the set of real numbers are
-    equivalent|<tuple|14.122|735|Topology.tm>>
-    <associate|normed ball|<tuple|14.93|718|Topology.tm>>
-    <associate|normed basis of T\|\||<tuple|14.104|721|Topology.tm>>
-    <associate|normed bounded set|<tuple|14.112|730|Topology.tm>>
+    equivalent|<tuple|14.122|737|Topology.tm>>
+    <associate|normed ball|<tuple|14.93|720|Topology.tm>>
+    <associate|normed basis of T\|\||<tuple|14.104|723|Topology.tm>>
+    <associate|normed bounded set|<tuple|14.112|732|Topology.tm>>
     <associate|normed bounded sets and generalized
-    intervals|<tuple|14.113|730|Topology.tm>>
-    <associate|normed closed generalized intervals|<tuple|14.107|725|Topology.tm>>
-    <associate|normed complex numbers|<tuple|14.102|721|Topology.tm>>
-    <associate|normed complex plane|<tuple|14.103|721|Topology.tm>>
-    <associate|normed dense set|<tuple|14.117|734|Topology.tm>>
-    <associate|normed distinct function|<tuple|14.183|754|Topology.tm>>
-    <associate|normed equivalent norms|<tuple|14.119|735|Topology.tm>>
-    <associate|normed equivalent norms in R^n|<tuple|14.326|819|Topology.tm>>
-    <associate|normed finer topologies|<tuple|14.118|734|Topology.tm>>
+    intervals|<tuple|14.113|732|Topology.tm>>
+    <associate|normed closed generalized intervals|<tuple|14.107|727|Topology.tm>>
+    <associate|normed complex numbers|<tuple|14.102|723|Topology.tm>>
+    <associate|normed complex plane|<tuple|14.103|723|Topology.tm>>
+    <associate|normed dense set|<tuple|14.117|736|Topology.tm>>
+    <associate|normed distinct function|<tuple|14.183|756|Topology.tm>>
+    <associate|normed equivalent norms|<tuple|14.119|737|Topology.tm>>
+    <associate|normed equivalent norms in R^n|<tuple|14.326|821|Topology.tm>>
+    <associate|normed finer topologies|<tuple|14.118|736|Topology.tm>>
     <associate|normed generalized intervals that are
-    open|<tuple|14.105|722|Topology.tm>>
-    <associate|normed isometry|<tuple|14.128|737|Topology.tm>>
-    <associate|normed isometry and composition|<tuple|14.127|736|Topology.tm>>
-    <associate|normed isometry and inverse|<tuple|14.126|736|Topology.tm>>
-    <associate|normed isometry composition|<tuple|14.129|737|Topology.tm>>
-    <associate|normed isometry is injective|<tuple|14.125|736|Topology.tm>>
-    <associate|normed linear isometry|<tuple|14.124|736|Topology.tm>>
+    open|<tuple|14.105|724|Topology.tm>>
+    <associate|normed isometry|<tuple|14.128|739|Topology.tm>>
+    <associate|normed isometry and composition|<tuple|14.127|738|Topology.tm>>
+    <associate|normed isometry and inverse|<tuple|14.126|738|Topology.tm>>
+    <associate|normed isometry composition|<tuple|14.129|739|Topology.tm>>
+    <associate|normed isometry is injective|<tuple|14.125|738|Topology.tm>>
+    <associate|normed linear isometry|<tuple|14.124|738|Topology.tm>>
     <associate|normed linear mappings between finite dimensional spaces are
-    continuous|<tuple|14.335|824|Topology.tm>>
-    <associate|normed maximum norm|<tuple|14.98|719|Topology.tm>>
-    <associate|normed maximum norm R^n|<tuple|14.101|721|Topology.tm>>
-    <associate|normed norm|<tuple|14.89|716|Topology.tm>>
-    <associate|normed norm equivalence|<tuple|14.120|735|Topology.tm>>
-    <associate|normed norm equivalence condition|<tuple|14.121|735|Topology.tm>>
-    <associate|normed norm of zero|<tuple|14.88|716|Topology.tm>>
+    continuous|<tuple|14.335|825|Topology.tm>>
+    <associate|normed maximum norm|<tuple|14.98|721|Topology.tm>>
+    <associate|normed maximum norm R^n|<tuple|14.101|723|Topology.tm>>
+    <associate|normed norm|<tuple|14.89|718|Topology.tm>>
+    <associate|normed norm equivalence|<tuple|14.120|737|Topology.tm>>
+    <associate|normed norm equivalence condition|<tuple|14.121|737|Topology.tm>>
+    <associate|normed norm of zero|<tuple|14.88|718|Topology.tm>>
     <associate|normed norm on finite dimensional spaces are
-    equivalent|<tuple|14.330|821|Topology.tm>>
-    <associate|normed open generalized intervals|<tuple|14.106|724|Topology.tm>>
+    equivalent|<tuple|14.330|823|Topology.tm>>
+    <associate|normed open generalized intervals|<tuple|14.106|726|Topology.tm>>
     <associate|normed open set as union of
-    intervals|<tuple|14.109|726|Topology.tm>>
+    intervals|<tuple|14.109|728|Topology.tm>>
     <associate|normed open set as union of intervals
-    (1)|<tuple|14.110|728|Topology.tm>>
-    <associate|normed pseudo norm|<tuple|14.87|716|Topology.tm>>
-    <associate|normed real numbers|<tuple|14.99|720|Topology.tm>>
-    <associate|normed scaling and translation|<tuple|14.95|718|Topology.tm>>
-    <associate|normed space and open sets|<tuple|14.97|719|Topology.tm>>
+    (1)|<tuple|14.110|730|Topology.tm>>
+    <associate|normed pseudo norm|<tuple|14.87|718|Topology.tm>>
+    <associate|normed real numbers|<tuple|14.99|722|Topology.tm>>
+    <associate|normed scaling and translation|<tuple|14.95|720|Topology.tm>>
+    <associate|normed space and open sets|<tuple|14.97|721|Topology.tm>>
     <associate|normed space are assumed to be non
-    trivial|<tuple|16.1|925|Differentiation.tm>>
-    <associate|normed space set operations|<tuple|14.116|732|Topology.tm>>
-    <associate|normed sub space topology|<tuple|14.114|731|Topology.tm>>
-    <associate|normed subset topology|<tuple|14.115|732|Topology.tm>>
-    <associate|normed sup(S) and inf(S)|<tuple|14.111|730|Topology.tm>>
-    <associate|normed topology|<tuple|14.96|719|Topology.tm>>
-    <associate|normed triangle inequality|<tuple|14.90|716|Topology.tm>>
-    <associate|note 16.210.127|<tuple|16.327|1142|Differentiation.tm>>
-    <associate|note 20.198.210|<tuple|21.135|1539|Measure.tm>>
-    <associate|note 21.231.300|<tuple|21.235|1608|Measure.tm>>
+    trivial|<tuple|16.1|927|Differentiation.tm>>
+    <associate|normed space set operations|<tuple|14.116|734|Topology.tm>>
+    <associate|normed sub space topology|<tuple|14.114|733|Topology.tm>>
+    <associate|normed subset topology|<tuple|14.115|734|Topology.tm>>
+    <associate|normed sup(S) and inf(S)|<tuple|14.111|732|Topology.tm>>
+    <associate|normed topology|<tuple|14.96|721|Topology.tm>>
+    <associate|normed triangle inequality|<tuple|14.90|718|Topology.tm>>
+    <associate|note 16.210.127|<tuple|16.327|1145|Differentiation.tm>>
+    <associate|note 20.198.210|<tuple|21.135|1541|Measure.tm>>
+    <associate|note 21.231.300|<tuple|21.235|1611|Measure.tm>>
+    <associate|note 23.31.6|<tuple|23.38|1955|Manifold.tm>>
+    <associate|note 23.35|<tuple|23.34|1954|Manifold.tm>>
+    <associate|note 23.38|<tuple|23.37|1955|Manifold.tm>>
     <associate|operator|<tuple|4.1|135|NaturalNumbers.tm>>
     <associate|order A isomorphism B|<tuple|3.50|95|Sets.tm>>
     <associate|order a\<less\>=b\<less\>=c|<tuple|3.30|90|Sets.tm>>
@@ -9348,7 +9613,7 @@
     <associate|order chain is a totally ordered
     class|<tuple|3.43|94|Sets.tm>>
     <associate|order comparable|<tuple|3.38|93|Sets.tm>>
-    <associate|order comparable property|<tuple|3.39|94|Sets.tm>>
+    <associate|order comparable property|<tuple|3.39|93|Sets.tm>>
     <associate|order composition of functions|<tuple|3.52|95|Sets.tm>>
     <associate|order condition for isomorphism|<tuple|3.54|96|Sets.tm>>
     <associate|order condition for isomorphism in a totallu ordered
@@ -9361,23 +9626,23 @@
     <associate|order example inclusion order and sup,
     inf|<tuple|3.73|100|Sets.tm>>
     <associate|order greatest and lowest element are
-    unique|<tuple|3.62|98|Sets.tm>>
+    unique|<tuple|3.62|97|Sets.tm>>
     <associate|order greatest lowest element|<tuple|3.59|97|Sets.tm>>
     <associate|order homeomorphism extending|<tuple|3.51|95|Sets.tm>>
     <associate|order immediate successor|<tuple|3.88|105|Sets.tm>>
     <associate|order inclusion and greatest and least
-    element|<tuple|3.75|101|Sets.tm>>
+    element|<tuple|3.75|100|Sets.tm>>
     <associate|order inclusion is a order|<tuple|3.33|91|Sets.tm>>
     <associate|order increasing, decreasing|<tuple|3.49|95|Sets.tm>>
     <associate|order initial segement|<tuple|3.46|94|Sets.tm>>
     <associate|order initial segement a\<less\>b|<tuple|3.98|107|Sets.tm>>
-    <associate|order initial segement inclusion|<tuple|3.47|95|Sets.tm>>
-    <associate|order intial sergment property|<tuple|3.48|95|Sets.tm>>
+    <associate|order initial segement inclusion|<tuple|3.47|94|Sets.tm>>
+    <associate|order intial sergment property|<tuple|3.48|94|Sets.tm>>
     <associate|order isomorphism and conditional
     complete|<tuple|3.83|104|Sets.tm>>
-    <associate|order isomorphism condition (2)|<tuple|3.55|97|Sets.tm>>
+    <associate|order isomorphism condition (2)|<tuple|3.55|96|Sets.tm>>
     <associate|order isomorphism preservers sup and
-    inf|<tuple|3.82|103|Sets.tm>>
+    inf|<tuple|3.82|102|Sets.tm>>
     <associate|order isomorphism strictly|<tuple|3.53|96|Sets.tm>>
     <associate|order lexical order|<tuple|3.37|93|Sets.tm>>
     <associate|order lower upper bound and
@@ -9393,7 +9658,7 @@
     <associate|order min(A)\<less\>=max(A)|<tuple|3.68|99|Sets.tm>>
     <associate|order min({x,y})|<tuple|3.64|98|Sets.tm>>
     <associate|order order relation|<tuple|3.27|90|Sets.tm>>
-    <associate|order partial order on sub class|<tuple|3.35|93|Sets.tm>>
+    <associate|order partial order on sub class|<tuple|3.35|92|Sets.tm>>
     <associate|order partial ordered class|<tuple|3.28|90|Sets.tm>>
     <associate|order preorder|<tuple|3.25|90|Sets.tm>>
     <associate|order preordered class|<tuple|3.26|90|Sets.tm>>
@@ -9401,18 +9666,18 @@
     relation|<tuple|3.56|97|Sets.tm>>
     <associate|order section|<tuple|3.90|105|Sets.tm>>
     <associate|order section and well ordering|<tuple|3.91|105|Sets.tm>>
-    <associate|order strict order|<tuple|3.32|91|Sets.tm>>
+    <associate|order strict order|<tuple|3.32|90|Sets.tm>>
     <associate|order sup and inf and bigger
     elements|<tuple|3.78|101|Sets.tm>>
-    <associate|order sup inf condition|<tuple|3.79|102|Sets.tm>>
+    <associate|order sup inf condition|<tuple|3.79|101|Sets.tm>>
     <associate|order sup, inf property|<tuple|3.74|100|Sets.tm>>
     <associate|order sup,inf and inclusion|<tuple|3.77|101|Sets.tm>>
     <associate|order supremum infinum|<tuple|3.72|100|Sets.tm>>
-    <associate|order total/well-order inclusion|<tuple|3.86|105|Sets.tm>>
+    <associate|order total/well-order inclusion|<tuple|3.86|104|Sets.tm>>
     <associate|order totally lexicol ordering|<tuple|3.45|94|Sets.tm>>
     <associate|order totally ordered subclass|<tuple|3.44|94|Sets.tm>>
     <associate|order transfinite induction|<tuple|3.92|106|Sets.tm>>
-    <associate|order upport lower bound|<tuple|3.70|100|Sets.tm>>
+    <associate|order upport lower bound|<tuple|3.70|99|Sets.tm>>
     <associate|order well order and immediate
     successor|<tuple|3.89|105|Sets.tm>>
     <associate|order well order every subclass is isomorphic with A or a
@@ -9428,7 +9693,7 @@
     <associate|order well ordered isomorphic property
     (3)|<tuple|3.97|107|Sets.tm>>
     <associate|order well ordered isomorphism
-    property|<tuple|3.96|107|Sets.tm>>
+    property|<tuple|3.96|106|Sets.tm>>
     <associate|order well ordering and isomorphism
     (2)|<tuple|3.99|107|Sets.tm>>
     <associate|order well ordering and order
@@ -9441,23 +9706,23 @@
     (2)|<tuple|6.55|205|NaturalNumbers.tm>>
     <associate|pair equality of pairs|<tuple|1.50|24|Sets.tm>>
     <associate|pair of elements|<tuple|1.48|24|Sets.tm>>
-    <associate|part:AffineSpaces.tm|<tuple|21.1181|1911>>
-    <associate|part:Differentiation.tm|<tuple|15.41|925>>
-    <associate|part:DirectSum.tm|<tuple|11.406|627>>
-    <associate|part:Exponential.tm|<tuple|18.42|1337>>
-    <associate|part:ExtendedRealNumbers.tm|<tuple|19.55|1391>>
-    <associate|part:FundamentalTheoremOfAlgebra.tm|<tuple|16.686|1235>>
-    <associate|part:InnerProductSpaces.tm|<tuple|17.84|1277>>
-    <associate|part:IntegrationBanach.tm|<tuple|14.345|901>>
-    <associate|part:LinearAlgebra.tm|<tuple|10.100|350>>
-    <associate|part:Manifold.tm|<tuple|22.25|1931>>
-    <associate|part:Measure.tm|<tuple|20.111|1469>>
+    <associate|part:AffineSpaces.tm|<tuple|21.1181|1915>>
+    <associate|part:Differentiation.tm|<tuple|15.41|927>>
+    <associate|part:DirectSum.tm|<tuple|11.406|629>>
+    <associate|part:Exponential.tm|<tuple|18.42|1339>>
+    <associate|part:ExtendedRealNumbers.tm|<tuple|19.55|1393>>
+    <associate|part:FundamentalTheoremOfAlgebra.tm|<tuple|16.685|1237>>
+    <associate|part:InnerProductSpaces.tm|<tuple|17.84|1279>>
+    <associate|part:IntegrationBanach.tm|<tuple|14.345|903>>
+    <associate|part:LinearAlgebra.tm|<tuple|10.100|351>>
+    <associate|part:Manifold.tm|<tuple|22.25|1935>>
+    <associate|part:Measure.tm|<tuple|20.111|1471>>
     <associate|part:NaturalNumbers.tm|<tuple|9|135>>
     <associate|part:Numbers.tm|<tuple|6.96|221>>
     <associate|part:Sets.tm|<tuple|?|11>>
-    <associate|part:TensorProduct.tm|<tuple|12.16|641>>
-    <associate|part:ToDO.tm|<tuple|23.17|1945>>
-    <associate|part:Topology.tm|<tuple|2|689>>
+    <associate|part:TensorProduct.tm|<tuple|12.16|643>>
+    <associate|part:ToDO.tm|<tuple|23.90|1989>>
+    <associate|part:Topology.tm|<tuple|2|691>>
     <associate|partial function|<tuple|2.7|35|Sets.tm>>
     <associate|partial function associativity|<tuple|2.21|37|Sets.tm>>
     <associate|partial function composition of
@@ -9480,99 +9745,99 @@
     <associate|partial functions image/preimage
     properties|<tuple|2.17|36|Sets.tm>>
     <associate|parttial function graph|<tuple|2.6|35|Sets.tm>>
-    <associate|permutation Pn|<tuple|11.221|460|LinearAlgebra.tm>>
-    <associate|permutation Pn is a group|<tuple|11.227|465|LinearAlgebra.tm>>
-    <associate|permutation Pn is finite|<tuple|11.226|464|LinearAlgebra.tm>>
-    <associate|permutation apply|<tuple|11.238|473|LinearAlgebra.tm>>
-    <associate|permutation apply and composition|<tuple|11.241|474|LinearAlgebra.tm>>
-    <associate|permutation apply and field|<tuple|11.242|474|LinearAlgebra.tm>>
-    <associate|permutation apply identity|<tuple|11.240|474|LinearAlgebra.tm>>
+    <associate|permutation Pn|<tuple|11.221|463|LinearAlgebra.tm>>
+    <associate|permutation Pn is a group|<tuple|11.227|468|LinearAlgebra.tm>>
+    <associate|permutation Pn is finite|<tuple|11.226|467|LinearAlgebra.tm>>
+    <associate|permutation apply|<tuple|11.238|476|LinearAlgebra.tm>>
+    <associate|permutation apply and composition|<tuple|11.241|477|LinearAlgebra.tm>>
+    <associate|permutation apply and field|<tuple|11.242|477|LinearAlgebra.tm>>
+    <associate|permutation apply identity|<tuple|11.240|476|LinearAlgebra.tm>>
     <associate|permutation apply in vector
-    space|<tuple|11.239|473|LinearAlgebra.tm>>
+    space|<tuple|11.239|476|LinearAlgebra.tm>>
     <associate|permutation apply transposition on
-    phi|<tuple|11.249|476|LinearAlgebra.tm>>
+    phi|<tuple|11.249|479|LinearAlgebra.tm>>
     <associate|permutation as a composition of disjoint
-    transpositions|<tuple|11.235|468|LinearAlgebra.tm>>
-    <associate|permutation bijection|<tuple|11.291|506|LinearAlgebra.tm>>
+    transpositions|<tuple|11.235|471|LinearAlgebra.tm>>
+    <associate|permutation bijection|<tuple|11.291|508|LinearAlgebra.tm>>
     <associate|permutation composition of a family of
-    permutations|<tuple|11.230|465|LinearAlgebra.tm>>
-    <associate|permutation definition|<tuple|11.25|360|LinearAlgebra.tm>>
-    <associate|permutation existence of sign|<tuple|11.251|484|LinearAlgebra.tm>>
+    permutations|<tuple|11.230|468|LinearAlgebra.tm>>
+    <associate|permutation definition|<tuple|11.25|362|LinearAlgebra.tm>>
+    <associate|permutation existence of sign|<tuple|11.251|487|LinearAlgebra.tm>>
     <associate|permutation extending a permutation
-    (1)|<tuple|11.224|460|LinearAlgebra.tm>>
+    (1)|<tuple|11.224|463|LinearAlgebra.tm>>
     <associate|permutation extending a permutation
-    (2)|<tuple|11.225|462|LinearAlgebra.tm>>
-    <associate|permutation extension (1)|<tuple|11.233|466|LinearAlgebra.tm>>
-    <associate|permutation extension (2)|<tuple|11.234|468|LinearAlgebra.tm>>
-    <associate|permutation group|<tuple|11.26|361|LinearAlgebra.tm>>
-    <associate|permutation index function|<tuple|11.257|487|LinearAlgebra.tm>>
-    <associate|permutation insert function|<tuple|11.255|486|LinearAlgebra.tm>>
+    (2)|<tuple|11.225|465|LinearAlgebra.tm>>
+    <associate|permutation extension (1)|<tuple|11.233|469|LinearAlgebra.tm>>
+    <associate|permutation extension (2)|<tuple|11.234|471|LinearAlgebra.tm>>
+    <associate|permutation group|<tuple|11.26|363|LinearAlgebra.tm>>
+    <associate|permutation index function|<tuple|11.257|489|LinearAlgebra.tm>>
+    <associate|permutation insert function|<tuple|11.255|488|LinearAlgebra.tm>>
     <associate|permutation insert funtion
-    property|<tuple|11.258|487|LinearAlgebra.tm>>
-    <associate|permutation on subset|<tuple|11.27|361|LinearAlgebra.tm>>
-    <associate|permutation phi function|<tuple|11.246|476|LinearAlgebra.tm>>
+    property|<tuple|11.258|490|LinearAlgebra.tm>>
+    <associate|permutation on subset|<tuple|11.27|363|LinearAlgebra.tm>>
+    <associate|permutation phi function|<tuple|11.246|479|LinearAlgebra.tm>>
     <associate|permutation phi function is not
-    zero|<tuple|11.248|476|LinearAlgebra.tm>>
-    <associate|permutation reverse|<tuple|11.222|460|LinearAlgebra.tm>>
-    <associate|permutation sign|<tuple|11.252|485|LinearAlgebra.tm>>
-    <associate|permutation sign calculation|<tuple|11.253|485|LinearAlgebra.tm>>
+    zero|<tuple|11.248|479|LinearAlgebra.tm>>
+    <associate|permutation reverse|<tuple|11.222|463|LinearAlgebra.tm>>
+    <associate|permutation sign|<tuple|11.252|487|LinearAlgebra.tm>>
+    <associate|permutation sign calculation|<tuple|11.253|488|LinearAlgebra.tm>>
     <associate|permutation sign of composition of
-    transpositions|<tuple|11.250|484|LinearAlgebra.tm>>
-    <associate|permutation sign properties|<tuple|11.254|485|LinearAlgebra.tm>>
-    <associate|permutation sum|<tuple|11.229|465|LinearAlgebra.tm>>
-    <associate|permutation transosition proeprties|<tuple|11.232|466|LinearAlgebra.tm>>
-    <associate|permutation transposition|<tuple|11.28|361|LinearAlgebra.tm>>
-    <associate|permutation transposition 1|<tuple|11.231|466|LinearAlgebra.tm>>
-    <associate|permutation transposition expansion|<tuple|11.237|471|LinearAlgebra.tm>>
-    <associate|permutation transposition properties|<tuple|11.29|362|LinearAlgebra.tm>>
-    <associate|permutation transposition symmetry|<tuple|11.243|474|LinearAlgebra.tm>>
+    transpositions|<tuple|11.250|487|LinearAlgebra.tm>>
+    <associate|permutation sign properties|<tuple|11.254|488|LinearAlgebra.tm>>
+    <associate|permutation sum|<tuple|11.229|468|LinearAlgebra.tm>>
+    <associate|permutation transosition proeprties|<tuple|11.232|469|LinearAlgebra.tm>>
+    <associate|permutation transposition|<tuple|11.28|363|LinearAlgebra.tm>>
+    <associate|permutation transposition 1|<tuple|11.231|468|LinearAlgebra.tm>>
+    <associate|permutation transposition expansion|<tuple|11.237|474|LinearAlgebra.tm>>
+    <associate|permutation transposition properties|<tuple|11.29|364|LinearAlgebra.tm>>
+    <associate|permutation transposition symmetry|<tuple|11.243|477|LinearAlgebra.tm>>
     <associate|permutation transposition symmetry
-    (1)|<tuple|11.244|475|LinearAlgebra.tm>>
+    (1)|<tuple|11.244|478|LinearAlgebra.tm>>
     <associate|permutation transposition symmetry
-    (2)|<tuple|11.245|475|LinearAlgebra.tm>>
-    <associate|permutation {0,..,n and transposition|<tuple|11.30|362|LinearAlgebra.tm>>
+    (2)|<tuple|11.245|478|LinearAlgebra.tm>>
+    <associate|permutation {0,..,n and transposition|<tuple|11.30|364|LinearAlgebra.tm>>
     <associate|power set|<tuple|1.69|30|Sets.tm>>
     <associate|product|<tuple|2.146|76|Sets.tm>>
-    <associate|product |<tuple|21.536|1832|Measure.tm>>
-    <associate|product algebra|<tuple|21.539|1833|Measure.tm>>
-    <associate|product algebra equivalences|<tuple|21.542|1833|Measure.tm>>
+    <associate|product |<tuple|21.536|1836|Measure.tm>>
+    <associate|product algebra|<tuple|21.539|1837|Measure.tm>>
+    <associate|product algebra equivalences|<tuple|21.542|1837|Measure.tm>>
     <associate|product algebra equivalences
-    (1)|<tuple|21.543|1835|Measure.tm>>
-    <associate|product algebra measure|<tuple|21.545|1836|Measure.tm>>
-    <associate|product algebra measure (1)|<tuple|21.546|1837|Measure.tm>>
+    (1)|<tuple|21.543|1839|Measure.tm>>
+    <associate|product algebra measure|<tuple|21.545|1840|Measure.tm>>
+    <associate|product algebra measure (1)|<tuple|21.546|1841|Measure.tm>>
     <associate|product algebra on Borel algebras of
-    R|<tuple|21.544|1835|Measure.tm>>
-    <associate|product algebra properties (1)|<tuple|21.541|1833|Measure.tm>>
+    R|<tuple|21.544|1839|Measure.tm>>
+    <associate|product algebra properties (1)|<tuple|21.541|1837|Measure.tm>>
     <associate|product and intersection|<tuple|2.151|78|Sets.tm>>
     <associate|product and power|<tuple|2.153|80|Sets.tm>>
     <associate|product extension|<tuple|2.156|81|Sets.tm>>
-    <associate|product finite product|<tuple|11.2|351|LinearAlgebra.tm>>
-    <associate|product generated sigma algebra|<tuple|21.537|1832|Measure.tm>>
+    <associate|product finite product|<tuple|11.2|353|LinearAlgebra.tm>>
+    <associate|product generated sigma algebra|<tuple|21.537|1836|Measure.tm>>
     <associate|product generated sigma algebra
-    (1)|<tuple|21.538|1832|Measure.tm>>
+    (1)|<tuple|21.538|1836|Measure.tm>>
     <associate|product inclusion|<tuple|2.150|78|Sets.tm>>
     <associate|product intersection of a product|<tuple|2.152|79|Sets.tm>>
-    <associate|product measure (1)|<tuple|21.556|1848|Measure.tm>>
+    <associate|product measure (1)|<tuple|21.556|1852|Measure.tm>>
     <associate|product of a empty set is empty|<tuple|2.147|76|Sets.tm>>
     <associate|product of a finite family of finite sets is is
     finite|<tuple|6.57|206|NaturalNumbers.tm>>
     <associate|product of a finite family of finite sets is is finite
-    (1)|<tuple|6.58|206|NaturalNumbers.tm>>
+    (1)|<tuple|6.58|207|NaturalNumbers.tm>>
     <associate|product of family of elements with a zero
-    in|<tuple|11.54|380|LinearAlgebra.tm>>
+    in|<tuple|11.54|382|LinearAlgebra.tm>>
     <associate|product of family with one element|<tuple|2.148|76|Sets.tm>>
     <associate|product of family with two classes|<tuple|2.149|77|Sets.tm>>
     <associate|product of finite family of
     sets|<tuple|6.56|206|NaturalNumbers.tm>>
     <associate|product of finite sets|<tuple|6.41|199|NaturalNumbers.tm>>
-    <associate|product product is not empty|<tuple|3.110|115|Sets.tm>>
+    <associate|product product is not empty|<tuple|3.110|114|Sets.tm>>
     <associate|product projection function|<tuple|2.157|82|Sets.tm>>
     <associate|product projection is surjective|<tuple|3.109|114|Sets.tm>>
     <associate|product sub-product|<tuple|2.155|81|Sets.tm>>
-    <associate|proposition 16.244.134|<tuple|16.373|1174|Differentiation.tm>>
-    <associate|proposition 16.249.138|<tuple|16.378|1181|Differentiation.tm>>
+    <associate|proposition 16.244.134|<tuple|16.373|1177|Differentiation.tm>>
+    <associate|proposition 16.249.138|<tuple|16.378|1183|Differentiation.tm>>
     <associate|proposition 6.53.022|<tuple|6.62|208|NaturalNumbers.tm>>
-    <associate|rank|<tuple|11.338|563|LinearAlgebra.tm>>
+    <associate|rank|<tuple|11.338|566|LinearAlgebra.tm>>
     <associate|rational -(q^-1)=(-q)^-1|<tuple|8.30|250|Numbers.tm>>
     <associate|rational 0\<less\>1|<tuple|8.25|248|Numbers.tm>>
     <associate|rational 0\<less\>=q property|<tuple|8.20|246|Numbers.tm>>
@@ -9685,40 +9950,40 @@
     <associate|recursion|<tuple|5.19|164|NaturalNumbers.tm>>
     <associate|recursion final|<tuple|5.84|184|NaturalNumbers.tm>>
     <associate|recursion injective function|<tuple|5.20|166|NaturalNumbers.tm>>
-    <associate|recursion iteration|<tuple|5.24|167|NaturalNumbers.tm>>
+    <associate|recursion iteration|<tuple|5.24|168|NaturalNumbers.tm>>
     <associate|recursion iteration in a group|<tuple|5.25|168|NaturalNumbers.tm>>
     <associate|recursion order|<tuple|10.36|323|Numbers.tm>>
-    <associate|recursion step (2)|<tuple|5.86|184|NaturalNumbers.tm>>
+    <associate|recursion step (2)|<tuple|5.86|185|NaturalNumbers.tm>>
     <associate|recursion step form (1)|<tuple|5.26|169|NaturalNumbers.tm>>
-    <associate|recursion step form (3)|<tuple|5.87|184|NaturalNumbers.tm>>
+    <associate|recursion step form (3)|<tuple|5.87|185|NaturalNumbers.tm>>
     <associate|relation|<tuple|3.1|83|Sets.tm>>
     <associate|relation properties|<tuple|3.4|83|Sets.tm>>
     <associate|relation trivial|<tuple|3.3|83|Sets.tm>>
-    <associate|rieman integral notation|<tuple|15.21|914|IntegrationBanach.tm>>
-    <associate|rieman integral properties|<tuple|15.29|918|IntegrationBanach.tm>>
-    <associate|riemann combining two partitions|<tuple|15.8|905|IntegrationBanach.tm>>
-    <associate|riemann constant function|<tuple|15.22|915|IntegrationBanach.tm>>
+    <associate|rieman integral notation|<tuple|15.21|916|IntegrationBanach.tm>>
+    <associate|rieman integral properties|<tuple|15.29|920|IntegrationBanach.tm>>
+    <associate|riemann combining two partitions|<tuple|15.8|907|IntegrationBanach.tm>>
+    <associate|riemann constant function|<tuple|15.22|917|IntegrationBanach.tm>>
     <associate|riemann continuous functions are
-    integrable|<tuple|15.25|916|IntegrationBanach.tm>>
+    integrable|<tuple|15.25|918|IntegrationBanach.tm>>
     <associate|riemann existence of tagged
-    partitions|<tuple|15.13|910|IntegrationBanach.tm>>
-    <associate|riemann f\<less\>=g|<tuple|15.26|917|IntegrationBanach.tm>>
-    <associate|riemann integral|<tuple|15.20|914|IntegrationBanach.tm>>
-    <associate|riemann integral (1)|<tuple|15.27|917|IntegrationBanach.tm>>
+    partitions|<tuple|15.13|912|IntegrationBanach.tm>>
+    <associate|riemann f\<less\>=g|<tuple|15.26|919|IntegrationBanach.tm>>
+    <associate|riemann integral|<tuple|15.20|916|IntegrationBanach.tm>>
+    <associate|riemann integral (1)|<tuple|15.27|919|IntegrationBanach.tm>>
     <associate|riemann integral over [a,b] to [a,c]
-    [c,b]|<tuple|15.31|923|IntegrationBanach.tm>>
-    <associate|riemann integration equivalences|<tuple|15.24|915|IntegrationBanach.tm>>
-    <associate|riemann norm of partition|<tuple|15.11|909|IntegrationBanach.tm>>
-    <associate|riemann partition|<tuple|15.1|901|IntegrationBanach.tm>>
-    <associate|riemann partition properties|<tuple|15.4|902|IntegrationBanach.tm>>
+    [c,b]|<tuple|15.31|925|IntegrationBanach.tm>>
+    <associate|riemann integration equivalences|<tuple|15.24|917|IntegrationBanach.tm>>
+    <associate|riemann norm of partition|<tuple|15.11|911|IntegrationBanach.tm>>
+    <associate|riemann partition|<tuple|15.1|903|IntegrationBanach.tm>>
+    <associate|riemann partition properties|<tuple|15.4|904|IntegrationBanach.tm>>
     <associate|riemann riemann integral is
-    linear|<tuple|15.28|917|IntegrationBanach.tm>>
-    <associate|riemann riemann sum and linearity|<tuple|15.15|910|IntegrationBanach.tm>>
-    <associate|riemann riemann sum is monoton|<tuple|15.16|911|IntegrationBanach.tm>>
-    <associate|riemann sum|<tuple|15.14|910|IntegrationBanach.tm>>
-    <associate|riemann tagged partition|<tuple|15.12|909|IntegrationBanach.tm>>
+    linear|<tuple|15.28|919|IntegrationBanach.tm>>
+    <associate|riemann riemann sum and linearity|<tuple|15.15|912|IntegrationBanach.tm>>
+    <associate|riemann riemann sum is monoton|<tuple|15.16|913|IntegrationBanach.tm>>
+    <associate|riemann sum|<tuple|15.14|912|IntegrationBanach.tm>>
+    <associate|riemann tagged partition|<tuple|15.12|911|IntegrationBanach.tm>>
     <associate|ring|<tuple|4.32|143|NaturalNumbers.tm>>
-    <associate|ring 0 1 and -|<tuple|4.40|144|NaturalNumbers.tm>>
+    <associate|ring 0 1 and -|<tuple|4.40|145|NaturalNumbers.tm>>
     <associate|ring absorbing element|<tuple|4.39|144|NaturalNumbers.tm>>
     <associate|ring homeomorphism|<tuple|4.41|145|NaturalNumbers.tm>>
     <associate|ring homeomorphism composition|<tuple|4.48|147|NaturalNumbers.tm>>
@@ -9727,107 +9992,107 @@
     <associate|ring homeomorphism to a sub
     ring|<tuple|4.44|145|NaturalNumbers.tm>>
     <associate|ring homeomorphism/isomorphism is a group
-    homeomorphism|<tuple|4.47|146|NaturalNumbers.tm>>
+    homeomorphism|<tuple|4.47|147|NaturalNumbers.tm>>
     <associate|ring integral domain|<tuple|4.34|143|NaturalNumbers.tm>>
-    <associate|ring isomorphism|<tuple|4.46|146|NaturalNumbers.tm>>
+    <associate|ring isomorphism|<tuple|4.46|147|NaturalNumbers.tm>>
     <associate|ring order properties|<tuple|4.50|148|NaturalNumbers.tm>>
-    <associate|ring ordered ring|<tuple|4.49|147|NaturalNumbers.tm>>
+    <associate|ring ordered ring|<tuple|4.49|148|NaturalNumbers.tm>>
     <associate|ring ring homeomorphism and neutral
     element|<tuple|4.45|146|NaturalNumbers.tm>>
     <associate|ring sub sub ring|<tuple|4.38|144|NaturalNumbers.tm>>
-    <associate|ring subring is a ring|<tuple|4.37|143|NaturalNumbers.tm>>
-    <associate|ring subring subgroup|<tuple|4.36|143|NaturalNumbers.tm>>
+    <associate|ring subring is a ring|<tuple|4.37|144|NaturalNumbers.tm>>
+    <associate|ring subring subgroup|<tuple|4.36|144|NaturalNumbers.tm>>
     <associate|ring zero divisor|<tuple|4.33|143|NaturalNumbers.tm>>
-    <associate|section sums and products|<tuple|11.1|351|LinearAlgebra.tm>>
+    <associate|section sums and products|<tuple|11.1|353|LinearAlgebra.tm>>
     <associate|semi-group|<tuple|4.2|135|NaturalNumbers.tm>>
-    <associate|separation Hausdorff|<tuple|14.241|792|Topology.tm>>
+    <associate|separation Hausdorff|<tuple|14.241|794|Topology.tm>>
     <associate|separation Hausdorff every finite set is
-    closed|<tuple|14.244|792|Topology.tm>>
-    <associate|separation R is second countable|<tuple|14.258|794|Topology.tm>>
-    <associate|separation R^n is second countable|<tuple|14.259|795|Topology.tm>>
+    closed|<tuple|14.244|794|Topology.tm>>
+    <associate|separation R is second countable|<tuple|14.258|796|Topology.tm>>
+    <associate|separation R^n is second countable|<tuple|14.259|797|Topology.tm>>
     <associate|separation a metric space is first
-    countable|<tuple|14.255|794|Topology.tm>>
-    <associate|separation and subspaces|<tuple|14.261|795|Topology.tm>>
-    <associate|separation conditions|<tuple|14.251|794|Topology.tm>>
+    countable|<tuple|14.255|796|Topology.tm>>
+    <associate|separation and subspaces|<tuple|14.261|797|Topology.tm>>
+    <associate|separation conditions|<tuple|14.251|796|Topology.tm>>
     <associate|separation first countable topological
-    space|<tuple|14.254|794|Topology.tm>>
+    space|<tuple|14.254|796|Topology.tm>>
     <associate|separation fundamental system of neighborhoods of
-    x|<tuple|14.253|794|Topology.tm>>
+    x|<tuple|14.253|796|Topology.tm>>
     <associate|separation metric spaces are
-    Hausdorff|<tuple|14.242|792|Topology.tm>>
+    Hausdorff|<tuple|14.242|794|Topology.tm>>
     <associate|separation metric spaces are
-    regular|<tuple|14.246|793|Topology.tm>>
-    <associate|separation neighbors|<tuple|14.252|794|Topology.tm>>
+    regular|<tuple|14.246|794|Topology.tm>>
+    <associate|separation neighbors|<tuple|14.252|796|Topology.tm>>
     <associate|separation normal topological
-    space|<tuple|14.250|793|Topology.tm>>
+    space|<tuple|14.250|795|Topology.tm>>
     <associate|separation regular topological
-    space|<tuple|14.245|792|Topology.tm>>
+    space|<tuple|14.245|794|Topology.tm>>
     <associate|separation regularity and non empty open
-    sets|<tuple|14.248|793|Topology.tm>>
+    sets|<tuple|14.248|795|Topology.tm>>
     <associate|separation regularity and non empty open sets
-    (1)|<tuple|14.249|793|Topology.tm>>
+    (1)|<tuple|14.249|795|Topology.tm>>
     <associate|separation second countability implies first
-    countability|<tuple|14.260|795|Topology.tm>>
+    countability|<tuple|14.260|797|Topology.tm>>
     <associate|separation second countable and
-    covering|<tuple|14.262|796|Topology.tm>>
+    covering|<tuple|14.262|798|Topology.tm>>
     <associate|separation second countable topological
-    space|<tuple|14.257|794|Topology.tm>>
-    <associate|sequence|<tuple|14.337|824|Topology.tm>>
-    <associate|sequence convergence|<tuple|14.341|826|Topology.tm>>
-    <associate|sequence convergence equivalences|<tuple|14.347|827|Topology.tm>>
+    space|<tuple|14.257|796|Topology.tm>>
+    <associate|sequence|<tuple|14.337|826|Topology.tm>>
+    <associate|sequence convergence|<tuple|14.341|828|Topology.tm>>
+    <associate|sequence convergence equivalences|<tuple|14.347|829|Topology.tm>>
     <associate|sequence convergence in metric
-    space|<tuple|14.345|827|Topology.tm>>
-    <associate|sequence increasing decreasing|<tuple|14.338|824|Topology.tm>>
+    space|<tuple|14.345|828|Topology.tm>>
+    <associate|sequence increasing decreasing|<tuple|14.338|826|Topology.tm>>
     <associate|sequence increasing decreasing
-    consequence|<tuple|14.339|825|Topology.tm>>
+    consequence|<tuple|14.339|826|Topology.tm>>
     <associate|sequence increasing decreasing
-    sets|<tuple|14.340|826|Topology.tm>>
-    <associate|sequence limit|<tuple|14.343|826|Topology.tm>>
-    <associate|sequence limit definition|<tuple|14.344|826|Topology.tm>>
-    <associate|sequence limit start value|<tuple|14.342|826|Topology.tm>>
-    <associate|serie sum and scalar product|<tuple|14.419|857|Topology.tm>>
-    <associate|series|<tuple|14.410|853|Topology.tm>>
-    <associate|series absolute convergence|<tuple|14.437|870|Topology.tm>>
+    sets|<tuple|14.340|827|Topology.tm>>
+    <associate|sequence limit|<tuple|14.343|828|Topology.tm>>
+    <associate|sequence limit definition|<tuple|14.344|828|Topology.tm>>
+    <associate|sequence limit start value|<tuple|14.342|828|Topology.tm>>
+    <associate|serie sum and scalar product|<tuple|14.419|859|Topology.tm>>
+    <associate|series|<tuple|14.410|855|Topology.tm>>
+    <associate|series absolute convergence|<tuple|14.437|872|Topology.tm>>
     <associate|series absolute convergence
-    commutativity|<tuple|14.445|876|Topology.tm>>
+    commutativity|<tuple|14.445|878|Topology.tm>>
     <associate|series absolute convergence equals convergence only in Banach
-    space|<tuple|14.442|873|Topology.tm>>
+    space|<tuple|14.442|875|Topology.tm>>
     <associate|series absolute convergence
-    equivalences|<tuple|14.443|874|Topology.tm>>
+    equivalences|<tuple|14.443|876|Topology.tm>>
     <associate|series absolute convergence implies
-    convergence|<tuple|14.440|873|Topology.tm>>
-    <associate|series absolute dominant convergence|<tuple|14.438|870|Topology.tm>>
+    convergence|<tuple|14.440|875|Topology.tm>>
+    <associate|series absolute dominant convergence|<tuple|14.438|872|Topology.tm>>
     <associate|series absolute dominant convergence
-    (1)|<tuple|14.439|872|Topology.tm>>
+    (1)|<tuple|14.439|874|Topology.tm>>
     <associate|series convergence condition in a Banach
-    space|<tuple|14.415|855|Topology.tm>>
+    space|<tuple|14.415|857|Topology.tm>>
     <associate|series converging of upper
-    series|<tuple|14.418|856|Topology.tm>>
-    <associate|series dominant convergence|<tuple|14.441|873|Topology.tm>>
+    series|<tuple|14.418|858|Topology.tm>>
+    <associate|series dominant convergence|<tuple|14.441|875|Topology.tm>>
     <associate|series non negative numbers
-    associativity|<tuple|14.436|869|Topology.tm>>
+    associativity|<tuple|14.436|871|Topology.tm>>
     <associate|series non negative numbers
-    commutativity|<tuple|14.424|861|Topology.tm>>
+    commutativity|<tuple|14.424|863|Topology.tm>>
     <associate|series non negative numbers countable sum equivalent
-    definition|<tuple|14.431|864|Topology.tm>>
+    definition|<tuple|14.431|866|Topology.tm>>
     <associate|series non negative numbers countable
-    sums|<tuple|14.427|862|Topology.tm>>
+    sums|<tuple|14.427|864|Topology.tm>>
     <associate|series non negative numbers countable sums
-    inclusion|<tuple|14.430|863|Topology.tm>>
+    inclusion|<tuple|14.430|865|Topology.tm>>
     <associate|series non negative numbers denumerable
-    sum|<tuple|14.425|862|Topology.tm>>
+    sum|<tuple|14.425|864|Topology.tm>>
     <associate|series non negative numbers
-    equivalences|<tuple|14.421|858|Topology.tm>>
+    equivalences|<tuple|14.421|860|Topology.tm>>
     <associate|series non negative numbers is non
-    negative|<tuple|14.422|860|Topology.tm>>
+    negative|<tuple|14.422|862|Topology.tm>>
     <associate|series non negative numbers strict positive
-    term|<tuple|14.423|861|Topology.tm>>
-    <associate|series of all zeroes|<tuple|14.432|865|Topology.tm>>
-    <associate|series of complex numbers|<tuple|14.420|857|Topology.tm>>
-    <associate|series partition series|<tuple|14.417|856|Topology.tm>>
-    <associate|series power series in R|<tuple|14.413|854|Topology.tm>>
-    <associate|series terms converges to zero|<tuple|14.414|854|Topology.tm>>
-    <associate|series translation start|<tuple|14.416|855|Topology.tm>>
+    term|<tuple|14.423|863|Topology.tm>>
+    <associate|series of all zeroes|<tuple|14.432|867|Topology.tm>>
+    <associate|series of complex numbers|<tuple|14.420|859|Topology.tm>>
+    <associate|series partition series|<tuple|14.417|858|Topology.tm>>
+    <associate|series power series in R|<tuple|14.413|856|Topology.tm>>
+    <associate|series terms converges to zero|<tuple|14.414|856|Topology.tm>>
+    <associate|series translation start|<tuple|14.416|857|Topology.tm>>
     <associate|set A*B|<tuple|1.73|31|Sets.tm>>
     <associate|set A*B is subset of P(P(AUB))|<tuple|1.72|30|Sets.tm>>
     <associate|set containing a denumerable set is
@@ -9839,399 +10104,399 @@
     <associate|set is infinitie if it contains a infinite
     subset|<tuple|6.32|195|NaturalNumbers.tm>>
     <associate|set of countable family is
-    countable|<tuple|6.74|211|NaturalNumbers.tm>>
-    <associate|set of finite family is finite|<tuple|6.46|200|NaturalNumbers.tm>>
+    countable|<tuple|6.74|212|NaturalNumbers.tm>>
+    <associate|set of finite family is finite|<tuple|6.46|201|NaturalNumbers.tm>>
     <associate|set restriction of a set of sets|<tuple|1.71|30|Sets.tm>>
     <associate|set successor set|<tuple|1.58|28|Sets.tm>>
     <associate|set union of two sets is a set|<tuple|1.68|30|Sets.tm>>
     <associate|sign function|<tuple|8.15|244|Numbers.tm>>
-    <associate|signed measure|<tuple|21.470|1768|Measure.tm>>
-    <associate|signed measure Hahn Decomposition|<tuple|21.485|1783|Measure.tm>>
+    <associate|signed measure|<tuple|21.470|1773|Measure.tm>>
+    <associate|signed measure Hahn Decomposition|<tuple|21.485|1787|Measure.tm>>
     <associate|signed measure Hahn Decomposition
-    condition|<tuple|21.486|1783|Measure.tm>>
+    condition|<tuple|21.486|1788|Measure.tm>>
     <associate|signed measure as a difference of
-    measures|<tuple|21.473|1769|Measure.tm>>
-    <associate|signed measure conditions|<tuple|21.478|1777|Measure.tm>>
+    measures|<tuple|21.473|1773|Measure.tm>>
+    <associate|signed measure conditions|<tuple|21.478|1781|Measure.tm>>
     <associate|signed measure empty set is
-    positive/negatie|<tuple|21.480|1780|Measure.tm>>
-    <associate|signed measure finite addivity|<tuple|21.475|1772|Measure.tm>>
-    <associate|signed measure finite measure|<tuple|21.472|1769|Measure.tm>>
-    <associate|signed measure finite sum distributivity|<tuple|21.464|1767|Measure.tm>>
+    positive/negatie|<tuple|21.480|1784|Measure.tm>>
+    <associate|signed measure finite addivity|<tuple|21.475|1777|Measure.tm>>
+    <associate|signed measure finite measure|<tuple|21.472|1773|Measure.tm>>
+    <associate|signed measure finite sum distributivity|<tuple|21.464|1772|Measure.tm>>
     <associate|signed measure integral complex
-    function|<tuple|21.512|1811|Measure.tm>>
+    function|<tuple|21.512|1815|Measure.tm>>
     <associate|signed measure intgral real
-    function|<tuple|21.510|1811|Measure.tm>>
+    function|<tuple|21.510|1815|Measure.tm>>
     <associate|signed measure positive/negative
-    set|<tuple|21.479|1779|Measure.tm>>
+    set|<tuple|21.479|1784|Measure.tm>>
     <associate|signed measure product with
-    scalar|<tuple|21.474|1771|Measure.tm>>
-    <associate|signed measure properties (1)|<tuple|21.476|1774|Measure.tm>>
-    <associate|signed measure properties (2)|<tuple|21.477|1774|Measure.tm>>
-    <associate|signed semi groups|<tuple|21.463|1764|Measure.tm>>
-    <associate|simple function|<tuple|21.288|1635|Measure.tm>>
-    <associate|simple function 2 point measurability|<tuple|21.302|1644|Measure.tm>>
-    <associate|simple function alternative|<tuple|21.289|1635|Measure.tm>>
-    <associate|simple function constant|<tuple|21.300|1642|Measure.tm>>
-    <associate|simple function integral|<tuple|21.305|1647|Measure.tm>>
+    scalar|<tuple|21.474|1775|Measure.tm>>
+    <associate|signed measure properties (1)|<tuple|21.476|1778|Measure.tm>>
+    <associate|signed measure properties (2)|<tuple|21.477|1778|Measure.tm>>
+    <associate|signed semi groups|<tuple|21.463|1768|Measure.tm>>
+    <associate|simple function|<tuple|21.288|1639|Measure.tm>>
+    <associate|simple function 2 point measurability|<tuple|21.302|1647|Measure.tm>>
+    <associate|simple function alternative|<tuple|21.289|1639|Measure.tm>>
+    <associate|simple function constant|<tuple|21.300|1646|Measure.tm>>
+    <associate|simple function integral|<tuple|21.305|1651|Measure.tm>>
     <associate|simple function integral constant
-    function|<tuple|21.307|1647|Measure.tm>>
+    function|<tuple|21.307|1651|Measure.tm>>
     <associate|simple function integral monotone convergence
-    theorem|<tuple|21.311|1654|Measure.tm>>
-    <associate|simple function integral properties|<tuple|21.309|1649|Measure.tm>>
+    theorem|<tuple|21.311|1658|Measure.tm>>
+    <associate|simple function integral properties|<tuple|21.309|1653|Measure.tm>>
     <associate|simple function integral properties
-    (1)|<tuple|21.310|1652|Measure.tm>>
-    <associate|simple function measurable (0)|<tuple|21.295|1640|Measure.tm>>
-    <associate|simple function measurable (1)|<tuple|21.301|1643|Measure.tm>>
+    (1)|<tuple|21.310|1656|Measure.tm>>
+    <associate|simple function measurable (0)|<tuple|21.295|1644|Measure.tm>>
+    <associate|simple function measurable (1)|<tuple|21.301|1647|Measure.tm>>
     <associate|simple function measurable definition
-    (1)|<tuple|21.292|1639|Measure.tm>>
+    (1)|<tuple|21.292|1643|Measure.tm>>
     <associate|simple function measurable definition
-    (2)|<tuple|21.297|1642|Measure.tm>>
+    (2)|<tuple|21.297|1646|Measure.tm>>
     <associate|simple function measurable sum and scalar
-    product|<tuple|21.296|1642|Measure.tm>>
-    <associate|simple function property|<tuple|21.290|1637|Measure.tm>>
-    <associate|simple function representation|<tuple|21.303|1644|Measure.tm>>
+    product|<tuple|21.296|1646|Measure.tm>>
+    <associate|simple function property|<tuple|21.290|1641|Measure.tm>>
+    <associate|simple function representation|<tuple|21.303|1648|Measure.tm>>
     <associate|simple function sum scalar
-    product|<tuple|21.291|1637|Measure.tm>>
+    product|<tuple|21.291|1641|Measure.tm>>
     <associate|sorting of a finite set|<tuple|10.98|349|Numbers.tm>>
-    <associate|space of measures|<tuple|21.501|1799|Measure.tm>>
+    <associate|space of measures|<tuple|21.501|1803|Measure.tm>>
     <associate|space of measures bounded functions are
-    integrable|<tuple|21.509|1811|Measure.tm>>
+    integrable|<tuple|21.509|1815|Measure.tm>>
     <associate|space of measures bounded measurable
-    functions|<tuple|21.507|1809|Measure.tm>>
+    functions|<tuple|21.507|1813|Measure.tm>>
     <associate|space of measures bounded normed
-    space|<tuple|21.508|1809|Measure.tm>>
+    space|<tuple|21.508|1813|Measure.tm>>
     <associate|space of measures is a Banach
-    space|<tuple|21.506|1805|Measure.tm>>
+    space|<tuple|21.506|1809|Measure.tm>>
     <associate|space of measures is a vector
-    space|<tuple|21.503|1800|Measure.tm>>
+    space|<tuple|21.503|1803|Measure.tm>>
     <associate|space of measures normed space complex
-    case|<tuple|21.505|1804|Measure.tm>>
+    case|<tuple|21.505|1808|Measure.tm>>
     <associate|space of measures normed space real
-    case|<tuple|21.504|1802|Measure.tm>>
+    case|<tuple|21.504|1806|Measure.tm>>
     <associate|space of measures total variation is
-    finite|<tuple|21.502|1799|Measure.tm>>
-    <associate|spectral L^n is linear|<tuple|18.57|1300|InnerProductSpaces.tm>>
-    <associate|spectral L^n+m=L^noL^m|<tuple|18.56|1299|InnerProductSpaces.tm>>
+    finite|<tuple|21.502|1803|Measure.tm>>
+    <associate|spectral L^n is linear|<tuple|18.57|1301|InnerProductSpaces.tm>>
+    <associate|spectral L^n+m=L^noL^m|<tuple|18.56|1301|InnerProductSpaces.tm>>
     <associate|spectral P[L] is a abelian semi
-    group|<tuple|18.65|1302|InnerProductSpaces.tm>>
-    <associate|spectral Schur's theorem|<tuple|18.82|1311|InnerProductSpaces.tm>>
-    <associate|spectral change of base|<tuple|18.103|1317|InnerProductSpaces.tm>>
-    <associate|spectral complex spectral theorem|<tuple|18.109|1323|InnerProductSpaces.tm>>
-    <associate|spectral composition and permutations|<tuple|18.66|1303|InnerProductSpaces.tm>>
+    group|<tuple|18.65|1304|InnerProductSpaces.tm>>
+    <associate|spectral Schur's theorem|<tuple|18.82|1313|InnerProductSpaces.tm>>
+    <associate|spectral change of base|<tuple|18.103|1318|InnerProductSpaces.tm>>
+    <associate|spectral complex spectral theorem|<tuple|18.109|1325|InnerProductSpaces.tm>>
+    <associate|spectral composition and permutations|<tuple|18.66|1304|InnerProductSpaces.tm>>
     <associate|spectral composition of injective linear
-    mappings|<tuple|18.58|1300|InnerProductSpaces.tm>>
-    <associate|spectral coordinate transformation|<tuple|18.102|1317|InnerProductSpaces.tm>>
+    mappings|<tuple|18.58|1302|InnerProductSpaces.tm>>
+    <associate|spectral coordinate transformation|<tuple|18.102|1318|InnerProductSpaces.tm>>
     <associate|spectral determinant unitary
-    transfrom|<tuple|18.100|1316|InnerProductSpaces.tm>>
+    transfrom|<tuple|18.100|1317|InnerProductSpaces.tm>>
     <associate|spectral diagnolizing operator is
-    self-adjoint|<tuple|18.88|1313|InnerProductSpaces.tm>>
-    <associate|spectral diagonal matrix|<tuple|18.83|1312|InnerProductSpaces.tm>>
+    self-adjoint|<tuple|18.88|1314|InnerProductSpaces.tm>>
+    <associate|spectral diagonal matrix|<tuple|18.83|1313|InnerProductSpaces.tm>>
     <associate|spectral diagonalization of a self-adjoint operator
-    (real)|<tuple|18.119|1334|InnerProductSpaces.tm>>
+    (real)|<tuple|18.119|1335|InnerProductSpaces.tm>>
     <associate|spectral distinct eigenvalues and linear
-    independence|<tuple|18.74|1305|InnerProductSpaces.tm>>
+    independence|<tuple|18.74|1307|InnerProductSpaces.tm>>
     <associate|spectral eigen values of a self-adjoint operator are
-    linear|<tuple|18.89|1313|InnerProductSpaces.tm>>
+    linear|<tuple|18.89|1314|InnerProductSpaces.tm>>
     <associate|spectral eigen vectors and
-    values|<tuple|18.68|1304|InnerProductSpaces.tm>>
-    <associate|spectral eigenspace|<tuple|18.71|1305|InnerProductSpaces.tm>>
+    values|<tuple|18.68|1306|InnerProductSpaces.tm>>
+    <associate|spectral eigenspace|<tuple|18.71|1307|InnerProductSpaces.tm>>
     <associate|spectral eigenspace \<less\>\<gtr\>
-    {0}|<tuple|18.73|1305|InnerProductSpaces.tm>>
+    {0}|<tuple|18.73|1307|InnerProductSpaces.tm>>
     <associate|spectral eigenvectors exist in a finite dimensional complex
-    space|<tuple|18.70|1304|InnerProductSpaces.tm>>
+    space|<tuple|18.70|1306|InnerProductSpaces.tm>>
     <associate|spectral every self-adjoint an unitary operator are
-    normal|<tuple|18.106|1322|InnerProductSpaces.tm>>
+    normal|<tuple|18.106|1323|InnerProductSpaces.tm>>
     <associate|spectral factorization of polynomial
-    operators|<tuple|18.67|1303|InnerProductSpaces.tm>>
+    operators|<tuple|18.67|1305|InnerProductSpaces.tm>>
     <associate|spectral finite product of
-    polynomial|<tuple|18.63|1302|InnerProductSpaces.tm>>
-    <associate|spectral identy map is self-adjoint|<tuple|18.86|1312|InnerProductSpaces.tm>>
-    <associate|spectral identy map is unitary|<tuple|18.98|1315|InnerProductSpaces.tm>>
-    <associate|spectral invariant sub-space|<tuple|18.77|1308|InnerProductSpaces.tm>>
-    <associate|spectral linear operator|<tuple|18.52|1299|InnerProductSpaces.tm>>
-    <associate|spectral linear operator isomorphism|<tuple|18.53|1299|InnerProductSpaces.tm>>
+    polynomial|<tuple|18.63|1303|InnerProductSpaces.tm>>
+    <associate|spectral identy map is self-adjoint|<tuple|18.86|1314|InnerProductSpaces.tm>>
+    <associate|spectral identy map is unitary|<tuple|18.98|1317|InnerProductSpaces.tm>>
+    <associate|spectral invariant sub-space|<tuple|18.77|1310|InnerProductSpaces.tm>>
+    <associate|spectral linear operator|<tuple|18.52|1300|InnerProductSpaces.tm>>
+    <associate|spectral linear operator isomorphism|<tuple|18.53|1300|InnerProductSpaces.tm>>
     <associate|spectral matrices of self adjoint transformations are
-    Hermitian|<tuple|18.87|1312|InnerProductSpaces.tm>>
-    <associate|spectral normal operator|<tuple|18.105|1322|InnerProductSpaces.tm>>
-    <associate|spectral normal operator alternative|<tuple|18.107|1322|InnerProductSpaces.tm>>
-    <associate|spectral number of eigenvalues|<tuple|18.75|1306|InnerProductSpaces.tm>>
+    Hermitian|<tuple|18.87|1314|InnerProductSpaces.tm>>
+    <associate|spectral normal operator|<tuple|18.105|1323|InnerProductSpaces.tm>>
+    <associate|spectral normal operator alternative|<tuple|18.107|1324|InnerProductSpaces.tm>>
+    <associate|spectral number of eigenvalues|<tuple|18.75|1308|InnerProductSpaces.tm>>
     <associate|spectral operator mapping bases is
-    unitary|<tuple|18.104|1320|InnerProductSpaces.tm>>
-    <associate|spectral orthogonal complement|<tuple|18.114|1329|InnerProductSpaces.tm>>
+    unitary|<tuple|18.104|1322|InnerProductSpaces.tm>>
+    <associate|spectral orthogonal complement|<tuple|18.114|1331|InnerProductSpaces.tm>>
     <associate|spectral orthogonal complement and linear
-    operator|<tuple|18.117|1331|InnerProductSpaces.tm>>
+    operator|<tuple|18.117|1333|InnerProductSpaces.tm>>
     <associate|spectral orthogonal complement
-    properties|<tuple|18.115|1330|InnerProductSpaces.tm>>
+    properties|<tuple|18.115|1331|InnerProductSpaces.tm>>
     <associate|spectral orthonormalization and
-    diagonlization|<tuple|18.108|1323|InnerProductSpaces.tm>>
-    <associate|spectral polynomial operator|<tuple|18.59|1300|InnerProductSpaces.tm>>
+    diagonlization|<tuple|18.108|1324|InnerProductSpaces.tm>>
+    <associate|spectral polynomial operator|<tuple|18.59|1302|InnerProductSpaces.tm>>
     <associate|spectral polynomial operator composition and polynomial
-    product|<tuple|18.61|1301|InnerProductSpaces.tm>>
-    <associate|spectral real spectral theorem|<tuple|18.118|1332|InnerProductSpaces.tm>>
-    <associate|spectral self adjoint transformation|<tuple|18.85|1312|InnerProductSpaces.tm>>
+    product|<tuple|18.61|1302|InnerProductSpaces.tm>>
+    <associate|spectral real spectral theorem|<tuple|18.118|1334|InnerProductSpaces.tm>>
+    <associate|spectral self adjoint transformation|<tuple|18.85|1313|InnerProductSpaces.tm>>
     <associate|spectral self-adjoint operator condition for operator to be
-    zero|<tuple|18.90|1313|InnerProductSpaces.tm>>
+    zero|<tuple|18.90|1315|InnerProductSpaces.tm>>
     <associate|spectral self-adjoint operators have a eigenvector with real
-    eigenvalues|<tuple|18.112|1328|InnerProductSpaces.tm>>
-    <associate|spectral sum of eigenspaces|<tuple|18.76|1306|InnerProductSpaces.tm>>
-    <associate|spectral theorem direct sum|<tuple|18.116|1330|InnerProductSpaces.tm>>
-    <associate|spectral theorema diagonalization|<tuple|18.110|1327|InnerProductSpaces.tm>>
-    <associate|spectral unitary operator|<tuple|18.94|1314|InnerProductSpaces.tm>>
-    <associate|spectral unitary operator (1)|<tuple|18.95|1314|InnerProductSpaces.tm>>
-    <associate|spectral unitary operator alternative|<tuple|18.96|1315|InnerProductSpaces.tm>>
+    eigenvalues|<tuple|18.112|1330|InnerProductSpaces.tm>>
+    <associate|spectral sum of eigenspaces|<tuple|18.76|1308|InnerProductSpaces.tm>>
+    <associate|spectral theorem direct sum|<tuple|18.116|1332|InnerProductSpaces.tm>>
+    <associate|spectral theorema diagonalization|<tuple|18.110|1328|InnerProductSpaces.tm>>
+    <associate|spectral unitary operator|<tuple|18.94|1316|InnerProductSpaces.tm>>
+    <associate|spectral unitary operator (1)|<tuple|18.95|1316|InnerProductSpaces.tm>>
+    <associate|spectral unitary operator alternative|<tuple|18.96|1316|InnerProductSpaces.tm>>
     <associate|spectral unitary operator has a unitary
-    matrix|<tuple|18.101|1316|InnerProductSpaces.tm>>
-    <associate|spectral unitary operator properties|<tuple|18.97|1315|InnerProductSpaces.tm>>
-    <associate|spectral upper triangular conditions|<tuple|18.80|1308|InnerProductSpaces.tm>>
-    <associate|spectral upper triangular matrix|<tuple|18.78|1308|InnerProductSpaces.tm>>
+    matrix|<tuple|18.101|1318|InnerProductSpaces.tm>>
+    <associate|spectral unitary operator properties|<tuple|18.97|1317|InnerProductSpaces.tm>>
+    <associate|spectral upper triangular conditions|<tuple|18.80|1310|InnerProductSpaces.tm>>
+    <associate|spectral upper triangular matrix|<tuple|18.78|1310|InnerProductSpaces.tm>>
     <associate|spectral upper triangular matrix for a linear
-    operator|<tuple|18.81|1310|InnerProductSpaces.tm>>
+    operator|<tuple|18.81|1311|InnerProductSpaces.tm>>
     <associate|spectrum diagonalization of a
-    matrix|<tuple|18.120|1334|InnerProductSpaces.tm>>
+    matrix|<tuple|18.120|1336|InnerProductSpaces.tm>>
     <associate|sub class properties|<tuple|1.14|13|Sets.tm>>
     <associate|sub-semi-group|<tuple|4.12|137|NaturalNumbers.tm>>
     <associate|subring|<tuple|4.35|143|NaturalNumbers.tm>>
     <associate|subset of finite sets|<tuple|6.43|200|NaturalNumbers.tm>>
-    <associate|sum alternative definition|<tuple|11.4|352|LinearAlgebra.tm>>
+    <associate|sum alternative definition|<tuple|11.4|354|LinearAlgebra.tm>>
     <associate|sum alternative definition
-    (1)|<tuple|11.15|356|LinearAlgebra.tm>>
+    (1)|<tuple|11.15|358|LinearAlgebra.tm>>
     <associate|sum alternative definition
-    (2)|<tuple|11.22|358|LinearAlgebra.tm>>
-    <associate|sum associativity|<tuple|11.24|359|LinearAlgebra.tm>>
-    <associate|sum associativity simple|<tuple|11.23|358|LinearAlgebra.tm>>
-    <associate|sum bijection on index|<tuple|11.36|366|LinearAlgebra.tm>>
-    <associate|sum change start index|<tuple|11.12|355|LinearAlgebra.tm>>
-    <associate|sum change start index (1)|<tuple|11.14|355|LinearAlgebra.tm>>
-    <associate|sum commutativity|<tuple|11.31|363|LinearAlgebra.tm>>
-    <associate|sum constant family|<tuple|11.51|376|LinearAlgebra.tm>>
-    <associate|sum distributivity|<tuple|11.48|373|LinearAlgebra.tm>>
-    <associate|sum distributivity (1)|<tuple|11.49|373|LinearAlgebra.tm>>
-    <associate|sum field multilinearity|<tuple|11.52|378|LinearAlgebra.tm>>
-    <associate|sum finite sum|<tuple|11.1|351|LinearAlgebra.tm>>
-    <associate|sum general equivalence|<tuple|11.35|366|LinearAlgebra.tm>>
-    <associate|sum general single|<tuple|11.34|366|LinearAlgebra.tm>>
-    <associate|sum generalized sum|<tuple|11.32|365|LinearAlgebra.tm>>
-    <associate|sum in A^n|<tuple|11.50|375|LinearAlgebra.tm>>
-    <associate|sum index is a finite product|<tuple|11.46|372|LinearAlgebra.tm>>
-    <associate|sum index is a product|<tuple|11.45|371|LinearAlgebra.tm>>
-    <associate|sum non zero elements|<tuple|11.53|379|LinearAlgebra.tm>>
-    <associate|sum of a countable set|<tuple|14.426|862|Topology.tm>>
-    <associate|sum of differences|<tuple|11.10|355|LinearAlgebra.tm>>
-    <associate|sum of differences (1)|<tuple|11.21|357|LinearAlgebra.tm>>
-    <associate|sum of finite sums|<tuple|11.9|354|LinearAlgebra.tm>>
-    <associate|sum of finite sums (1)|<tuple|11.19|357|LinearAlgebra.tm>>
-    <associate|sum of finite sums (2)|<tuple|11.41|368|LinearAlgebra.tm>>
-    <associate|sum of inverses|<tuple|11.7|353|LinearAlgebra.tm>>
-    <associate|sum of inverses (1)|<tuple|11.20|357|LinearAlgebra.tm>>
-    <associate|sum of inverses (2)|<tuple|11.40|367|LinearAlgebra.tm>>
-    <associate|sum of neutral element (1)|<tuple|11.16|356|LinearAlgebra.tm>>
-    <associate|sum of neutral element (2)|<tuple|11.37|367|LinearAlgebra.tm>>
-    <associate|sum of neutral elements|<tuple|11.5|352|LinearAlgebra.tm>>
-    <associate|sum of powers lemma|<tuple|14.412|853|Topology.tm>>
-    <associate|sum of real numbers and inequality|<tuple|11.55|380|LinearAlgebra.tm>>
-    <associate|sum of sums|<tuple|11.6|353|LinearAlgebra.tm>>
-    <associate|sum of sums (1)|<tuple|11.17|356|LinearAlgebra.tm>>
-    <associate|sum of sums (2)|<tuple|11.38|367|LinearAlgebra.tm>>
-    <associate|sum over disjoint subsets|<tuple|11.43|370|LinearAlgebra.tm>>
-    <associate|sum over disjoint subsets (1)|<tuple|11.44|370|LinearAlgebra.tm>>
-    <associate|sum over two disjoint subsets|<tuple|11.42|368|LinearAlgebra.tm>>
-    <associate|sum ring product|<tuple|11.8|353|LinearAlgebra.tm>>
-    <associate|sum ring product (1)|<tuple|11.18|357|LinearAlgebra.tm>>
-    <associate|sum ring product (2)|<tuple|11.39|367|LinearAlgebra.tm>>
+    (2)|<tuple|11.22|360|LinearAlgebra.tm>>
+    <associate|sum associativity|<tuple|11.24|361|LinearAlgebra.tm>>
+    <associate|sum associativity simple|<tuple|11.23|360|LinearAlgebra.tm>>
+    <associate|sum bijection on index|<tuple|11.36|368|LinearAlgebra.tm>>
+    <associate|sum change start index|<tuple|11.12|357|LinearAlgebra.tm>>
+    <associate|sum change start index (1)|<tuple|11.14|357|LinearAlgebra.tm>>
+    <associate|sum commutativity|<tuple|11.31|365|LinearAlgebra.tm>>
+    <associate|sum constant family|<tuple|11.51|378|LinearAlgebra.tm>>
+    <associate|sum distributivity|<tuple|11.48|375|LinearAlgebra.tm>>
+    <associate|sum distributivity (1)|<tuple|11.49|375|LinearAlgebra.tm>>
+    <associate|sum field multilinearity|<tuple|11.52|380|LinearAlgebra.tm>>
+    <associate|sum finite sum|<tuple|11.1|353|LinearAlgebra.tm>>
+    <associate|sum general equivalence|<tuple|11.35|368|LinearAlgebra.tm>>
+    <associate|sum general single|<tuple|11.34|368|LinearAlgebra.tm>>
+    <associate|sum generalized sum|<tuple|11.32|367|LinearAlgebra.tm>>
+    <associate|sum in A^n|<tuple|11.50|377|LinearAlgebra.tm>>
+    <associate|sum index is a finite product|<tuple|11.46|374|LinearAlgebra.tm>>
+    <associate|sum index is a product|<tuple|11.45|373|LinearAlgebra.tm>>
+    <associate|sum non zero elements|<tuple|11.53|381|LinearAlgebra.tm>>
+    <associate|sum of a countable set|<tuple|14.426|864|Topology.tm>>
+    <associate|sum of differences|<tuple|11.10|357|LinearAlgebra.tm>>
+    <associate|sum of differences (1)|<tuple|11.21|359|LinearAlgebra.tm>>
+    <associate|sum of finite sums|<tuple|11.9|356|LinearAlgebra.tm>>
+    <associate|sum of finite sums (1)|<tuple|11.19|359|LinearAlgebra.tm>>
+    <associate|sum of finite sums (2)|<tuple|11.41|370|LinearAlgebra.tm>>
+    <associate|sum of inverses|<tuple|11.7|355|LinearAlgebra.tm>>
+    <associate|sum of inverses (1)|<tuple|11.20|359|LinearAlgebra.tm>>
+    <associate|sum of inverses (2)|<tuple|11.40|369|LinearAlgebra.tm>>
+    <associate|sum of neutral element (1)|<tuple|11.16|358|LinearAlgebra.tm>>
+    <associate|sum of neutral element (2)|<tuple|11.37|369|LinearAlgebra.tm>>
+    <associate|sum of neutral elements|<tuple|11.5|354|LinearAlgebra.tm>>
+    <associate|sum of powers lemma|<tuple|14.412|855|Topology.tm>>
+    <associate|sum of real numbers and inequality|<tuple|11.55|382|LinearAlgebra.tm>>
+    <associate|sum of sums|<tuple|11.6|355|LinearAlgebra.tm>>
+    <associate|sum of sums (1)|<tuple|11.17|358|LinearAlgebra.tm>>
+    <associate|sum of sums (2)|<tuple|11.38|369|LinearAlgebra.tm>>
+    <associate|sum over disjoint subsets|<tuple|11.43|372|LinearAlgebra.tm>>
+    <associate|sum over disjoint subsets (1)|<tuple|11.44|372|LinearAlgebra.tm>>
+    <associate|sum over two disjoint subsets|<tuple|11.42|370|LinearAlgebra.tm>>
+    <associate|sum ring product|<tuple|11.8|355|LinearAlgebra.tm>>
+    <associate|sum ring product (1)|<tuple|11.18|359|LinearAlgebra.tm>>
+    <associate|sum ring product (2)|<tuple|11.39|369|LinearAlgebra.tm>>
     <associate|surjection f:A-\<gtr\>B if A is countable then B is
     countable|<tuple|6.72|211|NaturalNumbers.tm>>
     <associate|surjection f:A-\<gtr\>B if A is finite then B is
     finite|<tuple|6.44|200|NaturalNumbers.tm>>
     <associate|tensor finite family of finite
-    sets|<tuple|13.29|670|TensorProduct.tm>>
-    <associate|tensor multi-index|<tuple|13.30|670|TensorProduct.tm>>
+    sets|<tuple|13.29|672|TensorProduct.tm>>
+    <associate|tensor multi-index|<tuple|13.30|672|TensorProduct.tm>>
     <associate|tensor multilinear mapping
-    sum|<tuple|13.32|670|TensorProduct.tm>>
-    <associate|tensor null space|<tuple|13.7|646|TensorProduct.tm>>
-    <associate|tensor product|<tuple|13.1|641|TensorProduct.tm>>
+    sum|<tuple|13.32|672|TensorProduct.tm>>
+    <associate|tensor null space|<tuple|13.7|648|TensorProduct.tm>>
+    <associate|tensor product|<tuple|13.1|643|TensorProduct.tm>>
     <associate|tensor product and direct sum of two vector
-    spaces|<tuple|13.34|673|TensorProduct.tm>>
+    spaces|<tuple|13.34|675|TensorProduct.tm>>
     <associate|tensor product and sum of vector
-    space|<tuple|13.33|672|TensorProduct.tm>>
-    <associate|tensor product basis|<tuple|13.40|687|TensorProduct.tm>>
-    <associate|tensor product components|<tuple|13.41|688|TensorProduct.tm>>
-    <associate|tensor product convention|<tuple|13.19|657|TensorProduct.tm>>
-    <associate|tensor product induction argument|<tuple|13.27|664|TensorProduct.tm>>
+    space|<tuple|13.33|674|TensorProduct.tm>>
+    <associate|tensor product basis|<tuple|13.40|689|TensorProduct.tm>>
+    <associate|tensor product components|<tuple|13.41|690|TensorProduct.tm>>
+    <associate|tensor product convention|<tuple|13.19|659|TensorProduct.tm>>
+    <associate|tensor product induction argument|<tuple|13.27|666|TensorProduct.tm>>
     <associate|tensor product induction argument
-    (2)|<tuple|13.28|669|TensorProduct.tm>>
+    (2)|<tuple|13.28|671|TensorProduct.tm>>
     <associate|tensor product induction argument
-    (3)|<tuple|13.26|661|TensorProduct.tm>>
-    <associate|tensor product linear independency|<tuple|13.25|659|TensorProduct.tm>>
+    (3)|<tuple|13.26|663|TensorProduct.tm>>
+    <associate|tensor product linear independency|<tuple|13.25|661|TensorProduct.tm>>
     <associate|tensor product of direct sum and a vector
-    space|<tuple|13.35|677|TensorProduct.tm>>
+    space|<tuple|13.35|679|TensorProduct.tm>>
     <associate|tensor product of direct sum and a vector space
-    (2)|<tuple|13.36|679|TensorProduct.tm>>
-    <associate|tensor product of direct sums|<tuple|13.38|682|TensorProduct.tm>>
-    <associate|tensor product of spaces existence|<tuple|13.13|647|TensorProduct.tm>>
+    (2)|<tuple|13.36|681|TensorProduct.tm>>
+    <associate|tensor product of direct sums|<tuple|13.38|684|TensorProduct.tm>>
+    <associate|tensor product of spaces existence|<tuple|13.13|649|TensorProduct.tm>>
     <associate|tensor product of spaces existence
-    (1)|<tuple|13.20|658|TensorProduct.tm>>
+    (1)|<tuple|13.20|660|TensorProduct.tm>>
     <associate|tensor product of two direct
-    sums|<tuple|13.37|679|TensorProduct.tm>>
-    <associate|tensor product of vectors|<tuple|13.10|646|TensorProduct.tm>>
+    sums|<tuple|13.37|681|TensorProduct.tm>>
+    <associate|tensor product of vectors|<tuple|13.10|648|TensorProduct.tm>>
     <associate|tensor product one dimensional
-    spaces|<tuple|13.39|684|TensorProduct.tm>>
-    <associate|tensor product p-q-tensors|<tuple|13.42|688|TensorProduct.tm>>
-    <associate|tensor product singleton|<tuple|13.17|653|TensorProduct.tm>>
-    <associate|tensor product singleton (1)|<tuple|13.22|658|TensorProduct.tm>>
-    <associate|tensor product unique representation|<tuple|13.2|641|TensorProduct.tm>>
-    <associate|tensor product uniqueness|<tuple|13.15|651|TensorProduct.tm>>
-    <associate|tensor product uniqueness (1)|<tuple|13.21|658|TensorProduct.tm>>
+    spaces|<tuple|13.39|686|TensorProduct.tm>>
+    <associate|tensor product p-q-tensors|<tuple|13.42|690|TensorProduct.tm>>
+    <associate|tensor product singleton|<tuple|13.17|655|TensorProduct.tm>>
+    <associate|tensor product singleton (1)|<tuple|13.22|660|TensorProduct.tm>>
+    <associate|tensor product unique representation|<tuple|13.2|643|TensorProduct.tm>>
+    <associate|tensor product uniqueness|<tuple|13.15|653|TensorProduct.tm>>
+    <associate|tensor product uniqueness (1)|<tuple|13.21|660|TensorProduct.tm>>
     <associate|tensor product uniqueness and
-    existance|<tuple|13.16|653|TensorProduct.tm>>
-    <associate|tensor product zero|<tuple|13.24|659|TensorProduct.tm>>
-    <associate|tensor sub spaces|<tuple|13.18|656|TensorProduct.tm>>
-    <associate|tensor sub spaces (1)|<tuple|13.23|659|TensorProduct.tm>>
-    <associate|tensor tensor product of spaces|<tuple|13.8|646|TensorProduct.tm>>
-    <associate|tensor universal property|<tuple|13.12|647|TensorProduct.tm>>
-    <associate|toplinear isomorphism|<tuple|16.339|1151|Differentiation.tm>>
-    <associate|topology Baire space|<tuple|14.57|707|Topology.tm>>
+    existance|<tuple|13.16|655|TensorProduct.tm>>
+    <associate|tensor product zero|<tuple|13.24|661|TensorProduct.tm>>
+    <associate|tensor sub spaces|<tuple|13.18|658|TensorProduct.tm>>
+    <associate|tensor sub spaces (1)|<tuple|13.23|661|TensorProduct.tm>>
+    <associate|tensor tensor product of spaces|<tuple|13.8|648|TensorProduct.tm>>
+    <associate|tensor universal property|<tuple|13.12|649|TensorProduct.tm>>
+    <associate|toplinear isomorphism|<tuple|16.339|1154|Differentiation.tm>>
+    <associate|topology Baire space|<tuple|14.57|709|Topology.tm>>
     <associate|topology Baire space alternative
-    definition|<tuple|14.59|707|Topology.tm>>
-    <associate|topology Baire space empty set|<tuple|14.58|707|Topology.tm>>
+    definition|<tuple|14.59|709|Topology.tm>>
+    <associate|topology Baire space empty set|<tuple|14.58|709|Topology.tm>>
     <associate|topology and complement closed
-    sets|<tuple|14.21|693|Topology.tm>>
-    <associate|topology basis|<tuple|14.34|697|Topology.tm>>
+    sets|<tuple|14.21|695|Topology.tm>>
+    <associate|topology basis|<tuple|14.34|699|Topology.tm>>
     <associate|topology basis alternative
-    definition|<tuple|14.38|698|Topology.tm>>
-    <associate|topology basis and open sets|<tuple|14.36|698|Topology.tm>>
-    <associate|topology basis and super basis|<tuple|14.39|699|Topology.tm>>
-    <associate|topology basis generating|<tuple|14.43|699|Topology.tm>>
+    definition|<tuple|14.38|700|Topology.tm>>
+    <associate|topology basis and open sets|<tuple|14.36|700|Topology.tm>>
+    <associate|topology basis and super basis|<tuple|14.39|701|Topology.tm>>
+    <associate|topology basis generating|<tuple|14.43|701|Topology.tm>>
     <associate|topology basis of a subspace
-    topology|<tuple|14.37|698|Topology.tm>>
+    topology|<tuple|14.37|700|Topology.tm>>
     <associate|topology basis of the product
-    topology|<tuple|14.50|704|Topology.tm>>
-    <associate|topology basis properties|<tuple|14.42|699|Topology.tm>>
+    topology|<tuple|14.50|706|Topology.tm>>
+    <associate|topology basis properties|<tuple|14.42|701|Topology.tm>>
     <associate|topology basis topology is a
-    basis|<tuple|14.35|698|Topology.tm>>
-    <associate|topology biggest open subset|<tuple|14.15|692|Topology.tm>>
-    <associate|topology box|<tuple|14.45|701|Topology.tm>>
-    <associate|topology box topology and bases|<tuple|14.46|702|Topology.tm>>
-    <associate|topology closed set|<tuple|14.17|692|Topology.tm>>
-    <associate|topology closed set and a basis|<tuple|14.41|699|Topology.tm>>
-    <associate|topology closed set and closure|<tuple|14.26|695|Topology.tm>>
-    <associate|topology closed set condition|<tuple|14.31|697|Topology.tm>>
+    basis|<tuple|14.35|700|Topology.tm>>
+    <associate|topology biggest open subset|<tuple|14.15|694|Topology.tm>>
+    <associate|topology box|<tuple|14.45|703|Topology.tm>>
+    <associate|topology box topology and bases|<tuple|14.46|704|Topology.tm>>
+    <associate|topology closed set|<tuple|14.17|694|Topology.tm>>
+    <associate|topology closed set and a basis|<tuple|14.41|701|Topology.tm>>
+    <associate|topology closed set and closure|<tuple|14.26|697|Topology.tm>>
+    <associate|topology closed set condition|<tuple|14.31|699|Topology.tm>>
     <associate|topology closed set subspace
-    topology|<tuple|14.18|692|Topology.tm>>
+    topology|<tuple|14.18|694|Topology.tm>>
     <associate|topology closure alterantive
-    definition|<tuple|14.30|696|Topology.tm>>
-    <associate|topology closure inclusion|<tuple|14.32|697|Topology.tm>>
+    definition|<tuple|14.30|698|Topology.tm>>
+    <associate|topology closure inclusion|<tuple|14.32|699|Topology.tm>>
     <associate|topology closure is union of a set and its limit
-    points|<tuple|14.29|696|Topology.tm>>
-    <associate|topology closure of a set|<tuple|14.23|695|Topology.tm>>
-    <associate|topology closure of a set alternative|<tuple|14.25|695|Topology.tm>>
-    <associate|topology closure of a sub-space|<tuple|14.354|829|Topology.tm>>
-    <associate|topology closure subspace topology|<tuple|14.33|697|Topology.tm>>
-    <associate|topology coarse|<tuple|14.3|689|Topology.tm>>
-    <associate|topology dense set|<tuple|14.53|706|Topology.tm>>
-    <associate|topology dense set alternative|<tuple|14.54|706|Topology.tm>>
+    points|<tuple|14.29|698|Topology.tm>>
+    <associate|topology closure of a set|<tuple|14.23|697|Topology.tm>>
+    <associate|topology closure of a set alternative|<tuple|14.25|697|Topology.tm>>
+    <associate|topology closure of a sub-space|<tuple|14.354|831|Topology.tm>>
+    <associate|topology closure subspace topology|<tuple|14.33|699|Topology.tm>>
+    <associate|topology coarse|<tuple|14.3|691|Topology.tm>>
+    <associate|topology dense set|<tuple|14.53|708|Topology.tm>>
+    <associate|topology dense set alternative|<tuple|14.54|708|Topology.tm>>
     <associate|topology dense set alternative
-    (1)|<tuple|14.55|707|Topology.tm>>
-    <associate|topology dense set property|<tuple|14.56|707|Topology.tm>>
-    <associate|topology discrete|<tuple|14.4|689|Topology.tm>>
-    <associate|topology empty set|<tuple|14.2|689|Topology.tm>>
+    (1)|<tuple|14.55|709|Topology.tm>>
+    <associate|topology dense set property|<tuple|14.56|709|Topology.tm>>
+    <associate|topology discrete|<tuple|14.4|691|Topology.tm>>
+    <associate|topology empty set|<tuple|14.2|691|Topology.tm>>
     <associate|topology every element of a generalized interval is a limit
-    point|<tuple|16.10|927|Differentiation.tm>>
+    point|<tuple|16.10|929|Differentiation.tm>>
     <associate|topology every element of a open or closed ball is a limit
-    point|<tuple|16.9|927|Differentiation.tm>>
+    point|<tuple|16.9|929|Differentiation.tm>>
     <associate|topology every element of a open set in a normed space is a
-    limit point|<tuple|16.7|926|Differentiation.tm>>
-    <associate|topology finer and basis|<tuple|14.40|699|Topology.tm>>
-    <associate|topology finer topology|<tuple|14.5|690|Topology.tm>>
-    <associate|topology finite intersection|<tuple|14.6|690|Topology.tm>>
-    <associate|topology interior of a set|<tuple|14.12|692|Topology.tm>>
+    limit point|<tuple|16.7|928|Differentiation.tm>>
+    <associate|topology finer and basis|<tuple|14.40|701|Topology.tm>>
+    <associate|topology finer topology|<tuple|14.5|692|Topology.tm>>
+    <associate|topology finite intersection|<tuple|14.6|692|Topology.tm>>
+    <associate|topology interior of a set|<tuple|14.12|694|Topology.tm>>
     <associate|topology interior of a set and
-    inclusion|<tuple|14.14|692|Topology.tm>>
+    inclusion|<tuple|14.14|694|Topology.tm>>
     <associate|topology interior point is a limit point in a normed
-    space|<tuple|16.8|926|Differentiation.tm>>
-    <associate|topology limit point|<tuple|14.27|696|Topology.tm>>
-    <associate|topology limit points and subsets|<tuple|14.28|696|Topology.tm>>
+    space|<tuple|16.8|928|Differentiation.tm>>
+    <associate|topology limit point|<tuple|14.27|698|Topology.tm>>
+    <associate|topology limit points and subsets|<tuple|14.28|698|Topology.tm>>
     <associate|topology normed space is a topological vector
-    space|<tuple|16.338|1151|Differentiation.tm>>
-    <associate|topology on R^n|<tuple|14.327|820|Topology.tm>>
-    <associate|topology open set and interior|<tuple|14.16|692|Topology.tm>>
-    <associate|topology open set condition|<tuple|14.7|690|Topology.tm>>
+    space|<tuple|16.338|1154|Differentiation.tm>>
+    <associate|topology on R^n|<tuple|14.327|822|Topology.tm>>
+    <associate|topology open set and interior|<tuple|14.16|694|Topology.tm>>
+    <associate|topology open set condition|<tuple|14.7|692|Topology.tm>>
     <associate|topology precompact and subspace
-    topology|<tuple|14.279|801|Topology.tm>>
-    <associate|topology product|<tuple|14.47|702|Topology.tm>>
+    topology|<tuple|14.279|803|Topology.tm>>
+    <associate|topology product|<tuple|14.47|704|Topology.tm>>
     <associate|topology product alternative
-    definition|<tuple|14.49|702|Topology.tm>>
+    definition|<tuple|14.49|704|Topology.tm>>
     <associate|topology product topology and box topology are the same in the
-    finite case|<tuple|14.51|705|Topology.tm>>
+    finite case|<tuple|14.51|707|Topology.tm>>
     <associate|topology product topology of subspace
-    topologies|<tuple|14.52|706|Topology.tm>>
-    <associate|topology space|<tuple|14.1|689|Topology.tm>>
-    <associate|topology subbasis|<tuple|14.44|700|Topology.tm>>
-    <associate|topology subspace topology|<tuple|14.8|691|Topology.tm>>
+    topologies|<tuple|14.52|708|Topology.tm>>
+    <associate|topology space|<tuple|14.1|691|Topology.tm>>
+    <associate|topology subbasis|<tuple|14.44|702|Topology.tm>>
+    <associate|topology subspace topology|<tuple|14.8|693|Topology.tm>>
     <associate|topology subspace topology open
-    subset|<tuple|14.11|691|Topology.tm>>
-    <associate|topology subsubspace topology|<tuple|14.10|691|Topology.tm>>
+    subset|<tuple|14.11|693|Topology.tm>>
+    <associate|topology subsubspace topology|<tuple|14.10|693|Topology.tm>>
     <associate|topology toplinear isomorphism in a normed
-    space|<tuple|16.341|1152|Differentiation.tm>>
+    space|<tuple|16.341|1155|Differentiation.tm>>
     <associate|topology topological vector
-    space|<tuple|16.336|1151|Differentiation.tm>>
+    space|<tuple|16.336|1154|Differentiation.tm>>
     <associate|totally ordered class|<tuple|3.40|94|Sets.tm>>
     <associate|union of two finite sets is
     finite|<tuple|6.34|195|NaturalNumbers.tm>>
-    <associate|union of {i}x{1,..,ni}|<tuple|6.80|213|NaturalNumbers.tm>>
+    <associate|union of {i}x{1,..,ni}|<tuple|6.80|214|NaturalNumbers.tm>>
     <associate|universal class|<tuple|1.15|13|Sets.tm>>
     <associate|universal class is a proper class|<tuple|1.17|14|Sets.tm>>
     <associate|universal class property|<tuple|1.16|13|Sets.tm>>
-    <associate|vector space|<tuple|11.56|381|LinearAlgebra.tm>>
-    <associate|vector space C real|<tuple|11.66|385|LinearAlgebra.tm>>
-    <associate|vector space F^n|<tuple|11.72|387|LinearAlgebra.tm>>
-    <associate|vector space Q,R,C|<tuple|11.65|385|LinearAlgebra.tm>>
-    <associate|vector space complex/real|<tuple|11.68|385|LinearAlgebra.tm>>
-    <associate|vector space equivalence relation|<tuple|11.77|389|LinearAlgebra.tm>>
+    <associate|vector space|<tuple|11.56|383|LinearAlgebra.tm>>
+    <associate|vector space C real|<tuple|11.66|387|LinearAlgebra.tm>>
+    <associate|vector space F^n|<tuple|11.72|389|LinearAlgebra.tm>>
+    <associate|vector space Q,R,C|<tuple|11.65|387|LinearAlgebra.tm>>
+    <associate|vector space complex/real|<tuple|11.68|387|LinearAlgebra.tm>>
+    <associate|vector space equivalence relation|<tuple|11.77|391|LinearAlgebra.tm>>
     <associate|vector space extending one
-    dimension|<tuple|11.218|458|LinearAlgebra.tm>>
-    <associate|vector space factor space|<tuple|11.78|390|LinearAlgebra.tm>>
-    <associate|vector space factor space projection|<tuple|11.79|391|LinearAlgebra.tm>>
-    <associate|vector space field|<tuple|11.64|384|LinearAlgebra.tm>>
-    <associate|vector space finite sum (1)|<tuple|11.80|392|LinearAlgebra.tm>>
-    <associate|vector space finite sum (2)|<tuple|11.81|392|LinearAlgebra.tm>>
-    <associate|vector space finite sum (3)|<tuple|11.82|393|LinearAlgebra.tm>>
-    <associate|vector space finite sum (4)|<tuple|11.83|394|LinearAlgebra.tm>>
-    <associate|vector space free|<tuple|13.5|642|TensorProduct.tm>>
+    dimension|<tuple|11.218|461|LinearAlgebra.tm>>
+    <associate|vector space factor space|<tuple|11.78|392|LinearAlgebra.tm>>
+    <associate|vector space factor space projection|<tuple|11.79|393|LinearAlgebra.tm>>
+    <associate|vector space field|<tuple|11.64|386|LinearAlgebra.tm>>
+    <associate|vector space finite sum (1)|<tuple|11.80|394|LinearAlgebra.tm>>
+    <associate|vector space finite sum (2)|<tuple|11.81|394|LinearAlgebra.tm>>
+    <associate|vector space finite sum (3)|<tuple|11.82|395|LinearAlgebra.tm>>
+    <associate|vector space finite sum (4)|<tuple|11.83|396|LinearAlgebra.tm>>
+    <associate|vector space free|<tuple|13.5|644|TensorProduct.tm>>
     <associate|vector space free basis and
-    embedding|<tuple|13.6|644|TensorProduct.tm>>
-    <associate|vector space free operations|<tuple|13.4|642|TensorProduct.tm>>
-    <associate|vector space free predefinition|<tuple|13.3|642|TensorProduct.tm>>
-    <associate|vector space function space|<tuple|11.69|385|LinearAlgebra.tm>>
+    embedding|<tuple|13.6|646|TensorProduct.tm>>
+    <associate|vector space free operations|<tuple|13.4|644|TensorProduct.tm>>
+    <associate|vector space free predefinition|<tuple|13.3|644|TensorProduct.tm>>
+    <associate|vector space function space|<tuple|11.69|387|LinearAlgebra.tm>>
     <associate|vector space internal direct
-    sum|<tuple|11.212|455|LinearAlgebra.tm>>
+    sum|<tuple|11.212|458|LinearAlgebra.tm>>
     <associate|vector space internal direct sum
-    (function)|<tuple|11.219|458|LinearAlgebra.tm>>
+    (function)|<tuple|11.219|461|LinearAlgebra.tm>>
     <associate|vector space internal direct sum
-    decomposition|<tuple|11.213|455|LinearAlgebra.tm>>
+    decomposition|<tuple|11.213|458|LinearAlgebra.tm>>
     <associate|vector space internal direct sum
-    dimension|<tuple|11.215|455|LinearAlgebra.tm>>
+    dimension|<tuple|11.215|458|LinearAlgebra.tm>>
     <associate|vector space internal direct sum trivial
-    example|<tuple|11.216|456|LinearAlgebra.tm>>
-    <associate|vector space internal sum existence|<tuple|11.217|457|LinearAlgebra.tm>>
-    <associate|vector space power|<tuple|11.70|387|LinearAlgebra.tm>>
-    <associate|vector space power field|<tuple|11.71|387|LinearAlgebra.tm>>
+    example|<tuple|11.216|459|LinearAlgebra.tm>>
+    <associate|vector space internal sum existence|<tuple|11.217|460|LinearAlgebra.tm>>
+    <associate|vector space power|<tuple|11.70|389|LinearAlgebra.tm>>
+    <associate|vector space power field|<tuple|11.71|389|LinearAlgebra.tm>>
     <associate|vector space product of vector
-    spaces|<tuple|11.73|388|LinearAlgebra.tm>>
-    <associate|vector space properties (1)|<tuple|11.58|382|LinearAlgebra.tm>>
-    <associate|vector space set operations|<tuple|11.74|388|LinearAlgebra.tm>>
-    <associate|vector space set propertie|<tuple|11.75|388|LinearAlgebra.tm>>
-    <associate|vector space sub-space example|<tuple|11.60|383|LinearAlgebra.tm>>
+    spaces|<tuple|11.73|390|LinearAlgebra.tm>>
+    <associate|vector space properties (1)|<tuple|11.58|384|LinearAlgebra.tm>>
+    <associate|vector space set operations|<tuple|11.74|390|LinearAlgebra.tm>>
+    <associate|vector space set propertie|<tuple|11.75|390|LinearAlgebra.tm>>
+    <associate|vector space sub-space example|<tuple|11.60|385|LinearAlgebra.tm>>
     <associate|vector space sub-space is a vector
-    space|<tuple|11.61|383|LinearAlgebra.tm>>
+    space|<tuple|11.61|385|LinearAlgebra.tm>>
     <associate|vector space sub-space of a
-    field|<tuple|11.67|385|LinearAlgebra.tm>>
-    <associate|vector space subspace|<tuple|11.59|383|LinearAlgebra.tm>>
-    <associate|vector space sum of sub-spaces|<tuple|11.211|454|LinearAlgebra.tm>>
-    <associate|vector space sum of subsets|<tuple|11.209|454|LinearAlgebra.tm>>
-    <associate|vector space trivial|<tuple|11.63|384|LinearAlgebra.tm>>
+    field|<tuple|11.67|387|LinearAlgebra.tm>>
+    <associate|vector space subspace|<tuple|11.59|385|LinearAlgebra.tm>>
+    <associate|vector space sum of sub-spaces|<tuple|11.211|457|LinearAlgebra.tm>>
+    <associate|vector space sum of subsets|<tuple|11.209|457|LinearAlgebra.tm>>
+    <associate|vector space trivial|<tuple|11.63|386|LinearAlgebra.tm>>
     <associate|vector spaces product of vector
-    spaces|<tuple|11.76|388|LinearAlgebra.tm>>
-    <associate|xn\<less\>yn=\<gtr\>limxn\<less\>limyn|<tuple|14.370|835|Topology.tm>>
+    spaces|<tuple|11.76|390|LinearAlgebra.tm>>
+    <associate|xn\<less\>yn=\<gtr\>limxn\<less\>limyn|<tuple|14.370|836|Topology.tm>>
     <associate|{n,..,m} is bijective to S_(m-n)+1|<tuple|6.18|192|NaturalNumbers.tm>>
   </collection>
 </references>
@@ -11363,6 +11628,20 @@
       <tuple|<tuple|coordinate ball>|<pageref|auto-824>>
 
       <tuple|<tuple|coordinate cube>|<pageref|auto-825>>
+
+      <tuple|<tuple|transition mapping>|<pageref|auto-830>>
+
+      <tuple|<tuple|coordiinate transformation>|<pageref|auto-831>>
+
+      <tuple|<tuple|smooth atlas>|<pageref|auto-832>>
+
+      <tuple|<tuple|<with|mode|<quote|math>|\<Delta\><rsup|m><around*|[|M,\<cal-T\>|]>>>|<pageref|auto-833>>
+
+      <tuple|<tuple|maximal atlas>|<pageref|auto-834>>
+
+      <tuple|<tuple|differentiable manifold>|<pageref|auto-835>>
+
+      <tuple|<tuple|<with|mode|<quote|math>|\<cal-M\><rsup|m><around*|\<langle\>|M,\<cal-T\>,\<cal-A\>|\<rangle\>>>>|<pageref|auto-836>>
     </associate>
     <\associate|parts>
       <tuple|Sets.tm|chapter-nr|0|section-nr|0|subsection-nr|0>
@@ -11397,7 +11676,7 @@
 
       <tuple|Manifold.tm|chapter-nr|22|section-nr|2|subsection-nr|0>
 
-      <tuple|ToDO.tm|chapter-nr|23|section-nr|1|subsection-nr|2>
+      <tuple|ToDO.tm|chapter-nr|23|section-nr|2|subsection-nr|4>
     </associate>
     <\associate|table>
       <tuple|normal|<\surround|<hidden-binding|<tuple>|5.1>|>
@@ -12513,58 +12792,82 @@
       manifolds <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-826>>
 
-      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|24<space|2spc>TODO>
-      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-827><vspace|0.5fn>
+      <with|par-left|<quote|1tab>|23.1.3<space|2spc>Topological properties of
+      a Topological Manifold <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-827>>
 
-      24.1<space|2spc>Sets.tm <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      23.2<space|2spc>Differentiable manifolds
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
       <no-break><pageref|auto-828>
 
+      <with|par-left|<quote|1tab>|23.2.1<space|2spc>Smooth atlasses on a
+      topological manifold <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-829>>
+
+      <with|par-left|<quote|1tab>|23.2.2<space|2spc>Examples of
+      differentiable manifolds <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-837>>
+
+      <with|par-left|<quote|1tab>|23.2.3<space|2spc>Smooth functions
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-838>>
+
+      <with|par-left|<quote|1tab>|23.2.4<space|2spc>Smooth mappings between
+      differentiable manifolds <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-839>>
+
+      <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|24<space|2spc>TODO>
+      <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-840><vspace|0.5fn>
+
+      24.1<space|2spc>Sets.tm <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
+      <no-break><pageref|auto-841>
+
       24.2<space|2spc>NaturalNumbers.tm <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-829>
+      <no-break><pageref|auto-842>
 
       24.3<space|2spc>Numbers.tm <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-830>
+      <no-break><pageref|auto-843>
 
       24.4<space|2spc>LinearAlgebra.tm <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-831>
+      <no-break><pageref|auto-844>
 
       24.5<space|2spc>DirectSum.tm <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-832>
+      <no-break><pageref|auto-845>
 
       24.6<space|2spc>TensorProduct.tm <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-833>
+      <no-break><pageref|auto-846>
 
       24.7<space|2spc>Topology.tm <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-834>
+      <no-break><pageref|auto-847>
 
       24.8<space|2spc>IntegrationBanach.tm
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-835>
+      <no-break><pageref|auto-848>
 
       24.9<space|2spc>Differentiation.tm <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-836>
+      <no-break><pageref|auto-849>
 
       24.10<space|2spc>FundamentalTheorem.OfAlgebra.tm
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-837>
+      <no-break><pageref|auto-850>
 
       24.11<space|2spc>InnerProductSpaces.tm
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-838>
+      <no-break><pageref|auto-851>
 
       24.12<space|2spc>Exponential.tm <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-839>
+      <no-break><pageref|auto-852>
 
       24.13<space|2spc>Measure.tm <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-840>
+      <no-break><pageref|auto-853>
 
       24.14<space|2spc>Manifold.tm <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-841>
+      <no-break><pageref|auto-854>
 
       <vspace*|1fn><with|font-series|<quote|bold>|math-font-series|<quote|bold>|Index>
       <datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.2fn>.<space|0.2fn>>>>>|<htab|5mm>>
-      <no-break><pageref|auto-842><vspace|0.5fn>
+      <no-break><pageref|auto-855><vspace|0.5fn>
     </associate>
   </collection>
 </auxiliary>
